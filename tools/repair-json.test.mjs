@@ -80,3 +80,31 @@ test('without a baseText (e.g. a brand-new agent-out/report.json), every line is
   assert.equal(r.ok, true);
   assert.equal(JSON.parse(r.text).title, '新しい記事');
 });
+
+test('a bare unescaped quote inside an otherwise well-delimited value is escaped (the 2026-11-30 updater failure)', () => {
+  const base = '{}';
+  const broken = [
+    '{',
+    ' "en": "[Singapore Airlines "SQ Wanderlust Black Friday"](https://www.traicy.com/posts/x/)"',
+    '}',
+  ].join('\n');
+  const r = repairJsonText(broken, base);
+  assert.equal(r.ok, true);
+  assert.equal(JSON.parse(r.text).en, '[Singapore Airlines "SQ Wanderlust Black Friday"](https://www.traicy.com/posts/x/)');
+});
+
+test('an already-escaped interior quote is left alone, not double-escaped', () => {
+  const base = '{}';
+  const broken = '{\n "en": "he said \\"hi\\" and left"\n}';
+  const r = repairJsonText(broken, base);
+  assert.equal(r.ok, true);
+  assert.equal(JSON.parse(r.text).en, 'he said "hi" and left');
+});
+
+test('interior-quote escaping and curly-delimiter fixes combine on the same broken line', () => {
+  const base = '{}';
+  const broken = '{\n “en”: “he said "hi" and left”\n}';
+  const r = repairJsonText(broken, base);
+  assert.equal(r.ok, true);
+  assert.equal(JSON.parse(r.text).en, 'he said "hi" and left');
+});
