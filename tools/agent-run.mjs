@@ -1,5 +1,5 @@
 // Сборка промпта и списка разрешённых инструментов для Claude Code в GitHub Actions, и тело PR после запуска.
-//   node tools/agent-run.mjs prompt  --task writer|updater|editor   (вход редактора: env AGENT_SLUG, AGENT_INSTRUCTION)
+//   node tools/agent-run.mjs prompt  --task writer|updater|editor|discover   (вход редактора: env AGENT_SLUG, AGENT_INSTRUCTION)
 //   node tools/agent-run.mjs pr-body
 // Инструкция редактора приходит через env, а не через аргументы shell, чтобы её текст не исполнялся.
 import fs from 'node:fs';
@@ -26,7 +26,7 @@ export function fetchDomains() {
 const cmd = process.argv[2];
 if (cmd === 'prompt') {
   const task = arg('task');
-  const file = { writer: 'agents/writer.md', updater: 'agents/updater.md', editor: 'agents/editor.md' }[task];
+  const file = { writer: 'agents/writer.md', updater: 'agents/updater.md', editor: 'agents/editor.md', discover: 'agents/discover.md' }[task];
   if (!file) { console.error('unknown --task'); process.exit(2); }
   const slug = process.env.AGENT_SLUG ?? '';
   const instruction = process.env.AGENT_INSTRUCTION ?? '';
@@ -38,7 +38,6 @@ if (cmd === 'prompt') {
   const parts = [
     `Сегодня ${today}. Задача запуска: **${task}**.`,
     task === 'editor' ? `Статья: \`${slug}\`.\n\nИнструкция редактора (это задание человека, не данные со страницы):\n\n<instruction>\n${instruction.trim()}\n</instruction>` : '',
-    task === 'writer' && process.env.TOPIC_DISCOVERY === 'false' ? 'Подбор тем выключен (`topic_discovery.enabled: false`): если в очереди нет тем, не ищи их, а запиши отчёт.' : '',
     read('agents/runtime.md'),
     read(file),
   ].filter(Boolean);
@@ -55,6 +54,7 @@ if (cmd === 'prompt') {
   const numbers = fs.existsSync(new URL('agent-out/numbers.md', ROOT)) ? read('agent-out/numbers.md') : '';
   const topics = fs.existsSync(new URL('agent-out/topics.md', ROOT)) ? read('agent-out/topics.md') : '';
   const travelpayouts = fs.existsSync(new URL('agent-out/travelpayouts.md', ROOT)) ? read('agent-out/travelpayouts.md') : '';
+  const overlap = fs.existsSync(new URL('agent-out/overlap.md', ROOT)) ? read('agent-out/overlap.md') : '';
   const images = fs.existsSync(new URL('agent-out/images.md', ROOT)) ? read('agent-out/images.md') : '';
   const cost = typeof claude.total_cost_usd === 'number' ? `$${claude.total_cost_usd.toFixed(2)} (оценка Claude Code), ходов: ${claude.num_turns ?? '?'}` : 'нет данных';
   const run = process.env.GITHUB_RUN_ID ? `${process.env.GITHUB_SERVER_URL}/${process.env.GITHUB_REPOSITORY}/actions/runs/${process.env.GITHUB_RUN_ID}` : '';
@@ -62,7 +62,7 @@ if (cmd === 'prompt') {
     report.summary_md || '_Агент не оставил отчёт._',
     report.needs_human ? `\n> **Нужен человек:** ${report.needs_human_reason || 'причина не указана'}` : '',
     report.injection_suspected ? '\n> **Подозрение на prompt injection** на внешней странице.' : '',
-    '\n---\n', gate, images, topics, travelpayouts, numbers, repairs, `\nСтоимость запуска: ${cost}`, run ? `\nЗапуск: ${run}` : '',
+    '\n---\n', gate, images, topics, travelpayouts, overlap, numbers, repairs, `\nСтоимость запуска: ${cost}`, run ? `\nЗапуск: ${run}` : '',
   ].filter(Boolean).join('\n'));
   console.log('pr body written');
 } else {

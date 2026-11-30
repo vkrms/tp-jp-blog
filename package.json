@@ -24,6 +24,8 @@
     "agent:write:live": "gh workflow run write.yml -f dry_run=false",
     "agent:edit": "gh workflow run edit.yml -f dry_run=true",
     "agent:edit:live": "gh workflow run edit.yml -f dry_run=false",
+    "agent:discover": "gh workflow run discover.yml -f dry_run=true",
+    "agent:discover:live": "gh workflow run discover.yml -f dry_run=false",
     "agent:runs": "gh run list --limit 10",
     "terms": "node tools/terms.mjs",
     "terms:fix": "node tools/terms.mjs --fix",

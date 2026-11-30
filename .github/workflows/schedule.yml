@@ -1,6 +1,8 @@
-# Weekly agent schedule: every week has independently 1-2 writer slots and 1-2 updater slots, on random weekdays,
-# chosen by tools/agent-plan.mjs (deterministic per ISO week, Japan time). If both land on the same day they run as
-# two separate agent.yml calls; its "agent-content" concurrency group queues them instead of racing on content/.
+# Weekly agent schedule: every week has independently 1-2 writer slots, 1-2 updater slots and 1-2 discover slots,
+# on random weekdays, chosen by tools/agent-plan.mjs (deterministic per ISO week, Japan time). If several land on
+# the same day they run as separate agent.yml calls; its "agent-content" concurrency group queues them instead of
+# racing on content/. discover proposes topics only (cheap; costs nothing when policy.yaml topic_discovery is off
+# — the gate's pre-check skips it before any model call) — writer only ever writes an already-approved topic.
 # Runs Mon–Fri 09:00 JST and starts only the agent(s) today actually has a slot for. Preview: npm run agent:plan
 # (also: a dev-only schedule view at /dev/schedule/ while `npm run dev` is running).
 name: "agent: schedule"
@@ -13,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions: {contents: read}
     outputs:
-      tasks: ${{ steps.plan.outputs.tasks }} # JSON array: [] | ["writer"] | ["updater"] | ["writer","updater"]
+      tasks: ${{ steps.plan.outputs.tasks }} # JSON array, 0+ of: "writer", "updater", "discover"
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -36,4 +38,11 @@ jobs:
     uses: ./.github/workflows/agent.yml
     permissions: {contents: write, pull-requests: write, actions: write}
     with: {task: updater}
+    secrets: inherit
+  run-discover:
+    needs: plan
+    if: contains(fromJson(needs.plan.outputs.tasks), 'discover') && vars.AGENTS_ENABLED == 'true'
+    uses: ./.github/workflows/agent.yml
+    permissions: {contents: write, pull-requests: write, actions: write}
+    with: {task: discover}
     secrets: inherit

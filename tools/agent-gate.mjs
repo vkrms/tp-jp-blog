@@ -13,8 +13,8 @@ const git = (...a) => execFileSync('git', a, { cwd: ROOT, encoding: 'utf8' });
 
 const mode = process.argv[2];
 const task = arg('task');
-if (!['pre', 'post'].includes(mode) || !['writer', 'updater', 'editor'].includes(task)) {
-  console.error('usage: node tools/agent-gate.mjs pre|post --task writer|updater|editor [--slug s] [--base sha]');
+if (!['pre', 'post'].includes(mode) || !['writer', 'updater', 'editor', 'discover'].includes(task)) {
+  console.error('usage: node tools/agent-gate.mjs pre|post --task writer|updater|editor|discover [--slug s] [--base sha]');
   process.exit(2);
 }
 
@@ -31,7 +31,7 @@ if (mode === 'pre') {
   const queue = JSON.parse(read('content/queue.json')).queue;
   const r = preCheck({ task, policy, articles, queue });
   console.log(r.run ? `pre-check: ok (${task})` : `pre-check: skip — ${r.reason}`);
-  output({ run: r.run, reason: r.reason ?? '', topic_discovery: policy.topic_discovery });
+  output({ run: r.run, reason: r.reason ?? '' });
   process.exit(0);
 }
 
@@ -49,6 +49,8 @@ let topicCheck = null;
 try { topicCheck = JSON.parse(read('agent-out/topics.json')); } catch { /* проверка тем не запускалась */ }
 let tpCheck = null;
 try { tpCheck = JSON.parse(read('agent-out/travelpayouts.json')); } catch { /* проверка Travelpayouts не запускалась */ }
+let overlapCheck = null;
+try { overlapCheck = JSON.parse(read('agent-out/overlap.json')); } catch { /* проверка пересечения тем не запускалась */ }
 
 // Сломанный JSON (агент испортил файл и ремонт не помог) — это отказ, а не падение скрипта.
 const brokenJson = ['content/articles.json', 'content/queue.json', 'content/sources.json', 'content/glossary.json']
@@ -56,7 +58,7 @@ const brokenJson = ['content/articles.json', 'content/queue.json', 'content/sour
   .filter((f) => { try { JSON.parse(read(f)); return false; } catch { return true; } });
 const r = brokenJson.length
   ? { decision: 'reject', reasons: brokenJson.map((f) => `${f}: не разбирается как JSON (см. agent-out/repairs.md)`), summary: {} }
-  : postCheck({ task, slug: arg('slug'), policy, baseArticles, newArticles: articles, changedFiles, untrackedFiles, validatorOk: validator.status === 0, report, numberCheck, topicCheck, tpCheck });
+  : postCheck({ task, slug: arg('slug'), policy, baseArticles, newArticles: articles, changedFiles, untrackedFiles, validatorOk: validator.status === 0, report, numberCheck, topicCheck, tpCheck, overlapCheck });
 
 const md = [
   `### Gate: **${r.decision}**`,

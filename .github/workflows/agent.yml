@@ -4,7 +4,7 @@ name: agent (reusable)
 on:
   workflow_call:
     inputs:
-      task: {type: string, required: true}            # writer | updater | editor
+      task: {type: string, required: true}            # writer | updater | editor | discover
       slug: {type: string, default: ''}               # editor only
       instruction: {type: string, default: ''}        # editor only
       dry_run: {type: boolean, default: false}        # true: open the PR, never merge
@@ -39,7 +39,6 @@ jobs:
           # passed via env, never interpolated into the shell
           AGENT_SLUG: ${{ inputs.slug }}
           AGENT_INSTRUCTION: ${{ inputs.instruction }}
-          TOPIC_DISCOVERY: ${{ steps.pre.outputs.topic_discovery }}
         run: node tools/agent-run.mjs prompt --task "${{ inputs.task }}"
 
       - name: Run agent
@@ -49,13 +48,14 @@ jobs:
           ANTHROPIC_AUTH_TOKEN: ${{ secrets.OPENROUTER_KEY }}
           ANTHROPIC_API_KEY: ''
           ANTHROPIC_DEFAULT_HAIKU_MODEL: ${{ vars.AGENT_SMALL_MODEL || 'anthropic/claude-haiku-4.5' }}
-          AGENT_MODEL: ${{ vars.AGENT_MODEL || 'anthropic/claude-sonnet-4.5' }}
+          AGENT_MODEL: ${{ inputs.task == 'discover' && (vars.DISCOVER_MODEL || 'anthropic/claude-haiku-4.5') || (vars.AGENT_MODEL || 'anthropic/claude-sonnet-4.5') }}
+          MAX_TURNS: ${{ inputs.task == 'discover' && '40' || '150' }}
           DISABLE_TELEMETRY: '1'
         run: |
           claude -p "$(cat agent-out/prompt.md)" \
             --model "$AGENT_MODEL" \
             --allowedTools "$(cat agent-out/tools.txt)" \
-            --max-turns 150 \
+            --max-turns "$MAX_TURNS" \
             --output-format json > agent-out/claude.json || echo "::warning::agent exited with an error; the gate decides what happens"
           node -e 'const d=require("./agent-out/claude.json"); console.log(`cost ~$${(d.total_cost_usd??0).toFixed(2)}, turns ${d.num_turns}, error ${d.is_error}`)' || true
 
@@ -83,6 +83,13 @@ jobs:
           OPENROUTER_KEY: ${{ secrets.OPENROUTER_KEY }}
           VERIFY_MODEL: ${{ vars.VERIFY_MODEL || 'anthropic/claude-sonnet-4.5' }}
         run: node tools/check-travelpayouts.mjs --base "$(git rev-parse HEAD)"
+
+      - name: Check new topic proposals for overlap with existing articles
+        if: steps.pre.outputs.run == 'true' && inputs.task == 'discover'
+        env:
+          OPENROUTER_KEY: ${{ secrets.OPENROUTER_KEY }}
+          VERIFY_MODEL: ${{ vars.VERIFY_MODEL || 'anthropic/claude-sonnet-4.5' }}
+        run: node tools/check-topic-overlap.mjs --base "$(git rev-parse HEAD)"
 
       - name: Gate
         id: gate

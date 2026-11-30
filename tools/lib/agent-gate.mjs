@@ -1,6 +1,7 @@
 import { holdReasons as numberHoldReasons } from './verify-numbers.mjs';
 import { holdReasons as topicHoldReasons } from './check-topics.mjs';
 import { holdReasons as tpHoldReasons } from './check-travelpayouts.mjs';
+import { holdReasons as overlapHoldReasons } from './check-topic-overlap.mjs';
 
 // Решение о публикации результата агента — код, а не модель (docs/launch-plan.md, «Guardrails»).
 // Чистые функции без git и файлов: их проверяют тесты (tools/agent-gate.test.mjs), CLI — tools/agent-gate.mjs.
@@ -13,6 +14,13 @@ export const ALLOWED_FILES = [
   'content/queue.json',
   'content/glossary.json',
 ];
+
+/**
+ * discover только предлагает темы — дешёвый шаг, не должен и не должен уметь трогать статьи/факты/источники
+ * (это работа writer/updater, с их собственными дорогими проверками). Остальные задачи — как раньше, весь список.
+ */
+const TASK_ALLOWED_FILES = { discover: ['content/queue.json'] };
+const allowedFilesFor = (task) => TASK_ALLOWED_FILES[task] ?? ALLOWED_FILES;
 
 /** Минимальный разбор content/policy.yaml: только нужные ключи (без YAML-зависимостей). */
 export function parsePolicy(yaml) {
@@ -34,14 +42,23 @@ const daysAgo = (iso, now) => (now - new Date(`${iso}T00:00:00Z`)) / 86400000;
 export const publishedLastWeek = (articles, now = new Date()) =>
   articles.filter((a) => { const d = firstPublished(a); return d && daysAgo(d, now) < 7; });
 
-/** Можно ли вообще запускать задачу. @returns {{run: boolean, reason?: string}} */
 /** Темы, которые писателю разрешено брать (одобрены человеком). */
 export const approvedTopics = (queue) => (queue ?? []).filter((q) => ['ready', 'approved'].includes(q.status));
+/** Темы, предложенные discover и ждущие одобрения человеком (не считая idea — те не требуют внимания). */
+export const pendingProposals = (queue) => (queue ?? []).filter((q) => q.status === 'proposed');
 
+const DISCOVER_BACKLOG_CAP = 2; // больше — сначала разберите то, что уже предложено, не плодим очередь дальше
+
+/** Можно ли вообще запускать задачу. @returns {{run: boolean, reason?: string}} */
 export function preCheck({ task, policy, articles, queue = null, now = new Date() }) {
   if (policy.paused) return { run: false, reason: 'policy.yaml: paused = true' };
-  if (task === 'writer' && queue && !policy.topic_discovery && !approvedTopics(queue).length) {
-    return { run: false, reason: 'в content/queue.json нет одобренных тем (ready/approved), а подбор тем выключен' };
+  if (task === 'writer' && queue && !approvedTopics(queue).length) {
+    return { run: false, reason: 'в content/queue.json нет одобренных тем (ready/approved) — автор больше не подбирает темы сам, это отдельная задача discover' };
+  }
+  if (task === 'discover') {
+    if (!policy.topic_discovery) return { run: false, reason: 'policy.yaml: topic_discovery.enabled = false' };
+    const n = pendingProposals(queue).length;
+    if (n >= DISCOVER_BACKLOG_CAP) return { run: false, reason: `в очереди уже ${n} непросмотренных предложений (proposed) — сначала одобрите или отклоните их` };
   }
   if (task === 'writer') {
     const n = publishedLastWeek(articles, now).length;
@@ -58,15 +75,16 @@ export function preCheck({ task, policy, articles, queue = null, now = new Date(
  *   reject — нарушение границ (чужие файлы, удаление статей, ошибки валидатора): PR не открывать;
  *   empty  — агент ничего не изменил.
  */
-export function postCheck({ task, slug, policy, baseArticles, newArticles, changedFiles, untrackedFiles = [], validatorOk, report, numberCheck = null, topicCheck = null, tpCheck = null, now = new Date() }) {
+export function postCheck({ task, slug, policy, baseArticles, newArticles, changedFiles, untrackedFiles = [], validatorOk, report, numberCheck = null, topicCheck = null, tpCheck = null, overlapCheck = null, now = new Date() }) {
   const reject = [], hold = [], notes = [];
+  const allowedFiles = allowedFilesFor(task);
   // Новые неотслеживаемые файлы вне content/ — черновики агента (скрипты и т. п.): не коммитятся, только отмечаем.
-  const scratch = untrackedFiles.filter((f) => !ALLOWED_FILES.includes(f) && !f.startsWith('agent-out/'));
+  const scratch = untrackedFiles.filter((f) => !allowedFiles.includes(f) && !f.startsWith('agent-out/'));
   if (scratch.length) notes.push(`временные файлы агента не публикуются: ${scratch.join(', ')}`);
   const files = changedFiles.filter((f) => !f.startsWith('agent-out/') && !scratch.includes(f));
   if (!files.length) return { decision: 'empty', reasons: ['агент ничего не изменил', ...notes], summary: {} };
 
-  for (const f of files) if (!ALLOWED_FILES.includes(f)) reject.push(`изменён запрещённый файл: ${f}`);
+  for (const f of files) if (!allowedFiles.includes(f)) reject.push(`изменён запрещённый файл: ${f}`);
   if (!validatorOk) reject.push('node tools/validate.mjs: есть ошибки');
 
   const base = new Map(baseArticles.map((a) => [a.slug, a]));
@@ -111,6 +129,9 @@ export function postCheck({ task, slug, policy, baseArticles, newArticles, chang
   hold.push(...numberHoldReasons(numberCheck));
   // Смысловая проверка исключённых тем (tools/check-topics.mjs): пересказ права/налогов/условий ASP другими словами.
   hold.push(...topicHoldReasons(topicCheck));
+  // discover: новая тема не должна дублировать интент уже опубликованной статьи (tools/check-topic-overlap.mjs) —
+  // модель, которая сама предложила тему, плохо замечает это за собой (travel-blog-affiliate, 2026-11-26).
+  hold.push(...overlapHoldReasons(overlapCheck));
 
   if (!report) hold.push('нет отчёта агента (agent-out/report.json)');
   else {

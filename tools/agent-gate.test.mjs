@@ -135,15 +135,40 @@ test('a new article without sources holds', () => {
   assert.equal(run({ task: 'writer', newArticles: [...real, a] }).decision, 'hold');
 });
 
-test('writer is skipped (no model run) when no topic is approved and discovery is off', () => {
+test('writer is skipped (no model run) when no topic is approved — regardless of the discover flag', () => {
   const off = { ...policy, topic_discovery: false };
   const proposed = [{ keyword: 'a', status: 'proposed' }, { keyword: 'b', status: 'idea' }];
   assert.equal(preCheck({ task: 'writer', policy: off, articles: stable, queue: proposed, now: NOW }).run, false);
   assert.equal(preCheck({ task: 'writer', policy: off, articles: stable, queue: [...proposed, { keyword: 'c', status: 'ready' }], now: NOW }).run, true);
-  assert.equal(preCheck({ task: 'writer', policy: { ...policy, topic_discovery: true }, articles: stable, queue: proposed, now: NOW }).run, true);
+  assert.equal(preCheck({ task: 'writer', policy: { ...policy, topic_discovery: true }, articles: stable, queue: proposed, now: NOW }).run, false, 'the flag only gates discover, not writer — writer still needs an approved topic');
   assert.equal(preCheck({ task: 'updater', policy: off, articles: stable, queue: proposed, now: NOW }).run, true);
 });
 
 test('slug "en" is reserved', () => {
   assert.equal(run({ task: 'writer', newArticles: [...real, article('en', '2026-11-26')] }).decision, 'reject');
+});
+
+test('discover: pre-check gated by topic_discovery flag and backlog cap', () => {
+  const on = { ...policy, topic_discovery: true };
+  const off = { ...policy, topic_discovery: false };
+  assert.equal(preCheck({ task: 'discover', policy: off, articles: stable, queue: [], now: NOW }).run, false);
+  assert.equal(preCheck({ task: 'discover', policy: on, articles: stable, queue: [], now: NOW }).run, true);
+  const oneProposed = [{ keyword: 'a', status: 'proposed' }];
+  assert.equal(preCheck({ task: 'discover', policy: on, articles: stable, queue: oneProposed, now: NOW }).run, true);
+  const twoProposed = [{ keyword: 'a', status: 'proposed' }, { keyword: 'b', status: 'proposed' }];
+  assert.equal(preCheck({ task: 'discover', policy: on, articles: stable, queue: twoProposed, now: NOW }).run, false, 'backlog cap reached');
+  const ideasDontCount = [{ keyword: 'a', status: 'idea' }, { keyword: 'b', status: 'idea' }, { keyword: 'c', status: 'proposed' }];
+  assert.equal(preCheck({ task: 'discover', policy: on, articles: stable, queue: ideasDontCount, now: NOW }).run, true, 'idea status is not a pending proposal');
+});
+
+test('discover: may only touch content/queue.json, and overlap findings hold', () => {
+  const queueOnly = run({ task: 'discover', changedFiles: ['content/queue.json'] });
+  assert.equal(queueOnly.decision, 'merge');
+  const touchedArticles = run({ task: 'discover', changedFiles: ['content/queue.json', 'content/articles.json'] });
+  assert.equal(touchedArticles.decision, 'reject');
+  const overlapFree = run({ task: 'discover', changedFiles: ['content/queue.json'], overlapCheck: { items: 1, findings: [] } });
+  assert.equal(overlapFree.decision, 'merge');
+  const overlapFound = run({ task: 'discover', changedFiles: ['content/queue.json'],
+    overlapCheck: { items: 1, findings: [{ keyword: 'x', existing_slug: 'travel-blog-affiliate', reason: 'same intent as an existing article' }] } });
+  assert.equal(overlapFound.decision, 'hold');
 });

@@ -1,0 +1,15 @@
+# Discover: propose new topics only, never writes article text (content/policy.yaml: topic_discovery.enabled).
+# Manual runs only; the weekly schedule is schedule.yml.
+name: "agent: discover"
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run: {type: boolean, default: false, description: "Open the PR but never merge"}
+jobs:
+  discover:
+    uses: ./.github/workflows/agent.yml
+    permissions: {contents: write, pull-requests: write, actions: write}
+    with:
+      task: discover
+      dry_run: ${{ inputs.dry_run }}
+    secrets: inherit

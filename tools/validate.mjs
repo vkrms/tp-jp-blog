@@ -118,7 +118,7 @@ try {
     if (!q.evidence?.length) errors.push(`${id}: нет evidence (запросы и страницы топа)`);
     if (!q.serp_gap || !q.angle) errors.push(`${id}: нет serp_gap или angle`);
     if (typeof q.score !== 'number' || q.score < 7) errors.push(`${id}: score ${q.score} ниже порога 7`);
-    if (q.status === 'approved' && articles.some(a => a.keyword === q.keyword)) warns.push(`${id}: ключ уже есть в статьях`);
+    if (articles.some(a => a.keyword === q.keyword)) warns.push(`${id}: ключ уже есть в статьях`);
   }
 } catch (e) { warns.push('queue.json не прочитан: ' + e.message); }
 const site = fs.readFileSync(new URL('../prototype/index.html', import.meta.url), 'utf8');

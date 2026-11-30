@@ -1,7 +1,7 @@
 // План запусков агентов (tools/lib/agent-plan.mjs).
 //   node tools/agent-plan.mjs            план на эту и 7 следующих недель
-//   node tools/agent-plan.mjs --today    задачи на сегодня (JSON-массив: [] | ["writer"] | ["updater"] | ["writer","updater"])
-//                                        пишет tasks=<json> в $GITHUB_OUTPUT
+//   node tools/agent-plan.mjs --today    задачи на сегодня (JSON-массив, 0+ из writer/updater/discover,
+//                                        напр. [] | ["writer"] | ["writer","discover"]); пишет tasks=<json> в $GITHUB_OUTPUT
 // Соль плана: env AGENT_PLAN_SALT (переменная репозитория), чтобы при желании «перетасовать» расписание.
 import fs from 'node:fs';
 import { jstInfo, weekPlan, tasksFor } from './lib/agent-plan.mjs';

@@ -1,0 +1,39 @@
+// node --test tools/*.test.mjs — пересечение тем, предложенных discover, с уже опубликованными статьями
+// (tools/lib/check-topic-overlap.mjs), без сети.
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { articleContext, newProposals, buildMessages, parseFindings, holdReasons } from './lib/check-topic-overlap.mjs';
+
+const art = (slug, keyword, title, answerFirst) => ({ slug, keyword, title: [title, title + ' (en)'], answer_first: [answerFirst, answerFirst + ' (en)'] });
+
+test('articleContext strips markdown and keeps only the JA side', () => {
+  const a = art('x', 'k', 'タイトル', '**重要**な話');
+  assert.deepEqual(articleContext(a), { slug: 'x', keyword: 'k', title: 'タイトル', answer_first: '重要な話' });
+});
+
+test('only queue entries with a keyword unseen in the base queue are proposals', () => {
+  const base = [{ keyword: 'a', status: 'proposed' }, { keyword: 'b', status: 'held' }];
+  const next = [...base, { keyword: 'c', status: 'proposed', topic: 't', angle: 'ang' }];
+  assert.deepEqual(newProposals(base, next), [{ keyword: 'c', status: 'proposed', topic: 't', angle: 'ang' }]);
+  assert.deepEqual(newProposals(base, base), []);
+});
+
+test('the prompt lists existing articles and the new proposals, distinguishes intent not just subject', () => {
+  const [system, user] = buildMessages(
+    [{ keyword: 'new kw', topic: 'new topic', angle: 'new angle' }],
+    [articleContext(art('existing-slug', 'old kw', 'Old Title', 'Old answer'))],
+  );
+  assert.match(system.content, /different angle.*different intent|different intent/i);
+  assert.match(user.content, /existing-slug/);
+  assert.match(user.content, /old kw/);
+  assert.match(user.content, /new kw/);
+});
+
+test('findings are parsed and hold the PR; nothing found, no proposals, or no check does not', () => {
+  const findings = parseFindings('```json\n{"findings":[{"keyword":"k","existing_slug":"s","reason":"same intent"}]}\n```');
+  assert.equal(holdReasons({ items: 1, findings }).length, 1);
+  assert.deepEqual(holdReasons({ items: 1, findings: [] }), []);
+  assert.deepEqual(holdReasons({ items: 0 }), []);
+  assert.deepEqual(holdReasons(null), []);
+  assert.equal(holdReasons({ items: 1, error: 'timeout' }).length, 1, 'a failed check with new proposals holds');
+});

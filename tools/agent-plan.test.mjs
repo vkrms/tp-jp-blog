@@ -1,7 +1,7 @@
 // node --test tools/*.test.mjs — недельный план агентов (tools/lib/agent-plan.mjs).
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { jstInfo, weekPlan, tasksFor } from './lib/agent-plan.mjs';
+import { jstInfo, weekPlan, tasksFor, TASKS } from './lib/agent-plan.mjs';
 
 test('JST date and ISO week', () => {
   // 2026-11-26 00:30 UTC = 2026-11-26 09:30 JST, Thursday, ISO week 48
@@ -15,7 +15,7 @@ test('JST date and ISO week', () => {
 test('every week has 1 or 2 distinct weekdays for EACH task, chosen independently', () => {
   for (let w = 1; w <= 52; w++) {
     const plan = weekPlan(2027, w);
-    for (const task of ['writer', 'updater']) {
+    for (const task of TASKS) {
       const days = plan.filter((s) => s.task === task).map((s) => s.isoDay);
       assert.ok(days.length === 1 || days.length === 2, `${task} w${w}: ${days.length} days`);
       assert.equal(new Set(days).size, days.length, `${task} w${w}: duplicate day`);
@@ -41,16 +41,17 @@ test('plan is deterministic per week and salt', () => {
 });
 
 test('over a year, 1-slot and 2-slot weeks are both common, for each task independently', () => {
-  for (const task of ['writer', 'updater']) {
+  for (const task of TASKS) {
     const twoSlotWeeks = Array.from({ length: 52 }, (_, w) => weekPlan(2027, w + 1).filter((s) => s.task === task).length === 2).filter(Boolean).length;
     assert.ok(twoSlotWeeks > 13 && twoSlotWeeks < 39, `${task} weeks with 2 slots: ${twoSlotWeeks}/52`);
   }
 });
 
-test('a known week (regression anchor): 2026-W48 is Tue updater, Thu writer, Fri updater', () => {
+test('a known week (regression anchor): 2026-W48 is Tue updater, Thu writer+discover, Fri updater', () => {
   assert.deepEqual(weekPlan(2026, 48), [
     { isoDay: 2, task: 'updater' },
     { isoDay: 4, task: 'writer' },
+    { isoDay: 4, task: 'discover' },
     { isoDay: 5, task: 'updater' },
   ]);
 });
@@ -59,8 +60,8 @@ test('tasksFor returns the day\'s tasks (0, 1 or 2 of them), [] on weekends', ()
   const sat = new Date('2026-11-28T03:00:00Z'); // Saturday in JST
   assert.deepEqual(tasksFor(sat), []);
 
-  const thu = new Date('2026-11-26T00:30:00Z'); // Thu 2026-11-26 JST, W48 — writer per the anchor above
-  assert.deepEqual(tasksFor(thu), ['writer']);
+  const thu = new Date('2026-11-26T00:30:00Z'); // Thu 2026-11-26 JST, W48 — writer+discover per the anchor above
+  assert.deepEqual(tasksFor(thu), ['writer', 'discover']);
 });
 
 test('tasksFor agrees with weekPlan for every day of a week that has a same-day collision', () => {
