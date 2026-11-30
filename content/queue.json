@@ -44,6 +44,21 @@
    "reason": "国内ASPは月払いが中心。需要が小さい"
   },
   {
+   "keyword": "ブログ 月間PV 目安",
+   "topic": "ブログの月間PV目安：初心者から月10万PVまでの段階別ガイド",
+   "status": "proposed",
+   "origin": "agent",
+   "intent": "毎月のアクセス数（PV）の目安を知りたい。ブログ開設後の各段階での現実的な数字と、PVと報酬の関係が知りたい。",
+   "demand_estimate": "自動提案で出現、PAA で複数のバリエーション（「月間1万PV」「ブログ月間PV」「初期段階のPV」など）。検索結果：10以上の異なるブログやメディア。",
+   "serp_gap": "情報源が散在（個人ブログ、無料ホスティングのメディア、企業サイト）。権威あるデータがない。多くはPVと報酬を混同しているか、個人の推測。",
+   "angle": "JAO 2025年調査（jao25）とYano Research の市場規模データを用いて、ブログの成長段階（1〜3ヶ月、3〜6ヶ月、6〜12ヶ月、12ヶ月以上）ごとの現実的なPV目安を示す。各段階での収入期待値（中央値）も併記。",
+   "evidence": [
+    {"query": "ブログ 月間PV 目安", "urls": ["https://www.xserver.ne.jp/blog/blog-three-months/", "https://unicorn-blog.jp/archives/5917", "https://note.com/kei_blogger_/n/n433208304ac0"], "checked_at": "2026-11-30"}
+   ],
+   "sources_planned": ["jao25", "yano"],
+   "score": 9
+  },
+  {
    "keyword": "(next)",
    "topic": "Новые темы: брать из Google Sheet Аси + новости TRAICY/TravelVoice + изменения у JAO/CAA",
    "status": "idea",
