@@ -9,27 +9,6 @@
    "reason": "Опубликовано 2026-11-26 (slug: ai-travel-planning). Источники: tvwtm (WTM Global Travel Report 2026, TravelVoice 2026-11-06), suzctr (Cyrus Shepard эксперимент, Suzuki blog 2026-11-06). Данные: 58% используют AI для поиска цен, 53% для рекомендаций направлений, 36% для завершения бронирования; CTR AI-функций в 2 раза выше обычного поиска, halo эффект +2.3%."
   },
   {
-   "keyword": "旅行ブログ ネタ",
-   "topic": "ネタ切れを防ぐ：月ごとの旅行需要（JNTO）とセール時期から記事テーマを決める",
-   "monthly": null,
-   "status": "proposed",
-   "reason": "Предложено 2026-11-26, ждёт одобрения (status → ready). Источники: tvout / tvout_oct, TRAICY. Не пересекается: travel-blog-income — первые шаги, sales-calendar — только распродажи."
-  },
-  {
-   "keyword": "アフィリエイト キーワード 選び方",
-   "topic": "検索意図（とは／始め方／比較）でキーワードを選び、1つの意図に1記事にする方法",
-   "monthly": null,
-   "status": "proposed",
-   "reason": "Предложено 2026-11-26, ждёт одобрения (status → ready). Источники: suzmu и другие страницы suzukikenichi.com. Не пересекается: pick-niche — выбор жанра, не ключей; в категории seo пока 1 статья."
-  },
-  {
-   "keyword": "日本人 海外旅行 人気 行き先",
-   "topic": "日本人の人気の旅行先（データ）と、記事にする価値のある行き先",
-   "monthly": null,
-   "status": "proposed",
-   "reason": "Предложено 2026-11-26, ждёт одобрения (status → ready). Источники: TravelVoice / JNTO — источник ещё проверить. Не пересекается: travel-demand — только общие числа выезда, без направлений."
-  },
-  {
    "keyword": "アフィリエイト 市場規模",
    "topic": "アフィリエイト市場規模の推移と見通し（2024→2025→2029予測）、初心者にとっての意味",
    "monthly": null,
