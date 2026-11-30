@@ -6,8 +6,8 @@ paused: false                 # true = аварийный стоп: агенты
 limits:
   max_new_articles_per_week: 2     # защита от «потока» слабых статей
   max_changed_articles_per_run: 10 # если изменений больше — PR ждёт человека (что-то пошло не так)
-topic_discovery:               # агент сам ищет темы, когда в очереди пусто (agents/topic-discovery.md)
-  enabled: false               # выключено 2026-11-26: темы выбирает человек в queue.json (самоподбор давал исключённые темы и дубли)
+topic_discovery:               # discover предлагает темы (agents/discover.md), пишет их со статусом proposed;
+  enabled: true                # включено 2026-11-30: подбор — отдельная дешёвая задача, writer больше не пишет неодобренные темы, автопроверка на дубли (tools/check-topic-overlap.mjs)
   min_score: 7                 # из 10; ниже — статью не пишем
   max_ideas_saved_per_run: 5
 auto_merge_requires:
