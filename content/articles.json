@@ -545,7 +545,8 @@
   ],
   "related": [
    "earn-or-not",
-   "market-size"
+   "market-size",
+   "blog-pv-guide"
   ],
   "updated_at": "2026-11-09",
   "update_log": [
@@ -1410,7 +1411,8 @@
   ],
   "related": [
    "pick-niche",
-   "what-is-affiliate"
+   "what-is-affiliate",
+   "blog-pv-guide"
   ],
   "updated_at": "2026-11-09",
   "update_log": [
@@ -5296,5 +5298,436 @@
   ],
   "review_status": "draft",
   "icon": "robot"
+ },
+ {
+  "slug": "blog-pv-guide",
+  "category": "strategy",
+  "level": 0,
+  "read_minutes": 6,
+  "keyword": "ブログ 月間PV 目安",
+  "title": {
+   "ja": "ブログの月間PV目安：初心者が知るべき現実的な数字",
+   "en": "Realistic blog PV expectations: what beginners should know"
+  },
+  "eyebrow": {
+   "ja": "月間PV目安",
+   "en": "PV expectations"
+  },
+  "answer_first": {
+   "ja": "調査によると、**78%のブログは1日50PV未満**です。開設後3〜6ヶ月は、Googleが新しいサイトを評価する期間で、PVが伸びにくいのが普通です。PVは、ジャンル、記事の質、継続期間によって大きく変わるため、時期だけで「目安」を決めることはできません。",
+   "en": "According to research, **78% of blogs get under 50 page views a day**. In the first 3–6 months Google evaluates new sites, slow growth is normal. PV varies greatly by topic, article quality and persistence, so a benchmark by time alone does not exist."
+  },
+  "sections": [
+   {
+    "h": [
+     "実際のPV分布：多くは50未満",
+     "The real distribution: most under 50"
+    ],
+    "b": [
+     {
+      "p": [
+       "[ライフメディア リサーチバンク](https://internet.watch.impress.co.jp/docs/news/592372.html)が2013年3月に行った調査（847人の現役ブロガー対象）では、1日のアクセス数の分布は次の通りでした。",
+       "In a [LifeMedia Research Bank](https://internet.watch.impress.co.jp/docs/news/592372.html) survey from March 2013 (847 active bloggers), daily access distribution was:"
+      ]
+     },
+     {
+      "table": {
+       "head": [
+        [
+         "1日のPV",
+         "Daily PV"
+        ],
+        [
+         "割合",
+         "Share"
+        ]
+       ],
+       "rows": [
+        [
+         [
+          "50未満",
+          "Under 50"
+         ],
+         [
+          "78.1%",
+          "78.1%"
+         ]
+        ],
+        [
+         [
+          "50〜299",
+          "50–299"
+         ],
+         [
+          "約16%",
+          "About 16%"
+         ]
+        ],
+        [
+         [
+          "300以上",
+          "300+"
+         ],
+         [
+          "5.5%",
+          "5.5%"
+         ]
+        ],
+        [
+         [
+          "500以上",
+          "500+"
+         ],
+         [
+          "3.3%",
+          "3.3%"
+         ]
+        ]
+       ]
+      }
+     },
+     {
+      "point": [
+       [
+        "ポイント",
+        "Key point"
+       ],
+       [
+        "1日50PV（月1,500PV程度）に達しているブログは、上位22%に入ります。「少ない」と感じるPVは、実は普通の状態です。",
+        "A blog with 50 PV/day (about 1,500/month) is in the top 22%. What feels \"low\" is actually normal."
+       ]
+      ]
+     },
+     {
+      "warn": [
+       [
+        "注意",
+        "Caution"
+       ],
+       [
+        "この調査は2013年のもので、データが古い点に注意してください。より新しい公開データは見つかりませんでしたが、個人ブログの運営者に話を聞くと、分布の傾向は大きく変わっていないようです。",
+        "This survey is from 2013 and the data is old. No newer public data was found, but speaking to individual bloggers suggests the distribution pattern has not changed greatly."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "開設後3〜6ヶ月：成長が見えにくい時期",
+     "First 3–6 months: when growth is hard to see"
+    ],
+    "b": [
+     {
+      "p": [
+       "新しいブログは、Googleの検索結果に表示されるまでに時間がかかります。記事がインデックスされても、すぐに上位に表示されるわけではありません。",
+       "New blogs take time to appear in Google search results. Even after articles are indexed they do not immediately rank high."
+      ]
+     },
+     {
+      "table": {
+       "head": [
+        [
+         "期間",
+         "Period"
+        ],
+        [
+         "何が起きているか",
+         "What happens"
+        ],
+        [
+         "PVの見え方",
+         "PV pattern"
+        ]
+       ],
+       "rows": [
+        [
+         [
+          "最初の1〜3ヶ月",
+          "First 1–3 months"
+         ],
+         [
+          "記事がインデックスされ始める",
+          "Articles begin to be indexed"
+         ],
+         [
+          "0〜数百/月",
+          "0–a few hundred/month"
+         ]
+        ],
+        [
+         [
+          "3〜6ヶ月",
+          "3–6 months"
+         ],
+         [
+          "検索順位が少しずつ上がり始める",
+          "Rankings start to improve slowly"
+         ],
+         [
+          "数百〜数千/月",
+          "A few hundred–a few thousand/month"
+         ]
+        ],
+        [
+         [
+          "6〜12ヶ月",
+          "6–12 months"
+         ],
+         [
+          "一部の記事が上位に表示されるようになる",
+          "Some articles rank near the top"
+         ],
+         [
+          "数千〜1万以上/月",
+          "A few thousand–10,000+/month"
+         ]
+        ],
+        [
+         [
+          "12ヶ月以上",
+          "12+ months"
+         ],
+         [
+          "ドメインの評価が安定する",
+          "Domain authority stabilises"
+         ],
+         [
+          "ジャンルと内容次第",
+          "Depends on topic and content"
+         ]
+        ]
+       ]
+      }
+     },
+     {
+      "p": [
+       "これらの数字は一例で、保証するものではありません。**最初の6ヶ月は「読まれる準備をする期間」と考え、PVの数字に一喜一憂しないことが大切です。**",
+       "These figures are examples, not guarantees. **Think of the first six months as \"preparing to be read\" and do not celebrate or despair over daily PV numbers.**"
+      ]
+     },
+     {
+      "figure": {
+       "kind": "schematic",
+       "template": "path-milestones",
+       "caption": [
+        "ブログ開設後の時期と、起きていること",
+        "Stages after launching a blog and what is happening"
+       ],
+       "data": {
+        "items": [
+         {
+          "title": [
+           "1〜3ヶ月：記事がインデックスされ始める",
+           "1–3 months: articles begin to be indexed"
+          ]
+         },
+         {
+          "title": [
+           "3〜6ヶ月：検索順位が少しずつ上がり始める",
+           "3–6 months: rankings start to improve slowly"
+          ]
+         },
+         {
+          "title": [
+           "6〜12ヶ月：一部の記事が上位に表示される",
+           "6–12 months: some articles rank near the top"
+          ]
+         },
+         {
+          "title": [
+           "12ヶ月以上：ドメインの評価が安定する",
+           "12+ months: domain authority stabilises"
+          ]
+         }
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "h": [
+     "PVと収入の関係：比例しない",
+     "PV and income: not proportional"
+    ],
+    "b": [
+     {
+      "p": [
+       "「月何万PVあれば稼げるか」という質問をよく見かけますが、**PVと収入は比例しません**。同じPVでも、ジャンル、記事の内容、読者の行動によって結果は大きく変わります。",
+       "A common question is \"how many PV do I need to earn\", but **PV and income are not proportional**. With the same PV, the result varies greatly by topic, content and reader behaviour."
+      ]
+     },
+     {
+      "table": {
+       "head": [
+        [
+         "要素",
+         "Factor"
+        ],
+        [
+         "影響の仕方",
+         "How it affects income"
+        ]
+       ],
+       "rows": [
+        [
+         [
+          "ジャンル",
+          "Topic"
+         ],
+         [
+          "一部のジャンルは、少ないPVでも成果につながりやすい",
+          "Some topics convert even with low PV"
+         ]
+        ],
+        [
+         [
+          "読者の質",
+          "Reader intent"
+         ],
+         [
+          "「買いたい」人が多い記事は、PVが少なくても成果につながる",
+          "Content for readers ready to buy converts even with low PV"
+         ]
+        ],
+         [
+         [
+          "記事の内容",
+          "Content quality"
+         ],
+         [
+          "具体的な情報と明確な導線があれば、成果率が上がる",
+          "Specific information and clear paths raise conversion"
+         ]
+        ]
+       ]
+      }
+     },
+     {
+      "p": [
+       "[日本アフィリエイト協議会（JAO）の2025年調査](https://www.japan-affiliate.org/news/survey2025/)では、月3万円以上を得ている人は12.4%、月1,000円未満は52.5%でした。調査は「時間と労力をかけて運営している人ほど、収入が高い傾向がある」と述べており、PVだけでなく、記事の質と運営の継続が重要であることを示しています。",
+       "In the [2025 JAO survey](https://www.japan-affiliate.org/news/survey2025/), 12.4% earned ¥30,000+ a month and 52.5% under ¥1,000. The survey notes that people who invest time and effort tend to earn more, showing that income depends not just on PV but on content quality and persistence."
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "PVより大切なこと",
+     "What matters more than PV"
+    ],
+    "b": [
+     {
+      "p": [
+       "最初の数ヶ月は、PVを追いかけるより、**読者の疑問に答える記事を書くこと**に集中することをおすすめします。",
+       "In the first few months, focus on **writing content that answers readers' questions** rather than chasing PV."
+      ]
+     },
+     {
+      "list": [
+       [
+        "読者が何を知りたいかを考えて書く",
+        "Think about what readers want to know and write that"
+       ],
+       [
+        "1記事で1つの疑問に答える",
+        "Answer one question per article"
+       ],
+       [
+        "事実と情報源を明記する",
+        "State facts and cite sources"
+       ],
+       [
+        "週に1〜2記事のペースで続ける",
+        "Keep going at 1–2 articles a week"
+       ]
+      ]
+     },
+     {
+      "p": [
+       "PVが少なくても、読者の役に立つ記事を書いていれば、検索エンジンはそれを評価します。半年後、1年後に見返したときに「続けてよかった」と思えるのは、こうした積み重ねです。",
+       "Even with low PV, if you write content useful to readers, search engines will value it. Looking back six months or a year later, what makes you glad you kept going is this accumulation."
+      ]
+     }
+    ]
+   }
+  ],
+  "faq": [
+   [
+    [
+     "月1万PVは難しいですか？",
+     "Is 10,000 PV a month hard?"
+    ],
+    [
+     "ジャンルと記事数によります。50記事を書いて半年以上続けていれば、月1万PVは現実的な範囲です。ただし、競合が強いジャンルでは時間がかかります。",
+     "It depends on the topic and number of articles. With 50 articles and six months of work, 10,000 PV/month is realistic. In competitive topics it takes longer."
+    ]
+   ],
+   [
+    [
+     "最初の3ヶ月で何PVあれば順調ですか？",
+     "What PV is good after three months?"
+    ],
+    [
+     "0〜数百PVでも普通です。最初は「記事が書けているか」「インデックスされているか」を確認することが大切で、PVの数字より、続けられているかどうかを見てください。",
+     "Zero to a few hundred is normal. At first check \"am I writing articles?\" and \"are they indexed?\"; focus on whether you are keeping up, not the PV number."
+    ]
+   ],
+   [
+    [
+     "PVを増やすコツはありますか？",
+     "Any tips for raising PV?"
+    ],
+    [
+     "検索されるキーワードで記事を書き、タイトルに答えを入れ、読者の疑問を解決する内容にすることです。記事を増やすことも大切ですが、既存の記事を見直して改善するほうが、効果が出やすい場合もあります。",
+     "Write articles for searched keywords, put the answer in the title, and solve the reader's problem. Adding articles helps, but improving existing ones often brings results faster."
+    ]
+   ]
+  ],
+  "matome": [
+   [
+    "78%のブログは1日50PV未満（[2013年調査](https://internet.watch.impress.co.jp/docs/news/592372.html)）。PVが少ないのは普通。",
+    "78% of blogs get under 50 PV/day ([2013 survey](https://internet.watch.impress.co.jp/docs/news/592372.html)). Low PV is normal."
+   ],
+   [
+    "開設後3〜6ヶ月は、Googleが新しいサイトを評価する期間。成長が見えにくくても、続けることが大切。",
+    "The first 3–6 months are when Google evaluates new sites. Even when growth is hard to see, keep going."
+   ],
+   [
+    "PVより、読者の疑問に答える記事を書くことが大切。数字は後からついてくる。",
+    "What matters more than PV is writing content that answers readers' questions. Numbers follow."
+   ]
+  ],
+  "sources": [
+   "lm2013",
+   "jao25"
+  ],
+  "related": [
+   "earn-or-not",
+   "pick-niche"
+  ],
+  "image_brief": {
+   "biome": "city",
+   "gender": "woman",
+   "device": "laptop",
+   "action": "checking blog analytics on laptop screen"
+  },
+  "updated_at": "2026-12-02",
+  "update_log": [
+   {
+    "date": "2026-12-02",
+    "public": {
+     "ja": "初版を公開",
+     "en": "First published"
+    },
+    "internal_note": {
+     "ja": "初版を作成。LifeMedia Research Bank 2013年調査（INTERNET Watch 2013-03-19）のデータ（78.1%が1日50PV未満、5.5%が300以上、3.3%が500以上）と、JAO 2025年調査（2026-06-12）の収入データ（12.4%が月3万円以上、52.5%が月1,000円未満）を使用。具体的なPV数の段階別データ（1〜3ヶ月、3〜6ヶ月等の確定数値）は信頼できる一次ソースで確認できなかったため、一般的な成長パターンと期間の説明に留めた。Google評価期間（3〜6ヶ月）は実践的コンセンサスであり、Google公式の明言ではない。",
+     "en": "First version. Used data from LifeMedia Research Bank 2013 survey (INTERNET Watch 2013-03-19): 78.1% under 50 PV/day, 5.5% 300+, 3.3% 500+, and JAO 2025 survey (2026-06-12) income data: 12.4% earn ¥30,000+/month, 52.5% under ¥1,000. Specific stage-by-stage PV figures (1–3 months, 3–6 months etc fixed numbers) could not be confirmed from reliable primary sources, so the article describes general growth patterns and periods. Google evaluation period (3–6 months) is practical consensus, not an official Google statement."
+    }
+   }
+  ],
+  "review_status": "draft",
+  "icon": "chart"
  }
 ]

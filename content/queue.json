@@ -46,7 +46,7 @@
   {
    "keyword": "ブログ 月間PV 目安",
    "topic": "ブログの月間PV目安：初心者から月10万PVまでの段階別ガイド",
-   "status": "proposed",
+   "status": "published",
    "origin": "agent",
    "intent": "毎月のアクセス数（PV）の目安を知りたい。ブログ開設後の各段階での現実的な数字と、PVと報酬の関係が知りたい。",
    "demand_estimate": "自動提案で出現、PAA で複数のバリエーション（「月間1万PV」「ブログ月間PV」「初期段階のPV」など）。検索結果：10以上の異なるブログやメディア。",
@@ -56,6 +56,9 @@
     {"query": "ブログ 月間PV 目安", "urls": ["https://www.xserver.ne.jp/blog/blog-three-months/", "https://unicorn-blog.jp/archives/5917", "https://note.com/kei_blogger_/n/n433208304ac0"], "checked_at": "2026-11-30"}
    ],
    "sources_planned": ["jao25", "yano"],
+   "sources_used": ["lm2013", "jao25"],
+   "published_slug": "blog-pv-guide",
+   "published_at": "2026-12-02",
    "score": 9
   },
   {
