@@ -2270,8 +2270,8 @@
      },
      {
       "p": [
-       "TRAICYが伝えた、11月上旬のセールの例です。いずれも2026年11月9日に確認した内容で、**期限が過ぎると変わります**。（2026年11月26日更新：下記のセールはすべて終了しました）",
-       "Examples reported by TRAICY in early November, checked on 9 November 2026. **They change once they expire.** (Updated 26 Nov 2026: all sales below have ended)"
+       "TRAICYが伝えた、12月上旬のセールの例です。いずれも2026年12月2日に確認した内容で、**期限が過ぎると変わります**。",
+       "Examples reported by TRAICY in early December, checked on 2 December 2026. **They change once they expire.**"
       ]
      },
      {
@@ -2317,74 +2317,92 @@
        "rows": [
         [
          [
-          "エティハド航空「11.11セール」",
-          "Etihad “11.11 sale”"
+          "チェジュ航空「仙台〜ソウル/仁川線」",
+          "Cheju Air “Sendai-Seoul/Incheon”"
          ],
          [
-          "11/8〜11/15",
-          "8–15 Nov"
+          "11/23 10:00〜12/6",
+          "23 Nov 10:00 – 6 Dec"
          ],
          [
-          "2026/11/16〜2027/5/31",
-          "16 Nov 2026 – 31 May 2027"
+          "2027/1/8〜3/27",
+          "8 Jan – 27 Mar 2027"
          ],
          [
-          "東京・大阪発。基本運賃が最大22%オフ",
-          "From Tokyo and Osaka; up to 22% off the base fare"
+          "片道総額16,240円から（受託手荷物15kg含む）。会員はコード「SENDAI7C2」で最大10%オフ",
+          "From ¥16,240 one way, all-in (15kg checked baggage); code “SENDAI7C2” up to 10% off for members"
          ]
         ],
         [
          [
-          "ジェットスター・ジャパン「スーパースターセール」",
-          "Jetstar Japan “Super Star Sale”"
+          "トリニティ航空「トリどきセール」",
+          "Trinity Airways “Toridoki Sale”"
          ],
          [
-          "11/6 12:00〜11/9 16:59",
-          "6 Nov 12:00 – 9 Nov 16:59"
+          "12/1 10:00〜12/13",
+          "1 Dec 10:00 – 13 Dec"
          ],
          [
-          "2026/11/23〜2027/2/18",
-          "23 Nov 2026 – 18 Feb 2027"
+          "2026/12/1〜2027/2/28",
+          "1 Dec 2026 – 28 Feb 2027"
          ],
          [
-          "国内16路線。片道3,690円から（各種手数料は別）",
-          "16 domestic routes; from ¥3,690 one way (fees extra)"
+          "日韓線片道総額18,200円から（燃油・空港税込）。コード「DEC26」で最大10%オフ、往復購入で2,000円クーポン",
+          "Japan-Korea from ¥18,200 one way, all-in (fuel and taxes); code “DEC26” up to 10% off, ¥2,000 coupon for round-trip"
          ]
         ],
         [
          [
-          "トキエア「冬タイムセール」",
-          "Toki Air “winter time sale”"
+          "エアソウル「冬の韓国旅行 特別キャンペーン」",
+          "Air Seoul “Winter Korea Travel Campaign”"
          ],
          [
-          "11/6〜11/9",
-          "6–9 Nov"
+          "11/16 12:00〜12/15",
+          "16 Nov 12:00 – 15 Dec"
          ],
          [
-          "2026/12/1〜12/23",
-          "1–23 Dec 2026"
+          "2026/11/16〜2027/2/15",
+          "16 Nov 2026 – 15 Feb 2027"
          ],
          [
-          "片道、平日6,500円から・土日祝8,500円から（手数料は別）",
-          "One way from ¥6,500 on weekdays and ¥8,500 at weekends (fees extra)"
+          "東京/成田〜ソウル/仁川線が往復3,200円割引。コード「RSKTOKOREA」、先着500名",
+          "Tokyo/Narita-Seoul/Incheon ¥3,200 off round-trip; code “RSKTOKOREA”, first 500 customers"
          ]
         ],
         [
          [
-          "KLM「リアルディールデイズ」",
-          "KLM “Real Deal Days”"
+          "エアアジアグループ「BIRTHDAY SALE」",
+          "AirAsia Group “BIRTHDAY SALE”"
          ],
          [
-          "11/4〜11/24",
-          "4–24 Nov"
+          "11/30 12:00〜12/8",
+          "30 Nov 12:00 – 8 Dec"
          ],
          [
-          "2026/11/5〜2027/6/30",
-          "5 Nov 2026 – 30 Jun 2027"
+          "2027/1/11〜10/30",
+          "11 Jan – 30 Oct 2027"
          ],
          [
-          "東京・大阪発の欧州線。往復177,680円から（エコノミー、アムステルダム）",
-          "Tokyo and Osaka to Europe; from ¥177,680 round trip (economy, Amsterdam)"
+          "全便全席25%オフ（基本運賃のみ）。東京・大阪・北海道等からバンコク、KL、台北等",
+          "25% off all flights, all seats (base fare only); Tokyo, Osaka, Hokkaido etc. to Bangkok, KL, Taipei etc."
+         ]
+        ],
+        [
+         [
+          "シンガポール航空「SQワンダーラスト ブラックフライデー割」",
+          "Singapore Airlines “SQ Wanderlust Black Friday Sale”"
+         ],
+         [
+          "11/24(会員) / 11/27 10:00〜12/7",
+          "24 Nov (members) / 27 Nov 10:00 – 7 Dec"
+         ],
+         [
+          "2027/1/5〜10/31",
+          "5 Jan – 31 Oct 2027"
+         ],
+         [
+          "エコノミー往復最大20%オフ（会員、コード「SQBF26」）。東京・大阪・名古屋・福岡発。シンガポール87,650円から",
+          "Economy round-trip up to 20% off (members, code “SQBF26”); from Tokyo, Osaka, Nagoya, Fukuoka; Singapore from ¥87,650"
          ]
         ]
        ]
@@ -2398,14 +2416,14 @@
      },
      {
       "p": [
-       "表を読むときは、まず**セール期間の終わり**を見ます。ジェットスター・ジャパンのように時刻まで決まっているセールもあります。次に、旅行できる期間と内容の条件を確認します。同じ「〜円から」でも、国内の片道と欧州の往復では意味が違います。",
-       "When reading the table, check the **end of the sale period** first. Some sales, like Jetstar Japan’s, even specify the time. Then check the travel period and conditions. “From ¥…” means something different for a domestic one-way fare and a round trip to Europe."
+       "表を読むときは、まず**セール期間の終わり**を見ます。トリニティ航空のように時刻まで決まっているセールもあります。次に、旅行できる期間と内容の条件を確認します。同じ「〜円から」でも、国内路線の片道と国際線の往復では意味が違います。",
+       "When reading the table, check the **end of the sale period** first. Some sales, like Trinity Airways’, even specify the time. Then check the travel period and conditions. “From ¥…” means something different for a domestic one-way fare and an international round trip."
       ]
      },
      {
       "p": [
-       "KLMの例で考えてみます。セール期間は11/4〜11/24と長く、旅行できる期間も2026/11/5〜2027/6/30と広くなっています。一方、トキエアの旅行できる期間は2026/12/1〜12/23です。セールによって、読者が実際に旅行できる時期は大きく違います。",
-       "Take KLM as an example. The sale runs 4–24 Nov, and the travel period is wide, from 5 Nov 2026 to 30 Jun 2027. Toki Air, by contrast, allows travel only from 1 to 23 Dec 2026. The time readers can actually travel differs a lot from sale to sale."
+       "シンガポール航空の例で考えてみます。セール期間は11/27〜12/7ですが、会員は11/24から先行アクセスでき、旅行できる期間も2027/1/5〜10/31と広くなっています。一方、チェジュ航空の旅行できる期間は2027/1/8〜3/27です。セールによって、読者が実際に旅行できる時期は大きく違います。",
+       "Take Singapore Airlines as an example. The sale runs 27 Nov – 7 Dec, but members get early access from 24 Nov, and the travel period is wide, from 5 Jan to 31 Oct 2027. Cheju Air, by contrast, allows travel from 8 Jan to 27 Mar 2027. The time readers can actually travel differs a lot from sale to sale."
       ]
      },
      {
@@ -2428,8 +2446,8 @@
      },
      {
       "p": [
-       "トキエアの例では、平日と土日祝で価格が違います。記事に書くときは、安い方の価格だけを大きく見せないようにします。「平日6,500円から・土日祝8,500円から」のように、両方を書くと読者が迷いません。",
-       "In the Toki Air example, prices differ between weekdays and weekends. Don’t spotlight only the lower price in your article. Writing both, as in “from ¥6,500 on weekdays and ¥8,500 at weekends,” keeps readers from being confused."
+       "チェジュ航空の例では、会員向けに割引コードが用意されています。記事に書くときは、基本価格だけでなく、条件も添えます。「片道総額16,240円から、会員はコード『SENDAI7C2』で最大10%オフ」のように書くと、読者は自分に当てはまる条件をすぐ判断できます。",
+       "In the Cheju Air example, a discount code is offered for members. When writing, add the conditions alongside the base price. Writing “from ¥16,240 one way, all-in; code ‘SENDAI7C2’ up to 10% off for members” lets readers quickly judge which conditions apply to them."
       ]
      },
      {
@@ -2829,14 +2847,14 @@
      },
      {
       "p": [
-       "KLMの「往復177,680円から」には、エコノミー、アムステルダム、東京・大阪発という条件がつきます。この条件を省いて「欧州往復が177,680円から」と書くと、すべての行き先が同じ価格のように読めてしまいます。条件は短くても必ず添えます。",
-       "KLM’s “from ¥177,680 round trip” comes with conditions: economy, Amsterdam, departing Tokyo or Osaka. If you drop them and write “Europe round trip from ¥177,680,” every destination seems to cost the same. Always add the conditions, even briefly."
+       "シンガポール航空の「往復87,650円から」には、エコノミー、シンガポール行き、会員向けという条件がつきます。この条件を省いて「アジア往復が87,650円から」と書くと、すべての行き先が同じ価格のように読めてしまいます。条件は短くても必ず添えます。",
+       "Singapore Airlines’ “from ¥87,650 round trip” comes with conditions: economy, to Singapore, for members. If you drop them and write “Asia round trip from ¥87,650,” every destination seems to cost the same. Always add the conditions, even briefly."
       ]
      },
      {
       "p": [
-       "ジェットスター・ジャパンの「片道3,690円から」は、各種手数料が別です。価格のすぐあとに「手数料は別」と書いておけば、読者は予約画面で金額が増えても驚きません。国内16路線すべてが同じ価格ではない点も、「から」の一言で伝わります。",
-       "Jetstar Japan’s “from ¥3,690 one way” has fees on top. If you write “fees extra” right after the price, readers are not surprised when the amount rises on the booking screen. The word “from” also tells them that not all 16 domestic routes cost the same."
+       "トリニティ航空の「片道総額18,200円から」は、燃油サーチャージと空港税が含まれています。価格のすぐあとに「燃油・空港税込」と書いておけば、読者は予約画面で追加料金がないことを理解します。日韓線の複数マーシュートがあっても、「から」の一言で出発地によって価格が異なることが伝わります。",
+       "Trinity Airways’ “from ¥18,200 one way, all-in” includes fuel surcharge and airport taxes. If you write “fuel and taxes included” right after the price, readers understand there are no extra charges on the booking screen. Even with multiple Japan-Korea routes, the word “from” tells them prices vary by departure point."
       ]
      },
      {
@@ -2851,32 +2869,32 @@
         "pairs": [
          {
           "avoid": [
-           "欧州往復が177,680円から",
-           "Europe round trip from ¥177,680"
+           "アジア往復が87,650円から",
+           "Asia round trip from ¥87,650"
           ],
           "prefer": [
-           "エコノミー往復、東京・大阪→アムステルダム、177,680円から",
-           "Economy round trip, Tokyo or Osaka → Amsterdam, from ¥177,680"
+           "エコノミー往復、シンガポール行き、会員87,650円から",
+           "Economy round trip to Singapore, members from ¥87,650"
           ]
          },
          {
           "avoid": [
-           "11/9まで",
-           "until 9 Nov"
+           "12/13まで",
+           "until 13 Dec"
           ],
           "prefer": [
-           "11/9 16:59まで",
-           "until 9 Nov, 16:59"
+           "12/1 10:00〜12/13",
+           "1 Dec 10:00 – 13 Dec"
           ]
          },
          {
           "avoid": [
-           "3,690円から",
-           "from ¥3,690"
+           "18,200円から",
+           "from ¥18,200"
           ],
           "prefer": [
-           "片道3,690円から（手数料は別）",
-           "from ¥3,690 one way, fees extra"
+           "片道総額18,200円から（燃油・空港税込）",
+           "from ¥18,200 one way, all-in (fuel and taxes)"
           ]
          }
         ]
@@ -2891,8 +2909,8 @@
      },
      {
       "p": [
-       "複数のセールを一つの記事にまとめると、終了日がばらばらになります。ジェットスター・ジャパンとトキエアは11/9、エティハド航空は11/15、KLMは11/24です。終了日ごとに更新が必要なので、表の行ごとに期限を書いておくと管理しやすくなります。",
-       "When one article covers several sales, the end dates differ: 9 Nov for Jetstar Japan and Toki Air, 15 Nov for Etihad and 24 Nov for KLM. Each end date needs its own update, so writing the deadline in every table row makes the article easier to manage."
+       "複数のセールを一つの記事にまとめると、終了日がばらばらになります。チェジュ航空は12/6、シンガポール航空は12/7、エアアジアは12/8、トリニティ航空は12/13、エアソウルは12/15です。終了日ごとに更新が必要なので、表の行ごとに期限を書いておくと管理しやすくなります。",
+       "When one article covers several sales, the end dates differ: 6 Dec for Cheju Air, 7 Dec for Singapore Airlines, 8 Dec for AirAsia, 13 Dec for Trinity Airways and 15 Dec for Air Seoul. Each end date needs its own update, so writing the deadline in every table row makes the article easier to manage."
       ]
      },
      {
@@ -3311,11 +3329,11 @@
    ]
   ],
   "sources": [
-   "tr1",
-   "tr2",
-   "tr3",
-   "tr4",
-   "tr5",
+   "tr6",
+   "tr7",
+   "tr8",
+   "tr9",
+   "tr10",
    "a8yearend",
    "a8bf"
   ],
@@ -3323,7 +3341,7 @@
    "travel-demand",
    "travel-blog-income"
   ],
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-12-02",
   "update_log": [
    {
     "date": "2026-11-09",
@@ -3367,6 +3385,17 @@
     "internal_note": {
      "ja": "表内のセール（Etihad 11.11、Jetstar、Toki Air、KLM）はすべて終了済み（11/9–11/24）。終了の旨を追記。表・条件は変更なし。",
      "en": "All sales in the table (Etihad 11.11, Jetstar, Toki Air, KLM) have ended (9–24 Nov). Added note to that effect. Table and conditions unchanged."
+    }
+   },
+   {
+    "date": "2026-12-02",
+    "public": {
+     "ja": "12月のセール情報に更新",
+     "en": "Updated with December sales"
+    },
+    "internal_note": {
+     "ja": "11月のセール（tr1-tr5）は終了。12月の5つのセール（Cheju Air、Trinity Air、Air Seoul、AirAsia、Singapore Airlines）に差し替え。sources: tr6-tr10追加。確認日2026年12月2日。",
+     "en": "November sales (tr1-tr5) ended. Replaced with five December sales (Cheju Air, Trinity Air, Air Seoul, AirAsia, Singapore Airlines). sources: added tr6-tr10. Checked 2 Dec 2026."
     }
    }
   ],
