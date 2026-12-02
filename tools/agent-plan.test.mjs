@@ -20,17 +20,13 @@ test('JST date, ISO week and hour', () => {
   assert.equal(jstInfo(new Date('2027-01-01T03:00:00Z')).isoWeek, 53);
 });
 
-test('writer and updater get a slot every day, at distinct hours inside the window', () => {
+test('every daily task gets a slot every day, at distinct hours inside the window', () => {
   for (const date of dates('2027-01-01', 365)) {
     for (const hour of [0, 9, 13, 21]) {
       const plan = dayPlan(jst(date, hour));
-      const byTask = new Map(plan.map((s) => [s.task, s.hour]));
-      for (const task of DAILY_TASKS) {
-        assert.ok(byTask.has(task), `${date}: no ${task} slot`);
-        const h = byTask.get(task);
-        assert.ok(h >= WINDOW.from && h <= WINDOW.to, `${date}: ${task} hour ${h} outside ${WINDOW.from}-${WINDOW.to}`);
-      }
-      assert.notEqual(byTask.get('writer'), byTask.get('updater'), `${date}: writer and updater share an hour`);
+      assert.deepEqual(plan.map((s) => s.task), DAILY_TASKS, `${date}: unexpected task set`);
+      for (const s of plan) assert.ok(s.hour >= WINDOW.from && s.hour <= WINDOW.to, `${date}: ${s.task} hour ${s.hour} outside ${WINDOW.from}-${WINDOW.to}`);
+      assert.equal(new Set(plan.map((s) => s.hour)).size, plan.length, `${date}: two tasks share an hour`);
     }
   }
 });
@@ -40,24 +36,10 @@ test('the plan is per day, not per week: writer hours vary day to day', () => {
   assert.ok(hours.size >= 5, `writer used only ${hours.size} distinct hours in 60 days: ${[...hours]}`);
 });
 
-test('discover keeps a 1–2 weekday cadence and gets the hour left over that day', () => {
-  const perWeek = new Map();
-  for (const date of dates('2027-01-04', 364)) {
-    const { isoYear, isoWeek, isoDay } = jstInfo(jst(date, 12));
-    const plan = dayPlan(jst(date, 12));
-    const discover = plan.find((s) => s.task === 'discover');
-    if (discover) {
-      assert.ok(isoDay >= 1 && isoDay <= 5, `${date}: discover on a weekend`);
-      assert.ok(discover.hour >= WINDOW.from && discover.hour <= WINDOW.to, `${date}: discover hour ${discover.hour} outside window`);
-      assert.ok(plan.filter((s) => s.hour === discover.hour).length === 1, `${date}: discover hour collides`);
-      const key = `${isoYear}-W${isoWeek}`;
-      perWeek.set(key, (perWeek.get(key) ?? 0) + 1);
-    }
+test('discover runs every day too — the queue refills without a human', () => {
+  for (const date of dates('2027-01-01', 60)) {
+    assert.ok(dayPlan(jst(date, 12)).some((s) => s.task === 'discover'), `${date}: no discover slot`);
   }
-  assert.equal(perWeek.size, 52, `expected every week to have discover, got ${perWeek.size}`);
-  for (const [week, n] of perWeek) assert.ok(n === 1 || n === 2, `${week}: ${n} discover days`);
-  const twoDayWeeks = [...perWeek.values()].filter((n) => n === 2).length;
-  assert.ok(twoDayWeeks > 10 && twoDayWeeks < 42, `weeks with 2 discover days: ${twoDayWeeks}/52`);
 });
 
 test('deterministic per date and salt; a different salt reshuffles', () => {
@@ -72,8 +54,8 @@ test('tasksFor returns only the tasks whose hour is now — including weekends',
   assert.deepEqual(tasksFor(jst('2026-12-02', 10)), ['updater']);
   assert.deepEqual(tasksFor(jst('2026-12-02', 13)), ['writer']);
   assert.deepEqual(tasksFor(jst('2026-12-02', 12)), []);
-  // Saturday 2026-12-05 still has both daily tasks.
-  assert.deepEqual(dayPlan(jst('2026-12-05', 12)).map((s) => s.task), ['writer', 'updater']);
+  // Saturday 2026-12-05 still has all three daily tasks.
+  assert.deepEqual(dayPlan(jst('2026-12-05', 12)).map((s) => s.task), ['writer', 'updater', 'discover']);
 });
 
 test('a known day (regression anchor): 2026-12-08 is writer 16:00, updater 17:00, discover 12:00', () => {

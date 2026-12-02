@@ -1,7 +1,8 @@
-# Daily agent schedule: the writer and the updater each get a slot every day, at a random hour inside Japan
-# working hours (09:00–17:00 JST); discover proposes topics on 1–2 random weekdays a week (it is cheap and the
-# gate skips it before any model call when policy.yaml topic_discovery is off) — the writer only ever writes an
-# already-approved topic. Slots come from tools/agent-plan.mjs and are deterministic per date and AGENT_PLAN_SALT.
+# Daily agent schedule: the writer, the updater and discover each get a slot every day, at a random hour inside Japan
+# working hours (09:00–17:00 JST). discover only proposes topics (cheap model; the gate skips it before any model
+# call when topic_discovery is off or the queue is already at discover_backlog_cap), and topics it proposes with
+# score >= min_score are auto-approved (topic_discovery.auto_approve), so the writer always has something to take
+# without a human. Slots come from tools/agent-plan.mjs and are deterministic per date and AGENT_PLAN_SALT.
 #
 # GitHub cron cannot fire at a random time, so this workflow fires every hour inside the window and the plan step
 # starts only the agent whose hour it is. Cron is UTC: `0 0-8 * * *` = 09:00–17:00 JST, all 7 days (add `1-5` to

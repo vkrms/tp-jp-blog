@@ -1,4 +1,4 @@
-# Writer: one new article per run (max 2 per week, content/policy.yaml). Manual runs only; the weekly schedule is schedule.yml.
+# Writer: one new article per run (cap per 7 days: `limits.max_new_articles_per_week` in content/policy.yaml). Manual runs only; the weekly schedule is schedule.yml.
 name: "agent: write"
 on:
   workflow_dispatch:

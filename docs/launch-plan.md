@@ -28,8 +28,8 @@ not by the model — is kept by the gate.
 
 | Feature | Trigger | What it does |
 |---|---|---|
-| **Writer** | weekly random slot (see schedule) + manual | Topic from `queue.json` (or topic discovery), one new article JA+EN per run, facts to `facts.yaml`, source links inline |
-| **Updater** | weekly random slot (see schedule) + manual | Facts due for refresh, source links (first run: adds the 24 missing links to the 12 articles), expired sales → 終了 |
+| **Writer** | daily random-hour slot (see schedule) + manual | Topic from `queue.json` (or topic discovery), one new article JA+EN per run, facts to `facts.yaml`, source links inline |
+| **Updater** | daily random-hour slot (see schedule) + manual | Facts due for refresh, source links (first run: adds the 24 missing links to the 12 articles), expired sales → 終了 |
 | **Editor** | manual only (`workflow_dispatch` with `slug` + free-text `instruction`) | Agentic edit of one article on request: "shorten the title", "add a FAQ about X", "update with source Y" |
 
 The editor is the "agentic editing" feature without a UI: run from the GitHub Actions tab (or `gh workflow run`).
@@ -92,23 +92,24 @@ Blocks 1–4 can be built tonight/early; block 5 needs real model calls and a hu
      `max_changed_articles_per_run: 10`, so expect **hold** (merge by hand after reading) or run it twice;
    - *agent: write* — one article; read the Japanese before trusting auto-merge.
 6. Merge the PRs you approve (a manual merge to main triggers *deploy* by itself).
-7. **Switch on the schedule**: repository variable `AGENTS_ENABLED=true`. The writer and the updater get a slot **every day**;
-   discover proposes topics on 1-2 random weekdays a week. Each slot starts at a random hour inside Japan working
-   hours (09:00-17:00 JST), chosen per day by `schedule.yml` + `tools/agent-plan.mjs`. GitHub cron cannot fire at a
-   random time, so the workflow runs every hour in the window and only the hour that owns a slot starts an agent — a
-   run GitHub delays past its hour is skipped for that day (trigger the workflow manually to catch up: it takes the
-   whole plan for today). If two tasks land on the same hour they run as two separate agent runs, queued by the
-   `agent-content` concurrency group. Preview with `npm run agent:plan`, or open `/dev/schedule/` while `npm run dev`
-   is running.
+7. **Switch on the schedule**: repository variable `AGENTS_ENABLED=true`. The writer, the updater and discover get a slot
+   **every day**. Each slot starts at a random hour inside Japan working hours (09:00-17:00 JST), chosen per day by
+   `schedule.yml` + `tools/agent-plan.mjs`. discover's proposals with `score >= topic_discovery.min_score` are
+   auto-approved (`topic_discovery.auto_approve: true`), so no human stands between discovery and writing; the queue
+   is bounded by `topic_discovery.discover_backlog_cap`. Inputs from the content owner's keyword sheet are optional.
+   GitHub cron cannot fire at a random time, so the workflow runs every hour in the window and only the hour that owns
+   a slot starts an agent — a run GitHub delays past its hour is skipped for that day (trigger the workflow manually to
+   catch up: it takes the whole plan for today). If two tasks land on the same hour they run as two separate agent runs,
+   queued by the `agent-content` concurrency group. Preview with `npm run agent:plan`, or open `/dev/schedule/` while
+   `npm run dev` is running.
    Optional variables: `AGENT_MODEL` (default `anthropic/claude-sonnet-4.5`), `AGENT_SMALL_MODEL`.
 8. Emergency stop at any time: `paused: true` in `content/policy.yaml` (or unset `AGENTS_ENABLED` for the schedule).
 
 ## Decisions needed before block 0 (original list; 1, 2 and 5 resolved above)
 
-1. **Agent auth** (the only hard blocker), one of:
-   - a. `CLAUDE_CODE_OAUTH_TOKEN` from the content owner's Claude Team subscription (her original plan; company OK still unconfirmed);
-   - b. `ANTHROPIC_API_KEY` from an org account in Claude Console;
-   - c. the existing OpenRouter key through its Anthropic-compatible endpoint (`ANTHROPIC_BASE_URL`) — must be verified in the first hour; if it works, billing stays on the one key we have.
+1. **Agent auth** — *resolved: option (c)*. Everything runs on the existing OpenRouter key: `OPENROUTER_KEY` secret,
+   Claude Code pointed at OpenRouter's Anthropic-compatible endpoint (`ANTHROPIC_BASE_URL=https://openrouter.ai/api`).
+   The Claude Team subscription (a) and a Claude Console org key (b) are not used.
 2. **Secrets in GitHub** (repo is public; secrets are not exposed to forks): `DEPLOY_HOST/PORT/USER/PATH/SSH_KEY`, the agent auth secret. Set by you.
 3. **Merge mode on day one**: auto-merge when the gate passes (owner's decision) — confirm it applies from the very first run, or keep the first 2–3 runs as open PRs.
 4. **Topic discovery at launch**: on with WebSearch + registry-only WebFetch (my default), or off (queue only).
@@ -122,6 +123,6 @@ Filament admin and Laravel hosting, editor AI buttons in the UI, MySQL content, 
 ## Risks
 
 - Japanese quality without a native check (accepted by the owner for the pilot) — mitigated by `seo-ja.md` §8 self-check and the human read in block 5.
-- A bad article auto-publishes → `paused` + `git revert`; weekly cap of 2 limits the blast radius.
+- A bad article auto-publishes → `paused` + `git revert`; the weekly cap (`limits.max_new_articles_per_week: 7`, one per daily run) limits the blast radius.
 - Claude Code CI runs are slower/longer than a single API call; job timeout 30 min.
 - Prompt injection via fetched pages: fetch limited to registry domains, report flag blocks merge; no fetch log like the spec's (accepted for launch).

@@ -9,7 +9,9 @@ export function getStaticPaths() {
 }
 
 import { execSync } from 'node:child_process';
+import fs from 'node:fs';
 import { jstInfo, tasksFor, planDays, WINDOW, DAILY_TASKS } from '../../../../../tools/lib/agent-plan.mjs';
+import { parsePolicy, writableTopics } from '../../../../../tools/lib/agent-gate.mjs';
 import queueFile from '../../../../../content/queue.json';
 
 const DAYS = 14;
@@ -31,7 +33,8 @@ const dueNow = tasksFor(new Date(), salt);
 const slot = (plan: { task: string; hour: number }[], task: string) => plan.find((s) => s.task === task);
 
 const statusCount = (status: string) => queueFile.queue.filter((q) => q.status === status).length;
-const readyTopics = queueFile.queue.filter((q) => ['ready', 'approved'].includes(q.status));
+const policy = parsePolicy(fs.readFileSync(new URL('../../../../../content/policy.yaml', import.meta.url), 'utf8'));
+const availableTopics = writableTopics(queueFile.queue, policy);
 ---
 
 <!doctype html>
@@ -74,9 +77,10 @@ const readyTopics = queueFile.queue.filter((q) => ['ready', 'approved'].includes
       &nbsp;·&nbsp; Salt: <code>{salt || '(none)'}</code>
     </p>
     <p class="note">
-      {DAILY_TASKS.join(' and ')} run every day; discover proposes topics on 1–2 weekdays a week. Each task gets a
-      random hour in the {WINDOW.from}:00–{WINDOW.to + 1}:00 JST window (deterministic per date + salt). The workflow
-      fires hourly and only the hour that owns a slot starts an agent.
+      {DAILY_TASKS.join(', ')} run every day. Each task gets a random hour in the {WINDOW.from}:00–{WINDOW.to + 1}:00 JST
+      window (deterministic per date + salt); the workflow fires hourly and only the hour that owns a slot starts an
+      agent. Topics are auto-approved when `topic_discovery.auto_approve` is on and the score is at least{' '}
+      {policy.topic_min_score}, so no human is needed between discover and writer.
     </p>
 
     <table>
@@ -109,15 +113,16 @@ const readyTopics = queueFile.queue.filter((q) => ['ready', 'approved'].includes
     </table>
 
     <p>
-      Queue: <span class="pill">ready/approved {readyTopics.length}</span>
+      Queue: <span class="pill">writable {availableTopics.length}</span>
       <span class="pill">proposed {statusCount('proposed')}</span>
       <span class="pill">idea {statusCount('idea')}</span>
       <span class="pill">held {statusCount('held')}</span>
       <span class="pill">published {statusCount('published')}</span>
+      &nbsp;·&nbsp; backlog cap {policy.discover_backlog_cap}
     </p>
-    {readyTopics.length
-      ? <ul>{readyTopics.map((q) => <li><b>{q.keyword}</b> — {q.topic}</li>)}</ul>
-      : <p class="note">No ready/approved topics — the next writer slot will skip itself at zero cost (see agents/runtime.md).</p>}
+    {availableTopics.length
+      ? <ul>{availableTopics.map((q: { keyword?: string; topic?: string; score?: number }) => <li><b>{q.keyword}</b> — {q.topic}{q.score != null ? ` (score ${q.score})` : ''}</li>)}</ul>
+      : <p class="note">No writable topics — the writer slot skips itself at zero cost; discover fills the queue on its own slot (if under the backlog cap).</p>}
 
     <p class="note">Reshuffle: <code>gh variable set AGENT_PLAN_SALT --body &lt;anything&gt;</code>. Toggle: <code>npm run agents:on</code> / <code>agents:off</code>. Preview: <code>npm run agent:plan</code>.</p>
   </body>

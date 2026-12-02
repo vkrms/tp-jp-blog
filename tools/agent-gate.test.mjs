@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { parsePolicy, preCheck, postCheck } from './lib/agent-gate.mjs';
+import { parsePolicy, preCheck, postCheck, writableTopics } from './lib/agent-gate.mjs';
 
 const real = JSON.parse(fs.readFileSync(new URL('../content/articles.json', import.meta.url), 'utf8'));
 const policy = parsePolicy(fs.readFileSync(new URL('../content/policy.yaml', import.meta.url), 'utf8'));
@@ -21,7 +21,7 @@ const stable = real.filter((a) => firstPublished(a) < '2026-11-20');
 test('policy.yaml is parsed', () => {
   assert.equal(policy.publish_mode, 'auto');
   assert.equal(policy.paused, false);
-  assert.equal(policy.max_new_articles_per_week, 2);
+  assert.equal(policy.max_new_articles_per_week, 7);
   assert.equal(policy.max_changed_articles_per_run, 10);
   assert.equal(policy.topic_discovery, /topic_discovery:[^\n]*\n\s+enabled:\s*true/.test(fs.readFileSync(new URL('../content/policy.yaml', import.meta.url), 'utf8')));
   assert.equal(parsePolicy('topic_discovery:   # c\n  enabled: true\n').topic_discovery, true);
@@ -32,9 +32,10 @@ test('policy.yaml is parsed', () => {
 test('pre-check: pause and weekly limit', () => {
   assert.equal(preCheck({ task: 'updater', policy, articles: real, now: NOW }).run, true);
   assert.equal(preCheck({ task: 'writer', policy: { ...policy, paused: true }, articles: real, now: NOW }).run, false);
-  const twoNew = [...real, article('n1', '2026-11-24'), article('n2', '2026-11-25')];
-  assert.equal(preCheck({ task: 'writer', policy, articles: twoNew, now: NOW }).run, false);
-  assert.equal(preCheck({ task: 'updater', policy, articles: twoNew, now: NOW }).run, true, 'limit is for the writer only');
+  // At the cap the writer stops; the number comes from policy.yaml, not from this test.
+  const atCap = [...stable, ...Array.from({ length: policy.max_new_articles_per_week }, (_, i) => article(`n${i}`, '2026-11-25'))];
+  assert.equal(preCheck({ task: 'writer', policy, articles: atCap, now: NOW }).run, false);
+  assert.equal(preCheck({ task: 'updater', policy, articles: atCap, now: NOW }).run, true, 'limit is for the writer only');
 });
 
 test('clean updater change merges', () => {
@@ -61,7 +62,15 @@ test('writer: one new article per run, weekly cap holds', () => {
   const two = [...one, article('new-two', '2026-11-26')];
   assert.equal(run({ task: 'writer', baseArticles: stable, newArticles: two }).decision, 'reject');
   const base = [...stable, article('a', '2026-11-23'), article('b', '2026-11-24')];
-  assert.equal(run({ task: 'writer', baseArticles: base, newArticles: [...base, article('c', '2026-11-26')] }).decision, 'hold');
+  assert.equal(run({ task: 'writer', baseArticles: base, newArticles: [...base, article('c', '2026-11-26')] }).decision, 'merge');
+
+  // The cap is inclusive; only exceeding it holds. `cap` comes from policy.yaml.
+  const cap = policy.max_new_articles_per_week;
+  const recent = (n) => Array.from({ length: n }, (_, i) => article(`r${i}`, '2026-11-24'));
+  const atCap = [...stable, ...recent(cap - 1)];
+  assert.equal(run({ task: 'writer', baseArticles: atCap, newArticles: [...atCap, article('at-cap', '2026-11-26')] }).decision, 'merge');
+  const overCap = [...stable, ...recent(cap)];
+  assert.equal(run({ task: 'writer', baseArticles: overCap, newArticles: [...overCap, article('over-cap', '2026-11-26')] }).decision, 'hold');
 });
 
 test('updater and editor may not create articles', () => {
@@ -135,13 +144,31 @@ test('a new article without sources holds', () => {
   assert.equal(run({ task: 'writer', newArticles: [...real, a] }).decision, 'hold');
 });
 
-test('writer is skipped (no model run) when no topic is approved — regardless of the discover flag', () => {
-  const off = { ...policy, topic_discovery: false };
-  const proposed = [{ keyword: 'a', status: 'proposed' }, { keyword: 'b', status: 'idea' }];
-  assert.equal(preCheck({ task: 'writer', policy: off, articles: stable, queue: proposed, now: NOW }).run, false);
-  assert.equal(preCheck({ task: 'writer', policy: off, articles: stable, queue: [...proposed, { keyword: 'c', status: 'ready' }], now: NOW }).run, true);
-  assert.equal(preCheck({ task: 'writer', policy: { ...policy, topic_discovery: true }, articles: stable, queue: proposed, now: NOW }).run, false, 'the flag only gates discover, not writer — writer still needs an approved topic');
-  assert.equal(preCheck({ task: 'updater', policy: off, articles: stable, queue: proposed, now: NOW }).run, true);
+test('writableTopics: ready/approved always; proposed/idea only when strong and auto_approve is on', () => {
+  const min = policy.topic_min_score;
+  const q = [
+    { keyword: 'r', status: 'ready' },
+    { keyword: 'a', status: 'approved' },
+    { keyword: 'p', status: 'proposed', score: min },
+    { keyword: 'i', status: 'idea', score: min + 1 },
+    { keyword: 'p2', status: 'proposed', score: min - 1 },
+    { keyword: 'nos', status: 'proposed' },
+    { keyword: 'h', status: 'held', score: 10 },
+    { keyword: 'pub', status: 'published', score: 10 },
+  ];
+  assert.deepEqual(writableTopics(q, policy).map((x) => x.keyword), ['r', 'a', 'p', 'i']);
+  assert.deepEqual(writableTopics(q, { ...policy, topic_auto_approve: false }).map((x) => x.keyword), ['r', 'a'], 'auto_approve off → human approval required');
+  assert.deepEqual(writableTopics(q, { ...policy, topic_discovery: false }).map((x) => x.keyword), ['r', 'a'], 'discovery off → no auto-approval');
+});
+
+test('writer is skipped (no model run) unless the queue has a writable topic', () => {
+  const strong = (keyword, status) => ({ keyword, status, score: policy.topic_min_score });
+  const weak = [{ keyword: 'a', status: 'proposed' }, { keyword: 'b', status: 'idea' }];
+  assert.equal(preCheck({ task: 'writer', policy, articles: stable, queue: weak, now: NOW }).run, false, 'no score → not auto-approved');
+  assert.equal(preCheck({ task: 'writer', policy, articles: stable, queue: [...weak, { keyword: 'c', status: 'ready' }], now: NOW }).run, true, 'ready is always writable');
+  assert.equal(preCheck({ task: 'writer', policy, articles: stable, queue: [strong('d', 'proposed')], now: NOW }).run, true, 'a strong proposal needs no human');
+  assert.equal(preCheck({ task: 'writer', policy, articles: stable, queue: [{ keyword: 'e', status: 'proposed', score: policy.topic_min_score - 1 }], now: NOW }).run, false, 'below min_score is not writable');
+  assert.equal(preCheck({ task: 'updater', policy, articles: stable, queue: weak, now: NOW }).run, true, 'the topic gate is for the writer only');
 });
 
 test('slug "en" is reserved', () => {
@@ -149,16 +176,16 @@ test('slug "en" is reserved', () => {
 });
 
 test('discover: pre-check gated by topic_discovery flag and backlog cap', () => {
+  const cap = policy.discover_backlog_cap;
   const on = { ...policy, topic_discovery: true };
   const off = { ...policy, topic_discovery: false };
   assert.equal(preCheck({ task: 'discover', policy: off, articles: stable, queue: [], now: NOW }).run, false);
   assert.equal(preCheck({ task: 'discover', policy: on, articles: stable, queue: [], now: NOW }).run, true);
-  const oneProposed = [{ keyword: 'a', status: 'proposed' }];
-  assert.equal(preCheck({ task: 'discover', policy: on, articles: stable, queue: oneProposed, now: NOW }).run, true);
-  const twoProposed = [{ keyword: 'a', status: 'proposed' }, { keyword: 'b', status: 'proposed' }];
-  assert.equal(preCheck({ task: 'discover', policy: on, articles: stable, queue: twoProposed, now: NOW }).run, false, 'backlog cap reached');
-  const ideasDontCount = [{ keyword: 'a', status: 'idea' }, { keyword: 'b', status: 'idea' }, { keyword: 'c', status: 'proposed' }];
-  assert.equal(preCheck({ task: 'discover', policy: on, articles: stable, queue: ideasDontCount, now: NOW }).run, true, 'idea status is not a pending proposal');
+  const below = Array.from({ length: cap - 1 }, (_, i) => ({ keyword: `k${i}`, status: 'proposed', score: 8 }));
+  assert.equal(preCheck({ task: 'discover', policy: on, articles: stable, queue: below, now: NOW }).run, true, 'still under the cap');
+  assert.equal(preCheck({ task: 'discover', policy: on, articles: stable, queue: [...below, { keyword: 'extra', status: 'idea', score: 8 }], now: NOW }).run, false, 'backlog cap counts ideas too');
+  const used = [{ keyword: 'x', status: 'published' }, { keyword: 'y', status: 'held' }];
+  assert.equal(preCheck({ task: 'discover', policy: on, articles: stable, queue: [...below, ...used], now: NOW }).run, true, 'published/held do not count toward the cap');
 });
 
 test('discover: may only touch content/queue.json, and overlap findings hold', () => {

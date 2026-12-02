@@ -29,9 +29,13 @@ export function parsePolicy(yaml) {
   return {
     publish_mode: val(/^publish_mode:\s*(\w+)/m, 'review'),
     paused: val(/^paused:\s*(true|false)/m, 'true') === 'true', // неразборчиво → считаем, что пауза
-    max_new_articles_per_week: num(/^\s+max_new_articles_per_week:\s*(\d+)/m, 2),
+    max_new_articles_per_week: num(/^\s+max_new_articles_per_week:\s*(\d+)/m, 7),
     max_changed_articles_per_run: num(/^\s+max_changed_articles_per_run:\s*(\d+)/m, 10),
     topic_discovery: val(/^topic_discovery:[^\n]*\n\s+enabled:\s*(true|false)/m, 'false') === 'true',
+    // Автоодобрение: сильные предложения discover годятся writer'у без человека (см. writableTopics).
+    topic_auto_approve: val(/^\s+auto_approve:\s*(true|false)/m, 'false') === 'true',
+    topic_min_score: num(/^\s+min_score:\s*(\d+)/m, 7),
+    discover_backlog_cap: num(/^\s+discover_backlog_cap:\s*(\d+)/m, 7),
   };
 }
 
@@ -42,23 +46,28 @@ const daysAgo = (iso, now) => (now - new Date(`${iso}T00:00:00Z`)) / 86400000;
 export const publishedLastWeek = (articles, now = new Date()) =>
   articles.filter((a) => { const d = firstPublished(a); return d && daysAgo(d, now) < 7; });
 
-/** Темы, которые писателю разрешено брать (одобрены человеком). */
-export const approvedTopics = (queue) => (queue ?? []).filter((q) => ['ready', 'approved'].includes(q.status));
-/** Темы, предложенные discover и ждущие одобрения человеком (не считая idea — те не требуют внимания). */
-export const pendingProposals = (queue) => (queue ?? []).filter((q) => q.status === 'proposed');
-
-const DISCOVER_BACKLOG_CAP = 2; // больше — сначала разберите то, что уже предложено, не плодим очередь дальше
+/**
+ * Темы, которые писатель имеет право взять: одобренные человеком (ready/approved) плюс — если в policy.yaml
+ * `topic_discovery.auto_approve: true` — сильные предложения discover (proposed/idea с score >= min_score).
+ * Так очередь работает без человека: discover предлагает, код же и решает, что тема достаточно сильная.
+ */
+export const writableTopics = (queue, policy) => (queue ?? []).filter((q) =>
+  ['ready', 'approved'].includes(q.status) ||
+  (policy?.topic_discovery && policy?.topic_auto_approve &&
+   ['proposed', 'idea'].includes(q.status) && (q.score ?? 0) >= policy.topic_min_score));
+/** Неиспользованные темы в очереди: сколько discover может ещё добавить, прежде чем упрётся в cap. */
+export const openTopics = (queue) => (queue ?? []).filter((q) => ['ready', 'approved', 'proposed', 'idea'].includes(q.status));
 
 /** Можно ли вообще запускать задачу. @returns {{run: boolean, reason?: string}} */
 export function preCheck({ task, policy, articles, queue = null, now = new Date() }) {
   if (policy.paused) return { run: false, reason: 'policy.yaml: paused = true' };
-  if (task === 'writer' && queue && !approvedTopics(queue).length) {
-    return { run: false, reason: 'в content/queue.json нет одобренных тем (ready/approved) — автор больше не подбирает темы сам, это отдельная задача discover' };
+  if (task === 'writer' && queue && !writableTopics(queue, policy).length) {
+    return { run: false, reason: 'в content/queue.json нет доступных тем (ready/approved, либо proposed/idea с score >= min_score при auto_approve)' };
   }
   if (task === 'discover') {
     if (!policy.topic_discovery) return { run: false, reason: 'policy.yaml: topic_discovery.enabled = false' };
-    const n = pendingProposals(queue).length;
-    if (n >= DISCOVER_BACKLOG_CAP) return { run: false, reason: `в очереди уже ${n} непросмотренных предложений (proposed) — сначала одобрите или отклоните их` };
+    const n = openTopics(queue).length;
+    if (n >= policy.discover_backlog_cap) return { run: false, reason: `в очереди уже ${n} неиспользованных тем (ready/approved/proposed/idea) — discover ждёт, пока writer их разберёт` };
   }
   if (task === 'writer') {
     const n = publishedLastWeek(articles, now).length;

@@ -4,12 +4,14 @@
 publish_mode: auto            # auto = PR вливается сам, если все проверки зелёные. review = ждёт человека.
 paused: false                 # true = аварийный стоп: агенты ничего не публикуют (меняется одной строкой)
 limits:
-  max_new_articles_per_week: 2     # защита от «потока» слабых статей
+  max_new_articles_per_week: 7     # = 7 дневных слотов writer (по одной статье на запуск); это не «поток» — за запуск всё равно не больше одной статьи
   max_changed_articles_per_run: 10 # если изменений больше — PR ждёт человека (что-то пошло не так)
 topic_discovery:               # discover предлагает темы (agents/discover.md), пишет их со статусом proposed;
   enabled: true                # включено 2026-11-30: подбор — отдельная дешёвая задача, writer больше не пишет неодобренные темы, автопроверка на дубли (tools/check-topic-overlap.mjs)
-  min_score: 7                 # из 10; ниже — статью не пишем
+  auto_approve: true           # true = тема со статусом proposed/idea и score >= min_score доступна writer'у без человека; false = только ready/approved (ручное одобрение)
+  min_score: 7                 # из 10; ниже — статью не пишем и автоматически не одобряем
   max_ideas_saved_per_run: 5
+  discover_backlog_cap: 7      # сколько неиспользованных тем (ready/approved/proposed/idea) держать в очереди; больше — discover не запускается
 auto_merge_requires:
   - validate_green              # node tools/validate.mjs без ошибок
   - no_needs_human_flag         # агент не поставил needs_human

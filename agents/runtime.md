@@ -35,8 +35,10 @@
 - **Писатель: входящие ссылки.** После новой статьи добавь её slug в `related` 1–2 подходящих существующих статей
   (`agents/seo-ja.md` §5). Это не содержательная правка: без строки `update_log` и без смены `updated_at` у тех статей.
 - **Блок `say` не используй** (это был пузырь маскота; маскота на сайте больше нет). Вместо него — обычный абзац `p` или `point`.
-- **Писатель: только одобренные темы.** Бери из `content/queue.json` только записи со статусом `ready` или `approved`
-  (по наибольшему спросу). `proposed`, `idea`, `held`, `published`/`used` — не писать. После статьи поставь её теме `published`.
+- **Писатель: только доступные темы.** Список доступных тем приходит в начале задания — его считает код по
+  `content/policy.yaml`: `ready`/`approved`, а при `topic_discovery.auto_approve: true` ещё и `proposed`/`idea`
+  с `score` не ниже `min_score`. Бери только из этого списка, по наибольшему спросу; `held` и `published`/`used` — не писать.
+  После статьи поставь выбранной теме `published`.
 - **Писатель: бриф обложки.** Добавь новой статье поле `image_brief`: `{"biome": "...", "gender": "man|woman", "device": "phone|laptop", "action": "по-английски, что человек делает"}`.
   `biome` — один из: mediterranean, tropical, jungle, desert, mountain, winter, city, japan_traditional, cherry_blossom, savanna, arctic,
   lakeside, countryside (под тему и сезон статьи). Картинку генерирует код после проверки; без брифа он подберёт обложку сам.

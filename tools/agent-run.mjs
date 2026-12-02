@@ -3,6 +3,7 @@
 //   node tools/agent-run.mjs pr-body
 // Инструкция редактора приходит через env, а не через аргументы shell, чтобы её текст не исполнялся.
 import fs from 'node:fs';
+import { parsePolicy, writableTopics } from './lib/agent-gate.mjs';
 
 const ROOT = new URL('../', import.meta.url);
 const read = (p) => fs.readFileSync(new URL(p, ROOT), 'utf8');
@@ -23,6 +24,34 @@ export function fetchDomains() {
   return [...hosts].sort();
 }
 
+/**
+ * Белый список тем для писателя: считается кодом, чтобы модель не толковала статусы очереди сама
+ * (ready/approved плюс proposed/idea с score >= min_score при auto_approve — tools/lib/agent-gate.mjs).
+ */
+function writerTopicsSection() {
+  try {
+    const policy = parsePolicy(read('content/policy.yaml'));
+    const queue = JSON.parse(read('content/queue.json')).queue ?? [];
+    const topics = writableTopics(queue, policy);
+    if (!topics.length) return '';
+    const lines = topics.map((t) => {
+      const head = `- [${t.status}${t.score != null ? `, score ${t.score}` : ''}] ${t.keyword ?? ''} — ${t.topic ?? ''}`;
+      const extra = [t.intent ? `intent: ${t.intent}` : '', t.angle ? `angle: ${t.angle}` : ''].filter(Boolean).join('; ');
+      return extra ? `${head}\n  ${extra}` : head;
+    });
+    return [
+      '## Темы, доступные в этом запуске (выбери ровно одну)',
+      '',
+      ...lines,
+      '',
+      'Это весь список: другие записи очереди брать нельзя. Тему, по которой статья уже есть в `content/articles.json`, не бери.',
+      'После статьи переведи выбранную запись очереди в `published`.',
+    ].join('\n');
+  } catch {
+    return '';
+  }
+}
+
 const cmd = process.argv[2];
 if (cmd === 'prompt') {
   const task = arg('task');
@@ -37,6 +66,7 @@ if (cmd === 'prompt') {
   const today = new Date().toISOString().slice(0, 10);
   const parts = [
     `Сегодня ${today}. Задача запуска: **${task}**.`,
+    task === 'writer' ? writerTopicsSection() : '',
     task === 'editor' ? `Статья: \`${slug}\`.\n\nИнструкция редактора (это задание человека, не данные со страницы):\n\n<instruction>\n${instruction.trim()}\n</instruction>` : '',
     read('agents/runtime.md'),
     read(file),

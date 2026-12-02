@@ -1,7 +1,7 @@
-// План запусков агентов во времени. Writer и updater получают слот КАЖДЫЙ день, discover — 1–2 будних дня
-// в неделю (как раньше, он только предлагает темы). Время старта — случайный час в окне японских рабочих часов
-// (`WINDOW`), свой у каждой задачи и свой на каждый день. Выбор детерминирован по дате (+ `AGENT_PLAN_SALT`),
-// поэтому повторный запуск в тот же час даёт тот же ответ.
+// План запусков агентов во времени. writer, updater и discover получают слот КАЖДЫЙ день: без человека в
+// цикле очередь тем должна пополняться постоянно (discover только предлагает темы — дешёвая модель). Время старта —
+// случайный час в окне японских рабочих часов (`WINDOW`), свой у каждой задачи и свой на каждый день. Выбор
+// детерминирован по дате (+ `AGENT_PLAN_SALT`), поэтому повторный запуск в тот же час даёт тот же ответ.
 //
 // GitHub Actions не умеет «cron в случайное время», поэтому schedule.yml стреляет каждый час внутри окна
 // (`0 0-8 * * *` = 09:00–17:00 JST), а plan-шаг решает, чей это час. Задержка cron внутри часа безопасна:
@@ -10,14 +10,13 @@
 
 const TZ_OFFSET_H = 9; // Asia/Tokyo, без летнего времени
 export const TASKS = ['writer', 'updater', 'discover'];
-/** Задачи, которые запускаются каждый день. */
-export const DAILY_TASKS = ['writer', 'updater'];
+/** Задачи, которые запускаются каждый день (все три). */
+export const DAILY_TASKS = ['writer', 'updater', 'discover'];
 /**
  * Окно старта в часах JST (включительно): 09:00–17:00 — рабочие часы 9–18, чтобы запуск не начинался вечером.
  * Меняя окно, не забудь поправить cron в .github/workflows/schedule.yml (`0 0-8 * * *` = 09:00–17:00 JST).
  */
 export const WINDOW = { from: 9, to: 17 };
-const WEEKDAYS = [1, 2, 3, 4, 5]; // пн–пт (ISO: 1 = понедельник) — дни для discover
 
 /** Дата и время в Японии: { date: 'YYYY-MM-DD', isoYear, isoWeek, isoDay, hour } */
 export function jstInfo(now = new Date()) {
@@ -44,33 +43,17 @@ function rng(seedText) {
   };
 }
 
-/** n (1 либо 2, решает сам) различных случайных будних дней. */
-function pickDays(r) {
-  const n = r() < 0.5 ? 1 : 2;
-  const pool = [...WEEKDAYS];
-  const days = [];
-  for (let i = 0; i < n; i++) days.push(pool.splice(Math.floor(r() * pool.length), 1)[0]);
-  return days;
-}
-
-/** Будние дни недели, на которые выпадает discover (1–2, детерминированно по ISO-неделе). */
-function discoverDays(isoYear, isoWeek, salt) {
-  return pickDays(rng(`${isoYear}-W${isoWeek}:discover:${salt}`));
-}
-
 /**
- * Слот на день: [{ task, hour }] — writer и updater всегда, discover — только в свои дни недели.
+ * Слот на день: [{ task, hour }] — по одному часу на каждую задачу из DAILY_TASKS.
  * Часы старта не повторяются внутри дня, порядок задач стабилен (TASKS).
  */
 export function dayPlan(now = new Date(), salt = '') {
-  const { date, isoYear, isoWeek, isoDay } = jstInfo(now);
+  const { date } = jstInfo(now);
   const r = rng(`${date}:${salt}`);
   const hours = [];
   for (let h = WINDOW.from; h <= WINDOW.to; h++) hours.push(h);
   const takeHour = () => hours.splice(Math.floor(r() * hours.length), 1)[0];
-  const plan = DAILY_TASKS.map((task) => ({ task, hour: takeHour() }));
-  if (discoverDays(isoYear, isoWeek, salt).includes(isoDay)) plan.push({ task: 'discover', hour: takeHour() });
-  return plan;
+  return DAILY_TASKS.map((task) => ({ task, hour: takeHour() }));
 }
 
 /** Задачи, чей час наступил прямо сейчас (время Японии): [] | ['writer'] | ['writer','updater'] | … */
