@@ -70,3 +70,20 @@ export function planDays(count = 14, now = new Date(), salt = '') {
     return { date, isoDay, plan: dayPlan(at, salt) };
   });
 }
+
+/**
+ * Страховка от голодной очереди. Если доступных тем нет (`writable === 0`), writer в этом часу всё равно
+ * пропустит себя на pre-check — поэтому вместо него запускаем discover. Кроме собственного слота discover это
+ * происходит в первый час окна, чтобы тема успела появиться к слоту writer'а в том же дне (иначе пустой день).
+ * Чистая функция: очередь и policy читает CLI, здесь — только решение.
+ *
+ * @param {string[]} tasks задачи, чей час наступил
+ * @param {{ hour: number, writable: number, discoveryEnabled: boolean }} ctx
+ */
+export function rescueTasks(tasks, { hour = 0, writable = 1, discoveryEnabled = false } = {}) {
+  if (writable > 0) return tasks;
+  const withoutWriter = tasks.filter((t) => t !== 'writer');
+  if (!discoveryEnabled) return withoutWriter;
+  if (hour !== WINDOW.from && !tasks.includes('writer')) return withoutWriter;
+  return withoutWriter.includes('discover') ? withoutWriter : [...withoutWriter, 'discover'];
+}

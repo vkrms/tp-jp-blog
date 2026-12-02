@@ -1,7 +1,7 @@
 // node --test tools/*.test.mjs — план запусков агентов (tools/lib/agent-plan.mjs).
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { jstInfo, dayPlan, tasksFor, planDays, TASKS, DAILY_TASKS, WINDOW } from './lib/agent-plan.mjs';
+import { jstInfo, dayPlan, tasksFor, planDays, rescueTasks, TASKS, DAILY_TASKS, WINDOW } from './lib/agent-plan.mjs';
 
 /** Date for a given JST date + hour (:30 so the hour is unambiguous). */
 const jst = (date, hour) => new Date(`${date}T${String(hour).padStart(2, '0')}:30:00+09:00`);
@@ -64,6 +64,24 @@ test('a known day (regression anchor): 2026-12-08 is writer 16:00, updater 17:00
     { task: 'updater', hour: 17 },
     { task: 'discover', hour: 12 },
   ]);
+});
+
+test('empty queue: discover stands in for the writer', () => {
+  const ctx = { writable: 0, discoveryEnabled: true };
+  // the writer's own hour → discover replaces it (the writer would skip itself at pre-check anyway)
+  assert.deepEqual(rescueTasks(['writer'], { ...ctx, hour: 13 }), ['discover']);
+  // first hour of the window → discover runs even with nothing else due, so a topic can exist by the writer's slot
+  assert.deepEqual(rescueTasks([], { ...ctx, hour: WINDOW.from }), ['discover']);
+  // a middle hour with no writer slot → nothing extra
+  assert.deepEqual(rescueTasks([], { ...ctx, hour: 12 }), []);
+  assert.deepEqual(rescueTasks(['updater'], { ...ctx, hour: 12 }), ['updater']);
+  // never duplicates the regular discover slot
+  assert.deepEqual(rescueTasks(['discover'], { ...ctx, hour: WINDOW.from }), ['discover']);
+  // topics available → the plan is untouched
+  assert.deepEqual(rescueTasks(['writer'], { writable: 3, discoveryEnabled: true, hour: 13 }), ['writer']);
+  // discovery disabled → the writer is dropped (it would no-op) and nothing is added
+  assert.deepEqual(rescueTasks(['writer'], { writable: 0, discoveryEnabled: false, hour: 13 }), []);
+  assert.deepEqual(rescueTasks(['updater'], { writable: 0, discoveryEnabled: false, hour: 13 }), ['updater']);
 });
 
 test('planDays returns consecutive days from today, with the same plan dayPlan gives', () => {

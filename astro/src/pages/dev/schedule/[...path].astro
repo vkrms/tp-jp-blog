@@ -122,7 +122,7 @@ const availableTopics = writableTopics(queueFile.queue, policy);
     </p>
     {availableTopics.length
       ? <ul>{availableTopics.map((q: { keyword?: string; topic?: string; score?: number }) => <li><b>{q.keyword}</b> — {q.topic}{q.score != null ? ` (score ${q.score})` : ''}</li>)}</ul>
-      : <p class="note">No writable topics — the writer slot skips itself at zero cost; discover fills the queue on its own slot (if under the backlog cap).</p>}
+      : <p class="note">No writable topics — the plan replaces the writer with discover (at 09:00 and at the writer's slot) until a topic appears, so a day is not lost to an empty queue.</p>}
 
     <p class="note">Reshuffle: <code>gh variable set AGENT_PLAN_SALT --body &lt;anything&gt;</code>. Toggle: <code>npm run agents:on</code> / <code>agents:off</code>. Preview: <code>npm run agent:plan</code>.</p>
   </body>

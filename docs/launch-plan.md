@@ -96,7 +96,9 @@ Blocks 1–4 can be built tonight/early; block 5 needs real model calls and a hu
    **every day**. Each slot starts at a random hour inside Japan working hours (09:00-17:00 JST), chosen per day by
    `schedule.yml` + `tools/agent-plan.mjs`. discover's proposals with `score >= topic_discovery.min_score` are
    auto-approved (`topic_discovery.auto_approve: true`), so no human stands between discovery and writing; the queue
-   is bounded by `topic_discovery.discover_backlog_cap`. Inputs from the content owner's keyword sheet are optional.
+   is bounded by `topic_discovery.discover_backlog_cap`, and when it holds no writable topic at all the plan replaces
+   the writer with discover (first hour of the window, then the writer's own slot), so an empty queue costs a
+day rather than a cycle. Inputs from the content owner's keyword sheet are optional.
    GitHub cron cannot fire at a random time, so the workflow runs every hour in the window and only the hour that owns
    a slot starts an agent — a run GitHub delays past its hour is skipped for that day (trigger the workflow manually to
    catch up: it takes the whole plan for today). If two tasks land on the same hour they run as two separate agent runs,
