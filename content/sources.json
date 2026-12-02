@@ -245,6 +245,16 @@
    "url": "https://www.suzukikenichi.com/blog/human-review-for-ai-articles-no-fake-experts-google-reinforces-content-trustworthiness/",
    "published": "2026-10-05",
    "type": "seo"
+  },
+  {
+   "id": "lm2013",
+   "name": {
+    "ja": "INTERNET Watch「現役ブロガーの9割が主にPCを使って更新～ライフメディア調査」",
+    "en": "INTERNET Watch: LifeMedia blog survey 2013"
+   },
+   "url": "https://internet.watch.impress.co.jp/docs/news/592372.html",
+   "published": "2013-03-19",
+   "type": "research"
   }
  ]
 }
