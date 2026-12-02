@@ -1,0 +1,285 @@
+---
+// Dev-only "what was created or edited lately" report page. Aggregates the three local records we have:
+//   • article update_log — the note written for every change (content/articles.json)
+//   • published topic entries (content/queue.json)
+//   • git history — one commit ≈ one agent run, with the files and line counts it touched
+// Like dev/schedule, getStaticPaths returns no paths outside `astro dev`, so `astro build` never emits
+// this route (it does not exist in dist/). Open it at http://localhost:4321/dev/reports/ .
+export function getStaticPaths() {
+  return import.meta.env.DEV ? [{ params: { path: undefined } }] : [];
+}
+
+import { execSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
+import { articles } from '../../../data/content';
+import { plain } from '../../../i18n/ui';
+import queueFile from '../../../../../content/queue.json';
+
+const REPO_ROOT = fileURLToPath(new URL('../../../../../', import.meta.url));
+const DAY = 86_400_000;
+
+const midnightToday = () => {
+  const d = new Date();
+  d.setHours(0, 0, 0, 0);
+  return d.getTime();
+};
+const daysAgo = (iso: string) => {
+  const t = new Date(`${iso}T00:00:00`).getTime();
+  return Number.isNaN(t) ? Infinity : Math.round((midnightToday() - t) / DAY);
+};
+const within = (iso: string, days: number) => daysAgo(iso) <= days;
+const rel = (iso: string) => {
+  const n = daysAgo(iso);
+  if (!Number.isFinite(n)) return '';
+  if (n <= 0) return 'today';
+  if (n === 1) return 'yesterday';
+  if (n < 30) return `${n}d ago`;
+  return `${Math.round(n / 30)}mo ago`;
+};
+
+// ── Articles: creation + every logged change ───────────────────────────────────────────────────
+const articleRows = articles
+  .map((a) => {
+    const entries = [...(a.update_log ?? [])].sort((x, y) => x.date.localeCompare(y.date));
+    const first = entries.shift();
+    return {
+      slug: a.slug,
+      title: plain(a.title, 'ja'),
+      category: a.category,
+      createdDate: first?.date ?? a.updated_at,
+      createdNote: first?.internal_note ? plain(first.internal_note, 'ja') : '',
+      lastEdit: a.updated_at,
+      edits: entries.reverse().map((e) => ({
+        date: e.date,
+        what: plain(e.public, 'ja'),
+        note: e.internal_note ? plain(e.internal_note, 'ja') : '',
+      })),
+    };
+  })
+  .sort((x, y) => y.lastEdit.localeCompare(x.lastEdit));
+
+const created30 = articleRows.filter((r) => within(r.createdDate, 30)).length;
+const edited30 = articleRows.filter((r) => r.edits.length && within(r.lastEdit, 30)).length;
+const edited7 = articleRows.filter((r) => r.edits.length && within(r.lastEdit, 7)).length;
+
+// ── Topic queue: what got published ───────────────────────────────────────────────────────────
+interface QueueItem { keyword?: string; topic?: string; status?: string; reason?: string }
+const queue = (queueFile as unknown as { queue: QueueItem[] }).queue ?? [];
+const publishedTopics = queue
+  .filter((q) => q.status === 'published')
+  .map((q) => {
+    const m = /Опубликовано\s+(\d{4}-\d{2}-\d{2})\s*\(slug:\s*([^)\s]+)\)/.exec(q.reason ?? '');
+    return { date: m?.[1] ?? '', slug: m?.[2] ?? '', keyword: q.keyword ?? '', topic: q.topic ?? '', note: q.reason ?? '' };
+  })
+  .filter((t) => t.date)
+  .sort((x, y) => y.date.localeCompare(x.date));
+const queued = (status: string) => queue.filter((q) => q.status === status).length;
+
+// ── Git: recent commits (= agent runs) with the files and line counts ─────────────────────────
+interface CommitFile { path: string; add: number; del: number; binary: boolean }
+interface Commit { sha: string; date: string; author: string; subject: string; type: string; scope: string; files: CommitFile[]; add: number; del: number }
+
+function gitCommits(limit: number): Commit[] {
+  try {
+    const raw = execSync(`git log -n ${limit} --date=short --numstat --pretty=format:'@@%H%x09%ad%x09%an%x09%s' -- .`, {
+      cwd: REPO_ROOT,
+      encoding: 'utf8',
+      timeout: 5000,
+      stdio: ['ignore', 'pipe', 'ignore'],
+    });
+    const out: Commit[] = [];
+    for (const line of raw.split('\n')) {
+      if (line.startsWith('@@')) {
+        const [sha, date, author, subject] = line.slice(2).split('\t');
+        const m = /^([a-z]+)(?:\(([^)]*)\))?!?:/.exec(subject ?? '');
+        out.push({ sha: sha ?? '', date: date ?? '', author: author ?? '', subject: subject ?? '', type: m?.[1] ?? '', scope: m?.[2] ?? '', files: [], add: 0, del: 0 });
+      } else if (line.includes('\t') && out.length) {
+        const [a, d, path] = line.split('\t');
+        const binary = a === '-' || d === '-';
+        const cur = out[out.length - 1] as Commit;
+        cur.files.push({ path: path ?? '', add: binary ? 0 : Number(a), del: binary ? 0 : Number(d), binary });
+        cur.add += binary ? 0 : Number(a);
+        cur.del += binary ? 0 : Number(d);
+      }
+    }
+    return out;
+  } catch {
+    return [];
+  }
+}
+
+const commits = import.meta.env.DEV ? gitCommits(500) : [];
+const commits7 = commits.filter((c) => within(c.date, 7)).length;
+const last = commits[0];
+const generated = new Date().toLocaleString('sv-SE');
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>content reports (dev only)</title>
+    <style>
+      :root {
+        --bg: #fafafa; --fg: #101828; --muted: #667085; --line: #d0d5dd; --card: #ffffff;
+        --accent: #006dff; --chip: #eef2ff; --add: #0a8f6a; --del: #b42318;
+        color-scheme: light dark;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root { --bg: #0c0f14; --fg: #e6e8ec; --muted: #98a2b3; --line: #2a303a; --card: #141922; --accent: #7aa7ff; --chip: #1c2430; --add: #4ade80; --del: #f87171; }
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0 auto; max-width: 1180px; padding: 28px 24px 72px; background: var(--bg); color: var(--fg); font: 13px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace; }
+      h1 { font-size: 18px; margin: 0 0 6px; }
+      h2 { font-size: 14px; margin: 32px 0 8px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+      a { color: var(--accent); text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      code { background: var(--chip); padding: 1px 5px; border-radius: 3px; }
+      .note, .muted { color: var(--muted); }
+      .nowrap { white-space: nowrap; }
+      .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 18px 0 8px; }
+      .tile { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; display: flex; flex-direction: column; gap: 2px; }
+      .tile b { font-size: 20px; line-height: 1.1; }
+      .tile span { color: var(--muted); font-size: 11px; }
+      .card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; margin-bottom: 8px; }
+      .head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; }
+      .head .title { font-weight: 600; }
+      .head .meta { margin-left: auto; color: var(--muted); font-size: 11px; }
+      .slug { color: var(--muted); font-size: 11px; }
+      .badge { display: inline-block; padding: 1px 7px; border-radius: 999px; font-size: 11px; font-weight: 600; background: var(--chip); color: var(--muted); }
+      .badge.new { background: #d1fae0; color: #0a6b4f; }
+      .badge.edit { background: #e0ecff; color: #0b4ea2; }
+      .badge.content { background: #fff4d6; color: #8a5a00; }
+      @media (prefers-color-scheme: dark) {
+        .badge.new { background: #0f3d2e; color: #4ade80; }
+        .badge.edit { background: #132a4d; color: #7aa7ff; }
+        .badge.content { background: #3a2c10; color: #f0c674; }
+      }
+      .log { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+      .log li { display: flex; flex-wrap: wrap; gap: 8px; padding: 4px 0; border-top: 1px dashed var(--line); }
+      .log li.first { opacity: 0.85; }
+      .log time { color: var(--muted); white-space: nowrap; min-width: 74px; }
+      .log .what { flex: 1 1 320px; }
+      details { flex-basis: 100%; color: var(--muted); }
+      summary { cursor: pointer; color: var(--accent); font-size: 11px; }
+      table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: 8px; }
+      th, td { padding: 6px 10px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+      th { color: var(--muted); font-weight: 600; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; }
+      tbody tr:last-child td { border-bottom: 0; }
+      .commits .subject { margin-right: 8px; }
+      .sha { font-size: 11px; }
+      .files { margin: 6px 0 0; padding-left: 16px; }
+      .files li { font-size: 12px; }
+      .p-other { color: var(--muted); }
+      .add { color: var(--add); }
+      .del { color: var(--del); }
+      footer { margin-top: 28px; border-top: 1px solid var(--line); padding-top: 12px; font-size: 12px; }
+    </style>
+  </head>
+  <body>
+    <h1>content reports — dev only</h1>
+    <p class="note">
+      What was created or edited lately. Built only under <code>astro dev</code> (never in <code>astro build</code>/dist).
+      Sources: <code>content/articles.json</code> update_log · <code>content/queue.json</code> · git history.
+      Generated {generated}.
+    </p>
+
+    <section class="tiles">
+      <div class="tile"><b>{articleRows.length}</b><span>articles</span></div>
+      <div class="tile"><b>{created30}</b><span>created ≤30d</span></div>
+      <div class="tile"><b>{edited30}</b><span>edited ≤30d ({edited7} ≤7d)</span></div>
+      <div class="tile"><b>{publishedTopics.length}</b><span>topics published</span></div>
+      <div class="tile"><b>{queued('proposed') + queued('idea')}</b><span>topics waiting (proposed/idea)</span></div>
+      <div class="tile"><b>{commits7}</b><span>commits ≤7d</span></div>
+    </section>
+
+    <h2>Articles</h2>
+    <p class="note">Newest change first: creation plus every logged edit. “note” is the author's internal changelog.</p>
+    {articleRows.map((r) => (
+      <article class="card">
+        <div class="head">
+          <span class={`badge ${r.edits.length ? 'edit' : 'new'}`}>{r.edits.length ? 'edited' : 'created'}</span>
+          <a class="title" href={`/articles/${r.slug}/`}>{r.title}</a>
+          <code class="slug">{r.slug}</code>
+          <span class="meta">created {r.createdDate} ({rel(r.createdDate)}) · last edit {r.lastEdit} ({rel(r.lastEdit)})</span>
+        </div>
+        <ul class="log">
+          {r.edits.map((e) => (
+            <li>
+              <time>{e.date}</time>
+              <span class="what">{e.what}</span>
+              {e.note ? <details><summary>note</summary>{e.note}</details> : ''}
+            </li>
+          ))}
+          <li class="first">
+            <time>{r.createdDate}</time>
+            <span class="what">first version</span>
+            {r.createdNote ? <details><summary>note</summary>{r.createdNote}</details> : ''}
+          </li>
+        </ul>
+      </article>
+    ))}
+
+    <h2>Topics published</h2>
+    {publishedTopics.length ? (
+      <table>
+        <thead><tr><th>date</th><th>topic</th><th>article</th></tr></thead>
+        <tbody>
+          {publishedTopics.map((t) => (
+            <tr>
+              <td class="nowrap">{t.date} <span class="muted">{rel(t.date)}</span></td>
+              <td>
+                <b>{t.keyword}</b><br />
+                <span class="muted">{t.topic}</span>
+                <details><summary>report</summary>{t.note}</details>
+              </td>
+              <td>{t.slug ? <a href={`/articles/${t.slug}/`}>{t.slug}</a> : ''}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    ) : <p class="muted">None.</p>}
+
+    <h2>Recent commits (agent runs)</h2>
+    <p class="note">Newest first. The badge is the conventional-commit scope — i.e. which task produced the change.</p>
+    {commits.length ? (
+      <table class="commits">
+        <thead><tr><th>date</th><th>scope</th><th>subject</th><th>files</th><th>±</th></tr></thead>
+        <tbody>
+          {commits.map((c) => (
+            <tr>
+              <td class="nowrap">{c.date} <span class="muted">{rel(c.date)}</span></td>
+              <td><span class={`badge ${c.type === 'content' ? 'content' : 'other'}`}>{c.scope || c.type || '—'}</span></td>
+              <td>
+                <span class="subject">{c.subject}</span>
+                <code class="sha">{c.sha.slice(0, 7)}</code>
+              </td>
+              <td>
+                <details>
+                  <summary>{c.files.length} file{c.files.length === 1 ? '' : 's'}</summary>
+                  <ul class="files">
+                    {c.files.map((f) => (
+                      <li>
+                        <span class={f.path.startsWith('content/') ? 'p-content' : 'p-other'}>{f.path}</span>
+                        {f.binary ? <span class="muted"> (binary)</span> : <span class="muted"> +{f.add} −{f.del}</span>}
+                      </li>
+                    ))}
+                  </ul>
+                </details>
+              </td>
+              <td class="nowrap"><span class="add">+{c.add}</span> <span class="del">−{c.del}</span></td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    ) : <p class="muted">git not available (or no history) — run this inside the repo.</p>}
+
+    <footer class="note">
+      Per-run agent reports (<code>agent-out/report.json</code>) live in CI artifacts, not in the repo — this page rebuilds as much as local
+      history allows. Schedule: <a href="/dev/schedule/">/dev/schedule/</a>.
+      {last ? <>Last commit {last.date} · <code>{last.sha.slice(0, 7)}</code> {last.subject}.</> : ''}
+    </footer>
+  </body>
+</html>
