@@ -92,10 +92,14 @@ Blocks 1–4 can be built tonight/early; block 5 needs real model calls and a hu
      `max_changed_articles_per_run: 10`, so expect **hold** (merge by hand after reading) or run it twice;
    - *agent: write* — one article; read the Japanese before trusting auto-merge.
 6. Merge the PRs you approve (a manual merge to main triggers *deploy* by itself).
-7. **Switch on the schedule**: repository variable `AGENTS_ENABLED=true`. Each week gets, independently, 1-2 writer
-   slots (new articles) and 1-2 updater slots (fact/source-link refresh), on random weekdays (`schedule.yml` +
-   `tools/agent-plan.mjs`, 09:00 JST); if both land on the same day they run as two separate agent runs that day.
-   Preview with `npm run agent:plan`, or open `/dev/schedule/` while `npm run dev` is running.
+7. **Switch on the schedule**: repository variable `AGENTS_ENABLED=true`. The writer and the updater get a slot **every day**;
+   discover proposes topics on 1-2 random weekdays a week. Each slot starts at a random hour inside Japan working
+   hours (09:00-17:00 JST), chosen per day by `schedule.yml` + `tools/agent-plan.mjs`. GitHub cron cannot fire at a
+   random time, so the workflow runs every hour in the window and only the hour that owns a slot starts an agent — a
+   run GitHub delays past its hour is skipped for that day (trigger the workflow manually to catch up: it takes the
+   whole plan for today). If two tasks land on the same hour they run as two separate agent runs, queued by the
+   `agent-content` concurrency group. Preview with `npm run agent:plan`, or open `/dev/schedule/` while `npm run dev`
+   is running.
    Optional variables: `AGENT_MODEL` (default `anthropic/claude-sonnet-4.5`), `AGENT_SMALL_MODEL`.
 8. Emergency stop at any time: `paused: true` in `content/policy.yaml` (or unset `AGENTS_ENABLED` for the schedule).
 

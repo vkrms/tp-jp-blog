@@ -1,18 +1,20 @@
 ---
-// Dev-only view of the agent schedule (tools/lib/agent-plan.mjs): what writer/updater slots the next weeks have,
-// today's slot, and whether the queue actually has anything for the writer to pick up. Never built for production:
-// getStaticPaths returns no paths unless `import.meta.env.DEV` (true only under `astro dev`), so `astro build`
-// emits nothing here and the route does not exist in dist/. Open it at http://localhost:4321/dev/schedule/ .
+// Dev-only view of the agent schedule (tools/lib/agent-plan.mjs): the start hour each task gets per day inside
+// Japan working hours (WINDOW), whether a slot is due right now, and whether the queue actually has anything for
+// the writer to pick up. Never built for production: getStaticPaths returns no paths unless `import.meta.env.DEV`
+// (true only under `astro dev`), so `astro build` emits nothing here and the route does not exist in dist/.
+// Open it at http://localhost:4321/dev/schedule/ .
 export function getStaticPaths() {
   return import.meta.env.DEV ? [{ params: { path: undefined } }] : [];
 }
 
 import { execSync } from 'node:child_process';
-import { jstInfo, weekPlan, tasksFor } from '../../../../../tools/lib/agent-plan.mjs';
+import { jstInfo, tasksFor, planDays, WINDOW, DAILY_TASKS } from '../../../../../tools/lib/agent-plan.mjs';
 import queueFile from '../../../../../content/queue.json';
 
-const WEEKS = 8;
-const { isoYear: todayYear, isoWeek: todayWeek, isoDay: todayDay, date: todayDate } = jstInfo();
+const DAYS = 14;
+const WEEKDAY = ['', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+const { date: todayDate, hour: nowHour } = jstInfo();
 
 // Best-effort live repo variables via `gh` (only meaningful if the developer is logged in; this code never
 // ships to prod, so shelling out here is fine). Falls back cleanly when `gh` is missing or unauthenticated.
@@ -24,15 +26,9 @@ const salt = ghVar('AGENT_PLAN_SALT') ?? '';
 const enabledRaw = ghVar('AGENTS_ENABLED');
 const agentsEnabled = enabledRaw === 'true' ? 'on' : enabledRaw === 'false' ? 'off' : 'unknown (gh not available — run `npm run agents:status`)';
 
-const weeks = Array.from({ length: WEEKS }, (_, i) => {
-  const base = jstInfo(new Date(Date.now() + i * 7 * 86400_000));
-  const plan = weekPlan(base.isoYear, base.isoWeek, salt);
-  const byDay = new Map<number, string[]>();
-  for (const s of plan) byDay.set(s.isoDay, [...(byDay.get(s.isoDay) ?? []), s.task]);
-  return { isoYear: base.isoYear, isoWeek: base.isoWeek, byDay };
-});
-
-const todayTasks = tasksFor(new Date(), salt);
+const days = planDays(DAYS, new Date(), salt);
+const dueNow = tasksFor(new Date(), salt);
+const slot = (plan: { task: string; hour: number }[], task: string) => plan.find((s) => s.task === task);
 
 const statusCount = (status: string) => queueFile.queue.filter((q) => q.status === status).length;
 const readyTopics = queueFile.queue.filter((q) => ['ready', 'approved'].includes(q.status));
@@ -53,9 +49,11 @@ const readyTopics = queueFile.queue.filter((q) => ['ready', 'approved'].includes
       th, td { border: 1px solid #d0d5dd; padding: 6px 10px; text-align: left; vertical-align: top; }
       th { background: #f2f4f7; }
       .today-row { background: #fff7cd; }
-      .today-cell { outline: 2px solid #d9480f; outline-offset: -2px; }
+      .today-row td:first-child { outline: 2px solid #d9480f; outline-offset: -2px; }
+      .past { color: #98a2b3; }
       .writer { color: #006dff; font-weight: 600; }
       .updater { color: #0a8f6a; font-weight: 600; }
+      .discover { color: #7a5af8; font-weight: 600; }
       .empty { color: #98a2b3; }
       .status { padding: 2px 8px; border-radius: 4px; font-weight: 600; }
       .status.on { background: #d1fae0; color: #0a8f6a; }
@@ -70,29 +68,36 @@ const readyTopics = queueFile.queue.filter((q) => ['ready', 'approved'].includes
     <p class="note">Built only under <code>astro dev</code> (not in <code>astro build</code>/dist). Source: tools/lib/agent-plan.mjs. · <a href="/dev/reports/">reports</a></p>
 
     <p>
-      Today (JST): <b>{todayDate}</b>, W{todayWeek} —
-      {todayTasks.length ? todayTasks.map((t) => <span class={t} set:html={`${t} `} />) : <span class="empty">none</span>}
+      Now (JST): <b>{todayDate}</b> {String(nowHour).padStart(2, '0')}:00 —
+      {dueNow.length ? dueNow.map((t) => <span class={t}>{t} </span>) : <span class="empty">no slot this hour</span>}
       &nbsp;·&nbsp; Schedule: <span class={`status ${agentsEnabled.startsWith('on') ? 'on' : agentsEnabled.startsWith('off') ? 'off' : 'unknown'}`}>{agentsEnabled}</span>
       &nbsp;·&nbsp; Salt: <code>{salt || '(none)'}</code>
+    </p>
+    <p class="note">
+      {DAILY_TASKS.join(' and ')} run every day; discover proposes topics on 1–2 weekdays a week. Each task gets a
+      random hour in the {WINDOW.from}:00–{WINDOW.to + 1}:00 JST window (deterministic per date + salt). The workflow
+      fires hourly and only the hour that owns a slot starts an agent.
     </p>
 
     <table>
       <thead>
-        <tr><th>Week</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th></tr>
+        <tr><th>date</th><th>day</th><th>writer</th><th>updater</th><th>discover</th></tr>
       </thead>
       <tbody>
-        {weeks.map(({ isoYear, isoWeek, byDay }) => {
-          const isCurrentWeek = isoYear === todayYear && isoWeek === todayWeek;
+        {days.map(({ date, isoDay, plan }) => {
+          const isToday = date === todayDate;
           return (
-            <tr class={isCurrentWeek ? 'today-row' : ''}>
-              <td>{isoYear}-W{String(isoWeek).padStart(2, '0')}</td>
-              {[1, 2, 3, 4, 5].map((d) => {
-                const tasks = byDay.get(d) ?? [];
-                const isToday = isCurrentWeek && d === todayDay;
+            <tr class={isToday ? 'today-row' : ''}>
+              <td>{date}{isToday ? ' · today' : ''}</td>
+              <td>{WEEKDAY[isoDay]}</td>
+              {['writer', 'updater', 'discover'].map((task) => {
+                const s = slot(plan, task);
+                const isDue = isToday && s !== undefined && s.hour === nowHour;
+                const isPast = isToday && s !== undefined && s.hour < nowHour;
                 return (
-                  <td class={isToday ? 'today-cell' : ''}>
-                    {tasks.length
-                      ? tasks.map((t) => <div class={t}>{t}</div>)
+                  <td class={isPast ? 'past' : ''}>
+                    {s
+                      ? <span class={`${task}${isDue ? ' status on' : ''}`}>{String(s.hour).padStart(2, '0')}:00{isDue ? ' · now' : ''}</span>
                       : <span class="empty">—</span>}
                   </td>
                 );
@@ -114,6 +119,6 @@ const readyTopics = queueFile.queue.filter((q) => ['ready', 'approved'].includes
       ? <ul>{readyTopics.map((q) => <li><b>{q.keyword}</b> — {q.topic}</li>)}</ul>
       : <p class="note">No ready/approved topics — the next writer slot will skip itself at zero cost (see agents/runtime.md).</p>}
 
-    <p class="note">Reshuffle: <code>gh variable set AGENT_PLAN_SALT --body &lt;anything&gt;</code>. Toggle: <code>npm run agents:on</code> / <code>agents:off</code>.</p>
+    <p class="note">Reshuffle: <code>gh variable set AGENT_PLAN_SALT --body &lt;anything&gt;</code>. Toggle: <code>npm run agents:on</code> / <code>agents:off</code>. Preview: <code>npm run agent:plan</code>.</p>
   </body>
 </html>
