@@ -1714,7 +1714,8 @@
    "travel-blog-income",
    "earn-or-not",
    "what-is-affiliate",
-   "market-size"
+   "market-size",
+   "travel-blog-photography"
   ],
   "updated_at": "2026-11-09",
   "update_log": [
@@ -1993,7 +1994,8 @@
   "related": [
    "sales-calendar",
    "travel-demand",
-   "ai-travel-planning"
+   "ai-travel-planning",
+   "travel-blog-photography"
   ],
   "updated_at": "2026-11-09",
   "update_log": [
@@ -2004,7 +2006,7 @@
      "en": "First published"
     },
     "internal_note": {
-     "ja": "初版を作成。",
+     "ja":  "初版を作成。",
      "en": "First version."
     }
    }
@@ -5739,5 +5741,398 @@
   ],
   "review_status": "draft",
   "icon": "chart"
+ },
+ {
+  "slug": "travel-blog-photography",
+  "category": "traffic",
+  "level": 0,
+  "read_minutes": 7,
+  "keyword": "旅行ブログ 写真 撮り方",
+  "title": {
+   "ja": "旅行ブログの写真撮影：構図・光・SEO最適化の基本",
+   "en": "Travel blog photography: composition, light and SEO basics"
+  },
+  "eyebrow": {
+   "ja": "写真撮影のコツ",
+   "en": "Photography tips"
+  },
+  "answer_first": {
+   "ja": "旅行ブログの写真は、**構図、光、そしてSEO最適化**の3つで効果が変わります。人が書いたalt属性は、AIが進歩した現在も画像検索で重要です。",
+   "en": "Travel blog photos work better with **composition, light and SEO optimisation**. Human-written alt attributes still matter for image search, even with AI advances."
+  },
+  "sections": [
+   {
+    "h": [
+     "写真の3つの基本",
+     "Three foundations of photography"
+    ],
+    "b": [
+     {
+      "p": [
+       "旅行ブログの写真は、読者が記事を読むかどうかを左右する最初の要素です。そして、検索エンジンが記事を見つける手がかりにもなります。",
+       "Photos on a travel blog are the first element that determines whether readers will read the article. They also help search engines find your content."
+      ]
+     },
+     {
+      "p": [
+       "次の3つを押さえると、写真の質が安定します。",
+       "Master these three points and your photo quality will stabilise."
+      ]
+     },
+     {
+      "table": {
+       "head": [
+        [
+         "要素",
+         "Element"
+        ],
+        [
+         "役割",
+         "Role"
+        ],
+        [
+         "すぐできること",
+         "Quick wins"
+        ]
+       ],
+       "rows": [
+        [
+         [
+          "構図",
+          "Composition"
+         ],
+         [
+          "見せたいものを明確にする",
+          "Make the subject clear"
+         ],
+         [
+          "画面を3分割し、交点に主役を置く",
+          "Divide the frame into thirds and place the subject at an intersection"
+         ]
+        ],
+        [
+         [
+          "光",
+          "Light"
+         ],
+         [
+          "時間と向きで雰囲気が変わる",
+          "Time and direction change the mood"
+         ],
+         [
+          "午前と夕方の柔らかい光を選ぶ",
+          "Choose soft morning or evening light"
+         ]
+        ],
+        [
+         [
+          "SEO最適化",
+          "SEO optimisation"
+         ],
+         [
+          "検索エンジンが画像を理解する手がかり",
+          "Clues for search engines to understand images"
+         ],
+         [
+          "alt属性に場所と内容を具体的に書く",
+          "Write location and content specifically in alt attributes"
+         ]
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "h": [
+     "構図：3分割法と近景・遠景",
+     "Composition: rule of thirds and foreground-background"
+    ],
+    "b": [
+     {
+      "p": [
+       "画面を縦横に3分割し、**線が交わる4つの点**に主役を置くと、バランスの良い構図になります。スマートフォンのカメラには、グリッド表示の機能があります。",
+       "Divide the frame vertically and horizontally into thirds and place the subject at one of the **four intersection points** for balanced composition. Smartphone cameras have a grid display feature."
+      ]
+     },
+     {
+      "p": [
+       "旅行写真では、近景と遠景を組み合わせると、場所の広がりが伝わります。たとえば、手前にカフェのテーブル、奥に街並みを入れると、「ここで休んでいる」という状況が一枚で分かります。",
+       "In travel photography, combining foreground and background conveys the expanse of a place. For example, a café table in the front and a cityscape in the back show «resting here» in one shot."
+      ]
+     },
+     {
+      "list": [
+       [
+        "主役を中央から少しずらす",
+        "Move the subject slightly off-centre"
+       ],
+       [
+        "横向き（横長）で、周囲の様子も入れる",
+        "Use landscape orientation to include surroundings"
+       ],
+       [
+        "同じ場所で、引きと寄りの2枚を撮る",
+        "Take both a wide shot and a close-up of the same place"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "光：時間帯と向きで変わる印象",
+     "Light: how time and direction change the impression"
+    ],
+    "b": [
+     {
+      "p": [
+       "光の向きと時間帯で、同じ風景でも写真の印象は大きく変わります。",
+       "The direction and time of day change how the same scene looks in a photo."
+      ]
+     },
+     {
+      "table": {
+       "head": [
+        [
+         "時間帯",
+         "Time of day"
+        ],
+        [
+         "光の特徴",
+         "Light characteristic"
+        ],
+        [
+         "向いている場面",
+         "Best for"
+        ]
+       ],
+       "rows": [
+        [
+         [
+          "早朝・夕方",
+          "Early morning, evening"
+         ],
+         [
+          "柔らかく、影が長い",
+          "Soft, long shadows"
+         ],
+         [
+          "風景、建物、人物",
+          "Landscapes, buildings, people"
+         ]
+        ],
+        [
+         [
+          "正午",
+          "Noon"
+         ],
+         [
+          "光が強く、影が濃い",
+          "Strong light, harsh shadows"
+         ],
+         [
+          "明るさが必要な室内",
+          "Indoors when brightness is needed"
+         ]
+        ],
+        [
+         [
+          "曇りの日",
+          "Overcast"
+         ],
+         [
+          "影が出にくく、色が均一",
+          "Few shadows, even colours"
+         ],
+         [
+          "料理、小物、近距離の撮影",
+          "Food, objects, close-ups"
+         ]
+        ]
+       ]
+      }
+     },
+     {
+      "p": [
+       "正午の強い光は、影がくっきり出るため、人物や風景では避けたほうが無難です。早朝や夕方の光は、柔らかく広がり、旅の雰囲気が出やすくなります。",
+       "Strong noon light creates harsh shadows, so it is safer to avoid it for people or landscapes. Morning or evening light spreads softly and brings out the travel atmosphere."
+      ]
+     },
+     {
+      "point": [
+       [
+        "ポイント",
+        "Key point"
+       ],
+       [
+        "逆光（被写体の後ろに光源）は、輪郭が光って印象的になりますが、顔や細部が暗くなりやすいため、露出補正が必要です。",
+        "Backlighting (light source behind the subject) creates an impressive glow around the edges, but faces and details tend to go dark, so exposure compensation is needed."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "SEO最適化：alt属性とファイル名",
+     "SEO optimisation: alt attributes and file names"
+    ],
+    "b": [
+     {
+      "p": [
+       "[鈴木謙一さんのブログ](https://www.suzukikenichi.com/blog/well-written-alt-text-is-still-key-to-getting-the-most-seo-value-out-of-images/)によると、Googleのジョン・ミューラー氏は、AIが進歩した現在でも「人が書いたalt属性は画像SEOで依然として重要」と述べています。理由は、AIは画像が何かを識別できても、**その画像がページの中でどう使われているか**は判断できないためです。",
+       "According to [Kenichi Suzuki's blog](https://www.suzukikenichi.com/blog/well-written-alt-text-is-still-key-to-getting-the-most-seo-value-out-of-images/), Google's John Mueller says human-written alt attributes are still important for image SEO, even with AI advances. The reason: AI can identify what an image shows, but cannot judge **how the image is used within the page**."
+      ]
+     },
+     {
+      "p": [
+       "たとえば、ビーチの写真があるとします。AIは「ビーチ」と認識しますが、それがリラックス用のポスターなのか、ホテルのビーチなのか、化学物質の流出現場なのかは分かりません。**文脈を伝えるのは、人が書くalt属性の役割です。**",
+       "For example, take a beach photo. AI recognises «beach», but it does not know whether it is a relaxing poster, a hotel beach or a chemical spill site. **Conveying context is the role of human-written alt attributes.**"
+      ]
+     },
+     {
+      "h3": [
+       "alt属性の書き方",
+       "How to write alt attributes"
+      ]
+     },
+     {
+      "list": [
+       [
+        "場所と内容を具体的に書く（例：「京都・祇園の石畳の通り」）",
+        "Write location and content specifically (e.g. «cobblestone street in Gion, Kyoto»)"
+       ],
+       [
+        "「写真」「画像」といった説明不要の言葉は省く",
+        "Skip unnecessary words like «photo» or «image»"
+       ],
+       [
+        "読者が音声で聞いたときに、内容が分かるように書く",
+        "Write so that readers listening by voice understand what it shows"
+       ]
+      ]
+     },
+     {
+      "h3": [
+       "ファイル名も手がかりになる",
+       "File names are also clues"
+      ]
+     },
+     {
+      "p": [
+       "画像のファイル名（例：`kyoto-gion-street.jpg`）も、検索エンジンが内容を理解する手がかりになります。アップロード前に、**英数字とハイフンで**内容が分かる名前に変えておくと、後から管理もしやすくなります。",
+       "Image file names (e.g. `kyoto-gion-street.jpg`) also help search engines understand content. Rename images with **alphanumeric characters and hyphens** before uploading; it also makes management easier later."
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "スマートフォンで撮るときの3つのコツ",
+     "Three tips for shooting with a smartphone"
+    ],
+    "b": [
+     {
+      "steps": [
+       [
+        "グリッド表示をオンにして、水平を確認する",
+        "Turn on grid display and check the horizon"
+       ],
+       [
+        "タップして、明るさを調整する（露出補正）",
+        "Tap to adjust brightness (exposure compensation)"
+       ],
+       [
+        "複数枚撮り、後から選ぶ",
+        "Take multiple shots and choose later"
+       ]
+      ]
+     },
+     {
+      "p": [
+       "スマートフォンのカメラは、画面をタップすると、その部分に明るさとピントが合います。逆光で暗くなったときは、明るくしたい部分をタップし、露出を上げます。",
+       "A smartphone camera adjusts brightness and focus to where you tap the screen. If backlight makes it dark, tap the part you want brighter and increase exposure."
+      ]
+     }
+    ]
+   }
+  ],
+  "faq": [
+   [
+    [
+     "一眼カメラは必要ですか？",
+     "Do I need a proper camera?"
+    ],
+    [
+     "必須ではありません。スマートフォンでも、構図と光を意識すれば十分な写真が撮れます。",
+     "Not required. A smartphone is enough if you pay attention to composition and light."
+    ]
+   ],
+   [
+    [
+     "縦向きと横向き、どちらがよいですか？",
+     "Portrait or landscape?"
+    ],
+    [
+     "ブログでは、横向き（横長）のほうが見やすい場合が多いです。スマートフォンで見る読者も増えているため、両方撮っておくと安心です。",
+     "Landscape is often easier to view on blogs. With more readers on smartphones, take both to be safe."
+    ]
+   ],
+   [
+    [
+     "写真は何枚くらい入れればよいですか？",
+     "How many photos per article?"
+    ],
+    [
+     "記事の内容によります。体験記なら5〜10枚、比較記事なら2〜3枚が目安です。多すぎると読み込みが遅くなるため、必要な分だけ選びます。",
+     "It depends on the content. For trip reports 5–10, for comparisons 2–3 is a guide. Too many slow down loading, so choose only what is needed."
+    ]
+   ]
+  ],
+  "matome": [
+   [
+    "写真は、構図・光・SEO最適化の3つで効果が変わる。",
+    "Photos work better with composition, light and SEO optimisation."
+   ],
+   [
+    "[SEO専門家によると](https://www.suzukikenichi.com/blog/well-written-alt-text-is-still-key-to-getting-the-most-seo-value-out-of-images/)、AIが進歩した現在も、人が書いたalt属性は画像検索で重要。文脈を伝える役割がある。",
+    "[According to SEO experts](https://www.suzukikenichi.com/blog/well-written-alt-text-is-still-key-to-getting-the-most-seo-value-out-of-images/), human-written alt attributes are still important for image search even with AI advances, as they convey context."
+   ],
+   [
+    "スマートフォンでも、グリッド表示と露出補正を使えば十分な写真が撮れる。",
+    "A smartphone is enough with grid display and exposure compensation."
+   ]
+  ],
+  "sources": [
+   "suzalt"
+  ],
+  "related": [
+   "travel-blog-income",
+   "ai-seo",
+   "pick-niche"
+  ],
+  "image_brief": {
+   "biome": "mediterranean",
+   "gender": "woman",
+   "device": "phone",
+   "action": "taking photo of coastal scenery with smartphone"
+  },
+  "updated_at": "2026-12-03",
+  "update_log": [
+   {
+    "date": "2026-12-03",
+    "public": {
+     "ja": "初版を公開",
+     "en": "First published"
+    },
+    "internal_note": {
+     "ja": "初版を作成。鈴木謙一ブログ（2024-09-24）の画像SEOに関する記事を使用。実践的な写真撮影のアドバイスは一般的な推奨事項として記載。旅行ブログの写真がクリック率や収益に直接与える影響についての具体的なデータは、tier 1ソースで確認できなかったため、そのような主張は含めていない。",
+     "en": "First version. Used Kenichi Suzuki's blog article (2024-09-24) on image SEO. Practical photography advice recorded as general recommendations. Specific data on how travel blog photos directly affect click-through rates or revenue could not be confirmed from tier 1 sources, so no such claims are included."
+    }
+   }
+  ],
+  "review_status": "draft",
+  "icon": "camera"
  }
 ]

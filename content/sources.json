@@ -295,6 +295,16 @@
    "url": "https://internet.watch.impress.co.jp/docs/news/592372.html",
    "published": "2013-03-19",
    "type": "research"
+  },
+  {
+   "id": "suzalt",
+   "name": {
+    "ja": "鈴木謙一「AIの画像認識が進歩しても、人間が書いたalt属性は画像SEOでは依然として重要」",
+    "en": "Kenichi Suzuki: Well-written alt text is still key for image SEO despite AI advances"
+   },
+   "url": "https://www.suzukikenichi.com/blog/well-written-alt-text-is-still-key-to-getting-the-most-seo-value-out-of-images/",
+   "published": "2024-09-24",
+   "type": "seo"
   }
  ]
 }
