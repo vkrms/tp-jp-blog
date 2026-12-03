@@ -62,10 +62,64 @@
    "score": 9
   },
   {
-   "keyword": "(next)",
-   "topic": "Новые темы: брать из Google Sheet Аси + новости TRAICY/TravelVoice + изменения у JAO/CAA",
-   "status": "idea",
-   "reason": "агент предлагает, редактор утверждает"
+   "keyword": "旅行ブログ 写真 撮り方",
+   "topic": "旅行ブログの写真撮影テクニック：クリック率を高める構図・光・タイミングの工夫",
+   "status": "proposed",
+   "origin": "agent",
+   "intent": "旅行ブログの写真撮影方法を知りたい。読者が魅力を感じる構図、光の使い方、撮影タイミングなど実践的なコツを学びたい。これらがブログの読了率・リンククリック率にどう影響するかを理解したい。",
+   "demand_estimate": "Google提案で複数のバリエーション（「旅行写真 撮り方」「旅ブログ 写真」「構図 光」など）。検索結果：9以上の異なるサイト（Tamron, Kinko's, GetNavi, holic など）。ただし旅行ブログの『成約率向上のための写真』という角度はない。",
+   "serp_gap": "結果はカメラ技術ブログと観光ガイドが混在。旅行ブログの『読者のクリック率・成約率を高める写真』という視点がない。初心者ブロガー向けの実践的な指針に欠ける。",
+   "angle": "旅行写真がどう読者の行動（予約・リンククリック）に影響するかを、ブログ業界データと実例から紹介。『近景・背景セット撮影』『光の活用』がクリック率向上につながる理由を具体例で示す。",
+   "evidence": [
+    {"query": "旅行ブログ 写真 撮り方 コツ", "urls": ["https://getnavi.jp/capa/special/256952/", "https://www.kinkos.co.jp/column/skillful-how-to-take-photos-of-travel-destination/", "https://holicc.jp/blogs/holicc-magazine/smartphone-photography-tips", "https://www.tamron.com/jp/consumer/sp/impression/detail/article-how-to-take-travel-photos.html"], "checked_at": "2026-12-03"}
+   ],
+   "sources_planned": ["jao25"],
+   "score": 9
+  },
+  {
+   "keyword": "アフィリエイト 初月から稼ぐ",
+   "topic": "アフィリエイト初月・2ヶ月目からの現実的な戦略：セルフバック・小額案件・SNS活用で初報酬を得る",
+   "status": "proposed",
+   "origin": "agent",
+   "intent": "アフィリエイトを始めたが、初月に報酬を得られるのか現実を知りたい。『3ヶ月待つ必要がある』という情報は多いが、すぐに稼ぐための実践的な方法を知りたい。",
+   "demand_estimate": "Google提案で多数のバリエーション（「初月から」「初報酬」「3ヶ月で」など）。検索結果：9以上の異なるサイト。需要が高い（『初月・初報酬』は一般的な悩み）。",
+   "serp_gap": "多くの記事が『3～6ヶ月かかる』と書くだけで終わり。セルフバック・小額案件・SNS併用など実践的な方法がない。初月の現実的な期待値（収入レンジ）のデータもない。",
+   "angle": "JAO 2025年調査で『初月の報酬実績』『2ヶ月目の報酬実績』を提示し、現実的な期待値を示す。セルフバック・小額案件（1000円以上）・SNS併用の『3つの方法で初月から稼ぐ戦略』を具体的に説明。",
+   "evidence": [
+    {"query": "アフィリエイト 初月から稼ぐ", "urls": ["https://hukugyo-money.hatenablog.jp/entry/2026/04/17/170150", "https://media.brain-market.com/affiliate-roadmap-brain/", "https://kazuyuki-ai-income.com/?p=86", "https://bloghajimekata.com/2748/"], "checked_at": "2026-12-03"}
+   ],
+   "sources_planned": ["jao25", "yano"],
+   "score": 9
+  },
+  {
+   "keyword": "アフィリエイト 商品選び コツ",
+   "topic": "アフィリエイト商品選びの5つのポイント：成約率・承認率・需要・自分の経験・単価の組み合わせ",
+   "status": "proposed",
+   "origin": "agent",
+   "intent": "アフィリエイトを始めたが、どの商品を紹介すれば報酬につながるのか知りたい。失敗しない商品選びの判断軸が知りたい。旅行・宿泊・航空券など複数の選択肢がある場合の選び方を知りたい。",
+   "demand_estimate": "Google提案で多数のバリエーション（「選び方」「失敗しない」「高単価」「成約率」など）。検索結果：9以上の異なるサイト。需要が高い。",
+   "serp_gap": "多くの記事が『5つのコツ』『10のポイント』と書くだけで実践的でない。旅行・宿泊・航空券など旅行関連商品に特化した選び方がない。承認率・成約率のデータもない。個人ブログの『高単価だけ』という危険な選び方が目立つ。",
+   "angle": "Travelpayouts の商品ラインアップとコンバージョン率データを使い、『旅行・宿泊・航空券の商品を選ぶときの3つの判断軸』（需要・成約率・単価バランス）を提示。初心者が避けるべき『高単価だけで選ぶ』落とし穴を具体例で説明。",
+   "evidence": [
+    {"query": "アフィリエイト 商品選び コツ", "urls": ["https://blognote.jp/affiliate-genre-commodity/", "https://www.xserver.ne.jp/blog/affiliate-how-to-choose/", "https://www.tsuzukiblog.org/affiliate-product/", "https://yutohappy.com/affiliate-merchandise/"], "checked_at": "2026-12-03"}
+   ],
+   "sources_planned": ["jao25"],
+   "score": 9
+  },
+  {
+   "keyword": "ブログツール WordPress Blogger 選び方",
+   "topic": "ブログツール選び：WordPress・Blogger・Wix の比較。アフィリエイト・SEO・費用で選ぶ実践ガイド",
+   "status": "proposed",
+   "origin": "agent",
+   "intent": "アフィリエイト・ブログを始めたいが、どのツールを選べばいいのか知りたい。WordPress と Blogger のメリット・デメリット、コスト、カスタマイズ性など選ぶときの判断軸が知りたい。初心者でも扱えるか、成長したときに対応できるか不安。",
+   "demand_estimate": "Google提案で多数のバリエーション（「比較」「選び方」「どっちがいい」「無料」など）。検索結果：9以上の異なるサイト（Wix, Xserver, ConoHa など）。需要が高い。",
+   "serp_gap": "結果はツール側の公式ページと古い比較記事。2026年の状況（Google Adsense 変更、レンタルサーバー コスト上昇、テーマ料金）を反映していない。初心者向けの『選ぶ軸』（予算・目標収入・技術力）がない。",
+   "angle": "2026年時点での実コスト比較（レンタルサーバー + ドメイン + テーマ）と、アフィリエイト・SEOに最適なツールを提示。『月1万円から始める人向け』『月10万円超えを狙う人向け』で分けて提案。各ツールの『3ヶ月後・1年後』での違いも説明。",
+   "evidence": [
+    {"query": "ブログツール WordPress Blogger 選び方", "urls": ["https://ja.wix.com/blog/2026/04/best-blog-platform/", "https://www.xserver.ne.jp/blog/blog-service-recommended/", "https://www.luft.co.jp/media/recommended-blog-platforms/", "https://simple-wp-theme.com/wordpress-blogger/"], "checked_at": "2026-12-03"}
+   ],
+   "sources_planned": ["jao25"],
+   "score": 8
   }
  ],
  "blocked_topics": [
