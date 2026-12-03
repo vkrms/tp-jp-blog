@@ -101,10 +101,12 @@ const eventEntity = (): ContextEntity => ({
   },
 });
 
-// Share the visitor id across *.travelpayouts.com; host-only everywhere else (localhost, previews).
+// Share the visitor id across *.travelpayouts.com; elsewhere (localhost, previews) leave the domain
+// to Snowplow. No leading dot: `.travelpayouts.com` made Snowplow create a second `_sp_id` cookie,
+// so blog visits could not be linked to the LK registration on the main site.
 const cookieDomain = (): string | undefined => {
   const host = location.hostname;
-  return host === PARENT_DOMAIN || host.endsWith('.' + PARENT_DOMAIN) ? '.' + PARENT_DOMAIN : undefined;
+  return host === PARENT_DOMAIN || host.endsWith('.' + PARENT_DOMAIN) ? PARENT_DOMAIN : undefined;
 };
 
 async function init(): Promise<void> {
