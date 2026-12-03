@@ -84,7 +84,7 @@
   {
    "keyword": "旅行ブログ 写真 撮り方",
    "topic": "旅行ブログの写真撮影テクニック：クリック率を高める構図・光・タイミングの工夫",
-   "status": "proposed",
+   "status": "published",
    "origin": "agent",
    "intent": "旅行ブログの写真撮影方法を知りたい。読者が魅力を感じる構図、光の使い方、撮影タイミングなど実践的なコツを学びたい。これらがブログの読了率・リンククリック率にどう影響するかを理解したい。",
    "demand_estimate": "Google提案で複数のバリエーション（「旅行写真 撮り方」「旅ブログ 写真」「構図 光」など）。検索結果：9以上の異なるサイト（Tamron, Kinko's, GetNavi, holic など）。ただし旅行ブログの『成約率向上のための写真』という角度はない。",
@@ -105,7 +105,13 @@
    "sources_planned": [
     "jao25"
    ],
-   "score": 9
+   "sources_used": [
+    "suzalt"
+   ],
+   "published_slug": "travel-blog-photography",
+   "published_at": "2026-12-03",
+   "score": 9,
+   "reason": "Опубликовано 2026-12-03 (slug: travel-blog-photography). Источник: suzalt (Suzuki blog 2024-09-24 про Image SEO). Угол скорректирован: вместо «данных о влиянии фото на клики» статья дает практические советы по съемке + Image SEO (alt attributes). Данные о влиянии на CTR из tier 1 не найдены, это отмечено в internal_note."
   },
   {
    "keyword": "アフィリエイト 商品選び コツ",
