@@ -2254,26 +2254,26 @@
    "en": "Following travel sales"
   },
   "answer_first": {
-   "ja": "セール記事は、**セールの期間と旅行できる期間**をセットで書くと、読者の役に立ちます。期限が来たら更新するのが基本です。2026年11月時点では、各社の「11.11」や冬のセールが続いています。",
-   "en": "For sale articles, give readers **the sale period and the travel period together**. Update the article once the sale ends. As of November 2026, “11.11” and winter sales are running."
+   "ja": "セール記事は、**セールの期間と旅行できる期間**をセットで書くと、読者の役に立ちます。期限が来たら更新するのが基本です。2026年12月時点では、年末年始に向けた日韓線やアジア路線のセールが続いています。",
+   "en": "For sale articles, give readers **the sale period and the travel period together**. Update the article once the sale ends. As of December 2026, Japan-Korea and Asia route sales for the year-end and New Year period are running."
   },
   "sections": [
    {
     "h": [
-     "まず、2026年11月のセールを見てみる",
-     "A look at November 2026 sales"
+     "まず、2026年12月のセールを見てみる",
+     "A look at December 2026 sales"
     ],
     "b": [
      {
       "h3": [
-       "11月上旬のセールを確認する",
-       "Checking the early-November sales"
+       "12月のセールを確認する",
+       "Checking the December sales"
       ]
      },
      {
       "p": [
-       "TRAICYが伝えた、11月上旬のセールの例です。いずれも2026年11月9日に確認した内容で、**期限が過ぎると変わります**。（2026年11月26日更新：下記のセールはすべて終了しました）",
-       "Examples reported by TRAICY in early November, checked on 9 November 2026. **They change once they expire.** (Updated 26 Nov 2026: all sales below have ended)"
+       "TRAICYが伝えた、12月のセールの例です。いずれも2026年12月3日に確認した内容で、**期限が過ぎると変わります**。",
+       "Examples reported by TRAICY in December, checked on 3 December 2026. **They change once they expire.**"
       ]
      },
      {
@@ -2292,8 +2292,8 @@
      },
      {
       "p": [
-       "次の表は、セールごとに「いつまで買えるか」と「いつ旅行できるか」を分けて並べたものです。この2つは別の日付です。たとえばエティハド航空は、セールが11/8〜11/15で、旅行できるのは2026/11/16からです。",
-       "The table below separates “until when you can buy” from “when you can travel” for each sale. These are two different sets of dates. For example, the Etihad sale runs 8–15 Nov, while travel starts on 16 Nov 2026."
+       "次の表は、セールごとに「いつまで買えるか」と「いつ旅行できるか」を分けて並べたものです。この2つは別の日付です。たとえばチェジュ航空は、セールが11/23〜12/6で、旅行できるのは2027/1/8からです。",
+       "The table below separates “until when you can buy” from “when you can travel” for each sale. These are two different sets of dates. For example, the Jeju Air sale runs 23 Nov – 6 Dec, while travel starts on 8 Jan 2027."
       ]
      },
      {
@@ -2319,74 +2319,74 @@
        "rows": [
         [
          [
-          "エティハド航空「11.11セール」",
-          "Etihad “11.11 sale”"
+          "[チェジュ航空「仙台-ソウル/仁川線セール」](https://www.traicy.com/posts/20261202394479/)",
+          "[Jeju Air “Sendai-Seoul/Incheon sale”](https://www.traicy.com/posts/20261202394479/)"
          ],
          [
-          "11/8〜11/15",
-          "8–15 Nov"
+          "11/23 10:00〜12/6",
+          "23 Nov 10:00 – 6 Dec"
          ],
          [
-          "2026/11/16〜2027/5/31",
-          "16 Nov 2026 – 31 May 2027"
+          "2027/1/8〜3/27",
+          "8 Jan – 27 Mar 2027"
          ],
          [
-          "東京・大阪発。基本運賃が最大22%オフ",
-          "From Tokyo and Osaka; up to 22% off the base fare"
+          "仙台発着。片道総額16,240円から（預入荷物・燃油・空港税込み）",
+          "From/to Sendai; from ¥16,240 one way (includes baggage, fuel and airport fees)"
          ]
         ],
         [
          [
-          "ジェットスター・ジャパン「スーパースターセール」",
-          "Jetstar Japan “Super Star Sale”"
+          "[トリニティ航空「日韓線セール」](https://www.traicy.com/posts/20261202394303/)",
+          "[Trinity Airlines “Japan-Korea sale”](https://www.traicy.com/posts/20261202394303/)"
          ],
          [
-          "11/6 12:00〜11/9 16:59",
-          "6 Nov 12:00 – 9 Nov 16:59"
+          "12/1〜12/13",
+          "1–13 Dec"
          ],
          [
-          "2026/11/23〜2027/2/18",
-          "23 Nov 2026 – 18 Feb 2027"
+          "2026/12/1〜2027/2/28",
+          "1 Dec 2026 – 28 Feb 2027"
          ],
          [
-          "国内16路線。片道3,690円から（各種手数料は別）",
-          "16 domestic routes; from ¥3,690 one way (fees extra)"
+          "日本⇔韓国各都市。片道18,200円から（燃油・空港税込み。プロモコード DEC26 で最大10%オフ）",
+          "Japan ⇔ Korean cities; from ¥18,200 one way (includes fuel and airport fees; up to 10% off with promo code DEC26)"
          ]
         ],
         [
          [
-          "トキエア「冬タイムセール」",
-          "Toki Air “winter time sale”"
+          "[エアソウル「冬の韓国旅行キャンペーン」](https://www.traicy.com/posts/20261202394282/)",
+          "[Air Seoul “winter Korea travel”](https://www.traicy.com/posts/20261202394282/)"
          ],
          [
-          "11/6〜11/9",
-          "6–9 Nov"
+          "11/16〜12/15",
+          "16 Nov – 15 Dec"
          ],
          [
-          "2026/12/1〜12/23",
-          "1–23 Dec 2026"
+          "2026/11/16〜2027/2/15",
+          "16 Nov 2026 – 15 Feb 2027"
          ],
          [
-          "片道、平日6,500円から・土日祝8,500円から（手数料は別）",
-          "One way from ¥6,500 on weekdays and ¥8,500 at weekends (fees extra)"
+          "成田⇔ソウル/仁川。先着500名に3,200円割引（プロモコード RSKTOKOREA）",
+          "Narita ⇔ Seoul/Incheon; ¥3,200 off for first 500 (promo code RSKTOKOREA)"
          ]
         ],
         [
          [
-          "KLM「リアルディールデイズ」",
-          "KLM “Real Deal Days”"
+          "[エアアジア・グループ「バースデーセール」](https://www.traicy.com/posts/20261130392165/)",
+          "[AirAsia Group “birthday sale”](https://www.traicy.com/posts/20261130392165/)"
          ],
          [
-          "11/4〜11/24",
-          "4–24 Nov"
+          "11/30〜12/8",
+          "30 Nov – 8 Dec"
          ],
          [
-          "2026/11/5〜2027/6/30",
-          "5 Nov 2026 – 30 Jun 2027"
+          "2027/1/11〜10/30",
+          "11 Jan – 30 Oct 2027"
          ],
          [
-          "東京・大阪発の欧州線。往復177,680円から（エコノミー、アムステルダム）",
-          "Tokyo and Osaka to Europe; from ¥177,680 round trip (economy, Amsterdam)"
+          "日本5都市発着、東南アジア・台湾各都市。全便全席25%オフ（基本運賃）",
+          "From five Japanese cities to Southeast Asia and Taiwan; 25% off all flights and seats (base fares)"
          ]
         ]
        ]
@@ -2406,8 +2406,8 @@
      },
      {
       "p": [
-       "KLMの例で考えてみます。セール期間は11/4〜11/24と長く、旅行できる期間も2026/11/5〜2027/6/30と広くなっています。一方、トキエアの旅行できる期間は2026/12/1〜12/23です。セールによって、読者が実際に旅行できる時期は大きく違います。",
-       "Take KLM as an example. The sale runs 4–24 Nov, and the travel period is wide, from 5 Nov 2026 to 30 Jun 2027. Toki Air, by contrast, allows travel only from 1 to 23 Dec 2026. The time readers can actually travel differs a lot from sale to sale."
+       "エアアジアの例で考えてみます。セール期間は11/30〜12/8と短いですが、旅行できる期間は2027/1/11〜10/30と広くなっています。一方、チェジュ航空の旅行できる期間は2027/1/8〜3/27です。セールによって、読者が実際に旅行できる時期は大きく違います。",
+       "Take AirAsia as an example. The sale runs 30 Nov – 8 Dec, but the travel period is wide, from 11 Jan to 30 Oct 2027. Jeju Air, by contrast, allows travel only from 8 Jan to 27 Mar 2027. The time readers can actually travel differs a lot from sale to sale."
       ]
      },
      {
@@ -2430,8 +2430,8 @@
      },
      {
       "p": [
-       "トキエアの例では、平日と土日祝で価格が違います。記事に書くときは、安い方の価格だけを大きく見せないようにします。「平日6,500円から・土日祝8,500円から」のように、両方を書くと読者が迷いません。",
-       "In the Toki Air example, prices differ between weekdays and weekends. Don’t spotlight only the lower price in your article. Writing both, as in “from ¥6,500 on weekdays and ¥8,500 at weekends,” keeps readers from being confused."
+       "チェジュ航空の例では、総額表示に預入荷物・燃油・空港税が含まれています。記事に書くときは、「片道総額16,240円から」のように、何が含まれているかを明記すると読者が迷いません。トリニティ航空では、プロモコードで最大10%オフになる情報も添えます。",
+       "In the Jeju Air example, the total price includes baggage, fuel and airport fees. Writing “from ¥16,240 one way total” with what is included keeps readers from being confused. For Trinity Airlines, mention the promo code discount of up to 10% as well."
       ]
      },
      {
@@ -3313,11 +3313,10 @@
    ]
   ],
   "sources": [
-   "tr1",
-   "tr2",
-   "tr3",
-   "tr4",
-   "tr5",
+   "tr6",
+   "tr7",
+   "tr8",
+   "tr9",
    "a8yearend",
    "a8bf"
   ],
@@ -3325,7 +3324,7 @@
    "travel-demand",
    "travel-blog-income"
   ],
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-12-03",
   "update_log": [
    {
     "date": "2026-11-09",
@@ -3369,6 +3368,17 @@
     "internal_note": {
      "ja": "表内のセール（Etihad 11.11、Jetstar、Toki Air、KLM）はすべて終了済み（11/9–11/24）。終了の旨を追記。表・条件は変更なし。",
      "en": "All sales in the table (Etihad 11.11, Jetstar, Toki Air, KLM) have ended (9–24 Nov). Added note to that effect. Table and conditions unchanged."
+    }
+   },
+   {
+    "date": "2026-12-03",
+    "public": {
+     "ja": "12月のセール情報に更新",
+     "en": "Updated with December sales"
+    },
+    "internal_note": {
+     "ja": "12月の現在進行中のセール（チェジュ航空、トリニティ航空、エアソウル、エアアジア・グループ）に表を差し替え。answer_first・見出し・説明文も12月版に更新。出典: TRAICY 2026-12-02/11-30",
+     "en": "Replaced table with current December sales (Jeju Air, Trinity Airlines, Air Seoul, AirAsia Group). Updated answer_first, heading and examples to December version. Sources: TRAICY 2-Dec-2026/30-Nov-2026"
     }
    }
   ],

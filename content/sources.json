@@ -217,6 +217,46 @@
    "type": "news"
   },
   {
+   "id": "tr6",
+   "name": {
+    "ja": "TRAICY「チェジュ航空 仙台-ソウル/仁川線セール」",
+    "en": "TRAICY: Jeju Air Sendai-Seoul/Incheon sale"
+   },
+   "url": "https://www.traicy.com/posts/20261202394479/",
+   "published": "2026-12-02",
+   "type": "news"
+  },
+  {
+   "id": "tr7",
+   "name": {
+    "ja": "TRAICY「トリニティ航空 日韓線セール」",
+    "en": "TRAICY: Trinity Airlines Japan-Korea sale"
+   },
+   "url": "https://www.traicy.com/posts/20261202394303/",
+   "published": "2026-12-02",
+   "type": "news"
+  },
+  {
+   "id": "tr8",
+   "name": {
+    "ja": "TRAICY「エアソウル 冬の韓国旅行キャンペーン」",
+    "en": "TRAICY: Air Seoul winter Korea travel campaign"
+   },
+   "url": "https://www.traicy.com/posts/20261202394282/",
+   "published": "2026-12-02",
+   "type": "news"
+  },
+  {
+   "id": "tr9",
+   "name": {
+    "ja": "TRAICY「エアアジア・グループ バースデーセール」",
+    "en": "TRAICY: AirAsia Group birthday sale"
+   },
+   "url": "https://www.traicy.com/posts/20261130392165/",
+   "published": "2026-11-30",
+   "type": "news"
+  },
+  {
    "id": "suzctr",
    "name": {
     "ja": "鈴木謙一「AI OverviewsとAIモードのCTR（28日間のオプトアウト実験）」",
