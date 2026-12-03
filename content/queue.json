@@ -62,10 +62,64 @@
    "score": 9
   },
   {
-   "keyword": "(next)",
-   "topic": "Новые темы: брать из Google Sheet Аси + новости TRAICY/TravelVoice + изменения у JAO/CAA",
+   "keyword": "ブログ 収益化 までの時間 いつから稼げる",
+   "topic": "ブログで稼げるまでの時間：初心者の収益化ロードマップと月別進捗目安",
+   "status": "proposed",
+   "origin": "agent",
+   "intent": "ブログを始めてから実際に収益が出るまで、どのくらいの期間が必要か知りたい。初月、3ヶ月、6ヶ月、1年でどれくらいの収入が期待できるか、現実的な見通しが知りたい。",
+   "demand_estimate": "Google検索結果：9件以上の異なるメディア。自動提案で「いつから」「期間」などのバリエーション複数。検索意図が明確で、初心者の主要な不安点。",
+   "serp_gap": "情報源が散在（個人ブログ、メディア）。多くは「6ヶ月～1年」と一般的な数字を述べるのみで、段階的な進捗（初月、3ヶ月、6ヶ月、1年）とアフィリエイト報酬の実数が示されていない。タイムライン表がある記事は少ない。",
+   "angle": "JAO 2025年調査とYano Research データを用い、ブログの段階別進捗（開設1ヶ月→3ヶ月→6ヶ月→1年）ごとに「予想PV」「見込み報酬（中央値）」「達成率」を表で示す。既存の「ブログ月間PV目安」記事（blog-pv-guide）と組み合わせることで、初心者の「いつから稼げるか」という不安を具体的な数字で解消。",
+   "evidence": [
+    {"query": "ブログ 収益化 までの時間 いつから稼げる", "urls": ["https://www.canva.com/ja_jp/learn/how-to-monetize-blog/", "https://note.com/axcel0901/n/ne3634fb2898c", "https://blogai.jp/blog-monetization-when-start-timeline/"], "checked_at": "2026-12-03"}
+   ],
+   "sources_planned": ["jao25", "yano"],
+   "score": 10
+  },
+  {
+   "keyword": "ブログ 初期投資 コスト いくら",
+   "topic": "ブログの初期投資はいくら？無料から有料まで、段階別コスト完全ガイド",
    "status": "idea",
-   "reason": "агент предлагает, редактор утверждает"
+   "origin": "agent",
+   "intent": "ブログを始めるのにいくら必要か知りたい。無料で始められるのか、有料プランはいくらか、どの段階でコストが発生するかを知りたい。",
+   "demand_estimate": "Google検索結果：9件以上の異なるメディア。自動提案で複数バリエーション。初心者の最初の質問。",
+   "serp_gap": "コストが散在。無料サービス、ドメイン取得（1,500円程度）、サーバー（月1,000～1,500円）、テーマ（0～20,000円）など、情報源ごとに異なる数字。初期投資の具体例（例：「月1,100円で始める」vs「年間30,000円」）が曖昧。ROI計算（投資回収までの期間）を示す記事がない。",
+   "angle": "コスト構造を段階別に整理（無料ホスティング→独自ドメイン→有料サーバー→プレミアムテーマ）。各段階での実際のコスト表を示す。さらに、JAOのアフィリエイト報酬データと組み合わせて「月1,100円の投資は、ブログで月5,000円稼げれば4-5ヶ月で回収できる」という具体的なROI例を提示。既存の「収益化までの時間」記事と連携。",
+   "evidence": [
+    {"query": "ブログ 初期投資 コスト いくら", "urls": ["https://www.xserver.ne.jp/blog/blog-initial-cost/", "https://www.tsuzukiblog.org/blog-expenses/", "https://zoomy01.com/selfback"], "checked_at": "2026-12-03"}
+   ],
+   "sources_planned": ["jao25"],
+   "score": 9
+  },
+  {
+   "keyword": "TikTok アフィリエイト 始め方",
+   "topic": "TikTokアフィリエイトの始め方：TikTok Shopと従来型ASPリンク、2つの方法を比較",
+   "status": "idea",
+   "origin": "agent",
+   "intent": "TikTokでアフィリエイトを始めたい。TikTok Shopと従来型アフィリエイト（ASPリンク）の違い、条件、始め方を知りたい。",
+   "demand_estimate": "Google検索結果：10件以上。最新記事（2026年6月、2026年10月、2025年など）複数。自動提案でも「TikTok アフィリエイト」「TikTok Shop」が出現。YouTubeやInstagramと同様の需要がある。",
+   "serp_gap": "多くの記事が「TikTok Shopの始め方」「ASPリンクの貼り方」など、一方の方法のみを説明。TikTok ShopとASPリンクの比較（条件、報酬、向きな人）を明確にしている記事がない。多くは2025年公開で、最新情報（2026年6月以降の条件変更）を反映していない。",
+   "angle": "既存の「YouTubeのアフィリエイト」「Instagramアフィリエイト」と同じ構成で、TikTok固有の2つの方法を比較。フォロワー数条件（1,000人+）、報酬タイプ（成果型 vs クリック型）、メリット・デメリット、どちらが初心者向けか。ジャンル（旅行系）の場合の実践例を示す。YouTube/Instagram版の姉妹記事として位置づけ。",
+   "evidence": [
+    {"query": "TikTok アフィリエイト 始め方 2026", "urls": ["https://www.theckb.com/archive/what-is-tiktok-affiliate-marketing/", "https://mobinc.jp/column/2026/03/04/beginners-guide-to-earning-with-tiktok-affiliate/", "https://www.b-step.net/post/tiktok-affiliate"], "checked_at": "2026-12-03"}
+   ],
+   "sources_planned": ["a8camp", "moshimo"],
+   "score": 9
+  },
+  {
+   "keyword": "旅行ブログ 季節トレンド ネタ選び",
+   "topic": "旅行ブログの季節トレンド：月別コンテンツ計画とアフィリエイト機会の完全カレンダー",
+   "status": "idea",
+   "origin": "agent",
+   "intent": "旅行ブログで季節ごとに何を書いたらいいか知りたい。季節に応じた検索トレンド、読者の関心、アフィリエイト案件の機会を事前に計画したい。",
+   "demand_estimate": "Google検索結果：9件以上。季節ネタに関する記事が複数。「季節トレンド」「ネタ選び」「季節カレンダー」の複合検索。アフィリエイト初心者からブロガーまで広い関心。",
+   "serp_gap": "季節ネタのコツは散在。トレンドブログ向けの記事が多く、旅行ブログ向けの季節計画は少ない。「夏は旅行ネタが売れやすい」という一般論のみで、月別のコンテンツ案や関連アフィリエイト案件（夏は航空券・ホテル、冬は温泉・クリスマス旅行など）をセットで示す記事がない。",
+   "angle": "1月～12月の月別カレンダーを作成。各月のトレンド検索キーワード（例：「春休み 旅行」「GW おすすめ」「お盆 国内旅行」「年末年始 海外旅行」）と、その月に仕込むべきコンテンツ、関連するアフィリエイト案件（ツアー、ホテル、旅行保険、レンタカー等）を表で示す。Google Trendsデータで裏付け。既存の「旅行ブログ」「アフィリエイトジャンル」と連携。",
+   "evidence": [
+    {"query": "旅行ブログ 季節トレンド ネタ選び", "urls": ["https://ameblo.jp/sayomimiheya/entry-12915847482.html", "https://note.com/ai60life/n/ne8d12c79373c", "https://ririaffi.com/blog-affiliate/blog-seasonal.html"], "checked_at": "2026-12-03"}
+   ],
+   "sources_planned": ["jao25", "tvout", "tvin"],
+   "score": 9
   }
  ],
  "blocked_topics": [
