@@ -49,6 +49,10 @@ The editor is the "agentic editing" feature without a UI: run from the GitHub Ac
   - `policy.paused: true` → nothing runs.
 - **Figure check** (`tools/verify-numbers.mjs`): after the agent, code fetches the cited source pages and a model compares every
   changed figure; a numeric mismatch holds the PR (equal values in other formats are discarded by code).
+- **Topic overlap** (`tools/check-topic-overlap.mjs` → `tools/prune-topics.mjs`): a model checks new discover proposals against
+  published articles. A flagged proposal is **removed from the queue** and the rest of the PR proceeds, so one duplicate costs
+  one candidate instead of blocking the whole batch (2026-12-03: one duplicate held 3 good topics and starved the writer). If the
+  check itself fails, the PR holds as before.
 - **Emergency stop**: `paused: true` in `policy.yaml` (one-line commit). **Rollback**: `git revert` → deploy.
 
 ## Timeline (one working day)

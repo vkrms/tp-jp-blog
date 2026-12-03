@@ -91,6 +91,12 @@ jobs:
           VERIFY_MODEL: ${{ vars.VERIFY_MODEL || 'anthropic/claude-sonnet-4.5' }}
         run: node tools/check-topic-overlap.mjs --base "$(git rev-parse HEAD)"
 
+      # Один дубль не должен держать весь PR: убираем из очереди только пересекающиеся предложения, гейт
+      # оценивает остальные (tools/prune-topics.mjs).
+      - name: Drop duplicate topic proposals
+        if: steps.pre.outputs.run == 'true' && inputs.task == 'discover'
+        run: node tools/prune-topics.mjs
+
       - name: Gate
         id: gate
         if: steps.pre.outputs.run == 'true'

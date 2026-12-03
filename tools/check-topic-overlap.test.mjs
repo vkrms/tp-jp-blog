@@ -2,7 +2,7 @@
 // (tools/lib/check-topic-overlap.mjs), без сети.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { articleContext, newProposals, buildMessages, parseFindings, holdReasons } from './lib/check-topic-overlap.mjs';
+import { articleContext, newProposals, buildMessages, parseFindings, holdReasons, pruneDuplicates } from './lib/check-topic-overlap.mjs';
 
 const art = (slug, keyword, title, answerFirst) => ({ slug, keyword, title: [title, title + ' (en)'], answer_first: [answerFirst, answerFirst + ' (en)'] });
 
@@ -36,4 +36,24 @@ test('findings are parsed and hold the PR; nothing found, no proposals, or no ch
   assert.deepEqual(holdReasons({ items: 0 }), []);
   assert.deepEqual(holdReasons(null), []);
   assert.equal(holdReasons({ items: 1, error: 'timeout' }).length, 1, 'a failed check with new proposals holds');
+});
+
+test('one duplicate costs one proposal, not the whole batch', () => {
+  const queue = [
+    { keyword: 'keep-1', status: 'proposed', score: 9 },
+    { keyword: 'dupe', status: 'proposed', score: 9 },
+    { keyword: 'keep-2', status: 'idea', score: 8 },
+    { keyword: 'published-one', status: 'published' },
+    { keyword: 'held-one', status: 'held' },
+  ];
+  const findings = [{ keyword: 'dupe', existing_slug: 'start-guide', reason: 'same intent' }];
+  const { dropped, kept } = pruneDuplicates(queue, findings);
+  assert.deepEqual(dropped.map((q) => q.keyword), ['dupe']);
+  assert.deepEqual(kept.map((q) => q.keyword), ['keep-1', 'keep-2', 'published-one', 'held-one']);
+  // published/held rows are never pruned, even if a finding names their keyword
+  const { dropped: d2 } = pruneDuplicates(queue, [{ keyword: 'published-one' }, { keyword: 'held-one' }]);
+  assert.deepEqual(d2, []);
+  // no findings → nothing changes
+  assert.deepEqual(pruneDuplicates(queue, []).kept, queue);
+  assert.deepEqual(pruneDuplicates(queue, null).kept, queue);
 });

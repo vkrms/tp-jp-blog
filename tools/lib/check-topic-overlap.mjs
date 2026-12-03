@@ -50,3 +50,14 @@ export function holdReasons(check) {
   if (check.error) return [`проверка пересечения тем не выполнена (${check.error}) — новые темы проверить вручную`];
   return (check.findings ?? []).map((f) => `тема «${f.keyword}» пересекается со статьёй ${f.existing_slug}: ${String(f.reason ?? '').slice(0, 140)}`);
 }
+
+/**
+ * Убирает из очереди только те предложения, которые проверка признала дублями уже опубликованных статей.
+ * Один дубль не должен держать весь PR discover — остальные кандидаты получают шанс.
+ * @returns {{ dropped: object[], kept: object[] }}
+ */
+export function pruneDuplicates(queue, findings) {
+  const dupes = new Set((findings ?? []).map((f) => f.keyword));
+  const droppable = (q) => dupes.has(q.keyword) && ['proposed', 'idea'].includes(q.status);
+  return { dropped: (queue ?? []).filter(droppable), kept: (queue ?? []).filter((q) => !droppable(q)) };
+}
