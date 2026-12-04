@@ -297,6 +297,26 @@
    "type": "research"
   },
   {
+   "id": "suzgsc",
+   "name": {
+    "ja": "鈴木謙一「AI検索のクリック数がついに見える！Search Consoleの4大新機能」",
+    "en": "Kenichi Suzuki: AI Search Clicks are Finally Visible! 4 Major Search Console Updates"
+   },
+   "url": "https://www.suzukikenichi.com/blog/ai-search-clicks-are-finally-visible-4-major-search-console-updates/",
+   "published": "2026-12-02",
+   "type": "seo"
+  },
+  {
+   "id": "suzreid",
+   "name": {
+    "ja": "鈴木謙一「Google検索責任者が語るAI時代の検索の変化：長く具体的な質問と専門性のあるコンテンツ」",
+    "en": "Kenichi Suzuki: Google's Head of Search on How AI is Changing Search"
+   },
+   "url": "https://www.suzukikenichi.com/blog/googles-head-of-search-on-how-ai-is-changing-search-longer-specific-queries-and-expert-content/",
+   "published": "2026-11-30",
+   "type": "seo"
+  },
+  {
    "id": "suzalt",
    "name": {
     "ja": "鈴木謙一「AIの画像認識が進歩しても、人間が書いたalt属性は画像SEOでは依然として重要」",
