@@ -546,7 +546,8 @@
   "related": [
    "earn-or-not",
    "market-size",
-   "blog-pv-guide"
+   "blog-pv-guide",
+   "product-selection"
   ],
   "updated_at": "2026-11-09",
   "update_log": [
@@ -1412,7 +1413,8 @@
   "related": [
    "pick-niche",
    "what-is-affiliate",
-   "blog-pv-guide"
+   "blog-pv-guide",
+   "product-selection"
   ],
   "updated_at": "2026-11-09",
   "update_log": [
@@ -6134,5 +6136,344 @@
   ],
   "review_status": "draft",
   "icon": "camera"
+ },
+ {
+  "slug": "product-selection",
+  "category": "strategy",
+  "level": 1,
+  "read_minutes": 7,
+  "keyword": "アフィリエイト 商品選び コツ",
+  "title": {
+   "ja": "アフィリエイト商品の選び方：報酬・需要・経験で選ぶ3つの軸",
+   "en": "How to choose affiliate products: three axes — reward, demand and experience"
+  },
+  "eyebrow": {
+   "ja": "商品選びのコツ",
+   "en": "Choosing products"
+  },
+  "answer_first": {
+   "ja": "商品は、**報酬条件、読者の需要、自分の経験**の3つの軸で選びます。高単価だけで選ぶと、成果が出ず承認されないことが多くあります。[JAOの2025年調査](https://www.japan-affiliate.org/news/survey2025/)では、月1,000円未満の人が52.5%でした。商品選びは、この結果を左右する最初の判断です。",
+   "en": "Choose products using three axes: **reward terms, reader demand and your own experience**. Choosing by commission alone often leads to no results or rejected conversions. In the [JAO 2025 survey](https://www.japan-affiliate.org/news/survey2025/), 52.5% earned under ¥1,000 a month. Product choice is the first decision that shapes this outcome."
+  },
+  "sections": [
+   {
+    "h": [
+     "商品選びの3つの軸",
+     "Three axes for choosing products"
+    ],
+    "b": [
+     {
+      "p": [
+       "成果が出ている人は、次の3つを組み合わせて商品を選んでいます。どれか1つだけで決めると、読まれない、または成果が出ないという結果になりがちです。",
+       "People who get results combine the three below. Choosing on only one often means articles are not read, or results do not come."
+      ]
+     },
+     {
+      "table": {
+       "head": [
+        [
+         "軸",
+         "Axis"
+        ],
+        [
+         "見るポイント",
+         "What to check"
+        ],
+        [
+         "これだけで選ぶと",
+         "Choosing on this alone"
+        ]
+       ],
+       "rows": [
+        [
+         [
+          "報酬条件",
+          "Reward terms"
+         ],
+         [
+          "1件あたりの報酬額、承認の条件、Cookie有効期間",
+          "Reward per result, approval terms, cookie lifetime"
+         ],
+         [
+          "金額が高くても、読者が買わなければ成果にならない",
+          "High amounts mean nothing if readers do not buy"
+         ]
+        ],
+        [
+         [
+          "読者の需要",
+          "Reader demand"
+         ],
+         [
+          "読者が実際に探している商品か、検索されているか",
+          "Is it what readers actually search for?"
+         ],
+         [
+          "需要がないと、記事が読まれない",
+          "No demand means articles are not read"
+         ]
+        ],
+        [
+         [
+          "自分の経験",
+          "Your experience"
+         ],
+         [
+          "自分が使った、または詳しく説明できるか",
+          "Have you used it or can you explain it well?"
+         ],
+         [
+          "経験がないと、ほかの記事との違いが出せない",
+          "Without experience you cannot stand out"
+         ]
+        ]
+       ]
+      }
+     },
+     {
+      "point": [
+       [
+        "ポイント",
+        "Key point"
+       ],
+       [
+        "この3つが重なるところに、続けやすく成果が出やすい商品があります。",
+        "Where the three overlap is where you find products that are sustainable and lead to results."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "避けるべき選び方：高単価だけで選ぶ",
+     "What to avoid: choosing by high commission alone"
+    ],
+    "b": [
+     {
+      "p": [
+       "1件あたりの報酬が5,000円や10,000円の案件は、目を引きます。しかし、高単価の案件は**購入のハードルも高く**、読者が最後まで進まないことが多くあります。",
+       "Offers paying ¥5,000 or ¥10,000 per result catch the eye. But high-commission offers also have a **high purchase barrier**, and readers often do not complete the action."
+      ]
+     },
+     {
+      "p": [
+       "さらに、広告主が成果を確認して承認する割合（承認率）も、案件によって違います。高単価でも承認率が低ければ、実際に受け取る金額は想定より少なくなります。",
+       "Also, the share of results the advertiser approves (approval rate) varies by offer. If the approval rate is low even with a high commission, the amount you actually receive is less than expected."
+      ]
+     },
+     {
+      "warn": [
+       [
+        "注意",
+        "Caution"
+       ],
+       [
+        "「1件1万円」の案件で10件の成果が出ても、承認率が50%なら、最終的な報酬は5万円です。報酬額だけで選ぶのは、リスクがあります。",
+        "If an offer pays ¥10,000 per result and you get 10 results, but the approval rate is 50%, your final reward is ¥50,000. Choosing by amount alone is risky."
+       ]
+      ]
+     },
+     {
+      "p": [
+       "最初は、報酬が中程度で、読者がよく探している商品から始めるほうが、成果につながりやすくなります。",
+       "At first, starting with products that have a moderate reward and that readers often search for leads to results more easily."
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "旅行ジャンルの商品選び：航空券・宿泊・ツアー",
+     "Choosing travel products: flights, accommodation and tours"
+    ],
+    "b": [
+     {
+      "p": [
+       "旅行ジャンルは、需要の波が大きく、季節に左右されます。商品を選ぶときは、**読者がいつ、何を探しているか**を先に考えます。",
+       "Travel has large demand swings and is affected by seasons. When choosing products, **think first about when and what readers are searching for**."
+      ]
+     },
+     {
+      "table": {
+       "head": [
+        [
+         "商品の種類",
+         "Product type"
+        ],
+        [
+         "読者の検索タイミング",
+         "When readers search"
+        ],
+        [
+         "選ぶときのポイント",
+         "What to consider"
+        ]
+       ],
+       "rows": [
+        [
+         [
+          "航空券",
+          "Flights"
+         ],
+         [
+          "セール時期、連休の数ヶ月前",
+          "During sales, months before holidays"
+         ],
+         [
+          "セール情報を早く書く。Cookie有効期間を確認する。",
+          "Write sale news early. Check cookie lifetime."
+         ]
+        ],
+        [
+         [
+          "宿泊（ホテル・宿）",
+          "Accommodation"
+         ],
+         [
+          "旅行の1〜2ヶ月前",
+          "1–2 months before the trip"
+         ],
+         [
+          "地域ごとに記事を分ける。写真を多めに載せる。",
+          "Split articles by region. Use more photos."
+         ]
+        ],
+        [
+         [
+          "ツアー・体験",
+          "Tours and activities"
+         ],
+         [
+          "行き先が決まった後",
+          "After the destination is decided"
+         ],
+         [
+          "「何ができるか」を具体的に書く。予約の締切を明記する。",
+          "Write specifically what you can do. State booking deadlines."
+         ]
+        ]
+       ]
+      }
+     },
+     {
+      "p": [
+       "旅行商品は、複数の種類を組み合わせて紹介することもできます。たとえば、航空券の記事に「到着後すぐ使える空港送迎」のリンクを追加すると、読者の計画を助けながら、成果の機会も増えます。",
+       "You can also combine several types of travel product. For instance, adding a link to «airport transfer you can use right after arrival» in a flight article helps the reader plan and increases result opportunities."
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "商品を選ぶ前のチェックリスト",
+     "Checklist before choosing a product"
+    ],
+    "b": [
+     {
+      "list": [
+       [
+        "読者が、この商品を探す理由があるか",
+        "Do readers have a reason to search for this product?"
+       ],
+       [
+        "自分が、この商品について説明できるか",
+        "Can you explain this product?"
+       ],
+       [
+        "報酬の条件（金額、承認の基準、Cookie期間）を確認したか",
+        "Have you checked the reward terms (amount, approval criteria, cookie period)?"
+       ],
+       [
+        "同じジャンルで、ほかの商品と比べたか",
+        "Have you compared it with other products in the same genre?"
+       ]
+      ]
+     },
+     {
+      "p": [
+       "この4つを確認してから、提携を申請します。提携後も、最初の数件の成果を見て、承認率や読者の反応を確かめながら続けていきます。",
+       "Check these four before applying to join. After joining, watch the first few results and continue while confirming approval rate and reader response."
+      ]
+     }
+    ]
+   }
+  ],
+  "faq": [
+   [
+    [
+     "報酬が高い商品を選ぶべきですか？",
+     "Should I choose products with high rewards?"
+    ],
+    [
+     "高単価だけで選ぶと、読者が買わない、または承認されないリスクがあります。報酬・需要・経験の3つで選んでください。",
+     "Choosing by high commission alone risks readers not buying or results not being approved. Choose using reward, demand and experience."
+    ]
+   ],
+   [
+    [
+     "初心者はどの商品から始めればよいですか？",
+     "What products should beginners start with?"
+    ],
+    [
+     "自分が使ったことがあり、読者の需要もある商品から始めると、記事が書きやすく成果も出やすくなります。",
+     "Starting with products you have used and that readers demand makes articles easier to write and results easier to get."
+    ]
+   ],
+   [
+    [
+     "承認率とは何ですか？",
+     "What is approval rate?"
+    ],
+    [
+     "広告主が成果を確認して、報酬を確定させる割合です。案件ごとに違い、ASPの管理画面で確認できる場合があります。",
+     "The share of results the advertiser confirms and finalises. It varies by offer and can sometimes be checked in the ASP dashboard."
+    ]
+   ]
+  ],
+  "matome": [
+   [
+    "商品は、報酬条件・読者の需要・自分の経験の3つの軸で選ぶ。",
+    "Choose products using three axes: reward terms, reader demand and your experience."
+   ],
+   [
+    "高単価だけで選ぶと、承認されない、または読者が買わないリスクがある。",
+    "Choosing by high commission alone risks rejection or readers not buying."
+   ],
+   [
+    "旅行商品は、季節と読者の検索タイミングに合わせて選ぶ。",
+    "Choose travel products to match seasons and when readers search."
+   ]
+  ],
+  "sources": [
+   "jao25"
+  ],
+  "related": [
+   "what-is-affiliate",
+   "pick-niche",
+   "earn-or-not"
+  ],
+  "image_brief": {
+   "biome": "city",
+   "gender": "woman",
+   "device": "laptop",
+   "action": "comparing travel booking options on computer screen"
+  },
+  "updated_at": "2026-12-04",
+  "update_log": [
+   {
+    "date": "2026-12-04",
+    "public": {
+     "ja": "初版を公開",
+     "en": "First published"
+    },
+    "internal_note": {
+     "ja": "初版を作成。テーマ「アフィリエイト 商品選び コツ」（queue.json、score 9）。JAO 2025調査を使用して結果の背景を説明。商品選びの3つの軸（報酬条件、読者の需要、自分の経験）と、高単価だけで選ぶリスクを解説。旅行ジャンル（航空券、宿泊、ツアー）の選び方を追加。tier 1ソースに具体的な承認率や成約率のデータがなかったため、一般的な原則として記載。",
+     "en": "First version. Topic «affiliate product selection tips» (queue.json, score 9). Used JAO 2025 survey to explain results background. Explained three axes for choosing products (reward terms, reader demand, own experience) and risks of choosing by high commission alone. Added how to choose travel products (flights, accommodation, tours). Specific approval rate and conversion rate data not found in tier 1 sources, so recorded as general principles."
+    }
+   }
+  ],
+  "review_status": "draft",
+  "icon": "checklist"
  }
 ]
