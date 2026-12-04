@@ -170,6 +170,106 @@
     "jao25"
    ],
    "score": 8
+  },
+  {
+   "keyword": "写真販売 副業 旅行",
+   "topic": "旅行写真をストックフォトで販売して副業収入：PIXTA・Shutterstock・実例から見る月収目安",
+   "status": "proposed",
+   "origin": "agent",
+   "intent": "旅行で撮影した写真をストックフォトサイトで販売し、継続的な副業収入を得たい。初心者向けの開始方法、プラットフォーム選び（PIXTA vs Shutterstock vs Snapmart）、実際の月収目安を知りたい。",
+   "demand_estimate": "Google提案で複数のバリエーション（「写真販売 副業」「ストックフォト 旅行」「PIXTA おすすめ」「Shutterstock」など）。検索結果：10以上の異なるサイト（Sharefull, Warau, Design Offset, BASE U など）。副業系メディアでも上位表示。検索は継続的。",
+   "serp_gap": "結果はツール側の公式ページと個人ブログ（『私は月◎◎円稼いだ』型）が混在。旅行写真特化の販売戦略（どのプラットフォームが旅行写真に適しているか、実例から見る月収目安、市場での位置付け）がない。初心者向けの『3ヶ月で月◎◎円』という現実的なステップ別データもない。ストックフォト業界全体の成長率データなし。",
+   "angle": "JAO 2025調査とストックフォト業界の公開データを用いて、旅行写真販売の現実的な収入目安を段階別に提示（月数千円→1万円→5万円の道筋）。PIXTA・Shutterstock・Snapmartの比較（日本国内市場 vs 海外市場、手数料、登録難度、撮影テーマの需要）。旅行ブログの収益源の一つとしての写真販売の位置付け。ブログと組み合わせた戦略。",
+   "evidence": [
+    {
+     "query": "写真販売 副業 旅行",
+     "urls": [
+      "https://sharefull.com/content/jobtips/25012/",
+      "https://www.warau.jp/style/article/shashin-hanbai-fukugyou/",
+      "https://design-offset.com/stock-photo/"
+     ],
+     "checked_at": "2026-12-04"
+    },
+    {
+     "query": "ストックフォト PIXTA Shutterstock 比較",
+     "urls": [
+      "https://blog.500mails.com/comparison-of-stock-photo-sites/",
+      "https://prtimes.jp/main/html/rd/p/000000007.000096469.html",
+      "https://321web.link/stock-photo/"
+     ],
+     "checked_at": "2026-12-04"
+    }
+   ],
+   "sources_planned": [
+    "jao25"
+   ],
+   "score": 9
+  },
+  {
+   "keyword": "初心者ブログ 収入 いつから",
+   "topic": "初心者ブログが収入を得るまでの期間：3ヶ月・半年・1年の収入目安と実例",
+   "status": "idea",
+   "origin": "agent",
+   "intent": "ブログを始めたばかりだが、いつから収入が出るのか知りたい。段階別の現実的な収入目安（月◎◎円、中央値）と、どうすれば収入を早めることができるかを学びたい。旅行ブログと他のジャンルでの違いも知りたい。",
+   "demand_estimate": "Google提案で多数のバリエーション（「ブログ 収入 いつから」「初心者 月5万」「3ヶ月 いくら」「ブログ収入 目安」など）。検索結果：9以上のサイト（Canva, Ureba, BlogAI, Zoomy など）。初心者ブロガーの常連検索。毎月の検索量は多い。",
+   "serp_gap": "結果は『3ヶ月で月◎◎円』という『保証』を謳うものか、個人のPV・収入レポート（『私は半年で月◎◎円稼いだ』型）が大多数。権威あるデータ（市場調査機関の統計）がない。ブログのジャンル（例：旅行ブログ）による収入速度の違い、成長のばらつきの実態もない。初心者の中央値・最頻値の数字も明記されていない。",
+   "angle": "JAO 2025調査をベースに、ブログ開始後の段階別（1-3ヶ月、3-6ヶ月、6-12ヶ月、1年超）の中央値・最頻値・分布を提示。旅行ブログ固有の特性（seasonal demand、ビジュアルの重要性、企業案件の可能性）が他ジャンルと何が異なるか、データで説明。速く収入を得るために初期段階で何をすべきかも記載。",
+   "evidence": [
+    {
+     "query": "初心者ブログ 収入 いつから",
+     "urls": [
+      "https://www.canva.com/ja_jp/learn/how-to-monetize-blog/",
+      "https://ureba.jp/lab/blog-beginners-earn/",
+      "https://blogai.jp/blog-income-average-beginner/"
+     ],
+     "checked_at": "2026-12-04"
+    },
+    {
+     "query": "ブログ収益化 期間 目安",
+     "urls": [
+      "https://zoomy01.com/blog-monetization-milestones",
+      "https://roronto.jp/business-efficiency/monetizing-your-blog/"
+     ],
+     "checked_at": "2026-12-04"
+    }
+   ],
+   "sources_planned": [
+    "jao25"
+   ],
+   "score": 8
+  },
+  {
+   "keyword": "旅行ブログ 企業案件",
+   "topic": "旅行ブログで企業案件（PR・コラボ）を獲得する方法：アフィリエイトと並行する戦略",
+   "status": "idea",
+   "origin": "agent",
+   "intent": "旅行ブログで企業からPR案件やコラボの依頼を受けたい。アフィリエイトだけでなく、企業案件で収入を増やす方法を知りたい。ブログをメディア化する戦略、どのような基準で企業が案件を発注するのか、どのように提案すればいいのかを学びたい。",
+   "demand_estimate": "Google提案で複数のバリエーション（「企業案件 旅行ブログ」「PR案件 受ける」「旅行ブログ 稼ぎ方」など）。検索結果：8以上のサイト（TRAICY, Ohayo Tourism, Kosupatravel, カレドニア など）。ブログが成長した人、メディア化を目指す層の検索。",
+   "serp_gap": "結果は『こうやって稼いでいます』という個人ブログ記事が多く、体系的な戦略や事例がない。企業側がどういう基準でブロガーを選ぶのか、どのように案件が発注されるのか、実績を積む方法のロードマップがない。アフィリエイト収入と企業案件を並行させるタイミング、ステップ別の成長モデルがない。",
+   "angle": "企業案件の獲得方法を、ブログの成長段階（月PV目安：1-10万、10-50万、50万+）別に説明。初期段階での案件獲得の工夫、中期段階での案件数増加、後期段階でのメディア化とスポンサーシップ。アフィリエイト収入との組み合わせ方。実例（TRAICY記事から）。",
+   "evidence": [
+    {
+     "query": "旅行ブログ 企業案件",
+     "urls": [
+      "https://www.traicy.com/posts/20220525241383/",
+      "https://ohayotourism.com/travelblog-asp/",
+      "https://www.kosupatravel.com/entry/2026/07/24/110000"
+     ],
+     "checked_at": "2026-12-04"
+    },
+    {
+     "query": "旅行ブログ メディア化 収入源",
+     "urls": [
+      "https://taikiblog.substack.com/p/3ec",
+      "https://caledonia01.com/travel-affiriate-4212"
+     ],
+     "checked_at": "2026-12-04"
+    }
+   ],
+   "sources_planned": [
+    "tvwtm"
+   ],
+   "score": 8
   }
  ],
  "blocked_topics": [
