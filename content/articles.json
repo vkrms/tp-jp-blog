@@ -2062,6 +2062,18 @@
         "This is one site that had already optimised for AI. It does not necessarily apply elsewhere."
        ]
       ]
+     },
+     {
+      "h3": [
+       "AI検索のパフォーマンスがSearch Consoleで見えるように（2026年12月）",
+       "AI search performance now visible in Search Console (Dec 2026)"
+      ]
+     },
+     {
+      "p": [
+       "2026年12月2日、Googleは[Search Consoleに4つの新機能を追加](https://www.suzukikenichi.com/blog/ai-search-clicks-are-finally-visible-4-major-search-console-updates/)し、AI検索からのトラフィックが見えるようになりました。いままでは推測に頼るしかありませんでしたが、AI OverviewsやAIモードからのクリック数とCTRが確認できるようになったことで、AI検索がサイトの流入に与える影響を把握しやすくなります。",
+       "On 2 December 2026, Google [added four new features to Search Console](https://www.suzukikenichi.com/blog/ai-search-clicks-are-finally-visible-4-major-search-console-updates/), making AI search traffic visible. Clicks and CTR from AI Overviews and AI Mode are now trackable, so you can see how AI search affects your site's inbound traffic without relying on guesswork."
+      ]
      }
     ]
    },
@@ -2121,6 +2133,24 @@
       "p": [
        "鈴木謙一さんのブログによると、日本語版のドキュメントは、この時点ではまだ更新されていません（記事は鈴木さんによる翻訳です）。",
        "According to Kenichi Suzuki’s blog, the Japanese version of the documents had not been updated yet; the post relies on his own translation."
+      ]
+     },
+     {
+      "h3": [
+       "ユーザーの検索が変わってきている",
+       "User search behaviour is changing"
+      ]
+     },
+     {
+      "p": [
+       "2026年11月30日、[Google検索責任者のエリザベス・リード氏が語った内容](https://www.suzukikenichi.com/blog/googles-head-of-search-on-how-ai-is-changing-search-longer-specific-queries-and-expert-content/)によると、AIの登場で、ユーザーは質問をキーワードに変換することをやめ、**より長く、具体的な条件を含む質問を入力する**ようになっています。たとえばコートではなく、11歳の娘・暖かい・明日届くのように条件を並べる形です。",
+       "On 30 November 2026, [Google’s head of search Elizabeth Reid said](https://www.suzukikenichi.com/blog/googles-head-of-search-on-how-ai-is-changing-search-longer-specific-queries-and-expert-content/) that with AI, users no longer turn questions into keywords but instead type **longer queries with specific conditions**. For example, not coat but 11-year-old daughter, warm, arrives tomorrow."
+      ]
+     },
+     {
+      "p": [
+       "これに伴い、**個人の専門性、独自の経験、深い調査**を盛り込んだコンテンツが求められます。表面的な情報の寄せ集めでは価値が薄くなります。自分が読みたいと思える内容かが判断の基準です。",
+       "Alongside this, **personal expertise, original experience and deep research** matter more. A collection of surface-level facts loses value. The standard is: would I want to read this myself?"
       ]
      }
     ]
@@ -2217,15 +2247,28 @@
   "sources": [
    "suzctr",
    "suzmu",
-   "suzhr"
+   "suzhr",
+   "suzgsc",
+   "suzreid"
   ],
   "related": [
    "earn-or-not",
    "travel-blog-income",
    "ai-travel-planning"
   ],
-  "updated_at": "2026-11-09",
+  "updated_at": "2026-12-04",
   "update_log": [
+   {
+    "date": "2026-12-04",
+    "public": {
+     "ja": "Search ConsoleのAI検索機能、長い検索クエリの傾向を追加",
+     "en": "Added Search Console AI features and long query trends"
+    },
+    "internal_note": {
+     "ja": "更新前：2026年11月9日時点の内容。更新後：Search ConsoleでAI検索トラフィックが見えるようになったこと（2026年12月2日、suzgsc）と、ユーザーが長く具体的な検索をするようになっていること（2026年11月30日、suzreid）を追加。",
+     "en": "Added: Search Console AI traffic visibility (2 Dec 2026, suzgsc) and users typing longer, more specific queries (30 Nov 2026, suzreid)."
+    }
+   },
    {
     "date": "2026-11-09",
     "public": {
