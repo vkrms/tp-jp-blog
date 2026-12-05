@@ -354,8 +354,8 @@
     "b": [
      {
       "p": [
-       "矢野経済研究所によると、国内のアフィリエイト市場は拡大を続けています。2024年度は**4,379億円**、2025年度は**4,598億円**（前年度比5.0%増の見込み）です。",
-       "According to Yano Research Institute, the domestic affiliate market keeps growing: **¥437.9 billion** in FY2024 and **¥459.8 billion** in FY2025 (an estimated 5.0% increase)."
+       "[矢野経済研究所](https://www.yano.co.jp/press-release/show/press_id/4056)によると、国内のアフィリエイト市場は拡大を続けています。2024年度は**4,379億円**、2025年度は**4,598億円**（前年度比5.0%増の見込み）です。",
+       "According to [Yano Research Institute](https://www.yano.co.jp/press-release/show/press_id/4056), the domestic affiliate market keeps growing: **¥437.9 billion** in FY2024 and **¥459.8 billion** in FY2025 (an estimated 5.0% increase)."
       ]
      },
      {
@@ -464,14 +464,14 @@
     "b": [
      {
       "p": [
-       "国内には、広告主、アフィリエイトサイト運営者、ASPが参加する業界団体があります。一般社団法人 日本アフィリエイト協議会（JAO）は、2012年11月1日に発足し、2020年7月に一般社団法人になりました。",
-       "Japan has an industry body that brings advertisers, site owners and ASPs together. The JAO was founded on 1 November 2012 and became a general incorporated association in July 2020."
+       "国内には、広告主、アフィリエイトサイト運営者、ASPが参加する業界団体があります。一般社団法人 [日本アフィリエイト協議会（JAO）](https://www.japan-affiliate.org/about/)は、2012年11月1日に発足し、2020年7月に一般社団法人になりました。",
+       "Japan has an industry body that brings advertisers, site owners and ASPs together. The [JAO](https://www.japan-affiliate.org/about/) was founded on 1 November 2012 and became a general incorporated association in July 2020."
       ]
      },
      {
       "p": [
-       "JAOは、アフィリエイトの基礎教育、業界の情報交換、行政との連携、ガイドラインの公開などを行っています。",
-       "The JAO works on basic education, information exchange, liaison with the authorities and publishing a guideline."
+       "[JAO](https://www.japan-affiliate.org/about/)は、アフィリエイトの基礎教育、業界の情報交換、行政との連携、ガイドラインの公開などを行っています。",
+       "The [JAO](https://www.japan-affiliate.org/about/) works on basic education, information exchange, liaison with the authorities and publishing a guideline."
       ]
      }
     ]
@@ -539,9 +539,7 @@
   ],
   "sources": [
    "yano",
-   "jaoabout",
-   "moshimo",
-   "moshimohelp"
+   "jaoabout"
   ],
   "related": [
    "earn-or-not",
@@ -549,8 +547,19 @@
    "blog-pv-guide",
    "product-selection"
   ],
-  "updated_at": "2026-11-09",
+  "updated_at": "2026-12-05",
   "update_log": [
+   {
+    "date": "2026-12-05",
+    "public": {
+     "ja": "出典リンクを追加",
+     "en": "Added source links"
+    },
+    "internal_note": {
+     "ja": "矢野経済研究所とJAOへのリンクを追加。moshimo/moshimohelpを削除（本文で未使用）。",
+     "en": "Added links to Yano and JAO. Removed moshimo/moshimohelp (not used in text)."
+    }
+   },
    {
     "date": "2026-11-09",
     "public": {
@@ -985,8 +994,8 @@
    "en": "A dead end?"
   },
   "answer_first": {
-   "ja": "JAOの2025年調査では、アフィリエイトで**月3万円以上**を得ている人は12.4%、**月1,000円未満**の人は52.5%でした。「稼げない」という声が多い背景は数字にも表れていますが、調査は、時間と手間をかけて運営している人ほど収入が高い傾向にあるとも伝えています。",
-   "en": "In the JAO 2025 survey, **12.4%** of site owners earned **¥30,000 or more a month** and **52.5%** earned **under ¥1,000**. The numbers reflect why many say “you can’t earn”, but the survey also reports that people who put in more time and effort tend to earn more."
+   "ja": "[JAOの2025年調査](https://www.japan-affiliate.org/news/survey2025/)では、アフィリエイトで**月3万円以上**を得ている人は12.4%、**月1,000円未満**の人は52.5%でした。「稼げない」という声が多い背景は数字にも表れていますが、調査は、時間と手間をかけて運営している人ほど収入が高い傾向にあるとも伝えています。",
+   "en": "In the [JAO 2025 survey](https://www.japan-affiliate.org/news/survey2025/), **12.4%** of site owners earned **¥30,000 or more a month** and **52.5%** earned **under ¥1,000**. The numbers reflect why many say “you can’t earn”, but the survey also reports that people who put in more time and effort tend to earn more."
   },
   "sections": [
    {
@@ -997,8 +1006,8 @@
     "b": [
      {
       "p": [
-       "JAOは、クロス・マーケティングに調査を委託し、2025年12月1日〜4日に調査しました。サイトやブログにアフィリエイト広告を載せている人のうち、スクリーニングの21,054人から、有効回答1,000人を集めた調査です。",
-       "The JAO commissioned Cross Marketing and ran the survey on 1–4 December 2025: 1,000 valid answers from site owners who run affiliate ads, drawn from 21,054 screened respondents."
+       "[JAO](https://www.japan-affiliate.org/news/survey2025/)は、クロス・マーケティングに調査を委託し、2025年12月1日〜4日に調査しました。サイトやブログにアフィリエイト広告を載せている人のうち、スクリーニングの21,054人から、有効回答1,000人を集めた調査です。",
+       "The [JAO](https://www.japan-affiliate.org/news/survey2025/) commissioned Cross Marketing and ran the survey on 1–4 December 2025: 1,000 valid answers from site owners who run affiliate ads, drawn from 21,054 screened respondents."
       ]
      },
      {
@@ -1367,8 +1376,8 @@
      "Can you really earn with affiliate marketing?"
     ],
     [
-     "JAOの2025年調査では、月3万円以上の人は12.4%、月1,000円未満は52.5%でした。稼いでいる人はいますが、誰でも簡単に稼げるわけではありません。",
-     "In the JAO 2025 survey, 12.4% earned ¥30,000 or more a month and 52.5% under ¥1,000. Some people do earn, but it is not easy for everyone."
+     "[JAOの2025年調査](https://www.japan-affiliate.org/news/survey2025/)では、月3万円以上の人は12.4%、月1,000円未満は52.5%でした。稼いでいる人はいますが、誰でも簡単に稼げるわけではありません。",
+     "In the [JAO 2025 survey](https://www.japan-affiliate.org/news/survey2025/), 12.4% earned ¥30,000 or more a month and 52.5% under ¥1,000. Some people do earn, but it is not easy for everyone."
     ]
    ],
    [
@@ -1407,8 +1416,7 @@
    ]
   ],
   "sources": [
-   "jao25",
-   "jaoguide"
+   "jao25"
   ],
   "related": [
    "pick-niche",
@@ -1416,8 +1424,19 @@
    "blog-pv-guide",
    "product-selection"
   ],
-  "updated_at": "2026-11-09",
+  "updated_at": "2026-12-05",
   "update_log": [
+   {
+    "date": "2026-12-05",
+    "public": {
+     "ja": "出典リンクを追加",
+     "en": "Added source links"
+    },
+    "internal_note": {
+     "ja": "JAO調査へのリンクを追加（answer_first、本文、FAQ）。jaoguideを削除（本文で未使用）。",
+     "en": "Added links to JAO survey (answer_first, body, FAQ). Removed jaoguide (not used in text)."
+    }
+   },
    {
     "date": "2026-11-09",
     "public": {
@@ -3686,8 +3705,8 @@
    "en": "Income benchmarks"
   },
   "answer_first": {
-   "ja": "JAOの2025年調査では、アフィリエイトで**月3万円以上**を得ている人は12.4%、**月1,000円未満**は52.5%でした。目安として見るときは、調査の対象と時期を必ず確認してください。",
-   "en": "In JAO’s 2025 survey, **12.4%** of respondents earned **¥30,000 or more a month** and **52.5%** earned **under ¥1,000**. When using such figures, always check who was surveyed and when."
+   "ja": "[JAOの2025年調査](https://www.japan-affiliate.org/news/survey2025/)では、アフィリエイトで**月3万円以上**を得ている人は12.4%、**月1,000円未満**は52.5%でした。目安として見るときは、調査の対象と時期を必ず確認してください。",
+   "en": "In [JAO’s 2025 survey](https://www.japan-affiliate.org/news/survey2025/), **12.4%** of respondents earned **¥30,000 or more a month** and **52.5%** earned **under ¥1,000**. When using such figures, always check who was surveyed and when."
   },
   "sections": [
    {
@@ -3758,8 +3777,8 @@
      },
      {
       "p": [
-       "2025年の調査は、1,000人の回答（スクリーニング対象21,054人）で、2025年12月1〜4日に実施されました。調査はJAO（日本アフィリエイト協議会）によるものです。",
-       "The 2025 survey had 1,000 respondents (from 21,054 screened) and ran 1–4 December 2025. It was conducted for JAO, the Japan Affiliate Council."
+       "2025年の調査は、1,000人の回答（スクリーニング対象21,054人）で、2025年12月1〜4日に実施されました。調査は[JAO（日本アフィリエイト協議会）](https://www.japan-affiliate.org/news/survey2025/)によるものです。",
+       "The 2025 survey had 1,000 respondents (from 21,054 screened) and ran 1–4 December 2025. It was conducted for [JAO](https://www.japan-affiliate.org/news/survey2025/), the Japan Affiliate Council."
       ]
      },
      {
@@ -3901,8 +3920,19 @@
    "travel-blog-income",
    "start-guide"
   ],
-  "updated_at": "2026-11-09",
+  "updated_at": "2026-12-05",
   "update_log": [
+   {
+    "date": "2026-12-05",
+    "public": {
+     "ja": "出典リンクを追加",
+     "en": "Added source links"
+    },
+    "internal_note": {
+     "ja": "JAO調査へのリンクを追加（answer_first、本文）。",
+     "en": "Added links to JAO survey (answer_first, body)."
+    }
+   },
    {
     "date": "2026-11-09",
     "public": {
@@ -4167,8 +4197,8 @@
     "b": [
      {
       "p": [
-       "最初は収益より、**記事の本数と、読まれ方**を目標にするのがおすすめです。JAOの調査でも、月1,000円未満の人が半数を超えています（2025年）。焦らず続けることが大切です。",
-       "At first, aim for **the number of articles and how they are read** rather than earnings. In JAO’s survey, over half earned under ¥1,000 a month (2025). Keep going without rushing."
+       "最初は収益より、**記事の本数と、読まれ方**を目標にするのがおすすめです。[JAOの調査](https://www.japan-affiliate.org/news/survey2025/)でも、月1,000円未満の人が半数を超えています（2025年）。焦らず続けることが大切です。",
+       "At first, aim for **the number of articles and how they are read** rather than earnings. In [JAO’s survey](https://www.japan-affiliate.org/news/survey2025/), over half earned under ¥1,000 a month (2025). Keep going without rushing."
       ]
      }
     ]
@@ -4207,15 +4237,25 @@
    ]
   ],
   "sources": [
-   "jao25",
-   "a8camp"
+   "jao25"
   ],
   "related": [
    "what-is-affiliate",
    "income-guide"
   ],
-  "updated_at": "2026-11-09",
+  "updated_at": "2026-12-05",
   "update_log": [
+   {
+    "date": "2026-12-05",
+    "public": {
+     "ja": "出典リンクを追加",
+     "en": "Added source links"
+    },
+    "internal_note": {
+     "ja": "JAO調査へのリンクを追加。a8campを削除（本文で未使用）。",
+     "en": "Added link to JAO survey. Removed a8camp (not used in text)."
+    }
+   },
    {
     "date": "2026-11-09",
     "public": {
@@ -4393,16 +4433,24 @@
     "Availability and terms differ by ASP."
    ]
   ],
-  "sources": [
-   "a8camp",
-   "moshimo"
-  ],
+  "sources": [],
   "related": [
    "what-is-affiliate",
    "ad-affiliate"
   ],
-  "updated_at": "2026-11-09",
+  "updated_at": "2026-12-05",
   "update_log": [
+   {
+    "date": "2026-12-05",
+    "public": {
+     "ja": "出典リンクの整理",
+     "en": "Cleaned up source list"
+    },
+    "internal_note": {
+     "ja": "a8camp/moshimoを削除（本文で未使用）。",
+     "en": "Removed a8camp/moshimo (not used in text)."
+    }
+   },
    {
     "date": "2026-11-09",
     "public": {
