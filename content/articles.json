@@ -2295,8 +2295,8 @@
      },
      {
       "p": [
-       "TRAICYが伝えた、12月のセールの例です。いずれも2026年12月3日に確認した内容で、**期限が過ぎると変わります**。",
-       "Examples reported by TRAICY in December, checked on 3 December 2026. **They change once they expire.**"
+       "TRAICYが伝えた、12月のセールの例です。いずれも2026年12月7日に確認した内容で、**期限が過ぎると変わります**。",
+       "Examples reported by TRAICY in December, checked on 7 December 2026. **They change once they expire.**"
       ]
      },
      {
@@ -2342,8 +2342,44 @@
        "rows": [
         [
          [
-          "[チェジュ航空「仙台-ソウル/仁川線セール」](https://www.traicy.com/posts/20261202394479/)",
-          "[Jeju Air “Sendai-Seoul/Incheon sale”](https://www.traicy.com/posts/20261202394479/)"
+          "[ソラシドエア「ソラシドスペシャル」](https://www.traicy.com/posts/20261204394728/)",
+          "[Solaseed Air “Solaseed Special”](https://www.traicy.com/posts/20261204394728/)"
+         ],
+         [
+          "12/8〜12/13",
+          "8–13 Dec"
+         ],
+         [
+          "2027/1/6〜3/11（一部除外日あり）",
+          "6 Jan – 11 Mar 2027 (some dates excluded)"
+         ],
+         [
+          "羽田発着、沖縄・九州各都市。片道9,900円から（施設使用料別）",
+          "From Haneda to Okinawa and Kyushu cities; from ¥9,900 one way (facility fees extra)"
+         ]
+        ],
+        [
+         [
+          "[チェジュ航空「東日本3路線セール」](https://www.traicy.com/posts/20261204394704/)",
+          "[Jeju Air “3 eastern Japan routes sale”](https://www.traicy.com/posts/20261204394704/)"
+         ],
+         [
+          "12/2 10:00〜12/8 16:59",
+          "2 Dec 10:00 – 8 Dec 16:59"
+         ],
+         [
+          "2026/12/2〜2027/1/31",
+          "2 Dec 2026 – 31 Jan 2027"
+         ],
+         [
+          "成田・静岡・仙台発、ソウル/仁川・釜山行き。片道15,570円から（預入荷物15kg・燃油・空港税込み。会員割引コード HIGASHIJP で最大20%オフ）",
+          "From Narita, Shizuoka and Sendai to Seoul/Incheon and Busan; from ¥15,570 one way (includes 15kg baggage, fuel and airport fees; up to 20% off with member code HIGASHIJP)"
+         ]
+        ],
+        [
+         [
+          "[チェジュ航空「仙台-ソウル/仁川線セール」](https://www.traicy.com/posts/20261202394479/)（終了12/6）",
+          "[Jeju Air “Sendai-Seoul/Incheon sale”](https://www.traicy.com/posts/20261202394479/) (ended 6 Dec)"
          ],
          [
           "11/23 10:00〜12/6",
@@ -3340,6 +3376,8 @@
    "tr7",
    "tr8",
    "tr9",
+   "tr10",
+   "tr11",
    "a8yearend",
    "a8bf"
   ],
@@ -3347,7 +3385,7 @@
    "travel-demand",
    "travel-blog-income"
   ],
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-07",
   "update_log": [
    {
     "date": "2026-11-09",
@@ -3402,6 +3440,17 @@
     "internal_note": {
      "ja": "12月の現在進行中のセール（チェジュ航空、トリニティ航空、エアソウル、エアアジア・グループ）に表を差し替え。answer_first・見出し・説明文も12月版に更新。出典: TRAICY 2026-12-02/11-30",
      "en": "Replaced table with current December sales (Jeju Air, Trinity Airlines, Air Seoul, AirAsia Group). Updated answer_first, heading and examples to December version. Sources: TRAICY 2-Dec-2026/30-Nov-2026"
+    }
+   },
+   {
+    "date": "2026-12-07",
+    "public": {
+     "ja": "セール情報を更新",
+     "en": "Updated sale information"
+    },
+    "internal_note": {
+     "ja": "更新前: チェジュ航空（仙台-ソウル/仁川、終了12/6）。更新後: 新規追加ソラシドエア（羽田-沖縄・九州、12/8-12/13）、チェジュ航空（東日本3路線、12/2-12/8）。終了したセールに「終了12/6」を追記。出典: TRAICY 2026-12-04（tr10, tr11）",
+     "en": "Before: Jeju Air (Sendai-Seoul/Incheon, ended 6 Dec). After: added Solaseed Air (Haneda-Okinawa/Kyushu, 8-13 Dec), Jeju Air (3 eastern Japan routes, 2-8 Dec). Marked ended sale with \"ended 6 Dec\". Sources: TRAICY 4-Dec-2026 (tr10, tr11)"
     }
    }
   ],

@@ -257,6 +257,26 @@
    "type": "news"
   },
   {
+   "id": "tr10",
+   "name": {
+    "ja": "TRAICY「ソラシドエア ソラシドスペシャル」",
+    "en": "TRAICY: Solaseed Air Solaseed Special"
+   },
+   "url": "https://www.traicy.com/posts/20261204394728/",
+   "published": "2026-12-04",
+   "type": "news"
+  },
+  {
+   "id": "tr11",
+   "name": {
+    "ja": "TRAICY「チェジュ航空 東日本3路線セール」",
+    "en": "TRAICY: Jeju Air 3 eastern Japan routes sale"
+   },
+   "url": "https://www.traicy.com/posts/20261204394704/",
+   "published": "2026-12-04",
+   "type": "news"
+  },
+  {
    "id": "suzctr",
    "name": {
     "ja": "鈴木謙一「AI OverviewsとAIモードのCTR（28日間のオプトアウト実験）」",
