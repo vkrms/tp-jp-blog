@@ -39,7 +39,15 @@ export function parsePolicy(yaml) {
   };
 }
 
-const firstPublished = (a) => a.update_log?.[0]?.date ?? a.updated_at;
+/**
+ * Первая публикация = самая ранняя строка `update_log`. Порядку строк в файле не доверяем: 2026-12-05 updater
+ * вставил новую строку в начало списка, и пять статей от 11-09 стали выглядеть «новыми» — это раздуло недельный
+ * лимит (8 вместо 3) и заблокировало writer. Валидатор теперь требует возрастающий порядок, а тут — страховка.
+ */
+export const firstPublished = (a) => {
+  const dates = (a.update_log ?? []).map((e) => e.date).filter(Boolean).sort();
+  return dates[0] ?? a.updated_at;
+};
 const daysAgo = (iso, now) => (now - new Date(`${iso}T00:00:00Z`)) / 86400000;
 
 /** Статьи, впервые опубликованные за последние 7 дней. */

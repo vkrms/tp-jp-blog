@@ -550,17 +550,6 @@
   "updated_at": "2026-12-05",
   "update_log": [
    {
-    "date": "2026-12-05",
-    "public": {
-     "ja": "出典リンクを追加",
-     "en": "Added source links"
-    },
-    "internal_note": {
-     "ja": "矢野経済研究所とJAOへのリンクを追加。moshimo/moshimohelpを削除（本文で未使用）。",
-     "en": "Added links to Yano and JAO. Removed moshimo/moshimohelp (not used in text)."
-    }
-   },
-   {
     "date": "2026-11-09",
     "public": {
      "ja": "初版を公開",
@@ -569,6 +558,17 @@
     "internal_note": {
      "ja": "初版を作成。市場規模の数字を矢野経済研究所の公開情報で追加。",
      "en": "First version. Market-size figures added from Yano’s public release."
+    }
+   },
+   {
+    "date": "2026-12-05",
+    "public": {
+     "ja": "出典リンクを追加",
+     "en": "Added source links"
+    },
+    "internal_note": {
+     "ja": "矢野経済研究所とJAOへのリンクを追加。moshimo/moshimohelpを削除（本文で未使用）。",
+     "en": "Added links to Yano and JAO. Removed moshimo/moshimohelp (not used in text)."
     }
    }
   ],
@@ -1427,17 +1427,6 @@
   "updated_at": "2026-12-05",
   "update_log": [
    {
-    "date": "2026-12-05",
-    "public": {
-     "ja": "出典リンクを追加",
-     "en": "Added source links"
-    },
-    "internal_note": {
-     "ja": "JAO調査へのリンクを追加（answer_first、本文、FAQ）。jaoguideを削除（本文で未使用）。",
-     "en": "Added links to JAO survey (answer_first, body, FAQ). Removed jaoguide (not used in text)."
-    }
-   },
-   {
     "date": "2026-11-09",
     "public": {
      "ja": "初版を公開",
@@ -1446,6 +1435,17 @@
     "internal_note": {
      "ja": "JAO「アフィリエイト市場調査2025」の数字を追加し、冒頭と「よくある質問」を差し替え。",
      "en": "Added figures from the JAO 2025 survey and rewrote the lead and FAQ."
+    }
+   },
+   {
+    "date": "2026-12-05",
+    "public": {
+     "ja": "出典リンクを追加",
+     "en": "Added source links"
+    },
+    "internal_note": {
+     "ja": "JAO調査へのリンクを追加（answer_first、本文、FAQ）。jaoguideを削除（本文で未使用）。",
+     "en": "Added links to JAO survey (answer_first, body, FAQ). Removed jaoguide (not used in text)."
     }
    }
   ],
@@ -2027,7 +2027,7 @@
      "en": "First published"
     },
     "internal_note": {
-     "ja":  "初版を作成。",
+     "ja": "初版を作成。",
      "en": "First version."
     }
    }
@@ -3972,17 +3972,6 @@
   "updated_at": "2026-12-05",
   "update_log": [
    {
-    "date": "2026-12-05",
-    "public": {
-     "ja": "出典リンクを追加",
-     "en": "Added source links"
-    },
-    "internal_note": {
-     "ja": "JAO調査へのリンクを追加（answer_first、本文）。",
-     "en": "Added links to JAO survey (answer_first, body)."
-    }
-   },
-   {
     "date": "2026-11-09",
     "public": {
      "ja": "初版を公開",
@@ -3991,6 +3980,17 @@
     "internal_note": {
      "ja": "初版を作成。JAO 2025年調査（既存記事と同じ出典）にもとづく。",
      "en": "First version based on the JAO 2025 survey (same source as the existing article)."
+    }
+   },
+   {
+    "date": "2026-12-05",
+    "public": {
+     "ja": "出典リンクを追加",
+     "en": "Added source links"
+    },
+    "internal_note": {
+     "ja": "JAO調査へのリンクを追加（answer_first、本文）。",
+     "en": "Added links to JAO survey (answer_first, body)."
     }
    }
   ],
@@ -4295,17 +4295,6 @@
   "updated_at": "2026-12-05",
   "update_log": [
    {
-    "date": "2026-12-05",
-    "public": {
-     "ja": "出典リンクを追加",
-     "en": "Added source links"
-    },
-    "internal_note": {
-     "ja": "JAO調査へのリンクを追加。a8campを削除（本文で未使用）。",
-     "en": "Added link to JAO survey. Removed a8camp (not used in text)."
-    }
-   },
-   {
     "date": "2026-11-09",
     "public": {
      "ja": "初版を公開",
@@ -4314,6 +4303,17 @@
     "internal_note": {
      "ja": "初版を作成。JAO 2025年調査とA8.netの案内（競合の自社情報）にもとづく。",
      "en": "First version based on the JAO 2025 survey and A8.net’s own guidance (a competitor’s self-description)."
+    }
+   },
+   {
+    "date": "2026-12-05",
+    "public": {
+     "ja": "出典リンクを追加",
+     "en": "Added source links"
+    },
+    "internal_note": {
+     "ja": "JAO調査へのリンクを追加。a8campを削除（本文で未使用）。",
+     "en": "Added link to JAO survey. Removed a8camp (not used in text)."
     }
    }
   ],
@@ -4490,17 +4490,6 @@
   "updated_at": "2026-12-05",
   "update_log": [
    {
-    "date": "2026-12-05",
-    "public": {
-     "ja": "出典リンクの整理",
-     "en": "Cleaned up source list"
-    },
-    "internal_note": {
-     "ja": "a8camp/moshimoを削除（本文で未使用）。",
-     "en": "Removed a8camp/moshimo (not used in text)."
-    }
-   },
-   {
     "date": "2026-11-09",
     "public": {
      "ja": "初版を公開",
@@ -4509,6 +4498,17 @@
     "internal_note": {
      "ja": "初版を作成。説明は一般的な内容。各ASPの現行の案件と条件は未確認。",
      "en": "First version with general explanations. Each ASP’s current programmes and terms are not yet checked."
+    }
+   },
+   {
+    "date": "2026-12-05",
+    "public": {
+     "ja": "出典リンクの整理",
+     "en": "Cleaned up source list"
+    },
+    "internal_note": {
+     "ja": "a8camp/moshimoを削除（本文で未使用）。",
+     "en": "Removed a8camp/moshimo (not used in text)."
     }
    }
   ],
@@ -5702,7 +5702,7 @@
           "Content for readers ready to buy converts even with low PV"
          ]
         ],
-         [
+        [
          [
           "記事の内容",
           "Content quality"

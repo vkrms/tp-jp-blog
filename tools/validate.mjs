@@ -67,6 +67,12 @@ for (const a of articles) {
   for (const r of rules.forbidden_everywhere) if (new RegExp(r.pattern).test(t)) e(`запрещено «${r.pattern}»: ${r.why}`);
   for (const r of rules.forbidden_except) if (!r.allow_slugs.includes(a.slug) && new RegExp(r.pattern).test(t)) e(`«${r.pattern}» вне списка разрешённых статей: ${r.why}`);
   if (!a.update_log?.length) e('нет update_log');
+  // Строки по возрастанию дат, новая — в конец списка: первая строка читается как дата первой публикации
+  // (2026-12-05: updater вставил строку в начало, 5 статей от 11-09 стали «новыми» и заблокировали writer по лимиту).
+  for (let i = 1; i < (a.update_log || []).length; i++) {
+    const prev = a.update_log[i - 1].date, cur = a.update_log[i].date;
+    if (cur < prev) e(`update_log не по возрастанию дат: ${prev} → ${cur} (новая строка добавляется в конец)`);
+  }
   for (const l of a.update_log || []) if (/未確認|未了|公開前|試作|prototype|draft/i.test(JSON.stringify(l.public))) e('в публичной строке update_log есть служебный текст');
   if (/試作版|ネイティブチェック|下書き|公開前に、?(確認します|一次|照合)/.test(t)) e('в тексте статьи есть служебная формулировка (試作版 / ネイティブチェック / 下書き / 公開前に…確認します)');
 }

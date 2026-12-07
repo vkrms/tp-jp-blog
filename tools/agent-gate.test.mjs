@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { parsePolicy, preCheck, postCheck, writableTopics } from './lib/agent-gate.mjs';
+import { parsePolicy, preCheck, postCheck, writableTopics, firstPublished, publishedLastWeek } from './lib/agent-gate.mjs';
 
 const real = JSON.parse(fs.readFileSync(new URL('../content/articles.json', import.meta.url), 'utf8'));
 const policy = parsePolicy(fs.readFileSync(new URL('../content/policy.yaml', import.meta.url), 'utf8'));
@@ -15,7 +15,8 @@ const article = (slug, date) => ({ ...clone(real[0]), slug, updated_at: date, up
 // Weekly-cap tests need a baseline with a KNOWN number of articles published in the 7 days before NOW — the real
 // corpus keeps growing (every merge adds another dated article) and would otherwise silently eat into the cap.
 // Real articles published well before that window make a safe, stable base for those specific assertions.
-const firstPublished = (a) => a.update_log?.[0]?.date ?? a.updated_at;
+// `firstPublished` comes from the library (the earliest update_log row), so the baseline also survives
+// update_log rows that end up in the wrong order.
 const stable = real.filter((a) => firstPublished(a) < '2026-11-20');
 
 test('policy.yaml is parsed', () => {
@@ -27,6 +28,20 @@ test('policy.yaml is parsed', () => {
   assert.equal(parsePolicy('topic_discovery:   # c\n  enabled: true\n').topic_discovery, true);
   assert.equal(parsePolicy('topic_discovery:\n  enabled: false  # off\n').topic_discovery, false);
   assert.equal(parsePolicy('garbage').paused, true, 'unreadable policy means paused');
+});
+
+test('firstPublished is the earliest update_log date, whatever the order in the file', () => {
+  assert.equal(firstPublished(article('a', '2026-11-09')), '2026-11-09');
+  // 2026-12-05: the updater prepended its entry, which made five 11-09 articles look "new" and blocked the writer.
+  const prepended = {
+    ...article('old', '2026-11-09'),
+    update_log: [
+      { date: '2026-12-05', public: { ja: '出典リンクを追加', en: 'Added source links' } },
+      { date: '2026-11-09', public: { ja: '初版を公開', en: 'First published' } },
+    ],
+  };
+  assert.equal(firstPublished(prepended), '2026-11-09');
+  assert.equal(publishedLastWeek([prepended], new Date('2026-12-07T12:00:00Z')).length, 0, 'an old article stays old');
 });
 
 test('pre-check: pause and weekly limit', () => {

@@ -107,4 +107,8 @@ export const relatedOf = (a: Article): Article[] =>
   (a.related ?? []).map((slug) => article(slug)).filter((x): x is Article => Boolean(x));
 
 /** First publish date, from the update log (fallback: updated_at). */
-export const publishedAt = (a: Article) => a.update_log?.[0]?.date ?? a.updated_at;
+/** First publish date: the earliest update_log entry — the file's order is not trusted (see tools/lib/agent-gate.mjs). */
+export const publishedAt = (a: Article) => {
+  const dates = (a.update_log ?? []).map((e) => e.date).filter(Boolean).sort();
+  return dates[0] ?? a.updated_at;
+};
