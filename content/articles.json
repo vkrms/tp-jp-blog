@@ -4950,7 +4950,8 @@
   "related": [
    "what-is-affiliate",
    "earn-or-not",
-   "pick-niche"
+   "pick-niche",
+   "travel-blog-data-sources"
   ],
   "updated_at": "2026-11-26",
   "update_log": [
@@ -5397,7 +5398,8 @@
   ],
   "related": [
    "ai-seo",
-   "travel-blog-income"
+   "travel-blog-income",
+   "travel-blog-data-sources"
   ],
   "image_brief": {
    "biome": "city",
@@ -6922,5 +6924,564 @@
   ],
   "review_status": "draft",
   "icon": "snowflake"
+ },
+ {
+  "slug": "travel-blog-data-sources",
+  "category": "basics",
+  "level": 0,
+  "read_minutes": 7,
+  "keyword": "旅行ブログ 統計 データ 使い方",
+  "title": {
+   "ja": "旅行ブログで使える公的統計：JNTO・e-Stat・観光庁",
+   "en": "Public travel statistics for blogs: JNTO, e-Stat and Tourism Agency"
+  },
+  "eyebrow": {
+   "ja": "公的統計の使い方",
+   "en": "Using official statistics"
+  },
+  "answer_first": {
+   "ja": "旅行ブログで説得力のある記事を書くには、**公的統計を引用する**ことが有効です。日本には[日本政府観光局（JNTO）](https://www.jnto.go.jp/news/press/)、[e-Stat](https://www.e-stat.go.jp/)、[観光庁](https://www.mlit.go.jp/kankocho/)の3つの主要な情報源があり、それぞれ訪日・出国者数、宿泊統計、消費動向などのデータを公表しています。",
+   "en": "To write convincing travel blog articles, cite **official statistics**. Japan has three main sources: [JNTO](https://www.jnto.go.jp/news/press/), [e-Stat](https://www.e-stat.go.jp/) and the [Tourism Agency](https://www.mlit.go.jp/kankocho/), which publish inbound/outbound visitor numbers, accommodation statistics and consumption trends."
+  },
+  "sections": [
+   {
+    "h": [
+     "なぜ公的統計を使うのか",
+     "Why use official statistics"
+    ],
+    "b": [
+     {
+      "p": [
+       "個人の印象だけで書いた記事は、読者から「本当？」と思われがちです。一方、政府機関のデータを示すと、記事の信頼性が上がります。",
+       "Articles based only on personal impressions make readers think \"is this true?\". Showing government agency data raises an article's credibility."
+      ]
+     },
+     {
+      "point": [
+       [
+        "ポイント",
+        "Key point"
+       ],
+       [
+        "公的統計を引用するときは、**データの期間**（「2026年10月の数字」など）と**出典**を必ず記載します。日付だけでは不十分です。",
+        "When citing official statistics, always state **the data period** (\"October 2026 figures\") and the **source**. Dates alone are not enough."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "日本政府観光局（JNTO）：訪日・出国者数の第一次情報源",
+     "JNTO: primary source for inbound and outbound visitors"
+    ],
+    "b": [
+     {
+      "p": [
+       "[日本政府観光局（JNTO）](https://www.jnto.go.jp/news/press/)は、訪日外客数（インバウンド）と日本人出国者数の統計を毎月発表しています。旅行ブログで「訪日観光客が増えている」「海外旅行の需要が回復している」と書くときの根拠になります。",
+       "The [Japan National Tourism Organization (JNTO)](https://www.jnto.go.jp/news/press/) publishes monthly statistics on inbound visitors and Japanese outbound travellers. It is the basis for statements like \"inbound tourism is growing\" or \"outbound travel demand is recovering\" in travel blogs."
+      ]
+     },
+     {
+      "p": [
+       "2026年10月のデータ（[TravelVoice報道](https://www.travelvoice.jp/20261118-160890)による）では、日本人出国者数は**127万1800人**（前年同月比2.3%増）、訪日外客数は**391万2500人**（前年同月比0.4%増、単月過去最高）でした。",
+       "According to October 2026 data ([reported by TravelVoice](https://www.travelvoice.jp/20261118-160890)), Japanese outbound travellers numbered **1.27 million** (+2.3% year on year) and inbound visitors **3.91 million** (+0.4% year on year, highest single-month figure)."
+      ]
+     },
+     {
+      "p": [
+       "JNTOのデータは**推計値（速報）**として公表され、後日確定値になります。記事で引用するときは「速報値」と明記しておくと正確です。",
+       "JNTO data is published as **provisional estimates (速報)**, later confirmed. Noting \"provisional figures\" when citing them keeps articles accurate."
+      ]
+     },
+     {
+      "warn": [
+       [
+        "注意",
+        "Caution"
+       ],
+       [
+        "JNTOのデータを引用するときは、必ず「[日本政府観光局（JNTO）](https://www.jnto.go.jp/news/press/)」とフルネームで書きます。「JNTO」だけでは不十分です。",
+        "When citing JNTO data, always write the full name [日本政府観光局（JNTO）](https://www.jnto.go.jp/news/press/). \"JNTO\" alone is not enough."
+       ]
+      ]
+     },
+     {
+      "table": {
+       "head": [
+        [
+         "項目",
+         "Item"
+        ],
+        [
+         "内容",
+         "Detail"
+        ]
+       ],
+       "rows": [
+        [
+         [
+          "公表内容",
+          "What they publish"
+         ],
+         [
+          "訪日外客数、日本人出国者数（月次・累計）",
+          "Inbound visitors, outbound travellers (monthly and cumulative)"
+         ]
+        ],
+        [
+         [
+          "公表頻度",
+          "Frequency"
+         ],
+         [
+          "毎月（前月のデータ、約2週間後）",
+          "Monthly (previous month, about two weeks later)"
+         ]
+        ],
+        [
+         [
+          "データ形式",
+          "Data type"
+         ],
+         [
+          "速報（推計値）→ 後日確定",
+          "Provisional (estimate) → confirmed later"
+         ]
+        ],
+        [
+         [
+          "主な利用例",
+          "Main use"
+         ],
+         [
+          "「10月の訪日客数は過去最高」など",
+          "\"October inbound visitors hit a record\" and similar"
+         ]
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "h": [
+     "e-Stat：政府統計の総合窓口",
+     "e-Stat: portal for official statistics"
+    ],
+    "b": [
+     {
+      "p": [
+       "[e-Stat](https://www.e-stat.go.jp/)は、日本政府の統計データを集めたポータルサイトです。旅行・観光関連のデータは「運輸・観光」のカテゴリにあり、観光庁や国土交通省の調査結果を検索できます。",
+       "[e-Stat](https://www.e-stat.go.jp/) is a portal that gathers Japanese government statistical data. Travel and tourism data is in the \"Transport and Tourism\" (運輸・観光) category, with surveys from the Tourism Agency and the Ministry of Land, Infrastructure, Transport and Tourism."
+      ]
+     },
+     {
+      "p": [
+       "e-Statのデータは、**約2か月の遅れ**があります。たとえば、10月のデータは12月に公表されることが一般的です。記事で使うときは「データの期間」を書き、「公表日」ではなく「対象期間」を明示します。",
+       "e-Stat data has a **delay of about two months**. For example, October data is typically published in December. When using it in articles, write the data period and specify the coverage period, not the publication date."
+      ]
+     },
+     {
+      "p": [
+       "データは、データベース形式、ファイル（Excel・CSV）、APIの3つで提供されています。ブログ記事で引用する場合は、ファイルをダウンロードして数字を確認するのが確実です。",
+       "Data is provided in three forms: database, files (Excel/CSV) and API. To cite in blog articles, downloading the file and checking the numbers is reliable."
+      ]
+     },
+     {
+      "table": {
+       "head": [
+        [
+         "項目",
+         "Item"
+        ],
+        [
+         "内容",
+         "Detail"
+        ]
+       ],
+       "rows": [
+        [
+         [
+          "公表内容",
+          "What they publish"
+         ],
+         [
+          "宿泊統計、消費動向、地域別データなど",
+          "Accommodation statistics, consumption trends, regional data"
+         ]
+        ],
+        [
+         [
+          "公表頻度",
+          "Frequency"
+         ],
+         [
+          "調査ごとに異なる（月次・四半期が多い）",
+          "Varies by survey (mostly monthly and quarterly)"
+         ]
+        ],
+        [
+         [
+          "データの遅れ",
+          "Data lag"
+         ],
+         [
+          "約2か月",
+          "About two months"
+         ]
+        ],
+        [
+         [
+          "検索方法",
+          "How to search"
+         ],
+         [
+          "テーマ別（17カテゴリ）、組織別、キーワード検索",
+          "By theme (17 categories), organisation or keyword"
+         ]
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "h": [
+     "観光庁：宿泊・消費・旅行業の3つの調査",
+     "Tourism Agency: three surveys on accommodation, consumption and travel agencies"
+    ],
+    "b": [
+     {
+      "p": [
+       "[観光庁](https://www.mlit.go.jp/kankocho/)は、国土交通省の外局で、旅行・観光に特化した統計を公表しています。主に3つの調査があります。",
+       "The [Tourism Agency](https://www.mlit.go.jp/kankocho/) is an external bureau of the Ministry of Land, Infrastructure, Transport and Tourism that publishes travel and tourism statistics. There are three main surveys."
+      ]
+     },
+     {
+      "table": {
+       "head": [
+        [
+         "調査名",
+         "Survey"
+        ],
+        [
+         "内容",
+         "Content"
+        ],
+        [
+         "頻度",
+         "Frequency"
+        ]
+       ],
+       "rows": [
+        [
+         [
+          "宿泊旅行統計調査",
+          "Accommodation travel survey"
+         ],
+         [
+          "全国の宿泊施設の利用状況（延べ宿泊者数、国籍別）",
+          "Hotel occupancy nationwide (guest nights, by nationality)"
+         ],
+         [
+          "月次",
+          "Monthly"
+         ]
+        ],
+        [
+         [
+          "旅行・観光消費動向調査",
+          "Travel and tourism consumption survey"
+         ],
+         [
+          "日本人の旅行消費額、旅行回数",
+          "Japanese travel expenditure and trip frequency"
+         ],
+         [
+          "四半期",
+          "Quarterly"
+         ]
+        ],
+        [
+         [
+          "主要旅行業者の旅行取扱状況速報",
+          "Major travel agency transaction reports"
+         ],
+         [
+          "大手旅行会社の取扱額（国内・海外）",
+          "Major travel company transaction volumes (domestic and outbound)"
+         ],
+         [
+          "月次",
+          "Monthly"
+         ]
+        ]
+       ]
+      }
+     },
+     {
+      "p": [
+       "たとえば「国内旅行の消費額が増えている」と書くときは、四半期ごとに公表される**旅行・観光消費動向調査**の数字を引用すると説得力が増します。",
+       "For example, when writing \"domestic travel expenditure is growing\", citing figures from the quarterly **Travel and Tourism Consumption Survey** adds persuasiveness."
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "引用の作法：期間・出典・速報の明記",
+     "Citation rules: state the period, source and provisional status"
+    ],
+    "b": [
+     {
+      "p": [
+       "公的統計を使うときの3つのルールです。すべて守ることで、読者が元データを確認しやすくなります。",
+       "Three rules for using official statistics. Following all of them makes it easier for readers to check the original data."
+      ]
+     },
+     {
+      "steps": [
+       [
+        "**データの期間を書く**：「2026年10月」「2026年1～10月累計」など、数字がどの期間を指すか明示する。",
+        "**State the data period**: \"October 2026\", \"January–October 2026 cumulative\" — make clear what period the figures cover."
+       ],
+       [
+        "**出典を書く**：[日本政府観光局（JNTO）](https://www.jnto.go.jp/news/press/)のように、組織名とURLをリンクで示す。",
+        "**State the source**: as in [JNTO](https://www.jnto.go.jp/news/press/), with the organisation name and URL as a link."
+       ],
+       [
+        "**速報か確報かを書く**：速報値なら「速報値」「推計値」と明記する。確定値ならその旨を書く。",
+        "**State whether provisional or confirmed**: if provisional, write 速報値 or 推計値. If confirmed, note that."
+       ]
+      ]
+     },
+     {
+      "p": [
+       "悪い例：「JNTOによると、観光客が増えている」→ いつのデータか不明。",
+       "Bad example: \"According to JNTO, tourists are increasing\" → when is unclear."
+      ]
+     },
+     {
+      "p": [
+       "良い例：「[日本政府観光局（JNTO）](https://www.jnto.go.jp/news/press/)によると、2026年10月の訪日外客数（速報値）は391万2500人で、単月として過去最高でした」→ 期間・出典・速報の3点が揃っている。",
+       "Good example: \"According to [JNTO](https://www.jnto.go.jp/news/press/), inbound visitors in October 2026 (provisional) numbered 3.91 million, the highest single-month figure\" → period, source and provisional status all stated."
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "どの統計を選ぶか：記事の目的で決める",
+     "Which statistics to choose: decide by article purpose"
+    ],
+    "b": [
+     {
+      "p": [
+       "3つの情報源は、それぞれ得意分野が違います。記事で何を伝えたいかによって、使い分けます。",
+       "The three sources each have their own strengths. Choose depending on what you want to convey in the article."
+      ]
+     },
+     {
+      "table": {
+       "head": [
+        [
+         "記事の内容",
+         "Article topic"
+        ],
+        [
+         "使う統計",
+         "Statistics to use"
+        ],
+        [
+         "例",
+         "Example"
+        ]
+       ],
+       "rows": [
+        [
+         [
+          "訪日観光のトレンド",
+          "Inbound tourism trends"
+         ],
+         [
+          "[JNTO](https://www.jnto.go.jp/news/press/)",
+          "[JNTO](https://www.jnto.go.jp/news/press/)"
+         ],
+         [
+          "「10月の韓国人観光客は103.5万人」",
+          "\"Korean visitors in October: 1.035 million\""
+         ]
+        ],
+        [
+         [
+          "国内旅行の消費額",
+          "Domestic travel expenditure"
+         ],
+         [
+          "[観光庁](https://www.mlit.go.jp/kankocho/)（消費動向調査）",
+          "[Tourism Agency](https://www.mlit.go.jp/kankocho/) consumption survey"
+         ],
+         [
+          "「2026年Q3の国内旅行消費額」",
+          "\"Q3 2026 domestic travel spending\""
+         ]
+        ],
+        [
+         [
+          "地域別の宿泊者数",
+          "Accommodation by region"
+         ],
+         [
+          "[e-Stat](https://www.e-stat.go.jp/)（宿泊統計）",
+          "[e-Stat](https://www.e-stat.go.jp/) accommodation statistics"
+         ],
+         [
+          "「沖縄県の延べ宿泊者数」",
+          "\"Guest nights in Okinawa\""
+         ]
+        ],
+        [
+         [
+          "旅行会社の動向",
+          "Travel agency trends"
+         ],
+         [
+          "[観光庁](https://www.mlit.go.jp/kankocho/)（旅行業者速報）",
+          "[Tourism Agency](https://www.mlit.go.jp/kankocho/) travel agency reports"
+         ],
+         [
+          "「大手旅行会社の取扱額」",
+          "\"Major company transaction volumes\""
+         ]
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "h": [
+     "ニュースサイト経由でも、元の出典を書く",
+     "Even when via news sites, cite the original source"
+    ],
+    "b": [
+     {
+      "p": [
+       "TravelVoice、TRAICY、観光経済新聞などの業界ニュースサイトは、JNTOや観光庁のデータを早く伝えてくれます。ただし、ブログ記事で引用するときは**元の出典**（JNTOや観光庁）を書き、ニュースサイトの記事にもリンクします。",
+       "Industry news sites such as TravelVoice, TRAICY and Kanko Keizai Shimbun report JNTO and Tourism Agency data quickly. However, when citing in blog articles, write **the original source** (JNTO or Tourism Agency) and also link to the news article."
+      ]
+     },
+     {
+      "p": [
+       "例：「[日本政府観光局（JNTO）](https://www.jnto.go.jp/news/press/)によると、2026年10月の訪日外客数は391万2500人でした（[TravelVoice](https://www.travelvoice.jp/20261118-160889)）」",
+       "Example: \"According to [JNTO](https://www.jnto.go.jp/news/press/), inbound visitors in October 2026 numbered 3.91 million ([TravelVoice](https://www.travelvoice.jp/20261118-160889))\""
+      ]
+     },
+     {
+      "point": [
+       [
+        "ポイント",
+        "Key point"
+       ],
+       [
+        "ニュースサイトを「出典」と書くのは不正確です。ニュースサイトは「報道元」であり、データの「第一次情報源」はJNTOや観光庁です。",
+        "Calling a news site the \"source\" is inaccurate. The news site is where it was reported; the \"primary source\" for the data is JNTO or the Tourism Agency."
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "faq": [
+   [
+    [
+     "公的統計は無料で使えますか？",
+     "Are official statistics free to use?"
+    ],
+    [
+     "はい、記事での引用は自由にできます。ただし、出典を明記し、データを改変しないことが条件です。",
+     "Yes, you can cite them freely in articles. However, you must state the source and not alter the data."
+    ]
+   ],
+   [
+    [
+     "速報と確報の違いは何ですか？",
+     "What is the difference between provisional and confirmed figures?"
+    ],
+    [
+     "速報は推計値で、早く公表されます。確報は後日、精査されたデータです。記事で使うときは、どちらかを明記します。",
+     "Provisional figures are estimates, published quickly. Confirmed figures come later, after review. When using them in articles, state which they are."
+    ]
+   ],
+   [
+    [
+     "どのくらいの頻度でデータは更新されますか？",
+     "How often is data updated?"
+    ],
+    [
+     "JNTOは毎月、観光庁の宿泊統計も毎月、消費動向調査は四半期ごとです。e-Statはデータごとに異なります。",
+     "JNTO publishes monthly, Tourism Agency accommodation statistics monthly, consumption surveys quarterly. e-Stat varies by dataset."
+    ]
+   ],
+   [
+    [
+     "自分のブログに合う統計が見つかりません",
+     "I can't find statistics that fit my blog"
+    ],
+    [
+     "まず記事のテーマを絞り、そのテーマに関連するキーワードでe-Statを検索してみましょう。また、JNTOは国別のデータも公表しています。",
+     "First narrow your article theme and search e-Stat with related keywords. JNTO also publishes data by country."
+    ]
+   ]
+  ],
+  "matome": [
+   [
+    "日本の旅行統計は、[JNTO](https://www.jnto.go.jp/news/press/)、[e-Stat](https://www.e-stat.go.jp/)、[観光庁](https://www.mlit.go.jp/kankocho/)の3つが中心。",
+    "Japan's travel statistics are centred on [JNTO](https://www.jnto.go.jp/news/press/), [e-Stat](https://www.e-stat.go.jp/) and the [Tourism Agency](https://www.mlit.go.jp/kankocho/)."
+   ],
+   [
+    "引用するときは、データの期間・出典・速報か確報かの3点を必ず書く。",
+    "When citing, always state the data period, source and whether provisional or confirmed."
+   ],
+   [
+    "ニュースサイト経由で知ったデータでも、元の第一次情報源を明記する。",
+    "Even when data comes via news sites, cite the original primary source."
+   ]
+  ],
+  "sources": [
+   "jnto",
+   "estat",
+   "mlit",
+   "tvin_oct",
+   "tvout_oct"
+  ],
+  "related": [
+   "what-is-affiliate",
+   "blog-pv-guide",
+   "market-size"
+  ],
+  "updated_at": "2026-12-06",
+  "update_log": [
+   {
+    "date": "2026-12-06",
+    "public": {
+     "ja": "初版を公開",
+     "en": "First published"
+    },
+    "internal_note": {
+     "ja": "初版を作成。JNTO・e-Stat・観光庁の3つの情報源を整理。JNTOの2026年10月データ（tvin_oct/tvout_oct経由）を引用例として使用。速報/確報の区別、公表の遅れ、出典表記のルールを記載。",
+     "en": "First version. Organised three sources: JNTO, e-Stat and Tourism Agency. Used October 2026 JNTO data (via tvin_oct/tvout_oct) as citation examples. Explained provisional/confirmed distinction, publication lag and citation rules."
+    }
+   }
+  ],
+  "review_status": "draft",
+  "icon": "chart",
+  "image_brief": {
+   "biome": "city",
+   "gender": "woman",
+   "device": "laptop",
+   "action": "a travel blogger reviewing statistical charts on the laptop screen in a modern office setting"
+  }
  }
 ]
