@@ -71,6 +71,15 @@ test('forbidden files, validator errors and deleted articles are rejected', () =
   assert.equal(run({ newArticles: renamed }).decision, 'reject');
 });
 
+test('a scheduled article (publish_at in the future) does not count toward the weekly cap', () => {
+  const now = new Date('2026-12-08T12:00:00Z');
+  const scheduled = { ...article('scheduled', '2026-12-10'), publish_at: '2026-12-10' };
+  const liveOne = article('live', '2026-12-08');
+  assert.deepEqual(publishedLastWeek([scheduled, liveOne], now).map((a) => a.slug), ['live']);
+  assert.deepEqual(publishedLastWeek([scheduled], now), [], 'not published yet → not counted');
+  assert.deepEqual(publishedLastWeek([scheduled], new Date('2026-12-10T12:00:00Z')).map((a) => a.slug), ['scheduled'], 'counts once its day arrives');
+});
+
 test('a catch-up run must use the requested publication date', () => {
   const a = article('catch-up', '2026-12-05'); // article() puts its date in update_log[0]
   const input = { task: 'writer', baseArticles: stable, newArticles: [...stable, a] };

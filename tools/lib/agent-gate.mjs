@@ -50,9 +50,14 @@ export const firstPublished = (a) => {
 };
 const daysAgo = (iso, now) => (now - new Date(`${iso}T00:00:00Z`)) / 86400000;
 
-/** Статьи, впервые опубликованные за последние 7 дней. */
+/** Сегодня в Японии: лимиты и расписание считаются по JST, а CI работает в UTC. */
+const jstDate = (now = new Date()) => new Date(now.getTime() + 9 * 3600_000).toISOString().slice(0, 10);
+/** Статья уже видна на сайте: без publish_at — сразу, с ним — с этого дня (запланированные ещё не опубликованы). */
+const live = (a, now) => !a.publish_at || a.publish_at <= jstDate(now);
+
+/** Статьи, впервые опубликованные за последние 7 дней (запланированные в будущем не считаются). */
 export const publishedLastWeek = (articles, now = new Date()) =>
-  articles.filter((a) => { const d = firstPublished(a); return d && daysAgo(d, now) < 7; });
+  articles.filter((a) => live(a, now)).filter((a) => { const d = firstPublished(a); return d && daysAgo(d, now) < 7; });
 
 /**
  * Темы, которые писатель имеет право взять: одобренные человеком (ready/approved) плюс — если в policy.yaml

@@ -6910,10 +6910,10 @@
    "device": "phone",
    "action": "researching ski resort options on smartphone at cozy indoor setting"
   },
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-09",
   "update_log": [
    {
-    "date": "2026-12-05",
+    "date": "2026-12-09",
     "public": {
      "ja": "初版を公開",
      "en": "First published"
@@ -6925,7 +6925,8 @@
    }
   ],
   "review_status": "draft",
-  "icon": "snowflake"
+  "icon": "snowflake",
+  "publish_at": "2026-12-09"
  },
  {
   "slug": "travel-blog-data-sources",
@@ -7464,10 +7465,10 @@
    "market-size",
    "inbound-market-strategy"
   ],
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-10",
   "update_log": [
    {
-    "date": "2026-12-06",
+    "date": "2026-12-10",
     "public": {
      "ja": "初版を公開",
      "en": "First published"
@@ -7485,7 +7486,8 @@
    "gender": "woman",
    "device": "laptop",
    "action": "a travel blogger reviewing statistical charts on the laptop screen in a modern office setting"
-  }
+  },
+  "publish_at": "2026-12-10"
  },
  {
   "slug": "inbound-market-strategy",

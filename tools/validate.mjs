@@ -24,6 +24,14 @@ for (const a of articles) {
   // Категория должна быть из реестра: 2026-12-08 writer придумал "niche", сборка прошла, а обложка упала
   // с TypeError (tools/featured-image/generate.mjs искала цвет по id).
   if (!catIds.has(a.category)) e(`category «${a.category}» нет в content/categories.json (есть: ${[...catIds].join(', ')})`);
+  // Запланированная публикация (publish_at): сайт скрывает статью до этого дня (astro/src/data/content.ts).
+  if (a.publish_at != null) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(a.publish_at)) e(`publish_at: нужен формат ГГГГ-ММ-ДД (${a.publish_at})`);
+    else {
+      const first = (a.update_log || []).map(l => l.date).sort()[0] ?? a.updated_at;
+      if (a.publish_at < first) e(`publish_at (${a.publish_at}) раньше первой публикации (${first})`);
+    }
+  }
   for (const f of ['title', 'eyebrow', 'answer_first']) if (a[f] != null && !isText(a[f])) e(`${f}: нужен текст на обоих языках (ja и en)`);
   if (!Array.isArray(a.faq) || !a.faq.every(isTextPair)) e('faq: каждый элемент должен быть парой [вопрос, ответ], оба — текст на обоих языках');
   if (!Array.isArray(a.matome) || !a.matome.every(isText)) e('matome: каждый пункт должен быть текстом на обоих языках');

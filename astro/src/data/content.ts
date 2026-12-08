@@ -70,6 +70,8 @@ export interface Article {
   sources?: string[];
   related?: string[];
   updated_at: string;
+  /** Scheduled publishing: the article is hidden from the build until this date (JST). See deploy.yml's daily rebuild. */
+  publish_at?: string;
   update_log: UpdateLogEntry[];
   review_status?: string;
   icon?: string;
@@ -92,9 +94,17 @@ async function load<T>(name: string, local: unknown): Promise<T> {
   return data;
 }
 
-export const articles = (await load<Article[]>('articles', articlesRaw)).slice();
+/** Today in Japan, YYYY-MM-DD: the site publishes on JST dates, while the build runs in UTC. */
+export const jstToday = () => new Date(Date.now() + 9 * 3600_000).toISOString().slice(0, 10);
+
+export const articles = (await load<Article[]>('articles', articlesRaw)).slice()
+  // Запланированные статьи (publish_at в будущем) не попадают в сборку вообще: ни страницы, ни sitemap, ни списков.
+  // День в Японии: сайт публикует по JST, а сборка идёт в UTC. Ежедневный cron в deploy.yml пересобирает сайт,
+  // так что в день publish_at статья появляется сама.
+  .filter((a) => !a.publish_at || a.publish_at <= jstToday());
 export const categories = await load<Category[]>('categories', categoriesRaw);
 export const glossary = await load<Term[]>('glossary', glossaryRaw);
+
 /** Stable anchor id for a term on /glossary/, from its English name: "Sub ID" -> "sub-id". */
 export const termId = (t: Term) =>
   t.term_en.toLowerCase().replace(/\(.*?\)/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
