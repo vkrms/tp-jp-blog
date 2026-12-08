@@ -1,6 +1,6 @@
-// Build the site from content/ and rsync it to Hostinger (tools/deploy.sh). Runs on pushes to main that touch the
-// site, after agent merges (started by agent.yml), manually, or on the daily cron that publishes scheduled articles
-// (`publish_at` in content/articles.json — hidden from the build until their day, astro/src/data/content.ts).
+# Build the site from content/ and rsync it to Hostinger (tools/deploy.sh). Runs on pushes to main that touch the
+# site, after agent merges (started by agent.yml), manually, or on the daily cron that publishes scheduled articles
+# (`publish_at` in content/articles.json — hidden from the build until their day, astro/src/data/content.ts).
 name: deploy
 on:
   push:
