@@ -2068,8 +2068,8 @@
      },
      {
       "p": [
-       "サイラス・シェパード氏が、あるサイトで28日間オプトアウトして比べた実験では、AI機能での表示は全体のおよそ10%、クリック率は約0.9%（サイト全体は約0.4%）と推定されました。",
-       "In an experiment by Cyrus Shepard, a site opted out for 28 days and was then switched back. AI features accounted for about 10% of impressions, with a click-through rate of about 0.9% against about 0.4% site-wide."
+       "[サイラス・シェパード氏の実験](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/)では、あるサイトで28日間オプトアウトして比べた結果、AI機能での表示は全体のおよそ10%、クリック率は約0.9%（サイト全体は約0.4%）と推定されました。",
+       "In [an experiment by Cyrus Shepard](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/), a site opted out for 28 days and was then switched back. AI features accounted for about 10% of impressions, with a click-through rate of about 0.9% against about 0.4% site-wide."
       ]
      },
      {
@@ -2140,8 +2140,8 @@
      },
      {
       "p": [
-       "鈴木謙一さんのブログによると、日本語版のドキュメントは、この時点ではまだ更新されていません（記事は鈴木さんによる翻訳です）。",
-       "According to Kenichi Suzuki’s blog, the Japanese version of the documents had not been updated yet; the post relies on his own translation."
+       "[鈴木謙一さんのブログ](https://www.suzukikenichi.com/blog/human-review-for-ai-articles-no-fake-experts-google-reinforces-content-trustworthiness/)によると、日本語版のドキュメントは、この時点ではまだ更新されていません（記事は鈴木さんによる翻訳です）。",
+       "According to [Kenichi Suzuki’s blog](https://www.suzukikenichi.com/blog/human-review-for-ai-articles-no-fake-experts-google-reinforces-content-trustworthiness/), the Japanese version of the documents had not been updated yet; the post relies on his own translation."
       ]
      }
     ]
@@ -2154,8 +2154,8 @@
     "b": [
      {
       "p": [
-       "2026年のSearch Central Live（バルセロナ）で、ジョン・ミューラー氏は、リスト記事（比較や「おすすめ」）はそれ自体がスパムではないが、**価値を加える必要がある**と話しました。",
-       " At Search Central Live in Barcelona in 2026, John Mueller said listicles (comparisons and “best of” lists) are not spam in themselves, but **they need to add value**."
+       "2026年のSearch Central Live（バルセロナ）で、[ジョン・ミューラー氏は、リスト記事や大量のAIコンテンツは長続きしない](https://www.suzukikenichi.com/blog/john-mueller-interview-seo-shortcuts-like-listicles-and-mass-ai-content-dont-last/)と述べました。リスト記事（比較や「おすすめ」）はそれ自体がスパムではないが、**価値を加える必要がある**と話しています。",
+       "At Search Central Live in Barcelona in 2026, [John Mueller said listicles and mass AI content don't last](https://www.suzukikenichi.com/blog/john-mueller-interview-seo-shortcuts-like-listicles-and-mass-ai-content-dont-last/). He said listicles (comparisons and “best of” lists) are not spam in themselves, but **they need to add value**."
       ]
      },
      {
@@ -2206,8 +2206,8 @@
      "Are AI-written articles marked down?"
     ],
     [
-     "鈴木さんの解説によると、Googleは、AIコンテンツを公開前に人が確認することを求めています。AIで作ったこと自体を禁じているわけではありません。",
-     "In Suzuki’s summary, Google asks for human review before publishing. It does not forbid using AI as such."
+     "[鈴木さんの解説](https://www.suzukikenichi.com/blog/human-review-for-ai-articles-no-fake-experts-google-reinforces-content-trustworthiness/)によると、Googleは、AIコンテンツを公開前に人が確認することを求めています。AIで作ったこと自体を禁じているわけではありません。",
+     "In [Suzuki’s summary](https://www.suzukikenichi.com/blog/human-review-for-ai-articles-no-fake-experts-google-reinforces-content-trustworthiness/), Google asks for human review before publishing. It does not forbid using AI as such."
     ]
    ],
    [
@@ -2245,7 +2245,7 @@
    "travel-blog-income",
    "ai-travel-planning"
   ],
-  "updated_at": "2026-11-09",
+  "updated_at": "2026-12-08",
   "update_log": [
    {
     "date": "2026-11-09",
@@ -2256,6 +2256,17 @@
     "internal_note": {
      "ja": "初版を作成。鈴木謙一さんのブログ（2026年10月〜11月の記事）にもとづく。Googleの一次ドキュメントは未確認。",
      "en": "First version based on Kenichi Suzuki’s posts (Oct–Nov 2026). Google’s primary documents are not yet checked."
+    }
+   },
+   {
+    "date": "2026-12-08",
+    "public": {
+     "ja": "出典リンクを追加",
+     "en": "Added source links"
+    },
+    "internal_note": {
+     "ja": "鈴木謙一さんのブログへのリンクを追加：suzctr (Cyrus Shepard実験、CTRデータ)、suzhr (Google人間確認要求)、suzmu (John Muellerインタビュー、リスト記事)",
+     "en": "Added links to Kenichi Suzuki’s blog: suzctr (Cyrus Shepard experiment, CTR data), suzhr (Google human review requirement), suzmu (John Mueller interview, listicles)"
     }
    }
   ],
