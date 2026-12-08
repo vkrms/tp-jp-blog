@@ -411,6 +411,85 @@
    "score": 9
   },
   {
+   "keyword": "冬 国内旅行 おすすめ アフィリエイト",
+   "topic": "冬国内旅行で稼ぐ：アフィリエイターが選ぶべきスキー・温泉・体験ツアー",
+   "intent": "冬の国内旅行ブログを書く際に、アフィリエイトで稼げる商品を選びたい。スキー、温泉、体験ツアーなど複数の冬の旅行商品があるが、どれが成約しやすく単価が高いか知りたい。段階別（初心者・中級・上級ブロガー）での推奨商品の違いも知りたい。",
+   "status": "proposed",
+   "origin": "agent",
+   "demand_estimate": "12月の冬旅行シーズン。Google提案に「冬 国内旅行」「おすすめ」「スキー」「温泉」。検索結果：10以上のサイト（JTB、旅行コラム、ブログ、観光地公式サイト）。冬国内旅行は季節性が強く、スキー場・温泉が重要検索ワード。北海道（スキー）、伊豆・箱根（温泉）、沖縄（暖かい）が人気。",
+   "serp_gap": "結果は『おすすめ目的地』『温泉地ランキング』『スキー場ガイド』という分散した情報。旅行ブロガー向けに『どの冬の旅行商品が成約しやすいか』『単価の違い』『成約率』を比較したコンテンツがない。複数の目的地・体験を軸に『どれをブログで紹介すべきか』という優先順位の指針もない。",
+   "angle": "JAO 2025調査から旅行カテゴリー別の成約率・単価データを提示（スキーツアー vs 温泉宿 vs 体験ツアー）。TRAICY（tr1-tr11）のスキー関連航空券セール情報で、実際に需要があるスキー目的地を列挙。JNTO出国者データ（tvout/tvin）から12月の冬旅行需要パターンを説明。ブロガーの段階別（月PV 1-10万、10-50万、50万+）に『どの冬商品を優先すべきか』を具体的にアドバイス。",
+   "evidence": [
+    {
+     "query": "冬 国内旅行 おすすめ",
+     "urls": [
+      "https://www.jtb.co.jp/season/winter/",
+      "https://www.tour.ne.jp/j_special/ranking/index_win/",
+      "https://tobutoptours.jp/column/all/newyears-holidays001/",
+      "https://www.tabikobo.com/tabi-pocket/japan/article56656.html",
+      "https://newt.net/jpn/mag-844134973.html"
+     ],
+     "checked_at": "2026-12-08"
+    },
+    {
+     "query": "冬旅行 スキー温泉 おすすめ 2026",
+     "urls": [
+      "https://www.jtb.co.jp/kokunai/promotion/theme/ski/",
+      "https://ski.bigs.jp/article/gelaende/2124.html",
+      "https://www.jre-travel.com/seasonal/ski/onsen/",
+      "https://www.travel-inn.co.jp/ski/ski-navi/onsen-ski/"
+     ],
+     "checked_at": "2026-12-08"
+    }
+   ],
+   "sources_planned": [
+    "jao25",
+    "tvout",
+    "tvin",
+    "tr1",
+    "tr2",
+    "tr11"
+   ],
+   "score": 8
+  },
+  {
+   "keyword": "一人旅 初心者 体験 ツアー 選び方",
+   "topic": "一人旅初心者向けの体験・ツアー選び：ブログで紹介しやすい商品の見つけ方",
+   "intent": "一人旅を始める初心者読者に向けて、ブログで紹介しやすい体験・ツアーを探している。どんな商品が初心者に売れやすいか、成約率が高いか、また安全性が心配な読者にどう紹介すればいいか知りたい。",
+   "status": "proposed",
+   "origin": "agent",
+   "demand_estimate": "通年の需要。Google提案に「一人旅 初心者」「コツ」「体験」「ツアー」「安心」。検索結果：9以上のサイト（旅ブログ、メディア、ツアー会社）。複数のバリエーション（女性向け、男性向け、安全、怖い、など）があり検索需要は継続的。",
+   "serp_gap": "結果は『安心して旅するコツ』『不安の解決方法』『計画立て方』という初心者向けガイド。『ブロガーが紹介しやすい体験・ツアー商品』『初心者ターゲットの成約率』『単価』の情報がない。ツアー会社の一般的なツアーリストと個人ブログの体験記が混在し、『初心者向けに紹介する際の判断軸』がない。",
+   "angle": "JAO 2025調査から体験・ツアーカテゴリーの成約率・単価・ユーザー層を提示。A8キャンペーン（a8camp）で実際に募集中の一人旅向けツアーを列挙。初心者一人旅ブロガーが紹介すべき『安全性』『サポート充実度』『安心感』が高いツアーの属性を定義。旅行ブロガーの段階別（新規 1-3ヶ月、成長期 3-12ヶ月）に『初心者ターゲットに売りやすいツアーのタイプ』を具体的にアドバイス。",
+   "evidence": [
+    {
+     "query": "一人旅 初心者 コツ",
+     "urls": [
+      "https://www.ikyu.com/concierge/62763",
+      "https://note.com/yuru_solotravel/n/n3c38eac5904c",
+      "https://note.com/harunatravel/n/n789f93b51f48",
+      "https://solotravel-japan.blog/first-solo-travel-tips/",
+      "https://nexthokuou.com/woman-solo-travel-begginer"
+     ],
+     "checked_at": "2026-12-08"
+    },
+    {
+     "query": "一人旅 体験 ツアー 初心者",
+     "urls": [
+      "https://www.1-tabi.com/tabi/tabi2.html",
+      "https://ganginoyado-machinoie.com/hitoritabi-yarikata/",
+      "https://tabi-tips.com/866/"
+     ],
+     "checked_at": "2026-12-08"
+    }
+   ],
+   "sources_planned": [
+    "jao25",
+    "a8camp"
+   ],
+   "score": 8
+  },
+  {
    "keyword": "ふるさと納税 旅行 返礼品 選び方",
    "topic": "ふるさと納税の旅行返礼品：年末に活用して得する選び方とアフィリエイトの視点",
    "intent": "ふるさと納税で旅行関連の返礼品を選びたい。宿泊券、ツアー、体験など、旅行ブロガーがどう選べばいいか、また読者に紹介しやすい返礼品を知りたい。",
