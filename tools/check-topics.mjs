@@ -22,7 +22,9 @@ try {
   if (items.length) {
     let messages = buildMessages(items, excluded);
     for (let attempt = 1; ; attempt++) {
-      const { content } = await chat({ model: MODEL, messages, temperature: 0, max_tokens: 3000, title: 'seo-blog-topics', json: true });
+      const r = await chat({ model: MODEL, messages, temperature: 0, max_tokens: 3000, title: 'seo-blog-topics', json: true });
+      check.model = r.model; // могла ответить fallback-модель
+      const { content } = r;
       try { check.findings = parseFindings(content); break; }
       catch (e) {
         if (attempt >= 2) throw new Error(`ответ модели не JSON: ${e.message}`);

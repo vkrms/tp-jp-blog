@@ -53,7 +53,9 @@ try {
     // Модель иногда отдаёт невалидный JSON (неэкранированные кавычки в цитатах): JSON-режим и один повтор.
     let messages = buildMessages(figures, pages);
     for (let attempt = 1; ; attempt++) {
-      const { content, usage } = await chat({ model: MODEL, messages, temperature: 0, max_tokens: 6000, title: 'seo-blog-verify', json: true });
+      const r = await chat({ model: MODEL, messages, temperature: 0, max_tokens: 6000, title: 'seo-blog-verify', json: true });
+      check.model = r.model; // могла ответить fallback-модель
+      const { content, usage } = r;
       try { check.results = parseResults(content); check.cost_usd = usage?.cost ?? null; break; }
       catch (e) {
         if (attempt >= 2) throw new Error(`ответ модели не JSON: ${e.message}`);

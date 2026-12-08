@@ -23,7 +23,9 @@ try {
   if (proposals.length) {
     let messages = buildMessages(proposals, articles);
     for (let attempt = 1; ; attempt++) {
-      const { content } = await chat({ model: MODEL, messages, temperature: 0, max_tokens: 1500, title: 'seo-blog-overlap', json: true });
+      const r = await chat({ model: MODEL, messages, temperature: 0, max_tokens: 1500, title: 'seo-blog-overlap', json: true });
+      check.model = r.model; // могла ответить fallback-модель
+      const { content } = r;
       try { check.findings = parseFindings(content); break; }
       catch (e) {
         if (attempt >= 2) throw new Error(`ответ модели не JSON: ${e.message}`);

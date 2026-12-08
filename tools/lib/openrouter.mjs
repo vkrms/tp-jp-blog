@@ -43,19 +43,69 @@ export function registerCitations(article, urls, citations) {
   return added;
 }
 
-// chat(): возвращает { content, usage, citations: [{url,title,content}], searches }
-export async function chat({ model, messages, temperature = 0.4, max_tokens = 6000, web = false, title = 'seo-blog', json = false }) {
-  const body = { model, messages, temperature, max_tokens, usage: { include: true } };
-  if (json) body.response_format = { type: 'json_object' }; // ответ — только JSON (если модель/провайдер поддерживает)
-  if (web) { body.tools = [webTool()]; body.max_tool_calls = 10; }
+// chat(): возвращает { content, usage, citations: [{url,title,content}], searches, model }
+//
+// Сбои провайдера — обычное дело: OpenRouter отвечает «temporarily rate-limited upstream» (429) на
+// claude-sonnet-4.5, и на этом ломались проверки цифр и пересечения тем (2026-12-08: два запуска ушли в hold).
+// Поэтому запрос повторяется с паузой, а если модель так и не ответила — пробуем fallback-модель
+// (env OPENROUTER_FALLBACK_MODELS, по умолчанию haiku). В ответе возвращается фактически ответившая модель.
+const RETRY_STATUS = new Set([408, 409, 425, 429, 500, 502, 503, 504, 529]);
+
+/** Можно ли повторить запрос: 429/5xx и сетевой сбой (status 0). 400/401/403/404 повторять бессмысленно. */
+export const isRetryable = (status) => status === 0 || RETRY_STATUS.has(status);
+
+/** Пауза перед повтором, мс: 0.5s, 1s, 2s… до 8s (без джиттера — для тестов). */
+export const backoffMs = (attempt) => Math.min(8000, 500 * 2 ** Math.max(0, attempt - 1));
+
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+/** Цепочка моделей: основная, затем fallback-и из env (по умолчанию — haiku), без повторов. */
+export function modelChain(model) {
+  const extra = (process.env.OPENROUTER_FALLBACK_MODELS ?? 'anthropic/claude-haiku-4.5')
+    .split(',').map((s) => s.trim()).filter((m) => m && m !== model);
+  return [model, ...extra];
+}
+
+/** Один запрос к выбранной модели. Бросает ошибку со свойством status (0 — сеть/пустой ответ). */
+async function once({ model, body, title }) {
   const res = await fetch('https://openrouter.ai/api/v1/chat/completions', {
     method: 'POST',
     headers: { Authorization: `Bearer ${apiKey()}`, 'Content-Type': 'application/json', 'X-Title': title },
-    body: JSON.stringify(body),
+    body: JSON.stringify({ ...body, model }),
   });
-  const j = await res.json();
+  const j = await res.json().catch(() => null);
+  if (!res.ok) {
+    const err = new Error(j?.error?.message ?? `HTTP ${res.status}`);
+    err.status = res.status;
+    throw err;
+  }
   const msg = j?.choices?.[0]?.message;
-  if (!msg?.content) throw new Error(`no response: ${JSON.stringify(j).slice(0, 500)}`);
+  if (!msg?.content) {
+    const err = new Error(`no response: ${JSON.stringify(j).slice(0, 500)}`);
+    err.status = 0;
+    throw err;
+  }
   const citations = (msg.annotations || []).filter((a) => a.type === 'url_citation' && a.url_citation?.url).map((a) => ({ url: a.url_citation.url, title: a.url_citation.title || '', content: a.url_citation.content || '' }));
-  return { content: msg.content, usage: j.usage || {}, citations, searches: j.usage?.server_tool_use_details?.web_search_requests || 0 };
+  return { content: msg.content, usage: j.usage || {}, citations, searches: j.usage?.server_tool_use_details?.web_search_requests || 0, model };
+}
+
+export async function chat({ model, messages, temperature = 0.4, max_tokens = 6000, web = false, title = 'seo-blog', json = false }) {
+  const body = { messages, temperature, max_tokens, usage: { include: true } };
+  if (json) body.response_format = { type: 'json_object' }; // ответ — только JSON (если модель/провайдер поддерживает)
+  if (web) { body.tools = [webTool()]; body.max_tool_calls = 10; }
+  const tries = Math.max(1, Number(process.env.OPENROUTER_ATTEMPTS || 3));
+  let last;
+  for (const m of modelChain(model)) {
+    if (m !== model) console.error(`openrouter: ${model} не ответила (${last?.status ?? '?'}: ${String(last?.message ?? '').slice(0, 90)}), пробую ${m}`);
+    for (let attempt = 1; attempt <= tries; attempt++) {
+      try {
+        return await once({ model: m, body, title });
+      } catch (e) {
+        last = e;
+        if (!isRetryable(e.status ?? 0)) throw e;
+        if (attempt < tries) await sleep(backoffMs(attempt) + Math.floor(Math.random() * 250));
+      }
+    }
+  }
+  throw last;
 }
