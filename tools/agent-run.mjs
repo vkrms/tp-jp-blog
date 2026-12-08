@@ -32,7 +32,10 @@ export function fetchDomains() {
 function registrySection() {
   try {
     const { sources } = JSON.parse(read('content/sources.json'));
-    const lines = sources.map((s) => `- ${s.id} [${s.type}] ${s.name?.ja ?? s.name?.en ?? ''}`);
+    const lines = sources.map((s) => {
+      const note = s.note ? `\n    ↳ ${s.note}` : '';
+      return `- ${s.id} [${s.type}] ${s.name?.ja ?? s.name?.en ?? ''}${note}`;
+    });
     return [
       '## Реестр источников — единственная база фактов (`content/sources.json`)',
       '',
@@ -43,6 +46,7 @@ function registrySection() {
       ...lines,
       '',
       '`sources_planned` в записи очереди — только id из этого списка, и только те, что реально закроют угол темы.',
+      'Строки «↳» — правила использования источника (как подписывать, что нельзя копировать). Они обязательны.',
     ].join('\n');
   } catch {
     return '';

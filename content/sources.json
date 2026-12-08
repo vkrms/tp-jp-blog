@@ -23,6 +23,10 @@
   "seo": [
    "SEO専門ブログ",
    "SEO blog"
+  ],
+  "platform": [
+   "プラットフォーム公式情報",
+   "Platform (official)"
   ]
  },
  "sources": [
@@ -325,6 +329,229 @@
    "url": "https://www.suzukikenichi.com/blog/well-written-alt-text-is-still-key-to-getting-the-most-seo-value-out-of-images/",
    "published": "2024-09-24",
    "type": "seo"
+  },
+  {
+   "id": "mlit",
+   "name": {
+    "ja": "観光庁（国土交通省）",
+    "en": "Japan Tourism Agency (MLIT)"
+   },
+   "url": "https://www.mlit.go.jp/kankocho/",
+   "published": null,
+   "type": "gov"
+  },
+  {
+   "id": "jnto",
+   "name": {
+    "ja": "日本政府観光局（JNTO）報道発表",
+    "en": "JNTO press releases"
+   },
+   "url": "https://www.jnto.go.jp/news/press/",
+   "published": null,
+   "type": "gov",
+   "note": "В тексте всегда подписывать «日本政府観光局(JNTO)», а не просто JNTO."
+  },
+  {
+   "id": "estat",
+   "name": {
+    "ja": "e-Stat（政府統計の総合窓口）",
+    "en": "e-Stat (portal of official Japanese statistics)"
+   },
+   "url": "https://www.e-stat.go.jp/",
+   "published": null,
+   "type": "gov",
+   "note": "Данные отстают примерно на 2 месяца — указывать период данных, а не дату публикации."
+  },
+  {
+   "id": "isa",
+   "name": {
+    "ja": "出入国在留管理庁（ISA）報道発表",
+    "en": "Immigration Services Agency of Japan (ISA) press releases"
+   },
+   "url": "https://www.moj.go.jp/isa/publications/press/",
+   "published": null,
+   "type": "gov",
+   "note": "Если цифра из 速報 — отмечать, что это предварительные данные (速報値)."
+  },
+  {
+   "id": "meti26",
+   "name": {
+    "ja": "経済産業省 報道発表（2026年10月21日）",
+    "en": "METI press release (2026-10-21)"
+   },
+   "url": "https://www.meti.go.jp/press/2026/10/20261021001.html",
+   "published": "2026-10-21",
+   "type": "gov",
+   "note": "URL привязан к конкретному выпуску 2026 года: у следующего релиза будет другой адрес, постоянной ссылкой не считать."
+  },
+  {
+   "id": "soumu",
+   "name": {
+    "ja": "総務省 情報通信統計データベース",
+    "en": "MIC Communications Usage Trend Survey"
+   },
+   "url": "https://www.soumu.go.jp/johotsusintokei/",
+   "published": null,
+   "type": "gov"
+  },
+  {
+   "id": "nta",
+   "name": {
+    "ja": "国税庁 タックスアンサー（所得税）",
+    "en": "NTA Tax Answer (income tax)"
+   },
+   "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1900.htm",
+   "published": null,
+   "type": "gov",
+   "note": "⚠ Тема налогов исключена из проекта (content/rules.json → excluded_topics): источник только для контекста, статьи про налоги и доход не пишем."
+  },
+  {
+   "id": "jata",
+   "name": {
+    "ja": "日本旅行業協会（JATA）",
+    "en": "Japan Association of Travel Agents (JATA)"
+   },
+   "url": "https://www.jata-net.or.jp/",
+   "published": null,
+   "type": "assoc",
+   "note": "Цифры сверять с первоисточником (JATA часто пересказывает JNTO / 観光庁)."
+  },
+  {
+   "id": "tourism",
+   "name": {
+    "ja": "観光統計ポータル（tourism.jp）",
+    "en": "Tourism statistics portal (tourism.jp)"
+   },
+   "url": "https://www.tourism.jp/tourism-statistics/",
+   "published": null,
+   "type": "assoc",
+   "note": "Цифры сверять с первоисточником."
+  },
+  {
+   "id": "jtbnews",
+   "name": {
+    "ja": "JTB ニュースリリース",
+    "en": "JTB newsroom"
+   },
+   "url": "https://www.jtbcorp.jp/jp/newsroom/",
+   "published": null,
+   "type": "research",
+   "note": "Это прогноз компании — в тексте писать «JTB予測», не как установленный факт."
+  },
+  {
+   "id": "jtbf",
+   "name": {
+    "ja": "日本交通公社（JTBF）",
+    "en": "Japan Travel Bureau Foundation (JTBF)"
+   },
+   "url": "https://www.jtb.or.jp/",
+   "published": null,
+   "type": "assoc"
+  },
+  {
+   "id": "mmd",
+   "name": {
+    "ja": "MMD研究所",
+    "en": "MMD Laboratory"
+   },
+   "url": "https://mmdlabo.jp/",
+   "published": null,
+   "type": "research",
+   "note": "Цифры пересказывать со ссылкой на страницу; графики и диаграммы не копировать."
+  },
+  {
+   "id": "twatch",
+   "name": {
+    "ja": "トラベル Watch（Impress）",
+    "en": "Travel Watch (Impress)"
+   },
+   "url": "https://travel.watch.impress.co.jp/",
+   "published": null,
+   "type": "news"
+  },
+  {
+   "id": "kknews",
+   "name": {
+    "ja": "観光経済新聞",
+    "en": "Kanko Keizai Shimbun"
+   },
+   "url": "https://www.kankokeizai.com/",
+   "published": null,
+   "type": "news"
+  },
+  {
+   "id": "jwing",
+   "name": {
+    "ja": "JWing（旅行業界ニュース）",
+    "en": "JWing (travel industry news)"
+   },
+   "url": "https://www.jwing.net/",
+   "published": null,
+   "type": "news"
+  },
+  {
+   "id": "gsb",
+   "name": {
+    "ja": "Google Search Central Blog（日本語）",
+    "en": "Google Search Central Blog (Japanese)"
+   },
+   "url": "https://developers.google.com/search/blog?hl=ja",
+   "published": null,
+   "type": "seo"
+  },
+  {
+   "id": "webtan",
+   "name": {
+    "ja": "Web担当者Forum（Impress）",
+    "en": "Web Tanto-sha Forum (Impress)"
+   },
+   "url": "https://webtan.impress.co.jp/",
+   "published": null,
+   "type": "news",
+   "note": "Отделять спонсорские материалы от редакционных: на рекламные статьи как на источник не ссылаться."
+  },
+  {
+   "id": "ayudante",
+   "name": {
+    "ja": "AYUDANTE（SEOコラム）",
+    "en": "AYUDANTE SEO column"
+   },
+   "url": "https://ayudante.jp/column/seo/",
+   "published": null,
+   "type": "seo",
+   "note": "Брать кейсы с данными, а не статьи-рекламу услуг."
+  },
+  {
+   "id": "dentsu",
+   "name": {
+    "ja": "電通「日本の広告費」",
+    "en": "Dentsu 'Japanese Advertising Expenditure'"
+   },
+   "url": "https://www.dentsu.co.jp/knowledge/ad_cost/",
+   "published": null,
+   "type": "research"
+  },
+  {
+   "id": "womj",
+   "name": {
+    "ja": "WOMマーケティング協議会 ガイドライン",
+    "en": "Word of Mouth Marketing Association Japan guidelines"
+   },
+   "url": "https://womj.jp/guideline/",
+   "published": null,
+   "type": "assoc",
+   "note": "⚠ Тема маркировки рекламы (ステマ規制) исключена (excluded_topics): только контекст, не источник для статей."
+  },
+  {
+   "id": "note",
+   "name": {
+    "ja": "note 公式ブログ・お知らせ",
+    "en": "note official blog / announcements"
+   },
+   "url": "https://note.jp/",
+   "published": null,
+   "type": "platform",
+   "note": "Помечать как 自社発表 (официальное заявление платформы), не как независимую оценку."
   }
  ]
 }
