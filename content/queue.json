@@ -334,6 +334,106 @@
    ],
    "score": 7,
    "reason": "Нет tier 1 источников про классификацию поисковых запросов (Do/Know/Go/Buy query types) и методологию keyword research для блогов. JAO 2025 про доходы аффилиатов, не про SEO методологию. Writer 2026-12-08."
+  },
+  {
+   "keyword": "Instagram TikTok アフィリエイト 初心者 どちらがいい",
+   "topic": "Instagram vs TikTok：初心者アフィリエイターが選ぶべきSNSプラットフォーム",
+   "intent": "SNSでアフィリエイトを始めたいが、InstagramとTikTokどちらから始めるべきか知りたい。各プラットフォームの稼ぎやすさ、フォロワー増加の速度、成果が出るまでの期間を比較したい。",
+   "status": "idea",
+   "origin": "agent",
+   "demand_estimate": "Google提案に「どちらが稼げる」「初心者」「比較」。検索結果：9以上の異なるサイト（Ameblo, note, 専門家ブログなど）。検索ボリューム安定している（比較クエリは継続検索）。",
+   "serp_gap": "結果は『Instagramが稼げます』『TikTokの方が楽です』という一般的な比較か、テクノロジーサイトの高度な説明。初心者向けの『あなたの目標・性格別に選ぶ実践ガイド』がない。JAO データによる比較（どのプラットフォームの利用者が実際に成果を出しているか）がない。",
+   "angle": "JAO 2025調査をベースに、InstagramとTikTokの比較を3つの軸（学習コスト、成果が出るまでの期間、稼ぎやすさ）で提示。初心者の3段階（1-3ヶ月、3-6ヶ月、6-12ヶ月）での各プラットフォームのメリット・デメリット。A8/もしも/ValueCommerce で実装可能な具体例。最後に『最初はInstagramから始めるべき』という推奨。",
+   "evidence": [
+    {
+     "query": "Instagram TikTok どちらが稼げる アフィリエイト",
+     "urls": [
+      "https://ameblo.jp/docchi-yasui/entry-12949882439.html",
+      "https://www.live-commerce.com/ecommerce-blog/affiliate-tiktok-instagram/",
+      "https://herozz.co.jp/blog/comparison-of-instagram-and-tiktok-earnings/",
+      "https://levela.co.jp/blog/instagram-tiktok-earn/",
+      "https://freelance-meikan.com/freelance/604/blog/1489"
+     ],
+     "checked_at": "2026-12-08"
+    },
+    {
+     "query": "初心者 SNS アフィリエイト どのプラットフォーム",
+     "urls": [
+      "https://www.valuecommerce.ne.jp/stepup/sns_affiliate/",
+      "https://muroyaaffiliate.co.jp/sns-affiliate-asp/",
+      "https://theapps.jp/affiliate-navi/807/"
+     ],
+     "checked_at": "2026-12-08"
+    }
+   ],
+   "sources_planned": [
+    "jao25",
+    "a8camp",
+    "moshimo"
+   ],
+   "score": 9
+  },
+  {
+   "keyword": "ブログ 複数収入源 アフィリエイト以外",
+   "topic": "ブログの複数収入源：アフィリエイト、スポンサー、コンテンツ販売を組み合わせる戦略",
+   "intent": "ブログの収入を安定させるため、複数の源を持ちたい。アフィリエイトだけでなく、スポンサー記事、有料コンテンツ販売などの組み合わせ方を知りたい。各段階での推奨される収入源の配分を知りたい。",
+   "status": "idea",
+   "origin": "agent",
+   "demand_estimate": "Google提案に「複数」「方法」「種類」「戦略」。検索結果：10以上のサイト（個人ブログ、メディア、プラットフォーム）。検索は継続的。",
+   "serp_gap": "結果は『9個の方法を紹介』という一般的なリストか、企業向けのコンサルティング。初心者・ブロガー向けの『成長段階ごとにどの収入源を優先すべきか』という優先順位がない。JAO データによる『実際にどの収入源の組み合わせが最も効果的か』が不明。",
+   "angle": "JAO 2025調査をベースに、ブログの成長段階（1-3ヶ月、3-6ヶ月、6-12ヶ月、1年超）ごとに最適な複数収入源の組み合わせを提示。各段階での推奨比率（例：初期段階はアフィリエイト70%+AdSense30%, 中期段階はアフィリエイト50%+スポンサー30%+コンテンツ販売20% など）。旅行ブログ固有の複数収入源（航空券アフィリエイト、ホテルアフィリエイト、Amazon アフィリエイト、企業案件、オンラインツアー販売）の組み合わせ例。",
+   "evidence": [
+    {
+     "query": "ブログ 複数収入源 アフィリエイト以外",
+     "urls": [
+      "https://affiliateblog.sakura.ne.jp/24423.html",
+      "https://note.com/kei_blogger_/n/nc81f2f79727d",
+      "https://auto-cash-lab.com/blog-income/blog-monetization-methods/",
+      "https://kookenn.co.jp/aff/free-blog.html"
+     ],
+     "checked_at": "2026-12-08"
+    },
+    {
+     "query": "ブログ複数収入源 アフィリエイト スポンサー コンテンツ販売",
+     "urls": [
+      "https://meril.co.jp/handsup/blog-monetization",
+      "https://blogrou.com/top-blogger-income/",
+      "https://blogrou.com/blog-monetization/"
+     ],
+     "checked_at": "2026-12-08"
+    }
+   ],
+   "sources_planned": [
+    "jao25"
+   ],
+   "score": 9
+  },
+  {
+   "keyword": "ふるさと納税 旅行 返礼品 選び方",
+   "topic": "ふるさと納税の旅行返礼品：年末に活用して得する選び方とアフィリエイトの視点",
+   "intent": "ふるさと納税で旅行関連の返礼品を選びたい。宿泊券、ツアー、体験など、旅行ブロガーがどう選べばいいか、また読者に紹介しやすい返礼品を知りたい。",
+   "status": "idea",
+   "origin": "agent",
+   "demand_estimate": "12月は年末ふるさと納税の駆け込み需要ピーク。Google提案に「返礼品」「旅行」「選び方」。検索結果：8以上のサイト。年末年始に限定される季節性がある。",
+   "serp_gap": "結果はふるさと納税サイト（ふるなび、ふるラボ）の公式ページか、一般的なふるさと納税ガイド。『旅行ブロガーの視点で、読者に紹介しやすい返礼品』という角度がない。A8年末キャンペーンとの連動性がない。",
+   "angle": "A8年末特集（a8yearend）をベースに、旅行ブロガーが選ぶべき返礼品（宿泊券>ツアー体験>クレジットカード＆旅行保険）を提示。12月の駆け込み需要と、いつまでセールが続くか。ふるさと納税の返礼品紹介がアフィリエイトとして有効な理由（読者の信頼、高単価）。旅行ブログとの相乗効果（『年末年始の旅行を計画中なら、まずふるさと納税で返礼品をゲット』）。",
+   "evidence": [
+    {
+     "query": "ふるさと納税 旅行 返礼品 選び方",
+     "urls": [
+      "https://www.accesstrade.ne.jp/campaign/endyear24",
+      "https://www.valuecommerce.ne.jp/stepup/category_trend_nouzei/",
+      "https://atsoho.com/blog/furusato-tax-affiliate-earning",
+      "https://koh24.com/furusato-tabi/",
+      "https://jusan-blog.com/hurusatonouzei-affiliate/"
+     ],
+     "checked_at": "2026-12-08"
+    }
+   ],
+   "sources_planned": [
+    "a8yearend"
+   ],
+   "score": 7
   }
  ],
  "blocked_topics": [
