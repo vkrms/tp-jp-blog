@@ -3,6 +3,8 @@ import fs from 'node:fs';
 import { validateFigure } from './lib/figures.mjs';
 const read = p => JSON.parse(fs.readFileSync(new URL('../content/' + p, import.meta.url), 'utf8'));
 const articles = read('articles.json');
+const categories = read('categories.json');
+const catIds = new Set(categories.map(c => c.id));
 const { sources } = read('sources.json');
 const rules = read('rules.json');
 const figureManifest = JSON.parse(fs.readFileSync(new URL('../tools/figures/templates.json', import.meta.url), 'utf8'));
@@ -19,6 +21,9 @@ const text = a => JSON.stringify([a.title, a.answer_first, a.sections, a.faq, a.
 for (const a of articles) {
   const e = m => errors.push(`${a.slug}: ${m}`), w = m => warns.push(`${a.slug}: ${m}`);
   for (const f of rules.required_fields) if (a[f] == null || (Array.isArray(a[f]) && !a[f].length && f !== 'sources')) e(`нет поля ${f}`);
+  // Категория должна быть из реестра: 2026-12-08 writer придумал "niche", сборка прошла, а обложка упала
+  // с TypeError (tools/featured-image/generate.mjs искала цвет по id).
+  if (!catIds.has(a.category)) e(`category «${a.category}» нет в content/categories.json (есть: ${[...catIds].join(', ')})`);
   for (const f of ['title', 'eyebrow', 'answer_first']) if (a[f] != null && !isText(a[f])) e(`${f}: нужен текст на обоих языках (ja и en)`);
   if (!Array.isArray(a.faq) || !a.faq.every(isTextPair)) e('faq: каждый элемент должен быть парой [вопрос, ответ], оба — текст на обоих языках');
   if (!Array.isArray(a.matome) || !a.matome.every(isText)) e('matome: каждый пункт должен быть текстом на обоих языках');

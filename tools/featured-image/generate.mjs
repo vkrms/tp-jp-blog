@@ -292,7 +292,9 @@ async function main() {
   const style = STYLES[styleName];
   const layout = pickLayout(slug, styleName, num('layout'));
 
-  const hex = cats.find((c) => c.id === art.category).c;
+  const cat = cats.find((c) => c.id === art.category);
+  if (!cat) throw new Error(`категория «${art.category}» не найдена в content/categories.json — обложку не сгенерировать (сначала исправь category у статьи)`);
+  const hex = cat.c;
   const tint = (h, k) => '#' + [1, 3, 5].map((i) => Math.round(255 - (255 - parseInt(h.slice(i, i + 2), 16)) * k).toString(16).padStart(2, '0')).join('');
   const prompt = style.build({
     color: { hex, pale: tint(hex, 0.14) }, gradientTo: slug === 'start-guide' ? '#ffffff' : null, brief, layout,
