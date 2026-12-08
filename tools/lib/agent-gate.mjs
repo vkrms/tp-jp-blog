@@ -29,7 +29,7 @@ export function parsePolicy(yaml) {
   return {
     publish_mode: val(/^publish_mode:\s*(\w+)/m, 'review'),
     paused: val(/^paused:\s*(true|false)/m, 'true') === 'true', // неразборчиво → считаем, что пауза
-    max_new_articles_per_week: num(/^\s+max_new_articles_per_week:\s*(\d+)/m, 7),
+    max_new_articles_per_week: num(/^\s+max_new_articles_per_week:\s*(\d+)/m, 5),
     max_changed_articles_per_run: num(/^\s+max_changed_articles_per_run:\s*(\d+)/m, 10),
     topic_discovery: val(/^topic_discovery:[^\n]*\n\s+enabled:\s*(true|false)/m, 'false') === 'true',
     // Автоодобрение: сильные предложения discover годятся writer'у без человека (см. writableTopics).

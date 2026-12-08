@@ -129,6 +129,6 @@ Filament admin and Laravel hosting, editor AI buttons in the UI, MySQL content, 
 ## Risks
 
 - Japanese quality without a native check (accepted by the owner for the pilot) — mitigated by `seo-ja.md` §8 self-check and the human read in block 5.
-- A bad article auto-publishes → `paused` + `git revert`; the weekly cap (`limits.max_new_articles_per_week: 7`, one per daily run) limits the blast radius.
+- A bad article auto-publishes → `paused` + `git revert`; the weekly cap (`limits.max_new_articles_per_week: 5` per rolling 7 days) limits the blast radius.
 - Claude Code CI runs are slower/longer than a single API call; job timeout 30 min.
 - Prompt injection via fetched pages: fetch limited to registry domains, report flag blocks merge; no fetch log like the spec's (accepted for launch).
