@@ -6563,7 +6563,8 @@
    "what-is-affiliate",
    "pick-niche",
    "earn-or-not",
-   "winter-domestic-travel"
+   "winter-domestic-travel",
+   "inbound-market-strategy"
   ],
   "image_brief": {
    "biome": "city",
@@ -6900,7 +6901,8 @@
   "related": [
    "product-selection",
    "travel-blog-income",
-   "sales-calendar"
+   "sales-calendar",
+   "inbound-market-strategy"
   ],
   "image_brief": {
    "biome": "winter",
@@ -7459,7 +7461,8 @@
   "related": [
    "what-is-affiliate",
    "blog-pv-guide",
-   "market-size"
+   "market-size",
+   "inbound-market-strategy"
   ],
   "updated_at": "2026-12-06",
   "update_log": [
@@ -7482,6 +7485,424 @@
    "gender": "woman",
    "device": "laptop",
    "action": "a travel blogger reviewing statistical charts on the laptop screen in a modern office setting"
+  }
+ },
+ {
+  "slug": "inbound-market-strategy",
+  "category": "strategy",
+  "level": 1,
+  "read_minutes": 7,
+  "keyword": "訪日外客 国別 成長 アフィリエイト戦略",
+  "title": {
+   "ja": "訪日データから見る成長市場：商品選びのヒント",
+   "en": "Growing Inbound Markets: Product Selection Hints"
+  },
+  "eyebrow": {
+   "ja": "市場別の戦略",
+   "en": "Market strategy"
+  },
+  "answer_first": {
+   "ja": "2026年10月の訪日外客数は391万人で、国別では**韓国が+19.4%**、**台湾が+6.5%**と大きく伸びています。成長している市場の読者に向けたアフィリエイト商品選びが、収益の鍵になります。",
+   "en": "October 2026 saw 3.91 million inbound visitors to Japan, with **South Korea up 19.4%** and **Taiwan up 6.5%**. Choosing affiliate products for readers in growing markets is key to earnings."
+  },
+  "sections": [
+   {
+    "h": [
+     "2026年10月の訪日データ：国別の成長率",
+     "October 2026 inbound data: growth by country"
+    ],
+    "b": [
+     {
+      "p": [
+       "[日本政府観光局（JNTO）が2026年11月18日に公表したデータ](https://www.travelvoice.jp/20261118-160889)によると、2026年10月の訪日外客数は391万2500人でした。これは単月としては過去最高の記録です。",
+       "According to [data published by JNTO on November 18, 2026](https://www.travelvoice.jp/20261118-160889), October 2026 saw 3,912,500 inbound visitors to Japan, a single-month record."
+      ]
+     },
+     {
+      "p": [
+       "国別の内訳を見ると、成長率に大きな違いがあります。",
+       "Looking at the breakdown by country, growth rates vary considerably."
+      ]
+     },
+     {
+      "table": {
+       "head": [
+        [
+         "国・地域",
+         "Country/Region"
+        ],
+        [
+         "訪日者数",
+         "Visitors"
+        ],
+        [
+         "前年比",
+         "YoY Change"
+        ]
+       ],
+       "rows": [
+        [
+         [
+          "韓国",
+          "South Korea"
+         ],
+         [
+          "103万5000人",
+          "1.035M"
+         ],
+         [
+          "+19.4%",
+          "+19.4%"
+         ]
+        ],
+        [
+         [
+          "台湾",
+          "Taiwan"
+         ],
+         [
+          "63万4000人",
+          "634K"
+         ],
+         [
+          "+6.5%",
+          "+6.5%"
+         ]
+        ],
+        [
+         [
+          "中国",
+          "China"
+         ],
+         [
+          "37万9500人",
+          "379.5K"
+         ],
+         [
+          "-47.0%",
+          "-47.0%"
+         ]
+        ],
+        [
+         [
+          "米国",
+          "United States"
+         ],
+         [
+          "35万1500人",
+          "351.5K"
+         ],
+         [
+          "+4.7%",
+          "+4.7%"
+         ]
+        ],
+        [
+         [
+          "香港",
+          "Hong Kong"
+         ],
+         [
+          "20万2500人",
+          "202.5K"
+         ],
+         [
+          "+3.3%",
+          "+3.3%"
+         ]
+        ]
+       ],
+       "facts": [
+        "jnto.inbound.oct2026.total",
+        "jnto.inbound.oct2026.korea",
+        "jnto.inbound.oct2026.taiwan",
+        "jnto.inbound.oct2026.china",
+        "jnto.inbound.oct2026.us",
+        "jnto.inbound.oct2026.hongkong"
+       ]
+      }
+     },
+     {
+      "p": [
+       "韓国からの訪日者数は103万人を超え、全体の4分の1以上を占めています。前年同月と比べて19.4%増と、大きく伸びました。台湾も63万人と、6.5%の成長を続けています。",
+       "Visitors from South Korea exceeded 1.03 million, accounting for more than a quarter of all arrivals, with a strong 19.4% year-over-year increase. Taiwan continued to grow at 6.5% with 634,000 visitors."
+      ]
+     },
+     {
+      "p": [
+       "一方、中国は37万人台にとどまり、前年比で47.0%減となりました。[TravelVoiceの記事](https://www.travelvoice.jp/20261118-160889)では、中国政府の渡航注意喚起とフライト減便が影響していると説明されています。",
+       "Meanwhile, China remained at around 379,000 visitors, down 47.0% year-over-year. [TravelVoice reported](https://www.travelvoice.jp/20261118-160889) that Chinese government travel warnings and reduced flight capacity were factors."
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "成長市場を見る理由",
+     "Why look at growing markets"
+    ],
+    "b": [
+     {
+      "p": [
+       "旅行ブログでアフィリエイトをする場合、**どの国からの来客が増えているか**を知ることは、コンテンツ戦略の判断材料になります。",
+       "For travel bloggers doing affiliate marketing, **knowing which countries are sending more visitors** helps inform your content strategy."
+      ]
+     },
+     {
+      "list": [
+       [
+        "韓国からの訪日者が増えているなら、韓国語での情報発信や日韓フライト情報の需要が高まる",
+        "If Korean visitors are increasing, demand for Korean-language content and Japan-Korea flight information rises"
+       ],
+       [
+        "台湾からの訪日者が安定して伸びているなら、高単価な宿泊・体験プランの紹介機会がある",
+        "If Taiwan visitors are steadily growing, opportunities for introducing premium accommodation and experiences emerge"
+       ],
+       [
+        "減少している市場に注力すると、読者数の伸びが限られる可能性がある",
+        "Focusing on declining markets may limit reader growth"
+       ]
+      ]
+     },
+     {
+      "p": [
+       "[日本アフィリエイト協議会（JAO）の2025年調査](https://www.japan-affiliate.org/news/survey2025/)では、月3万円以上の報酬を得ているアフィリエイターは全体の12.4%でした。この層の多くは、**読者のニーズを見定めてコンテンツを作る**という共通点があります。",
+       "According to [JAO's 2025 survey](https://www.japan-affiliate.org/news/survey2025/), 12.4% of affiliates earn 30,000 yen or more per month. Many in this group share the trait of **creating content based on identifying reader needs**."
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "市場別のアプローチの違い",
+     "Differences in approach by market"
+    ],
+    "b": [
+     {
+      "p": [
+       "訪日者数が増えている市場でも、**国によって関心や購買パターンは異なります**。同じホテルやツアーでも、紹介の仕方を変える必要があります。",
+       "Even in growing markets, **interests and purchasing patterns differ by country**. The same hotel or tour may need to be presented differently."
+      ]
+     },
+     {
+      "p": [
+       "ここでは、韓国と台湾の2つの市場を例に説明します。",
+       "Here we explain using South Korea and Taiwan as examples."
+      ]
+     },
+     {
+      "table": {
+       "head": [
+        [
+         "市場",
+         "Market"
+        ],
+        [
+         "訪日の傾向",
+         "Travel trends"
+        ],
+        [
+         "アフィリエイト商品選びのヒント",
+         "Product selection hints"
+        ]
+       ],
+       "rows": [
+        [
+         [
+          "韓国",
+          "South Korea"
+         ],
+         [
+          "短期滞在、都市部のショッピング・体験、リピーターが多い",
+          "Short stays, urban shopping/experiences, many repeat visitors"
+         ],
+         [
+          "航空券（日韓線）、都市圏のホテル、体験ツアー、Wi-Fiレンタルなど低単価・短期商品",
+          "Flights (Japan-Korea routes), urban hotels, experience tours, Wi-Fi rental and other lower-priced, short-term products"
+         ]
+        ],
+        [
+         [
+          "台湾",
+          "Taiwan"
+         ],
+         [
+          "滞在日数が長め、温泉・観光地、高単価宿を選ぶ傾向",
+          "Longer stays, hot springs/sightseeing, tendency toward premium accommodation"
+         ],
+         [
+          "高単価ホテル・旅館、ツアーパッケージ、体験プラン、地方観光の情報",
+          "Premium hotels/ryokan, tour packages, experience plans, regional tourism information"
+         ]
+        ]
+       ]
+      }
+     },
+     {
+      "p": [
+       "この傾向は一般的なパターンであり、実際の選択は個人によって異なります。しかし、**市場全体の傾向を理解しておくことで、記事の方向性を決めやすくなります**。",
+       "These are general patterns, and actual choices vary by individual. However, **understanding overall market trends makes it easier to determine article direction**."
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "実需の確認方法：航空券セール情報を見る",
+     "Checking actual demand: looking at flight sale information"
+    ],
+    "b": [
+     {
+      "p": [
+       "市場の成長率を知るだけでなく、**実際にどのくらいの需要があるか**を確認することも大切です。その指標の一つが、航空券のセール情報です。",
+       "Beyond knowing growth rates, it's important to **confirm actual demand levels**. One indicator is flight sale information."
+      ]
+     },
+     {
+      "p": [
+       "例えば、[TRAICYは2026年12月2日に、チェジュ航空の仙台-ソウル線セールを報じました](https://www.traicy.com/posts/20261202394479/)。片道総額16,240円から、2027年1月8日開設の新路線です。また、[トリニティ航空の日韓線セール（12月1-13日予約）](https://www.traicy.com/posts/20261202394303/)も実施されており、東京・大阪・福岡など主要都市とソウル・釜山を結ぶ路線が対象でした。",
+       "[TRAICY reported on December 2, 2026, about Cheju Air's Sendai-Seoul route sale](https://www.traicy.com/posts/20261202394479/), with fares from ¥16,240 one-way for the new route launching January 8, 2027. [Trinity Airlines' Japan-Korea route sale (booking Dec 1-13)](https://www.traicy.com/posts/20261202394303/) was also running, covering routes connecting major cities like Tokyo, Osaka and Fukuoka with Seoul and Busan."
+      ]
+     },
+     {
+      "p": [
+       "このように、**日韓路線のセールや新規就航が続いている**ことは、需要の高さを示しています。旅行ブログで日韓フライト情報を扱う記事は、読者の関心を集めやすくなります。",
+       "The fact that **Japan-Korea route sales and new launches continue** indicates high demand. Articles covering Japan-Korea flight information on travel blogs are more likely to attract reader interest."
+      ]
+     },
+     {
+      "p": [
+       "航空券セール情報は、TRAICYやTravelVoiceなどの業界ニュースサイトで定期的に公表されています。これらを見ることで、**どの市場向けの路線が活発か**がわかります。",
+       "Flight sale information is regularly published on industry news sites like TRAICY and TravelVoice. Monitoring these reveals **which market-oriented routes are active**."
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "商品選びの3つの軸",
+     "Three axes for product selection"
+    ],
+    "b": [
+     {
+      "p": [
+       "市場の成長率を見た後、実際にアフィリエイト商品を選ぶときは、次の3つの軸で判断します。",
+       "After looking at marketgrowth rates, use these three axes when actually selecting affiliate products."
+      ]
+     },
+     {
+      "steps": [
+       [
+        "報酬条件：単価、承認率、Cookie有効期間を確認する",
+        "Reward terms: check commission, approval rate and cookie lifetime"
+       ],
+       [
+        "読者の需要：訪日の目的（観光・ショッピング・温泉など）に合った商品を選ぶ",
+        "Reader demand: choose products matching visit purposes (sightseeing, shopping, hot springs, etc.)"
+       ],
+       [
+        "自分の強み：実際に訪れた場所や使ったサービスを紹介すると、説得力が高まる",
+        "Your strengths: introducing places you've visited or services you've used increases persuasiveness"
+       ]
+      ]
+     },
+     {
+      "p": [
+       "この3つの軸については、[アフィリエイト商品選びのコツ](/articles/product-selection/)の記事でも詳しく説明しています。",
+       "These three axes are also explained in detail in the article on [affiliate product selection tips](/articles/product-selection/)."
+      ]
+     }
+    ]
+   }
+  ],
+  "faq": [
+   [
+    [
+     "訪日データはどこで確認できますか？",
+     "Where can I check inbound visitor data?"
+    ],
+    [
+     "日本政府観光局（JNTO）が毎月、国別の訪日外客数を公表しています。[JNTOの報道発表ページ](https://www.jnto.go.jp/news/press/)から確認できます。",
+     "JNTO publishes monthly inbound visitor numbers by country. Check the [JNTO press release page](https://www.jnto.go.jp/news/press/)."
+    ]
+   ],
+   [
+    [
+     "成長率が高い市場に、すぐ対応すべきですか？",
+     "Should I immediately respond to high-growth markets?"
+    ],
+    [
+     "成長率は判断材料の一つですが、自分の強みや読者層も考慮してください。無理に対応するより、既存の読者に向けたコンテンツを深めるほうが成果につながることもあります。",
+     "Growth rates are one factor, but also consider your strengths and reader base. Sometimes deepening content for existing readers yields better results than forcing adaptation."
+    ]
+   ],
+   [
+    [
+     "中国市場は減少していますが、対応は不要ですか？",
+     "The China market is declining — no response needed?"
+    ],
+    [
+     "減少の理由が一時的なものか、長期的なものかを見極める必要があります。2026年10月の減少は政府の渡航注意喚起が影響していますが、今後の動向を注視してください。",
+     "Determine whether the decline is temporary or long-term. October 2026's decrease was influenced by government travel warnings, but watch future trends."
+    ]
+   ],
+   [
+    [
+     "複数の国をターゲットにできますか？",
+     "Can I target multiple countries?"
+    ],
+    [
+     "できますが、初心者の場合は**一つの市場に集中する**ほうが、読者の特性を理解しやすくなります。記事数が増えてから、他の市場に広げることをおすすめします。",
+     "Yes, but beginners should **focus on one market** to better understand reader characteristics. Expand to other markets after building article volume."
+    ]
+   ]
+  ],
+  "matome": [
+   [
+    "2026年10月の訪日外客数は391万人で、韓国（+19.4%）、台湾（+6.5%）が大きく伸びている。",
+    "October 2026 saw 3.91 million inbound visitors, with South Korea (+19.4%) and Taiwan (+6.5%) showing strong growth."
+   ],
+   [
+    "市場ごとに訪日の目的や購買パターンが異なるため、アフィリエイト商品の選び方も変える必要がある。",
+    "Visit purposes and purchasing patterns differ by market, so product selection approaches must adapt."
+   ],
+   [
+    "航空券セール情報を見ることで、どの市場向けの路線が活発かを確認できる。",
+    "Monitoring flight sale information reveals which market-oriented routes are active."
+   ]
+  ],
+  "sources": [
+   "tvin_oct",
+   "tr6",
+   "tr7",
+   "jao25"
+  ],
+  "related": [
+   "product-selection",
+   "travel-blog-data-sources",
+   "winter-domestic-travel"
+  ],
+  "updated_at": "2026-12-07",
+  "update_log": [
+   {
+    "date": "2026-12-07",
+    "public": {
+     "ja": "初版を公開",
+     "en": "First published"
+    },
+    "internal_note": {
+     "ja": "2026年10月訪日データ（tvin_oct, TravelVoice 2026-11-18）から国別の成長率を提示：韓国+19.4%、台湾+6.5%、中国-47.0%など。市場ごとのアプローチの違い（韓国：短期・ショッピング、台湾：高単価・温泉）を説明。TRAICY航空券セール情報（tr6 Jeju Air Sendai-Seoul, tr7 Trinity Japan-Korea）で実需を確認。商品選びの3つの軸（報酬条件・読者需要・自分の強み）を提示。A8キャンペーンは2026-12-08確認時点でtravel関連なし、このため角度を「成長市場の識別と商品選びの判断軸」に絞った。",
+     "en": "Presented growth rates by country from October 2026 inbound data (tvin_oct, TravelVoice 2026-11-18): Korea +19.4%, Taiwan +6.5%, China -47.0%, etc. Explained differences in approach by market (Korea: short-term/shopping, Taiwan: premium/hot springs). Confirmed actual demand with TRAICY flight sale info (tr6 Jeju Air Sendai-Seoul, tr7 Trinity Japan-Korea). Presented three axes for product selection (reward terms, reader demand, your strengths). A8 campaigns showed no travel-related offers as of 2026-12-08 check, so angle narrowed to 'identifying growing markets and selection criteria'."
+    }
+   }
+  ],
+  "review_status": "draft",
+  "icon": "globe",
+  "image_brief": {
+   "biome": "city",
+   "gender": "woman",
+   "device": "laptop",
+   "action": "a travel blogger analyzing country-specific visitor statistics on laptop in a modern workspace with Japan travel guides visible"
   }
  }
 ]
