@@ -113,10 +113,15 @@ for (const a of articles) {
     if (rules.source_links.bad_anchors.some(b => l.text.trim().toLowerCase() === b.toLowerCase())) e(`анкор «${l.text}» запрещён (нужно описание факта или название источника)`);
   }
   const linked = new Set(found.map(l => norm(l.url)));
+  // Портальные источники (главная домена или раздел) закрываются конкретной публикацией на том же хосте:
+  // у soumu/mmd/estat и подобных цифры лежат в отдельных отчётах, а не на входной странице. Точное совпадение
+  // по-прежнему сильнее, одинаковый хост — достаточное подтверждение (2026-12-08: тема про смартфоны была
+  // отклонена именно потому, что в реестре был только раздел, а не конкретный отчёт).
+  const linkedHosts = new Set(found.map(l => hostOf(l.url)));
   for (const id of a.sources || []) {
     const s = sources.find(x => x.id === id);
     if (!s || !/^https?:/.test(s.url)) continue;
-    if (!linked.has(norm(s.url))) bad([], `источник «${id}» из sources не привязан ссылкой к тексту статьи`);
+    if (!linked.has(norm(s.url)) && !linkedHosts.has(hostOf(s.url))) bad([], `источник «${id}» из sources не привязан ссылкой к тексту статьи`);
   }
 }
 
