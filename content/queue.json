@@ -174,7 +174,7 @@
   {
    "keyword": "写真販売 副業 旅行",
    "topic": "旅行写真をストックフォトで販売して副業収入：PIXTA・Shutterstock・実例から見る月収目安",
-   "status": "proposed",
+   "status": "held",
    "origin": "agent",
    "intent": "旅行で撮影した写真をストックフォトサイトで販売し、継続的な副業収入を得たい。初心者向けの開始方法、プラットフォーム選び（PIXTA vs Shutterstock vs Snapmart）、実際の月収目安を知りたい。",
    "demand_estimate": "Google提案で複数のバリエーション（「写真販売 副業」「ストックフォト 旅行」「PIXTA おすすめ」「Shutterstock」など）。検索結果：10以上の異なるサイト（Sharefull, Warau, Design Offset, BASE U など）。副業系メディアでも上位表示。検索は継続的。",
@@ -203,7 +203,8 @@
    "sources_planned": [
     "jao25"
    ],
-   "score": 9
+   "score": 9,
+   "reason": "Пока не пишем: источников о стоковой фотографии (PIXTA/Shutterstock, доходы) нет в реестре content/sources.json, цифры нечем подтвердить. Writer 2026-12-08 потратил запуск и ничего не написал — вернуть в работу после добавления источников в реестр."
   },
   {
    "keyword": "初心者ブログ 収入 いつから",
