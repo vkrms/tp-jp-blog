@@ -525,6 +525,115 @@
     "a8yearend"
    ],
    "score": 7
+  },
+  {
+   "keyword": "年末年始 航空券 安い 予約 タイミング",
+   "topic": "年末年始の航空券・宿泊をお得に予約するタイミング：12月のセール活用ガイド",
+   "intent": "年末年始に旅行したいが、いつ航空券や宿泊を予約すればもっとも安いか知りたい。12月のセールやキャンペーンをうまく活用して、旅行代金を節約する方法を知りたい。",
+   "status": "proposed",
+   "origin": "agent",
+   "demand_estimate": "年末 旅行 安い 予約 -> 検索結果：10以上の異なるサイト（JTB、HIS、個人ブログ）。年末年始は季節性が強い検索。12月全体では継続検索。Google提案に「いつ」「安い」「予約」。",
+   "serp_gap": "結果は『年末年始おすすめ宿』『温泉地ランキング』『クリスマス特集』という分散した情報か、一般的な『3ヶ月前に予約するといい』というアドバイス。『12月の具体的なセール情報』（ジェットスター、トキエア、ANA、JAL）と『いつ予約するのが最も安いか』という実践的なタイミング情報がない。旅行ブロガーが読者に紹介できる『今月のお得情報』がない。",
+   "angle": "TRAICY最新の12月セール情報（ジェットスター・スーパースターセール、トキエア冬タイムセール、ソラシドエア、チェジュ航空など）と、A8年末特集のキャンペーン情報をまとめる。12月初旬（いま）が『年末年始旅行を予約する最後のチャンス』であることを、実際のセール日程で示す。JNTOの出国者データから『年末年始の旅行ピーク』を説明。旅行ブロガーの段階別（新規1-3ヶ月、成長期3-12ヶ月）に『12月のセールをどう活用して紹介すべきか』をアドバイス。",
+   "evidence": [
+    {
+     "query": "年末 旅行 安い 予約",
+     "urls": [
+      "https://www.tour.ne.jp/matome/articles/newyear-kokunai/",
+      "https://www.jtb.co.jp/kokunai-hotel/list/feature/lowprice-nenmatsunenshisp/",
+      "https://www.his-j.com/season/newyear/",
+      "https://tabitokuclub.com/calendar/",
+      "https://travelersnavi.com/coupon/black-friday"
+     ],
+     "checked_at": "2026-12-08"
+    },
+    {
+     "query": "冬セール 旅行 航空券 2026年12月",
+     "urls": [
+      "https://appllio.com/ana-domestic-sale-coupon-campaign",
+      "https://tabiris.com/archives/tokiairsale20261106/",
+      "https://www.traicy.com/category/airline/sale/",
+      "https://sky-budget.com/2026/12/08/ana-sale-dec2026/"
+     ],
+     "checked_at": "2026-12-08"
+    }
+   ],
+   "sources_planned": [
+    "tr2",
+    "tr3",
+    "tr10",
+    "tr11",
+    "a8yearend",
+    "tvout_oct",
+    "tvin_oct"
+   ],
+   "score": 9
+  },
+  {
+   "keyword": "ブラックフライデー 旅行 12月 セール",
+   "topic": "ブラックフライデーの旅行セールを活用：12月の残り期間で最後の販売チャンスを逃さない",
+   "intent": "ブラックフライデーの旅行セールをもっと活用したい。すでに11月27日は過ぎたが、12月のセール継続状況や最後のチャンスを知りたい。旅行ブロガーがどう読者に紹介すべきか。",
+   "status": "idea",
+   "origin": "agent",
+   "demand_estimate": "ブラックフライデー 旅行 2026 -> 検索結果：10以上の異なるサイト（Appllio, TRAICY, 旅行ブログ）。検索需要は11月末〜12月初旬にピーク。12月8日現在、まだ複数のセール継続中。",
+   "serp_gap": "結果はセール情報の一覧か、『2026年ブラックフライデー旅行セール終了』という過去形。『いまから予約できるセール』『いつまで有効か』『各社の日程』という実践的な情報が不足。旅行ブロガー向けの『これからどう紹介すべきか』がない。",
+   "angle": "12月8日時点での各旅行会社・航空会社のセール継続状況を整理（HIS: 12月6日まで延長、JAL/JTB: 12月1日〜、Yahoo!トラベル: 12月1日〜）。TRAICY情報から『まだ有効なセール』を列挙。A8ブラックフライデー特集をベースに『なぜ12月初旬に予約すべきか』を説明。旅行ブロガーの読者層（今から予約する人）に刺さるコンテンツ。",
+   "evidence": [
+    {
+     "query": "ブラックフライデー 旅行 2026",
+     "urls": [
+      "https://appllio.com/travel-blackfriday-2026",
+      "https://airstair.jp/black-friday-sale/",
+      "https://www.kosupatravel.com/entry/2026/11/11/000000",
+      "https://tabitokuclub.com/campaign/black-friday/"
+     ],
+     "checked_at": "2026-12-08"
+    },
+    {
+     "query": "冬セール 旅行 航空券 2026年12月",
+     "urls": [
+      "https://appllio.com/ana-domestic-sale-coupon-campaign",
+      "https://tabiris.com/archives/tokiairsale20261106/"
+     ],
+     "checked_at": "2026-12-08"
+    }
+   ],
+   "sources_planned": [
+    "a8bf",
+    "tr2",
+    "tr3",
+    "tr10",
+    "tr11"
+   ],
+   "score": 8
+  },
+  {
+   "keyword": "初心者ブロガー 12月 やること アクセス",
+   "topic": "初心者ブロガーが12月にするべき3つのこと：年間アクセスのピーク時期を活用する",
+   "intent": "初心者ブロガーだが、12月が稼ぎやすい時期という話を聞いた。12月にしておくべき対策や、今からでも間に合う施策を知りたい。",
+   "status": "idea",
+   "origin": "agent",
+   "demand_estimate": "ブログ 12月 1月 アクセス 稼ぎやすい時期 -> 検索結果：9以上のサイト（個人ブログ、メディア）。12月は季節性の強い検索時期。『やること』『対策』などの実践的なキーワード。",
+   "serp_gap": "結果は『12月のアクセスが伸びた』という個人の成功事例か、『年末だから予測する』という一般的なアドバイス。『初心者が12月に何をすべきか』という具体的なアクション（記事公開、キーワード対策、セール連動など）が不足。データに基づいた優先順位がない。",
+   "angle": "JAO 2025調査をベースに『12月が年間で最も稼ぎやすい月』であることを実証。初心者ブロガーの段階別（新規、成長期）に『12月の3つの対策』を提示：①クリスマス・年末・正月関連の記事を公開（いま12月8日からでも間に合う）、②セール情報（TRAICY、A8）を積極的に紹介、③来月の稼ぎのための準備（リライト、内部リンク）。各施策の効果をJAO/Yanoデータで説明。",
+   "evidence": [
+    {
+     "query": "ブログ 12月 1月 アクセス 稼ぎやすい時期",
+     "urls": [
+      "https://acrylicrab.com/blog-12gatu-sagaru",
+      "https://www.polyglotconspiracy.net/?p=6134",
+      "https://mossan-happy.net/%E3%82%A2%E3%83%89%E3%82%BB%E3%83%B3%E3%82%B9%E3%81%A7%E7%A8%BC%E3%81%90/"
+     ],
+     "checked_at": "2026-12-08"
+    }
+   ],
+   "sources_planned": [
+    "jao25",
+    "yano",
+    "tr2",
+    "tr3"
+   ],
+   "score": 7
   }
  ],
  "blocked_topics": [
