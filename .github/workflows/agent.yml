@@ -8,6 +8,7 @@ on:
       slug: {type: string, default: ''}               # editor only
       instruction: {type: string, default: ''}        # editor only
       dry_run: {type: boolean, default: false}        # true: open the PR, never merge
+      publish_date: {type: string, default: ''}       # writer only: YYYY-MM-DD for a catch-up article (empty = today)
     secrets:
       OPENROUTER_KEY: {required: true}
 
@@ -39,6 +40,7 @@ jobs:
           # passed via env, never interpolated into the shell
           AGENT_SLUG: ${{ inputs.slug }}
           AGENT_INSTRUCTION: ${{ inputs.instruction }}
+          AGENT_PUBLISH_DATE: ${{ inputs.publish_date }}
         run: node tools/agent-run.mjs prompt --task "${{ inputs.task }}"
 
       - name: Run agent
@@ -102,6 +104,7 @@ jobs:
         if: steps.pre.outputs.run == 'true'
         env:
           AGENT_SLUG: ${{ inputs.slug }}
+          AGENT_PUBLISH_DATE: ${{ inputs.publish_date }}
         run: node tools/agent-gate.mjs post --task "${{ inputs.task }}" --slug "$AGENT_SLUG" --base "$(git rev-parse HEAD)"
 
       - name: Featured images for new articles

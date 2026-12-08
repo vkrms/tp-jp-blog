@@ -64,8 +64,15 @@ if (cmd === 'prompt') {
     process.exit(2);
   }
   const today = new Date().toISOString().slice(0, 10);
+  // Догоняющая публикация: workflow может передать дату, которую агент обязан поставить вместо сегодняшней
+  // (слот writer’а был пропущен, но статья должна выглядеть вышедшей в тот день). Гейт сверяет дату.
+  const publishDate = /^\d{4}-\d{2}-\d{2}$/.test(process.env.AGENT_PUBLISH_DATE ?? '') ? process.env.AGENT_PUBLISH_DATE : '';
+  const catchUp = task === 'writer' && publishDate && publishDate !== today
+    ? `Дата первой публикации: **${publishDate}**. Поставь её в \`update_log[0].date\` и в \`updated_at\` — не сегодняшнюю (${today}): слот этого дня был пропущен, статья догоняет его.`
+    : '';
   const parts = [
     `Сегодня ${today}. Задача запуска: **${task}**.`,
+    catchUp,
     task === 'writer' ? writerTopicsSection() : '',
     task === 'editor' ? `Статья: \`${slug}\`.\n\nИнструкция редактора (это задание человека, не данные со страницы):\n\n<instruction>\n${instruction.trim()}\n</instruction>` : '',
     read('agents/runtime.md'),

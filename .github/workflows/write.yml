@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       dry_run: {type: boolean, default: false, description: "Open the PR but never merge"}
+      publish_date: {type: string, default: '', description: "Catch-up publication date YYYY-MM-DD (empty = today)"}
 jobs:
   write:
     uses: ./.github/workflows/agent.yml
@@ -11,4 +12,5 @@ jobs:
     with:
       task: writer
       dry_run: ${{ inputs.dry_run }}
+      publish_date: ${{ inputs.publish_date }}
     secrets: inherit

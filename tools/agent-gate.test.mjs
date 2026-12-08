@@ -71,6 +71,17 @@ test('forbidden files, validator errors and deleted articles are rejected', () =
   assert.equal(run({ newArticles: renamed }).decision, 'reject');
 });
 
+test('a catch-up run must use the requested publication date', () => {
+  const a = article('catch-up', '2026-12-05'); // article() puts its date in update_log[0]
+  const input = { task: 'writer', baseArticles: stable, newArticles: [...stable, a] };
+  assert.equal(run({ ...input, publishDate: '2026-12-05' }).decision, 'merge');
+  const wrong = run({ ...input, publishDate: '2026-12-06' });
+  assert.equal(wrong.decision, 'hold');
+  assert.match(wrong.reasons.join(' '), /2026-12-05.*2026-12-06/);
+  // without a requested date nothing is enforced (normal daily run)
+  assert.equal(run(input).decision, 'merge');
+});
+
 test('writer: one new article per run, weekly cap holds', () => {
   const one = [...stable, article('new-one', '2026-11-26')];
   assert.equal(run({ task: 'writer', baseArticles: stable, newArticles: one }).decision, 'merge');

@@ -92,7 +92,7 @@ export function preCheck({ task, policy, articles, queue = null, now = new Date(
  *   reject — нарушение границ (чужие файлы, удаление статей, ошибки валидатора): PR не открывать;
  *   empty  — агент ничего не изменил.
  */
-export function postCheck({ task, slug, policy, baseArticles, newArticles, changedFiles, untrackedFiles = [], validatorOk, report, numberCheck = null, topicCheck = null, tpCheck = null, overlapCheck = null, now = new Date() }) {
+export function postCheck({ task, slug, policy, baseArticles, newArticles, changedFiles, untrackedFiles = [], validatorOk, report, numberCheck = null, topicCheck = null, tpCheck = null, overlapCheck = null, publishDate = '', now = new Date() }) {
   const reject = [], hold = [], notes = [];
   const allowedFiles = allowedFilesFor(task);
   // Новые неотслеживаемые файлы вне content/ — черновики агента (скрипты и т. п.): не коммитятся, только отмечаем.
@@ -116,6 +116,12 @@ export function postCheck({ task, slug, policy, baseArticles, newArticles, chang
   if (task === 'writer') {
     for (const s of added) {
       if (!(next.get(s).sources ?? []).length) hold.push(`${s}: у новой статьи нет источников (sources пуст) — факты нечем проверить`);
+      // Догоняющая публикация (--publish_date): дата должна быть ровно та, что просили, иначе статья
+      // выглядит «свежей» и обходит смысл догона (а модель легко подставляет сегодняшнее число сама).
+      if (publishDate) {
+        const fp = firstPublished(next.get(s));
+        if (fp !== publishDate) hold.push(`${s}: дата первой публикации ${fp}, ожидалась ${publishDate} (запрошенная дата догоняющей публикации)`);
+      }
     }
     if (added.length > 1) reject.push(`за запуск больше одной новой статьи: ${added.join(', ')}`);
     const week = publishedLastWeek(baseArticles, now).length + added.length;
