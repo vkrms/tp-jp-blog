@@ -2016,7 +2016,8 @@
    "sales-calendar",
    "travel-demand",
    "ai-travel-planning",
-   "travel-blog-photography"
+   "travel-blog-photography",
+   "winter-domestic-travel"
   ],
   "updated_at": "2026-11-09",
   "update_log": [
@@ -6559,7 +6560,8 @@
   "related": [
    "what-is-affiliate",
    "pick-niche",
-   "earn-or-not"
+   "earn-or-not",
+   "winter-domestic-travel"
   ],
   "image_brief": {
    "biome": "city",
@@ -6583,5 +6585,342 @@
   ],
   "review_status": "draft",
   "icon": "checklist"
+ },
+ {
+  "slug": "winter-domestic-travel",
+  "category": "niche",
+  "level": 0,
+  "read_minutes": 6,
+  "keyword": "冬 国内旅行 おすすめ アフィリエイト",
+  "title": {
+   "ja": "冬の国内旅行アフィリエイト：スキー・温泉で稼ぐコツ",
+   "en": "Winter domestic travel affiliate: tips for ski and hot spring content"
+  },
+  "eyebrow": {
+   "ja": "冬の国内旅行",
+   "en": "Winter domestic travel"
+  },
+  "answer_first": {
+   "ja": "冬の国内旅行でアフィリエイト収入を得るには、需要の高い目的地と商品を選ぶことが重要です。[TRAICY（2026年11月）](https://www.traicy.com/posts/20261105386920/)によると、札幌・旭川などスキー目的地への航空券セールが多く見られます。商品選びは報酬・読者の需要・自分の経験の3つの軸で判断します。",
+   "en": "To earn affiliate income from winter domestic travel content, it is essential to choose destinations and products with high demand. According to [TRAICY (November 2026)](https://www.traicy.com/posts/20261105386920/), there are many airfare sales for ski destinations such as Sapporo and Asahikawa. Product selection is based on three axes: commission, reader demand, and your own experience."
+  },
+  "sections": [
+   {
+    "h": [
+     "冬の国内旅行が注目される理由",
+     "Why winter domestic travel attracts attention"
+    ],
+    "b": [
+     {
+      "p": [
+       "冬は国内旅行の需要が高まる時期です。スキー・スノーボード、温泉、雪景色など、冬ならではの魅力があります。",
+       "Winter is a period when demand for domestic travel increases. There are unique winter attractions such as skiing, snowboarding, hot springs, and snowy landscapes."
+      ]
+     },
+     {
+      "p": [
+       "[TravelVoice（2026年11月）](https://www.travelvoice.jp/20261118-160890)によると、2026年10月の日本人出国者数は127.8万人で、前年同月比+2.3%でした。一方で2019年と比べると−23.5%と、海外旅行はまだ回復途中です。国内旅行への関心が相対的に高い状況が続いています。",
+       "According to [TravelVoice (November 2026)](https://www.travelvoice.jp/20261118-160890), the number of Japanese outbound travelers in October 2026 was 1.278 million, up 2.3% year-over-year. However, it remains 23.5% below 2019 levels, indicating that international travel is still recovering. Interest in domestic travel remains relatively high."
+      ]
+     },
+     {
+      "p": [
+       "冬の国内旅行ブログでアフィリエイトを始めるなら、読者が実際に検索している目的地と商品を選ぶことが成果につながります。",
+       "If you are starting affiliate marketing with winter domestic travel content, choosing destinations and products that readers are actually searching for will lead to results."
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "人気の冬目的地：スキー・雪景色・温泉",
+     "Popular winter destinations: skiing, snow scenery, hot springs"
+    ],
+    "b": [
+     {
+      "p": [
+       "冬の国内旅行で人気の目的地は、大きく分けて3つあります。",
+       "Popular destinations for winter domestic travel fall into three main categories."
+      ]
+     },
+     {
+      "h3": [
+       "スキー・スノーボード目的地",
+       "Ski and snowboard destinations"
+      ]
+     },
+     {
+      "p": [
+       "北海道（札幌、ニセコ、富良野）、長野（白馬、志賀高原）、新潟（苗場、越後湯沢）が代表的です。[TRAICY（2026年11月）](https://www.traicy.com/posts/20261105386920/)によると、ジェットスター・ジャパンの冬セールでは、成田から札幌（新千歳）が片道4,490円から、旭川が片道4,990円からと、スキー目的地への航空券が手頃な価格で提供されていました。",
+       "Hokkaido (Sapporo, Niseko, Furano), Nagano (Hakuba, Shiga Kogen), and Niigata (Naeba, Echigo-Yuzawa) are representative. According to [TRAICY (November 2026)](https://www.traicy.com/posts/20261105386920/), in Jetstar Japan's winter sale, airfares to ski destinations were offered at affordable prices, such as one-way from Narita to Sapporo (Chitose) from ¥4,490 and to Asahikawa from ¥4,990."
+      ]
+     },
+     {
+      "p": [
+       "旅行ブログでは、スキー初心者向けのゲレンデ選び、装備のレンタル情報、リフト券の早割など、読者が知りたい具体的な情報を書くと反応が高まります。",
+       "In travel blogs, writing about specific information that readers want to know, such as choosing ski slopes for beginners, equipment rental information, and early discounts on lift tickets, increases engagement."
+      ]
+     },
+     {
+      "h3": [
+       "温泉・雪見露天風呂",
+       "Hot springs and open-air baths with snow views"
+      ]
+     },
+     {
+      "p": [
+       "箱根、草津、伊豆、別府など、温泉地への冬の旅行も人気です。雪景色を見ながら入る露天風呂は、冬ならではの体験として検索されます。",
+       "Winter trips to hot spring areas such as Hakone, Kusatsu, Izu, and Beppu are also popular. Open-air baths with snowy views are searched as a unique winter experience."
+      ]
+     },
+     {
+      "p": [
+       "宿泊施設の予約サイトやツアー商品を紹介する際は、温泉の泉質、料理、アクセスといった読者の関心事に触れると、リンクのクリック率が上がります。",
+       "When recommending accommodation booking sites or tour products, mentioning reader interests such as the quality of the hot spring water, cuisine, and access will increase link click-through rates."
+      ]
+     },
+     {
+      "h3": [
+       "冬の絶景・イルミネーション",
+       "Winter landscapes and illuminations"
+      ]
+     },
+     {
+      "p": [
+       "北海道の流氷、兼六園の雪吊り、京都の雪景色など、冬の絶景を目的にした旅行もあります。イルミネーションイベントとセットで紹介すると、家族層やカップルへの訴求力が高まります。",
+       "There are also trips aimed at winter landscapes such as drift ice in Hokkaido, snow suspension at Kenrokuen Garden, and snowy scenes in Kyoto. Introducing them together with illumination events increases appeal to families and couples."
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "アフィリエイト商品の選び方：3つの軸",
+     "How to choose affiliate products: three axes"
+    ],
+    "b": [
+     {
+      "p": [
+       "冬の国内旅行ブログでアフィリエイト商品を選ぶ際は、[アフィリエイト商品の選び方](product-selection)で解説した3つの軸を使います。",
+       "When choosing affiliate products for winter domestic travel blogs, use the three axes explained in [how to choose affiliate products](product-selection)."
+      ]
+     },
+     {
+      "table": {
+       "head": [
+        [
+         "軸",
+         "Axis"
+        ],
+        [
+         "冬の国内旅行での例",
+         "Example for winter domestic travel"
+        ],
+        [
+         "確認すること",
+         "What to check"
+        ]
+       ],
+       "rows": [
+        [
+         [
+          "報酬条件",
+          "Reward terms"
+         ],
+         [
+          "航空券予約、宿泊施設予約、ツアー申込",
+          "Flight booking, accommodation booking, tour application"
+         ],
+         [
+          "1件あたりの報酬額、承認条件",
+          "Reward per result, approval conditions"
+         ]
+        ],
+        [
+         [
+          "読者の需要",
+          "Reader demand"
+         ],
+         [
+          "スキー初心者、家族旅行、カップル旅行",
+          "Ski beginners, family trips, couple trips"
+         ],
+         [
+          "検索されているキーワード、季節の検索傾向",
+          "Searched keywords, seasonal search trends"
+         ]
+        ],
+        [
+         [
+          "自分の経験",
+          "Your experience"
+         ],
+         [
+          "実際に訪れたスキー場、利用した宿泊施設",
+          "Ski resorts you have visited, accommodations you have used"
+         ],
+         [
+          "読者の質問に答えられるか、写真があるか",
+          "Can you answer reader questions, do you have photos"
+         ]
+        ]
+       ]
+      }
+     },
+     {
+      "p": [
+       "[JAO（2025年調査）](https://www.japan-affiliate.org/news/survey2025/)によると、月3万円以上の収入を得ているアフィリエイターは12.4%です。報酬条件だけで商品を選ぶのではなく、読者の需要と自分の経験を組み合わせることで、成果が出やすくなります。",
+       "According to [JAO (2025 survey)](https://www.japan-affiliate.org/news/survey2025/), 12.4% of affiliate marketers earn ¥30,000 or more per month. Rather than choosing products based solely on reward terms, combining reader demand with your own experience makes it easier to achieve results."
+      ]
+     },
+     {
+      "h3": [
+       "季節と検索タイミングを意識する",
+       "Be aware of seasons and search timing"
+      ]
+     },
+     {
+      "p": [
+       "冬の旅行商品は、11月から検索が増え始めます。年末年始の予約は10月から動き出し、2月のスキーシーズンは12月から予約が集中します。記事を公開するタイミングを、検索が増える1〜2ヶ月前にすると、読者の計画段階で見てもらいやすくなります。",
+       "Searches for winter travel products start to increase from November. Year-end and New Year bookings start in October, and bookings for the February ski season concentrate from December. Publishing articles 1–2 months before searches increase makes it easier for readers to see them during their planning phase."
+      ]
+     },
+     {
+      "p": [
+       "航空券セールの情報は、TRAICYや航空会社の公式サイトで確認できます。セール期間中に記事を更新して最新情報を載せると、検索流入が増えます。",
+       "Information on airfare sales can be found on TRAICY and airline official websites. Updating articles with the latest information during sale periods increases search traffic."
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "旅行ブロガーの段階別の考え方",
+     "Thinking by travel blogger stage"
+    ],
+    "b": [
+     {
+      "p": [
+       "ブログの段階によって、選ぶべき商品や記事の書き方が変わります。",
+       "The products to choose and how to write articles change depending on the stage of your blog."
+      ]
+     },
+     {
+      "h3": [
+       "初心者（1〜3ヶ月）",
+       "Beginners (1–3 months)"
+      ]
+     },
+     {
+      "p": [
+       "自分が実際に行った場所の体験記を書き、宿泊施設や航空券の予約リンクを添えます。まずは1件の成果を目指して、読者の反応を見ます。",
+       "Write experience reports of places you have actually visited and add links to accommodation and flight bookings. First, aim for one result and see the reader response."
+      ]
+     },
+     {
+      "h3": [
+       "中級者（3〜12ヶ月）",
+       "Intermediate (3–12 months)"
+      ]
+     },
+     {
+      "p": [
+       "複数の目的地を比較する記事や、「初心者向けスキー場5選」のようなまとめ記事を書きます。読者の検索意図に合わせて、記事のタイプを増やします。",
+       "Write articles comparing multiple destinations or summary articles such as «5 ski resorts for beginners». Increase article types to match reader search intent."
+      ]
+     },
+     {
+      "h3": [
+       "上級者（1年以上）",
+       "Advanced (1 year or more)"
+      ]
+     },
+     {
+      "p": [
+       "セール情報をまとめた記事や、季節ごとの旅行カレンダー記事を定期的に更新します。読者が繰り返し訪れる定番コンテンツを作ることで、安定した流入が見込めます。",
+       "Regularly update articles summarizing sale information and seasonal travel calendar articles. By creating standard content that readers visit repeatedly, you can expect stable traffic."
+      ]
+     }
+    ]
+   }
+  ],
+  "faq": [
+   [
+    [
+     "冬の旅行で一番稼げる商品は何ですか？",
+     "What products earn the most in winter travel?"
+    ],
+    [
+     "一概には言えませんが、航空券・宿泊・ツアーのうち、自分が実際に利用し、読者の質問に答えられる商品を選ぶことが重要です。報酬額だけで選ぶと、承認されないリスクがあります。",
+     "It depends, but among flights, accommodation, and tours, it is important to choose products you have actually used and can answer readers' questions about. Choosing based solely on commission amount risks rejection."
+    ]
+   ],
+   [
+    [
+     "スキーに行ったことがなくても書けますか？",
+     "Can I write even if I have never been skiing?"
+    ],
+    [
+     "書けますが、読者は体験に基づいた具体的な情報を求めています。まずは日帰りスキーや初心者向けゲレンデを訪れて、自分の経験をもとに書くことをおすすめします。",
+     "You can write, but readers are looking for specific information based on experience. We recommend first visiting a day ski trip or beginner slope and writing based on your own experience."
+    ]
+   ],
+   [
+    [
+     "セール情報はどこで見つければよいですか？",
+     "Where should I find sale information?"
+    ],
+    [
+     "TRAICYや航空会社の公式サイト、宿泊予約サイトのメールマガジンを確認します。セール期間中に記事を更新すると、検索流入が増えます。",
+     "Check TRAICY, airline official websites, and email newsletters from accommodation booking sites. Updating articles during sale periods increases search traffic."
+    ]
+   ]
+  ],
+  "matome": [
+   [
+    "冬の国内旅行は、スキー・温泉・雪景色が人気。",
+    "For winter domestic travel, skiing, hot springs, and snowy landscapes are popular."
+   ],
+   [
+    "商品選びは、報酬・読者の需要・自分の経験の3つの軸で判断する。",
+    "Judge product selection by three axes: commission, reader demand, and your experience."
+   ],
+   [
+    "検索が増える1〜2ヶ月前に記事を公開すると、計画段階の読者に届きやすい。",
+    "Publishing articles 1–2 months before searches increase makes it easier to reach readers in the planning phase."
+   ]
+  ],
+  "sources": [
+   "jao25",
+   "tvout_oct",
+   "tr2"
+  ],
+  "related": [
+   "product-selection",
+   "travel-blog-income",
+   "sales-calendar"
+  ],
+  "image_brief": {
+   "biome": "winter",
+   "gender": "woman",
+   "device": "phone",
+   "action": "researching ski resort options on smartphone at cozy indoor setting"
+  },
+  "updated_at": "2026-12-05",
+  "update_log": [
+   {
+    "date": "2026-12-05",
+    "public": {
+     "ja": "初版を公開",
+     "en": "First published"
+    },
+    "internal_note": {
+     "ja": "初版を作成。テーマ「冬 国内旅行 おすすめ アフィリエイト」（queue.json、proposed score 8）。TRAICY（tr2 Jetstar 2026年11月）のスキー目的地セール情報、TravelVoice（tvout_oct/tvin_oct 2026年11月）の出国者データ、JAO 2025調査の一般データを使用。当初のangleは「成約率・単価データの比較（スキー vs 温泉 vs ツアー）」だったが、tier 1ソースにカテゴリー別の詳細データがなかったため、angleを縮小：人気目的地（Hokkaido ski destinations）、一般的な商品選択の3つの軸（product-selectionから）、季節タイミング、ブロガー段階別の考え方。具体的な成約率・単価の比較データは確認できず。",
+     "en": "First version. Topic «winter domestic travel recommended affiliate» (queue.json, proposed score 8). Used TRAICY (tr2 Jetstar November 2026) ski destination sale information, TravelVoice (tvout_oct/tvin_oct November 2026) outbound traveler data, and JAO 2025 survey general data. Original angle was «comparison of conversion rates and commission by category (ski vs onsen vs tours)», but tier 1 sources did not have detailed category-level data, so the angle was narrowed: popular destinations (Hokkaido ski destinations), general three axes for product selection (from product-selection), seasonal timing, thinking by blogger stage. Specific conversion rate and commission comparison data could not be confirmed."
+    }
+   }
+  ],
+  "review_status": "draft",
+  "icon": "snowflake"
  }
 ]
