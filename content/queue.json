@@ -705,6 +705,81 @@
     "a8camp"
    ],
    "score": 7
+  },
+  {
+   "keyword": "訪日外国人 土産 おすすめ 選び方 ブログ",
+   "topic": "訪日外国人向けお土産ガイド：ブログで紹介しやすい商品選び戦略",
+   "intent": "ブログで訪日外国人向けのお土産を紹介したい。どんな商品が売れやすい？地域別（韓国、台湾、東南アジア）の違いは？アフィリエイトでどう紹介する？",
+   "status": "idea",
+   "origin": "agent",
+   "demand_estimate": "Google提案で「訪日外国人 土産」「おすすめ」「選び方」。検索結果：9以上のサイト。JNTO Oct 2026 データで訪日客の国別内訳が明確。訪日客数が月次で増加（韓国 +19.4%、台湾 +6.5% など）し、各国別のニーズ分析が検索需要を引き出している。",
+   "serp_gap": "結果は『外国人に喜ばれるお土産30選』『100均おすすめ』という汎用リスト。訪日客の実際の購買データ（菓子類が最多 72.7%）と地域別の需要（韓国人：コスメ・お菓子、台湾人：高級菓子・温泉グッズ）をベースにした商品選び戦略がない。ブログのアフィリエイト機会（楽天・Amazon で土産を紹介）と組み合わせた記事設計もない。",
+   "angle": "JNTO Oct 2026 データから、訪日客の国別内訳と消費額を提示（韓国 +19.4%、台湾 +6.5% など）。訪日客が実際に購入する商品（菓子類 72.7%、化粧品、食品）と価格帯をデータ化。地域別の推奨お土産（韓国向け：スナック菓子・コスメ、台湾向け：高級菓子・和雑貨）を提示。ブログで紹介しやすい『定番お土産×アフィリエイトリンク』の組み合わせ例を、旅行ブロガーの段階別（初心者・成長期）に提案。",
+   "evidence": [
+    {
+     "query": "訪日外国人 土産 おすすめ",
+     "urls": [
+      "https://honichi.com/visitors/asia/korea/shopping/",
+      "https://www.minatoya.biz/blog/souvenirs_for_foreigners_from_japan/",
+      "https://memoco.jp/articles/190"
+     ],
+     "checked_at": "2026-12-08"
+    },
+    {
+     "query": "訪日客 国別 消費 菓子 化粧品",
+     "urls": [
+      "https://www.tourism.jp/tourism-statistics/monthly/",
+      "https://www.kankokeizai.com/",
+      "https://www.jnto.go.jp/news/press/"
+     ],
+     "checked_at": "2026-12-08"
+    }
+   ],
+   "sources_planned": [
+    "tvin_oct",
+    "jnto",
+    "jao25"
+   ],
+   "score": 7
+  },
+  {
+   "keyword": "年末年始 旅行 アフィリエイト セール 予約",
+   "topic": "年末年始の旅行予約戦略：ふるさと納税と旅行セールの組み合わせ方",
+   "intent": "年末年始に旅行したい読者に、どのタイミングで予約すればいいか、ふるさと納税の返礼品（旅行券）とセール情報をどう組み合わせるか知りたい。",
+   "status": "idea",
+   "origin": "agent",
+   "demand_estimate": "Google提案で「年末年始 旅行」「セール」「予約」「ふるさと納税」。検索結果：8以上のサイト。12月初旬のピーク検索。A8 year-end 特集（a8yearend）で『帰省・旅行』カテゴリが特に強調される期間。",
+   "serp_gap": "結果は『おすすめ観光地』『ふるさと納税の返礼品リスト』『セール情報』が分散している。ふるさと納税の返礼品（旅行券など）とセール情報、予約タイミングを組み合わせた総合戦略がない。ブロガーが読者に『年末年始の賢い旅行予約法』を提示する構成的なコンテンツがない。",
+   "angle": "A8 year-end 特集（a8yearend）の『帰省・旅行』カテゴリから、旅行関連アフィリエイト案件を整理。TRAICY の 2026年12月初旬セール情報（冬キャンペーン）とふるさと納税の返礼品（旅行クーポン）を組み合わせた『年末年始の旅行予約カレンダー』を提示。予約のベストタイミング（11月末～12月初旬）と予算配分戦略を、JAO 2025 データから読み取った旅行ブロガーの収入パターンで説明。初心者ブロガーが年末特需で安定した成約率を得るロードマップ。",
+   "evidence": [
+    {
+     "query": "年末年始 旅行 アフィリエイト",
+     "urls": [
+      "https://www.a8.net/camp.html",
+      "https://a8pr.jp/2026/10/21/yearend2026/",
+      "https://netshop.impress.co.jp/node/3758"
+     ],
+     "checked_at": "2026-12-08"
+    },
+    {
+     "query": "ふるさと納税 旅行 返礼品 年末",
+     "urls": [
+      "https://www.valuecommerce.ne.jp/stepup/category_trend_nouzei/",
+      "https://atsoho.com/blog/furusato-tax-affiliate-earning",
+      "https://koh24.com/furusato-tabi/"
+     ],
+     "checked_at": "2026-12-08"
+    }
+   ],
+   "sources_planned": [
+    "a8yearend",
+    "tr2",
+    "tr6",
+    "tr7",
+    "jao25",
+    "tvout_oct"
+   ],
+   "score": 7
   }
  ],
  "blocked_topics": [
