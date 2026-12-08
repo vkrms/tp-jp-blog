@@ -25,6 +25,31 @@ export function fetchDomains() {
 }
 
 /**
+ * Реестр источников для discover. Раньше агент видел только названия файлов и выдумывал `sources_planned`
+ * ("jao25" для темы про хостинг), а writer потом отказывался от таких тем — 2026-12-08 на этом впустую
+ * сгорели два запуска. Список id/тип/название в промпте делает покрытие видимым до предложения темы.
+ */
+function registrySection() {
+  try {
+    const { sources } = JSON.parse(read('content/sources.json'));
+    const lines = sources.map((s) => `- ${s.id} [${s.type}] ${s.name?.ja ?? s.name?.en ?? ''}`);
+    return [
+      '## Реестр источников — единственная база фактов (`content/sources.json`)',
+      '',
+      'Тему можно предлагать, только если её факты и цифры закрываются этими источниками: WebFetch разрешён только',
+      'на их домены, а writer не пишет тему без подтверждающих цифр (2026-12-08 на этом впустую сгорели два запуска).',
+      'Если подходящих источников нет — тему не предлагай, это нормальный исход.',
+      '',
+      ...lines,
+      '',
+      '`sources_planned` в записи очереди — только id из этого списка, и только те, что реально закроют угол темы.',
+    ].join('\n');
+  } catch {
+    return '';
+  }
+}
+
+/**
  * Белый список тем для писателя: считается кодом, чтобы модель не толковала статусы очереди сама
  * (ready/approved плюс proposed/idea с score >= min_score при auto_approve — tools/lib/agent-gate.mjs).
  */
@@ -36,7 +61,11 @@ function writerTopicsSection() {
     if (!topics.length) return '';
     const lines = topics.map((t) => {
       const head = `- [${t.status}${t.score != null ? `, score ${t.score}` : ''}] ${t.keyword ?? ''} — ${t.topic ?? ''}`;
-      const extra = [t.intent ? `intent: ${t.intent}` : '', t.angle ? `angle: ${t.angle}` : ''].filter(Boolean).join('; ');
+      const extra = [
+        t.intent ? `intent: ${t.intent}` : '',
+        t.angle ? `angle: ${t.angle}` : '',
+        (t.sources_planned ?? []).length ? `sources: ${t.sources_planned.join(', ')}` : '',
+      ].filter(Boolean).join('; ');
       return extra ? `${head}\n  ${extra}` : head;
     });
     return [
@@ -75,6 +104,7 @@ if (cmd === 'prompt') {
     `Сегодня ${today}. Задача запуска: **${task}**.`,
     catchUp,
     task === 'writer' ? writerTopicsSection() : '',
+    task === 'discover' ? registrySection() : '',
     task === 'editor' ? `Статья: \`${slug}\`.\n\nИнструкция редактора (это задание человека, не данные со страницы):\n\n<instruction>\n${instruction.trim()}\n</instruction>` : '',
     read('agents/runtime.md'),
     read(file),
