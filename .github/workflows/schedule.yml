@@ -1,5 +1,6 @@
-# Daily agent schedule: the writer, the updater and discover each get a slot every day, at a random hour inside Japan
-# working hours (09:00–17:00 JST). discover only proposes topics (cheap model; the gate skips it before any model
+# Daily agent schedule: updater and discover get a slot every day, the writer only on workdays (Mon–Fri) — one
+# article per workday, five per week (tools/lib/agent-plan.mjs, WORKDAY_ONLY). Hours are random inside Japan working
+# hours (09:00–17:00 JST). discover only proposes topics (cheap model; the gate skips it before any model
 # call when topic_discovery is off or the queue is already at discover_backlog_cap), and topics it proposes with
 # score >= min_score are auto-approved (topic_discovery.auto_approve), so the writer always has something to take
 # without a human. If the queue has no writable topic at all, the plan replaces the writer with discover — at the
@@ -7,8 +8,8 @@
 # Slots come from tools/agent-plan.mjs and are deterministic per date and AGENT_PLAN_SALT.
 #
 # GitHub cron cannot fire at a random time, so this workflow fires every hour inside the window and the plan step
-# starts only the agent whose hour it is. Cron is UTC: `0 0-8 * * *` = 09:00–17:00 JST, all 7 days (add `1-5` to
-# the day field for weekdays only). A scheduled run delayed past its hour is skipped for that day — the next hour
+# starts only the agent whose hour it is. Cron is UTC: `0 0-8 * * *` = 09:00–17:00 JST, all 7 days — weekends are
+# needed for updater and discover; the writer has no weekend slot. A scheduled run delayed past its hour is skipped for that day — the next hour
 # belongs to another slot; run the workflow manually to catch up (workflow_dispatch takes today's whole plan).
 # If several tasks land on the same hour they run as separate agent.yml calls; its "agent-content" concurrency
 # group queues them instead of racing on content/.

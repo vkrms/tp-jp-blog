@@ -4,7 +4,7 @@
 publish_mode: auto            # auto = PR вливается сам, если все проверки зелёные. review = ждёт человека.
 paused: false                 # true = аварийный стоп: агенты ничего не публикуют (меняется одной строкой)
 limits:
-  max_new_articles_per_week: 5     # 5 статей за скользящие 7 дней при ежедневных слотах writer'а: два запуска в неделю пропускаются по лимиту
+  max_new_articles_per_week: 5     # правило владельца: 5 статей в неделю = одна в рабочий день; слот writer'а есть только пн–пт (tools/lib/agent-plan.mjs), лимит за скользящие 7 дней — страховка
   max_changed_articles_per_run: 10 # если изменений больше — PR ждёт человека (что-то пошло не так)
 topic_discovery:               # discover предлагает темы (agents/discover.md), пишет их со статусом proposed;
   enabled: true                # включено 2026-11-30: подбор — отдельная дешёвая задача, writer больше не пишет неодобренные темы, автопроверка на дубли (tools/check-topic-overlap.mjs)
