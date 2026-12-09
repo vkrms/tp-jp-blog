@@ -794,6 +794,86 @@
    "published_at": "2026-12-09",
    "score": 7,
    "reason": "Опубликовано 2026-12-09 (slug: year-end-travel-booking). Угол скорректирован: A8 year-end feature завершилась 2 декабря, связь furusato nozei с travel не подтверждена tier 1 источниками. Статья фокусируется на паттернах распродаж и timing стратегии с примерами из Jetstar (tr2) и Trinity (tr7). JNTO Oct 2026 data (tvout_oct) дает контекст роста demand, JAO 2025 (jao25) — перспективу блогера."
+  },
+  {
+   "keyword": "冬 海外 おすすめ 初心者",
+   "topic": "冬の海外出国ガイド：JNTO訪日データから見る日本人の出国地選び",
+   "intent": "冬に海外旅行をしたい読者に、どこへ行くべきか（気候、予算、アクセス）、いくらかかるか、いつ予約するべきかを知りたい。旅行ブログで紹介しやすい冬の人気渡航先と、アフィリエイト機会を見つけたい。",
+   "status": "proposed",
+   "origin": "agent",
+   "demand_estimate": "Google提案で「冬」「海外」「おすすめ」「初心者」。検索結果：9以上の異なるサイト（JTB、個人ブログ、メディア）。冬休み時期の検索は継続的で高い。",
+   "serp_gap": "結果は『12国おすすめ』『TOP 10』『ビーチ・オーロラ・スキー』という一般的なリスト。日本から出国する人のデータ（JNTO Oct 2026）と、アフィリエイトで稼げる渡航先（気候×予算×需要）を組み合わせたコンテンツがない。初心者向けの『失敗しない選び方』（安全性、言語、ツーリズムシーズン）もない。",
+   "angle": "JNTO Oct 2026訪日データ（tvout）から日本人の出国パターンを反転：10月に人気の渡航先（タイ、ベトナム、マレーシア、シンガポール、フィリピン）が冬（12-2月）でも同じく人気であることを示す。TRAICY航空券セール（tr1-tr11）で、冬に実際に開催中の格安セールを列挙。各目的地での予算目安（1週間でいくら）と、ブロガーが紹介しやすい理由（高単価ホテル・ツアー・航空券のアフィリエイト）を説明。初級ブロガーが冬の海外出国ブログで成約率を上げるステップ。",
+   "evidence": [
+    {
+     "query": "冬 海外旅行 おすすめ",
+     "urls": [
+      "https://abtem.hateblo.jp/entry/winter-warm-overseas-destinations-guide-2026-2027",
+      "https://www.nta.co.jp/media/tripa/articles/2mrbB",
+      "https://motimono-list.com/kaigai-ryoko-fuyu-osusume.html"
+     ],
+     "checked_at": "2026-12-09"
+    },
+    {
+     "query": "LCC 冬セール 航空券",
+     "urls": [
+      "https://appllio.com/lcc-sale-campain",
+      "https://tabimo.012cloud.jp/airline-sales-campaign/",
+      "https://flight-japan.humanity-japan.jp/guide/lcc-sale-matome"
+     ],
+     "checked_at": "2026-12-09"
+    }
+   ],
+   "sources_planned": [
+    "tvout",
+    "tr1",
+    "tr2",
+    "tr3",
+    "tr4",
+    "tr5",
+    "tr6",
+    "tr7",
+    "tr8",
+    "tr9",
+    "tr10",
+    "tr11",
+    "jao25"
+   ],
+   "score": 8
+  },
+  {
+   "keyword": "女性 一人旅 冬 初心者 おすすめ",
+   "topic": "女性一人旅の冬シーズンガイド：初心者が安心して楽しむ国内・海外スポット",
+   "intent": "女性が一人旅をしたいが、冬は暗くなるのが早い、防犯面が不安という理由で躊躇している。初心者でも安心して楽しめる冬の旅行先、安全対策、ブログでの紹介方法を知りたい。",
+   "status": "idea",
+   "origin": "agent",
+   "demand_estimate": "Google提案で「女性」「一人旅」「冬」「初心者」「安全」。検索結果：8以上の異なるサイト（旅行メディア、ブログ）。女性向けの一人旅コンテンツは継続的に検索されている。冬は特に（防犯、防寒）に関心が高まる季節。",
+   "serp_gap": "結果は『安全対策』『おすすめスポット7選』『必携アイテム』という一般的なコンテンツ。女性ブロガーが実際に読者を『予約』まで導くための『どの季節にどこへ行くと成約しやすいか』『男性読者との違い』『冬の季節性（温泉、スキー、クリスマス）』がない。JAO データによる『女性ブロガーの実績パターン』も不明。",
+   "angle": "JNTO Oct 2026訪日データ（tvin_oct）から女性訪日客の数字を提示（男女比）。冬の国内旅行で女性向けに人気の目的地（温泉、スキーリゾート、雪景色）とその理由を説明。JAO 2025調査から、女性ブロガーの平均収入と得意なカテゴリーを示す。冬に女性ターゲットで成約しやすい商品（温泉宿、スキー体験、防寒グッズ、コスメ）を紹介。初心者女性ブロガーが冬のコンテンツで月1-3万円を達成するロードマップ。",
+   "evidence": [
+    {
+     "query": "女性 一人旅 冬 初心者 おすすめ",
+     "urls": [
+      "https://first-cabin.jp/blog/solo-travel/abroad-beginner/",
+      "https://www.nta.co.jp/media/tripa/articles/Cd91v",
+      "https://first-cabin.jp/blog/solo-travel/domestic-woman/"
+     ],
+     "checked_at": "2026-12-09"
+    },
+    {
+     "query": "30代女性 冬旅行 一人旅",
+     "urls": [
+      "https://almondsim.gwifi1.com/jp/news/123.html",
+      "https://torifure.com/posts/woman-solo-travel-guide-2025/"
+     ],
+     "checked_at": "2026-12-09"
+    }
+   ],
+   "sources_planned": [
+    "tvin_oct",
+    "jao25"
+   ],
+   "score": 7
   }
  ],
  "blocked_topics": [
