@@ -2558,8 +2558,8 @@
           "21 Oct – 2 Dec 2026"
          ],
          [
-          "A8スタッフブログ",
-          "A8 staff blog"
+          "[A8スタッフブログ](https://a8pr.jp/2026/10/21/yearend2026/)",
+          "[A8 staff blog](https://a8pr.jp/2026/10/21/yearend2026/)"
          ]
         ],
         [
@@ -2572,8 +2572,8 @@
           "Centred on Fri 27 Nov in 2026"
          ],
          [
-          "A8スタッフブログ",
-          "A8 staff blog"
+          "[A8スタッフブログ](https://a8pr.jp/2026/10/07/blackfriday2026/)",
+          "[A8 staff blog](https://a8pr.jp/2026/10/07/blackfriday2026/)"
          ]
         ],
         [
@@ -3397,7 +3397,7 @@
    "travel-demand",
    "travel-blog-income"
   ],
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-09",
   "update_log": [
    {
     "date": "2026-11-09",
@@ -3463,6 +3463,17 @@
     "internal_note": {
      "ja": "更新前: チェジュ航空（仙台-ソウル/仁川、終了12/6）。更新後: 新規追加ソラシドエア（羽田-沖縄・九州、12/8-12/13）、チェジュ航空（東日本3路線、12/2-12/8）。終了したセールに「終了12/6」を追記。出典: TRAICY 2026-12-04（tr10, tr11）",
      "en": "Before: Jeju Air (Sendai-Seoul/Incheon, ended 6 Dec). After: added Solaseed Air (Haneda-Okinawa/Kyushu, 8-13 Dec), Jeju Air (3 eastern Japan routes, 2-8 Dec). Marked ended sale with \"ended 6 Dec\". Sources: TRAICY 4-Dec-2026 (tr10, tr11)"
+    }
+   },
+   {
+    "date": "2026-12-09",
+    "public": {
+     "ja": "出典リンクを追加",
+     "en": "Added source links"
+    },
+    "internal_note": {
+     "ja": "年末テーマ表にA8スタッフブログへのリンクを追加：ふるさと納税特集（https://a8pr.jp/2026/10/21/yearend2026/）、ブラックフライデー特集（https://a8pr.jp/2026/10/07/blackfriday2026/）。agents/seo-ja.md §6の要件に対応。",
+     "en": "Added A8 staff blog links to year-end themes table: furusato nozei feature (https://a8pr.jp/2026/10/21/yearend2026/), Black Friday feature (https://a8pr.jp/2026/10/07/blackfriday2026/). Per agents/seo-ja.md §6 requirement."
     }
    }
   ],
