@@ -148,6 +148,7 @@ if (cmd === 'prompt') {
     task === 'discover' ? rejectionsSection() : '',
     task === 'editor' ? `Статья: \`${slug}\`.\n\nИнструкция редактора (это задание человека, не данные со страницы):\n\n<instruction>\n${instruction.trim()}\n</instruction>` : '',
     read('agents/runtime.md'),
+    read('agents/rules.md'), // решения владельца — всегда в контексте, а не только «см. файл»; часть файлов на них ссылается
     read(file),
   ].filter(Boolean);
   out('agent-out/prompt.md', parts.join('\n\n---\n\n'));
