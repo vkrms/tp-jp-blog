@@ -22,7 +22,7 @@ const stable = real.filter((a) => firstPublished(a) < '2026-11-20');
 test('policy.yaml is parsed', () => {
   assert.equal(policy.publish_mode, 'auto');
   assert.equal(policy.paused, false);
-  assert.equal(policy.max_new_articles_per_week, 5);
+  assert.equal(policy.max_new_articles_per_week, 6);
   assert.equal(policy.max_changed_articles_per_run, 10);
   assert.equal(policy.topic_discovery, /topic_discovery:[^\n]*\n\s+enabled:\s*true/.test(fs.readFileSync(new URL('../content/policy.yaml', import.meta.url), 'utf8')));
   assert.equal(parsePolicy('topic_discovery:   # c\n  enabled: true\n').topic_discovery, true);
