@@ -6902,7 +6902,8 @@
    "product-selection",
    "travel-blog-income",
    "sales-calendar",
-   "inbound-market-strategy"
+   "inbound-market-strategy",
+   "year-end-travel-booking"
   ],
   "image_brief": {
    "biome": "winter",
@@ -7905,6 +7906,240 @@
    "gender": "woman",
    "device": "laptop",
    "action": "a travel blogger analyzing country-specific visitor statistics on laptop in a modern workspace with Japan travel guides visible"
+  }
+ },
+ {
+  "slug": "year-end-travel-booking",
+  "category": "travel",
+  "level": 1,
+  "read_minutes": 7,
+  "keyword": "年末年始 旅行 予約 タイミング",
+  "title": {
+   "ja": "年末年始の旅行予約：セール時期と予約タイミングの見極め方",
+   "en": "Year-end travel booking: How to identify sale periods and booking timing"
+  },
+  "answer_first": {
+   "ja": "年末年始の旅行を安く予約するには、11月から12月初旬のセール期間を狙うのが効果的です。航空券のセールは通常11月上旬から始まり、12月初旬まで続きます。年末年始の座席は早めに埋まるため、セール開始直後の予約がおすすめです。",
+   "en": "To book year-end travel cheaply, target the sale periods from November to early December. Airline sales typically start in early November and continue until early December. Year-end seats fill quickly, so booking right after sale starts is recommended."
+  },
+  "sections": [
+   {
+    "h": [
+     "年末年始の航空券セール、いつ始まるのか",
+     "When do year-end flight sales start?"
+    ],
+    "b": [
+     {
+      "p": [
+       "年末年始の旅行シーズンに向けて、航空会社は通常11月上旬から順次セールを開始します。多くのセールは11月中旬から12月初旬にかけて集中し、年末年始の搭乗に対応した予約を受け付けます。",
+       "For the year-end travel season, airlines typically start sales gradually from early November. Most sales concentrate from mid-November to early December, accepting bookings for year-end flights."
+      ]
+     },
+     {
+      "p": [
+       "例えば2026年の実例を見ると、[ジェットスター・ジャパンは11月6日から9日にかけて冬季セールを実施](https://www.traicy.com/posts/20261105386920/)し、11月23日から翌年2月18日までの搭乗に対応しました。[トリニティ航空は12月1日から13日まで日韓線セール](https://www.traicy.com/posts/20261202394303/)を行い、12月から翌年2月末までの搭乗が対象でした。",
+       "For example, looking at 2026 cases: [Jetstar Japan held a winter sale November 6-9](https://www.traicy.com/posts/20261105386920/), covering flights from November 23 to February 18 the following year. [Trinity Airlines held a Japan-Korea sale December 1-13](https://www.traicy.com/posts/20261202394303/), covering flights from December to end of February."
+      ]
+     },
+     {
+      "p": [
+       "セールの期間は短いものが多く、数日から2週間程度で終了します。そのため、セール開始の情報を早めにキャッチすることが重要です。",
+       "Sale periods are often short, ending in a few days to two weeks. Therefore, catching sale start information early is important."
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "11月〜12月のセールパターン：2026年の実例",
+     "November-December sale patterns: 2026 examples"
+    ],
+    "b": [
+     {
+      "p": [
+       "2026年の年末年始シーズンでは、複数の航空会社がセールを実施しました。パターンを見ると、国内線と国際線で時期が少しずれています。",
+       "In the 2026 year-end season, multiple airlines held sales. Looking at patterns, domestic and international flights had slightly different timing."
+      ]
+     },
+     {
+      "table": {
+       "head": [
+        ["航空会社", "Airline"],
+        ["セール期間", "Sale period"],
+        ["搭乗期間", "Travel period"],
+        ["主な路線", "Main routes"]
+       ],
+       "rows": [
+        [
+         ["ジェットスター・ジャパン", "Jetstar Japan"],
+         ["11月6〜9日", "Nov 6-9"],
+         ["11月23日〜2月18日", "Nov 23 - Feb 18"],
+         ["国内線（札幌・新千歳など冬季人気路線）", "Domestic (Sapporo/Chitose and other winter destinations)"]
+        ],
+        [
+         ["トリニティ航空", "Trinity Airlines"],
+         ["12月1〜13日", "Dec 1-13"],
+         ["12月1日〜2月28日", "Dec 1 - Feb 28"],
+         ["日韓線（東京・大阪・福岡〜ソウル・釜山）", "Japan-Korea (Tokyo/Osaka/Fukuoka - Seoul/Busan)"]
+        ]
+       ]
+      }
+     },
+     {
+      "p": [
+       "[ジェットスター・ジャパンの冬季セール](https://www.traicy.com/posts/20261105386920/)では、札幌・新千歳への便が成田から片道4,490円、関西から5,190円という価格で提供されました。冬のスキーシーズンに人気のある北海道路線は、早めに満席になる傾向があります。",
+       "[Jetstar Japan's winter sale](https://www.traicy.com/posts/20261105386920/) offered Sapporo/Chitose flights from Narita at ¥4,490 one-way, from Kansai at ¥5,190. Popular Hokkaido routes for winter ski season tend to fill early."
+      ]
+     },
+     {
+      "p": [
+       "[トリニティ航空の日韓線セール](https://www.traicy.com/posts/20261202394303/)では、片道総額18,200円からの設定がありました。年末年始の日韓往来は需要が高いため、セール開始直後に予約する人が多く見られます。",
+       "[Trinity Airlines' Japan-Korea sale](https://www.traicy.com/posts/20261202394303/) offered fares from ¥18,200 one-way total. Japan-Korea travel during year-end has high demand, with many booking right after sale starts."
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "早めの予約が重要な理由",
+     "Why early booking matters"
+    ],
+    "b": [
+     {
+      "p": [
+       "年末年始は旅行需要のピークです。日本政府観光局（JNTO）のデータによると、[2026年10月の日本人出国者数は127万人で、前年同月比+2.3%と増加傾向](https://www.travelvoice.jp/20261118-160890/)にあります。年末年始はこの数字がさらに高まり、航空券の競争率が上がります。",
+       "Year-end is peak travel demand. According to JNTO data, [Japanese outbound travelers in October 2026 reached 1.27 million, up +2.3% year-on-year](https://www.travelvoice.jp/20261118-160890/). This number rises further during year-end, increasing competition for flight tickets."
+      ]
+     },
+     {
+      "p": [
+       "セール開始と同時に予約することで、以下の3つのメリットがあります。",
+       "Booking at sale start offers three benefits:"
+      ]
+     },
+     {
+      "point": [
+       ["", ""],
+       ["希望の日程と時間帯を選びやすい。セール開始直後は座席の選択肢が豊富です。", "Easier to choose desired dates and times. Plenty of seat options right after sale starts."]
+      ]
+     },
+     {
+      "point": [
+       ["", ""],
+       ["お得な価格枠を確保できる。各セールの割引価格枠は数量限定のため、早い者勝ちです。", "Can secure discounted price slots. Sale-price slots are limited quantity, first-come-first-served."]
+      ]
+     },
+     {
+      "point": [
+       ["", ""],
+       ["旅行計画を立てやすい。航空券が決まれば、宿泊先やアクティビティの計画も進められます。", "Easier travel planning. With flights confirmed, you can proceed with accommodation and activity planning."]
+      ]
+     },
+     {
+      "p": [
+       "逆に、セール終了直前や年末ギリギリに予約しようとすると、希望の日程や路線がすでに満席になっている可能性が高くなります。",
+       "Conversely, trying to book just before sale ends or near year-end often finds desired dates and routes already full."
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "旅行ブログで年末年始の予約情報を紹介するコツ",
+     "Tips for introducing year-end booking info on travel blogs"
+    ],
+    "b": [
+     {
+      "p": [
+       "旅行ブログを運営している場合、年末年始の予約情報は読者にとって価値の高いコンテンツになります。特に11月から12月にかけては、読者が年末年始の旅行を計画し始める時期と重なるため、検索需要も高まります。",
+       "If you run a travel blog, year-end booking info becomes high-value content for readers. Especially November to December overlaps with when readers start planning year-end trips, raising search demand."
+      ]
+     },
+     {
+      "p": [
+       "効果的な記事の書き方として、以下の3つのポイントがあります。",
+       "Three points for effective article writing:"
+      ]
+     },
+     {
+      "point": [
+       ["", ""],
+       ["セール情報を早めに書く。セール開始前や開始直後に記事を公開すると、読者が予約タイミングを逃さずに済みます。", "Write sale info early. Publishing before or right at sale start helps readers not miss booking timing."]
+      ]
+     },
+     {
+      "point": [
+       ["", ""],
+       ["具体的な価格と日程を示す。「安い」だけでなく、「成田〜札幌が片道4,490円」のように具体的に書くと、読者が判断しやすくなります。", "Show specific prices and dates. Not just low-price, but specific like Narita-Sapporo ¥4,490 one-way helps readers judge."]
+      ]
+     },
+     {
+      "point": [
+       ["", ""],
+       ["予約の手順やコツも添える。セール期間中の予約方法や、座席選択のコツを書くと、初めて予約する読者にも親切です。", "Add booking steps and tips. Writing how to book during sales and seat selection tips helps first-time bookers."]
+      ]
+     },
+     {
+      "p": [
+       "[日本アフィリエイト協議会（JAO）の2025年調査](https://www.japan-affiliate.org/news/survey2025/)によると、月3万円以上の報酬を得ているアフィリエイターは全体の12.4%です。旅行ブログで安定した成果を得るには、読者が求めるタイミングで役立つ情報を提供することが重要です。",
+       "According to [JAO's 2025 survey](https://www.japan-affiliate.org/news/survey2025/), 12.4% of affiliates earn ¥30,000+ per month. For stable results with a travel blog, providing useful info when readers need it matters."
+      ]
+     },
+     {
+      "p": [
+       "年末年始の予約戦略について、商品選びの基本的な考え方は[アフィリエイト商品選びのコツ](/articles/product-selection/)でも詳しく解説しています。",
+       "For year-end booking strategy, basic product selection thinking is also detailed in [affiliate product selection tips](/articles/product-selection/)."
+      ]
+     }
+    ]
+   }
+  ],
+  "faq": [
+   [
+    ["セール情報はどこで見つかりますか？", "Where can I find sale information?"],
+    ["航空会社の公式サイトやメールマガジン、旅行ニュースサイト（TRAICYなど）が主な情報源です。TwitterやInstagramで航空会社の公式アカウントをフォローしておくと、セール開始の通知を早めに受け取れます。", "Main sources are airline official sites and newsletters, travel news sites (like TRAICY). Following airline official accounts on Twitter or Instagram gets you early sale start notifications."]
+   ],
+   [
+    ["予約はいつまでにすべきですか？", "By when should I book?"],
+    ["セール期間中、できるだけ早めに予約することをおすすめします。年末年始の人気路線は、セール開始から数日以内にセール価格枠が埋まることもあります。遅くとも、セール期間の前半で予約を完了させるのが理想です。", "Recommend booking as early as possible during the sale. Popular year-end routes sometimes fill lowest-fare slots within days of sale start. Ideally complete booking in the first half of the sale period."]
+   ],
+   [
+    ["ふるさと納税と旅行の組み合わせは可能ですか？", "Can I combine furusato nozei with travel?"],
+    ["ふるさと納税の返礼品として旅行クーポンや宿泊券を提供している自治体があります。ただし、返礼品の内容や利用条件は自治体ごとに異なるため、各自治体の公式サイトで確認してください。年末年始の旅行と組み合わせる場合は、返礼品の有効期限と旅行日程を照らし合わせることが重要です。", "Some municipalities offer travel coupons or accommodation vouchers as furusato nozei returns. However, return content and usage conditions vary by municipality, so check each official site. When combining with year-end travel, matching return validity periods with travel dates is important."]
+   ],
+   [
+    ["旅行ブログ初心者が書きやすいテーマは何ですか？", "What themes are easy for beginner travel bloggers to write?"],
+    ["セール情報のまとめ記事や、予約タイミングの解説記事は、初心者でも書きやすいテーマです。実際に自分が予約した体験を含めると、読者にとって説得力のある記事になります。", "Summary articles of sale info and booking timing explanation articles are themes beginners can write easily. Including your own booking experience makes the article more convincing for readers."]
+   ]
+  ],
+  "matome": [
+   ["年末年始の航空券セールは11月上旬から12月初旬に集中し、セール期間は短いため早めの情報収集が重要です。", "Year-end flight sales concentrate from early November to early December with short periods, so early info gathering is important."],
+   ["セール開始直後に予約すると、希望の日程やセール価格枠を確保しやすくなります。", "Booking right after sale starts makes it easier to secure desired dates and lowest-fare slots."],
+   ["旅行ブログでは、セール情報と予約タイミングを具体的に紹介する記事が、読者に役立つコンテンツになります。", "On travel blogs, articles introducing sale info and booking timing specifically become useful content for readers."]
+  ],
+  "sources": ["jao25", "tvout_oct", "tr2", "tr7"],
+  "related": ["winter-domestic-travel", "product-selection", "sales-calendar"],
+  "updated_at": "2026-12-09",
+  "update_log": [
+   {
+    "date": "2026-12-09",
+    "public": {
+     "ja": "初版を公開",
+     "en": "First published"
+    },
+    "internal_note": {
+     "ja": "A8 year-end feature（a8yearend）はふるさと納税と旅行を並列的に言及するのみで、組み合わせ戦略の具体的データなし。角度を「セール時期と予約タイミング」に絞った。Jetstar冬季セール（tr2）、Trinity日韓線（tr7）の実例でパターンを示した。JNTO Oct 2026データ（tvout_oct）で年末需要の背景を説明。JAO 2025（jao25）でブロガー視点を追加。ふるさと納税との連動は一般論のみ（tier 1で未確認）。",
+     "en": "A8 year-end feature (a8yearend) only mentions furusato nozei and travel in parallel, no specific data on combination strategy. Narrowed angle to sale timing and booking timing. Showed patterns with examples from Jetstar winter sale (tr2) and Trinity Japan-Korea (tr7). Explained year-end demand background with JNTO Oct 2026 data (tvout_oct). Added blogger perspective with JAO 2025 (jao25). Furusato nozei linkage is general discussion only (not confirmed by tier 1)."
+    }
+   }
+  ],
+  "review_status": "draft",
+  "icon": "plane",
+  "image_brief": {
+   "biome": "city",
+   "gender": "woman",
+   "device": "phone",
+   "action": "a traveler checking flight sale information on smartphone at airport departure hall during winter season"
   }
  }
 ]

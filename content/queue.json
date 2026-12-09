@@ -751,7 +751,7 @@
    "keyword": "年末年始 旅行 アフィリエイト セール 予約",
    "topic": "年末年始の旅行予約戦略：ふるさと納税と旅行セールの組み合わせ方",
    "intent": "年末年始に旅行したい読者に、どのタイミングで予約すればいいか、ふるさと納税の返礼品（旅行券）とセール情報をどう組み合わせるか知りたい。",
-   "status": "idea",
+   "status": "published",
    "origin": "agent",
    "demand_estimate": "Google提案で「年末年始 旅行」「セール」「予約」「ふるさと納税」。検索結果：8以上のサイト。12月初旬のピーク検索。A8 year-end 特集（a8yearend）で『帰省・旅行』カテゴリが特に強調される期間。",
    "serp_gap": "結果は『おすすめ観光地』『ふるさと納税の返礼品リスト』『セール情報』が分散している。ふるさと納税の返礼品（旅行券など）とセール情報、予約タイミングを組み合わせた総合戦略がない。ブロガーが読者に『年末年始の賢い旅行予約法』を提示する構成的なコンテンツがない。",
@@ -784,7 +784,16 @@
     "jao25",
     "tvout_oct"
    ],
-   "score": 7
+   "sources_used": [
+    "jao25",
+    "tvout_oct",
+    "tr2",
+    "tr7"
+   ],
+   "published_slug": "year-end-travel-booking",
+   "published_at": "2026-12-09",
+   "score": 7,
+   "reason": "Опубликовано 2026-12-09 (slug: year-end-travel-booking). Угол скорректирован: A8 year-end feature завершилась 2 декабря, связь furusato nozei с travel не подтверждена tier 1 источниками. Статья фокусируется на паттернах распродаж и timing стратегии с примерами из Jetstar (tr2) и Trinity (tr7). JNTO Oct 2026 data (tvout_oct) дает контекст роста demand, JAO 2025 (jao25) — перспективу блогера."
   }
  ],
  "blocked_topics": [
