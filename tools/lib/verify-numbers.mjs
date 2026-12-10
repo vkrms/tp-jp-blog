@@ -94,15 +94,39 @@ export function parseResults(content) {
  * @param {{statements: number, results?: object[], error?: string, figures?: object[]}} check
  * @returns {string[]} причины задержать PR (пусто — можно вливать)
  */
+const PLACES = { '億': 1e8, '万': 1e4, '千': 1e3, 'million': 1e6, 'thousand': 1e3, 'billion': 1e9 };
+
+/**
+ * Младший записанный разряд числа в статье — «единица округления»: «127万» → 1e4, «127万8千» → 1e3,
+ * «391万2500» → 1 (цифры до единиц), «1.27 million» → 1e4, «23.5%» → 0.1, «1,271,800» → 1.
+ * Нужна, чтобы отличить корректное округление от ошибки в цифре: 127万 — это 1,271,800, округлённое до 万,
+ * а 127万8千 — уже не округление (1,278,000 отличается не на половину младшего разряда).
+ */
+export function roundingUnit(figure) {
+  const tokens = [...String(figure ?? '').matchAll(/(\d+(?:\.\d+)?)\s*(億|万|千|million|thousand|billion)?/gi)];
+  if (!tokens.length) return 1; // разряда нет — требуем точного совпадения
+  let unit = Infinity;
+  for (const [, num, word] of tokens) {
+    const scale = word ? (PLACES[word] ?? PLACES[word.toLowerCase()] ?? 1) : 1;
+    const decimals = (num.split('.')[1] ?? '').length;
+    unit = Math.min(unit, scale / 10 ** decimals);
+  }
+  return Number.isFinite(unit) ? unit : 1;
+}
+
 /**
  * «mismatch» модели засчитывается, только если она назвала оба значения числами и они различаются:
  * так отсекаются ложные тревоги («3,912,500» против «391万2500人» — одно и то же число).
+ * Разница в пределах половины младшего разряда, который статья сама называет, — это округление, а не ошибка
+ * (2026-12-10: «127万人» при источнике «127万1800人» держало PR, зато прошел «127万8千人» — уже ошибка).
  */
 export function isRealMismatch(r) {
   if (r.status !== 'mismatch') return false;
   const a = Number(r.article_value), b = Number(r.source_value);
   if (!Number.isFinite(a) || !Number.isFinite(b) || r.article_value === null || r.source_value === null) return false;
-  return Math.abs(a - b) > 1e-9 * Math.max(1, Math.abs(a), Math.abs(b));
+  const diff = Math.abs(a - b);
+  if (diff <= 1e-9 * Math.max(1, Math.abs(a), Math.abs(b))) return false;
+  return diff > 0.5 * roundingUnit(r.figure);
 }
 
 export function holdReasons(check) {

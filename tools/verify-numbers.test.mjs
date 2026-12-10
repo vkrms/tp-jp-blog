@@ -1,7 +1,7 @@
 // node --test tools/*.test.mjs — автосверка цифр (tools/lib/verify-numbers.mjs), без сети.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { changedFigures, sourceUrls, htmlToText, parseResults, holdReasons, isRealMismatch } from './lib/verify-numbers.mjs';
+import { changedFigures, sourceUrls, htmlToText, parseResults, holdReasons, isRealMismatch, roundingUnit } from './lib/verify-numbers.mjs';
 
 const art = (slug, paragraphs, extra = {}) => ({ slug, title: ['t', 't'], eyebrow: ['e', 'e'], answer_first: ['a', 'a'],
   sections: [{ h: ['h', 'h'], b: paragraphs.map((p) => ({ p })) }], faq: [], matome: [], sources: [], ...extra });
@@ -38,6 +38,34 @@ test('only numeric mismatches hold; equal values in other formats are false alar
     { status: 'unverifiable', figure: '36%' },
   ] };
   assert.equal(holdReasons(check).length, 1);
+});
+
+test('rounding to the unit the article writes is not a mismatch; a wrong digit is', () => {
+  const mm = (figure, a, b) => isRealMismatch({ status: 'mismatch', figure, article_value: a, source_value: b });
+  // корректное округление 1,271,800 → 127万 (младший записанный разряд — 万)
+  assert.equal(mm('127万人', 1270000, 1271800), false);
+  assert.equal(mm('1.27 million', 1270000, 1271800), false);
+  assert.equal(mm('166万3千人', 1663000, 1663474), false);
+  // не округление, а сдвиг на целый младший разряд
+  assert.equal(mm('166万4千人', 1664000, 1663474), true);
+  // ошибка в цифре: 127.8万 вместо 127.18万 (2026-12-10 — именно это пропустил валидатор)
+  assert.equal(mm('127万8千人', 1278000, 1271800), true);
+  assert.equal(mm('1.278 million', 1278000, 1271800), true);
+  // точная запись — сверяется точно
+  assert.equal(mm('1,271,800', 1271800, 1271800), false);
+  assert.equal(mm('1271800', 1272000, 1271800), true);
+  // без записи разряда — тоже точно (старое поведение сохраняется)
+  assert.equal(isRealMismatch({ status: 'mismatch', article_value: 1663710, source_value: 1663474 }), true);
+});
+
+test('rounding unit is the smallest place written in the figure', () => {
+  assert.equal(roundingUnit('127万'), 1e4);
+  assert.equal(roundingUnit('127万8千'), 1e3);
+  assert.equal(roundingUnit('391万2500'), 1); // цифры до единиц — разряд 1
+  assert.equal(roundingUnit('1.27 million'), 1e4);
+  assert.equal(roundingUnit('23.5%'), 0.1);
+  assert.equal(roundingUnit('1,271,800'), 1);
+  assert.equal(roundingUnit(undefined), 1);
 });
 
 test('no figures → nothing to hold; verifier error with figures → hold', () => {
