@@ -6622,8 +6622,8 @@
      },
      {
       "p": [
-       "[TravelVoice（2026年11月）](https://www.travelvoice.jp/20261118-160890)によると、2026年10月の日本人出国者数は127.8万人で、前年同月比+2.3%でした。一方で2019年と比べると−23.5%と、海外旅行はまだ回復途中です。国内旅行への関心が相対的に高い状況が続いています。",
-       "According to [TravelVoice (November 2026)](https://www.travelvoice.jp/20261118-160890), the number of Japanese outbound travelers in October 2026 was 1.278 million, up 2.3% year-over-year. However, it remains 23.5% below 2019 levels, indicating that international travel is still recovering. Interest in domestic travel remains relatively high."
+       "[TravelVoice（2026年11月）](https://www.travelvoice.jp/20261118-160890)によると、2026年10月の日本人出国者数は127万1,800人で、前年同月比+2.3%でした。一方で2019年と比べると−23.5%と、海外旅行はまだ回復途中です。国内旅行への関心が相対的に高い状況が続いています。",
+       "According to [TravelVoice (November 2026)](https://www.travelvoice.jp/20261118-160890), the number of Japanese outbound travelers in October 2026 was 1,271,800, up 2.3% year-over-year. However, it remains 23.5% below 2019 levels, indicating that international travel is still recovering. Interest in domestic travel remains relatively high."
       ]
      },
      {
@@ -6912,7 +6912,7 @@
    "device": "phone",
    "action": "researching ski resort options on smartphone at cozy indoor setting"
   },
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "update_log": [
    {
     "date": "2026-12-09",
@@ -6923,6 +6923,17 @@
     "internal_note": {
      "ja": "初版を作成。テーマ「冬 国内旅行 おすすめ アフィリエイト」（queue.json、proposed score 8）。TRAICY（tr2 Jetstar 2026年11月）のスキー目的地セール情報、TravelVoice（tvout_oct/tvin_oct 2026年11月）の出国者データ、JAO 2025調査の一般データを使用。当初のangleは「成約率・単価データの比較（スキー vs 温泉 vs ツアー）」だったが、tier 1ソースにカテゴリー別の詳細データがなかったため、angleを縮小：人気目的地（Hokkaido ski destinations）、一般的な商品選択の3つの軸（product-selectionから）、季節タイミング、ブロガー段階別の考え方。具体的な成約率・単価の比較データは確認できず。",
      "en": "First version. Topic «winter domestic travel recommended affiliate» (queue.json, proposed score 8). Used TRAICY (tr2 Jetstar November 2026) ski destination sale information, TravelVoice (tvout_oct/tvin_oct November 2026) outbound traveler data, and JAO 2025 survey general data. Original angle was «comparison of conversion rates and commission by category (ski vs onsen vs tours)», but tier 1 sources did not have detailed category-level data, so the angle was narrowed: popular destinations (Hokkaido ski destinations), general three axes for product selection (from product-selection), seasonal timing, thinking by blogger stage. Specific conversion rate and commission comparison data could not be confirmed."
+    }
+   },
+   {
+    "date": "2026-12-10",
+    "public": {
+     "ja": "出典に合わせて数字を修正（127万1,800人）",
+     "en": "Corrected a figure against the source (1,271,800)"
+    },
+    "internal_note": {
+     "ja": "出典と突き合わせて修正：TravelVoice（tvout_oct、2026年11月）は 2026年10月の日本人出国者数として 127万1800人 を公表している。記事にあった「127.8万人」は桁の読み違いで、正しくは 127万1,800人。数値の出典・時点は変わらない。",
+     "en": "Corrected against the source: TravelVoice (tvout_oct, November 2026) reports 1,271,800 Japanese outbound travellers for October 2026. The article had '127.8万' (a misread digit); the correct figure is 127万1,800人. Source and its date unchanged."
     }
    }
   ],
@@ -8155,8 +8166,8 @@
    "en": "Recommended winter overseas destinations: Climate, budget, and access for beginners"
   },
   "answer_first": {
-   "ja": "冬に海外旅行するなら、**温暖な東南アジア**（タイ・マレーシア方面へ25%割引キャンペーン）、**近場の韓国**（片道18,200円から）、**ヨーロッパの冬景色**（パリ往復143,500円から）の3つが人気です。2026年10月の日本人出国者数は127万人で回復傾向にあり、航空会社の冬季セールが11月から12月に集中しています。",
-   "en": "For winter overseas travel, three popular options are **warm Southeast Asia** (Thailand/Malaysia with 25% off campaigns), **nearby Korea** (from ¥18,200 one-way), and **European winter scenery** (Paris round-trip from ¥143,500). Japanese outbound travelers in October 2026 reached 1.27 million, showing recovery, with airline winter sales concentrated in November-December."
+   "ja": "冬に海外旅行するなら、**温暖な東南アジア**（タイ・マレーシア方面へ25%割引キャンペーン）、**近場の韓国**（片道18,200円から）、**ヨーロッパの冬景色**（パリ往復143,500円から）の3つが人気です。2026年10月の日本人出国者数は127万1,800人で回復傾向にあり、航空会社の冬季セールが11月から12月に集中しています。",
+   "en": "For winter overseas travel, three popular options are **warm Southeast Asia** (Thailand/Malaysia with 25% off campaigns), **nearby Korea** (from ¥18,200 one-way), and **European winter scenery** (Paris round-trip from ¥143,500). Japanese outbound travelers in October 2026 reached 1,271,800, showing recovery, with airline winter sales concentrated in November-December."
   },
   "sections": [
    {
@@ -8167,8 +8178,8 @@
     "b": [
      {
       "p": [
-       "日本政府観光局（JNTO）によると、[2026年10月の日本人出国者数は127万8千人で、前年同月比+2.3%](https://www.travelvoice.jp/20261118-160890/)でした。2019年（166万4千人）と比べると23.5%減ですが、回復傾向が続いています。",
-       "According to JNTO, [Japanese outbound travelers in October 2026 reached 1.278 million, up +2.3% year-on-year](https://www.travelvoice.jp/20261118-160890/). This is 23.5% below 2019 (1.664 million), but recovery continues."
+       "日本政府観光局（JNTO）によると、[2026年10月の日本人出国者数は127万1,800人で、前年同月比+2.3%](https://www.travelvoice.jp/20261118-160890/)でした。2019年（166万3,474人）と比べると23.5%減ですが、回復傾向が続いています。",
+       "According to JNTO, [Japanese outbound travelers in October 2026 reached 1,271,800, up +2.3% year-on-year](https://www.travelvoice.jp/20261118-160890/). This is 23.5% below 2019 (1,663,474), but recovery continues."
       ]
      },
      {
@@ -8425,7 +8436,7 @@
     },
     "internal_note": {
      "ja": "JNTO Oct 2026データ（tvout_oct）で日本人出国者数127.8万人（+2.3% YoY）を示した。国別の内訳はtier 1ソースに含まれないため、角度を「航空会社の冬季セールから見る3タイプの目的地」に絞った。東南アジア（AirAsia 25%割引、tr9）、韓国（Trinity片道18,200円、tr7）、ヨーロッパ（Etihad/KLM、tr1/tr5）の実例価格を提示。初心者向けに予算・気候・アクセスで分類。JAO 2025（jao25）でブロガー視点を追加。",
-     "en": "Showed Japanese outbound travelers at 1.278 million in October 2026 (+2.3% YoY) with JNTO Oct 2026 data (tvout_oct). Country-by-country breakdown not available in tier 1 sources, so narrowed angle to three destination types seen in airline winter sales. Presented actual prices for Southeast Asia (AirAsia 25% off, tr9), Korea (Trinity from ¥18,200 one-way, tr7), Europe (Etihad/KLM, tr1/tr5). Classified by budget, climate, access for beginners. Added blogger perspective with JAO 2025 (jao25)."
+     "en": "Showed Japanese outbound travelers at 1,271,800 in October 2026 (+2.3% YoY) with JNTO Oct 2026 data (tvout_oct). Country-by-country breakdown not available in tier 1 sources, so narrowed angle to three destination types seen in airline winter sales. Presented actual prices for Southeast Asia (AirAsia 25% off, tr9), Korea (Trinity from ¥18,200 one-way, tr7), Europe (Etihad/KLM, tr1/tr5). Classified by budget, climate, access for beginners. Added blogger perspective with JAO 2025 (jao25)."
     }
    }
   ],
