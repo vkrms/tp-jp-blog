@@ -6903,7 +6903,8 @@
    "travel-blog-income",
    "sales-calendar",
    "inbound-market-strategy",
-   "year-end-travel-booking"
+   "year-end-travel-booking",
+   "winter-overseas-travel"
   ],
   "image_brief": {
    "biome": "winter",
@@ -7883,7 +7884,8 @@
   "related": [
    "product-selection",
    "travel-blog-data-sources",
-   "winter-domestic-travel"
+   "winter-domestic-travel",
+   "winter-overseas-travel"
   ],
   "updated_at": "2026-12-07",
   "update_log": [
@@ -8140,6 +8142,300 @@
    "gender": "woman",
    "device": "phone",
    "action": "a traveler checking flight sale information on smartphone at airport departure hall during winter season"
+  }
+ },
+ {
+  "slug": "winter-overseas-travel",
+  "category": "travel",
+  "level": 0,
+  "read_minutes": 8,
+  "keyword": "冬 海外 おすすめ 初心者",
+  "title": {
+   "ja": "冬の海外旅行おすすめ先：初心者が選ぶべき気候・予算・アクセス",
+   "en": "Recommended winter overseas destinations: Climate, budget, and access for beginners"
+  },
+  "answer_first": {
+   "ja": "冬に海外旅行するなら、**温暖な東南アジア**（タイ・マレーシア方面へ25%割引キャンペーン）、**近場の韓国**（片道18,200円から）、**ヨーロッパの冬景色**（パリ往復143,500円から）の3つが人気です。2026年10月の日本人出国者数は127万人で回復傾向にあり、航空会社の冬季セールが11月から12月に集中しています。",
+   "en": "For winter overseas travel, three popular options are **warm Southeast Asia** (Thailand/Malaysia with 25% off campaigns), **nearby Korea** (from ¥18,200 one-way), and **European winter scenery** (Paris round-trip from ¥143,500). Japanese outbound travelers in October 2026 reached 1.27 million, showing recovery, with airline winter sales concentrated in November-December."
+  },
+  "sections": [
+   {
+    "h": [
+     "日本人の冬の海外旅行、どこへ行く人が多いのか",
+     "Where do Japanese travelers go in winter?"
+    ],
+    "b": [
+     {
+      "p": [
+       "日本政府観光局（JNTO）によると、[2026年10月の日本人出国者数は127万8千人で、前年同月比+2.3%](https://www.travelvoice.jp/20261118-160890/)でした。2019年（166万4千人）と比べると23.5%減ですが、回復傾向が続いています。",
+       "According to JNTO, [Japanese outbound travelers in October 2026 reached 1.278 million, up +2.3% year-on-year](https://www.travelvoice.jp/20261118-160890/). This is 23.5% below 2019 (1.664 million), but recovery continues."
+      ]
+     },
+     {
+      "p": [
+       "冬（12月〜2月）の海外旅行先は、航空会社のセール情報から見ると大きく3つのタイプに分かれます。",
+       "Winter (December-February) overseas destinations can be grouped into three types, based on airline sale information."
+      ]
+     },
+     {
+      "point": [
+       ["", ""],
+       ["**温暖な東南アジア**：日本の冬は寒いため、暖かい場所を求める需要が高い。タイ・マレーシア・シンガポールなど。", "**Warm Southeast Asia**: High demand for warm places as Japan's winter is cold. Thailand, Malaysia, Singapore, etc."]
+      ]
+     },
+     {
+      "point": [
+       ["", ""],
+       ["**近場の韓国**：片道2〜3時間で行ける距離。価格も手頃で、週末旅行にも向いている。", "**Nearby Korea**: 2-3 hours one-way distance. Affordable prices, suitable for weekend trips."]
+      ]
+     },
+     {
+      "point": [
+       ["", ""],
+       ["**ヨーロッパ**：クリスマスマーケットや冬景色を楽しむ層に人気。予算は高めだが、長期休暇を使う人向け。", "**Europe**: Popular for Christmas markets and winter scenery. Higher budget but suited for longer holidays."]
+      ]
+     },
+     {
+      "p": [
+       "初心者が冬の海外旅行先を選ぶときは、この3つのタイプのうち、自分の予算と休暇日数に合うものから探すと絞りやすくなります。",
+       "When beginners choose winter overseas destinations, narrowing from these three types based on budget and holiday length helps."
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "温暖な東南アジア方面：タイ・マレーシアへのセール",
+     "Warm Southeast Asia: Sales to Thailand & Malaysia"
+    ],
+    "b": [
+     {
+      "p": [
+       "冬の東南アジアは、日本の寒さを避けて暖かい気候を楽しみたい人に人気です。[AirAsiaグループは2026年11月30日から12月8日まで「バースデーセール」を実施](https://www.traicy.com/posts/20261130392165/)し、バンコク・クアラルンプールなどへの全便が25%割引になりました。",
+       "[AirAsia Group held a Birthday Sale from November 30 to December 8, 2026](https://www.traicy.com/posts/20261130392165/), offering 25% off all flights to Bangkok, Kuala Lumpur, and other destinations."
+      ]
+     },
+     {
+      "p": [
+       "東南アジアの魅力は以下の3点です。",
+       "Three appeals of Southeast Asia:"
+      ]
+     },
+     {
+      "point": [
+       ["", ""],
+       ["**気候**：12月〜2月は乾季で、日中の気温は25〜30度。日本の冬と比べて過ごしやすい。", "**Climate**: December-February is dry season, daytime temperature 25-30°C. More comfortable than Japanese winter."]
+      ]
+     },
+     {
+      "point": [
+       ["", ""],
+       ["**予算**：航空券が往復5万円前後（セール時）。LCCを使えば片道数千円から見つかることもある。", "**Budget**: Round-trip flights around ¥50,000 (during sales). LCCs sometimes offer from a few thousand yen one-way."]
+      ]
+     },
+     {
+      "point": [
+       ["", ""],
+       ["**アクセス**：バンコクまで約6時間、クアラルンプールまで約7時間。時差も1〜2時間なので、体調管理がしやすい。", "**Access**: Bangkok ~6 hours, Kuala Lumpur ~7 hours. Time difference only 1-2 hours, easier to manage condition."]
+      ]
+     },
+     {
+      "p": [
+       "初心者向けの旅行先としては、タイ（バンコク）やマレーシア（クアラルンプール）が人気です。観光地も多く、日本語の情報も比較的豊富です。",
+       "For beginners, Thailand (Bangkok) and Malaysia (Kuala Lumpur) are popular. Many tourist spots and relatively abundant Japanese-language information."
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "近場の韓国：週末旅行に向く手頃な価格",
+     "Nearby Korea: Affordable for weekend trips"
+    ],
+    "b": [
+     {
+      "p": [
+       "韓国は距離が近く、片道2〜3時間で行けるため、冬の短期旅行に向いています。[トリニティ航空は2026年12月1日から13日まで日韓線セールを実施](https://www.traicy.com/posts/20261202394303/)し、東京・羽田からソウル・仁川への片道が18,200円からとなりました。",
+       "[Trinity Airlines held a Japan-Korea sale December 1-13, 2026](https://www.traicy.com/posts/20261202394303/), with Tokyo Haneda to Seoul Incheon from ¥18,200 one-way."
+      ]
+     },
+     {
+      "p": [
+       "韓国旅行の特徴は以下の3点です。",
+       "Three features of Korea travel:"
+      ]
+     },
+     {
+      "point": [
+       ["", ""],
+       ["**気候**：12月〜2月のソウルは氷点下になることも多い。防寒対策が必要だが、屋内施設（カフェ・ショッピングモール）が充実している。", "**Climate**: Seoul in December-February often goes below zero. Need cold protection, but indoor facilities (cafes, shopping malls) are abundant."]
+      ]
+     },
+     {
+      "point": [
+       ["", ""],
+       ["**予算**：航空券往復3〜4万円前後。宿泊費も手頃で、2泊3日で総額5〜7万円程度に収まることが多い。", "**Budget**: Round-trip flights ~¥30,000-40,000. Accommodation affordable, 2-night-3-day trips often total ¥50,000-70,000."]
+      ]
+     },
+     {
+      "point": [
+       ["", ""],
+       ["**アクセス**：羽田・成田・関西から毎日複数便が出ている。週末だけで旅行できる距離なので、長期休暇が取れない人にも向いている。", "**Access**: Multiple daily flights from Haneda, Narita, Kansai. Weekend-trip distance, suitable for those who can't take long holidays."]
+      ]
+     },
+     {
+      "p": [
+       "初心者向けには、ソウルが最も便利です。空港からの移動も簡単で、日本語が通じる場所も多くあります。",
+       "For beginners, Seoul is most convenient. Easy travel from airport, many places where Japanese is understood."
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "ヨーロッパの冬：クリスマスマーケットと冬景色",
+     "European winter: Christmas markets and winter scenery"
+    ],
+    "b": [
+     {
+      "p": [
+       "ヨーロッパの冬は、クリスマスマーケットや美術館巡りを楽しみたい人に人気です。[エティハド航空は2026年11月8日から15日まで11.11セールを実施](https://www.traicy.com/posts/20261108387264/)し、パリ往復が143,500円、バルセロナ往復が125,260円（エコノミー）でした。[KLMオランダ航空も11月4日から24日まで「リアルディールデイズ」を実施](https://www.traicy.com/posts/20261107387035/)し、アムステルダム往復が177,680円からとなりました。",
+       "[Etihad Airways held an 11.11 sale November 8-15, 2026](https://www.traicy.com/posts/20261108387264/), with Paris round-trip at ¥143,500 and Barcelona at ¥125,260 (economy). [KLM also held Real Deal Days November 4-24](https://www.traicy.com/posts/20261107387035/), with Amsterdam round-trip from ¥177,680."
+      ]
+     },
+     {
+      "p": [
+       "ヨーロッパ旅行の特徴は以下の3点です。",
+       "Three features of European travel:"
+      ]
+     },
+     {
+      "point": [
+       ["", ""],
+       ["**気候**：12月〜2月のパリ・ロンドンは日中5〜10度、夜は氷点下になることもある。防寒具が必須。", "**Climate**: Paris/London in December-February have daytime temps 5-10°C, sometimes below zero at night. Cold-weather gear essential."]
+      ]
+     },
+     {
+      "point": [
+       ["", ""],
+       ["**予算**：航空券往復12万円〜18万円。宿泊・食事を含めると、1週間で総額25〜40万円が目安。", "**Budget**: Round-trip flights ¥120,000-180,000. Including accommodation and meals, 1-week trips typically ¥250,000-400,000."]
+      ]
+     },
+     {
+      "point": [
+       ["", ""],
+       ["**アクセス**：直行便で12〜14時間。時差は8時間あるため、体調管理に注意が必要。", "**Access**: Direct flights 12-14 hours. 8-hour time difference requires attention to condition management."]
+      ]
+     },
+     {
+      "p": [
+       "初心者向けには、パリやロンドンが人気です。観光地が集中していて、移動がしやすいです。",
+       "For beginners, Paris and London are popular. Tourist spots are concentrated, making travel easier."
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "旅行ブログで冬の海外旅行を紹介するコツ",
+     "Tips for introducing winter overseas travel on travel blogs"
+    ],
+    "b": [
+     {
+      "p": [
+       "旅行ブログで冬の海外旅行先を紹介するときは、読者の予算と休暇日数に合わせて提案することが重要です。[日本アフィリエイト協議会（JAO）の2025年調査](https://www.japan-affiliate.org/news/survey2025/)によると、月3万円以上の報酬を得ているアフィリエイターは全体の12.4%です。",
+       "When introducing winter overseas destinations on travel blogs, proposing based on reader budget and holiday length is important. According to [JAO's 2025 survey](https://www.japan-affiliate.org/news/survey2025/), 12.4% of affiliates earn ¥30,000+ per month."
+      ]
+     },
+     {
+      "p": [
+       "以下の3つのポイントを押さえると、読者が行動しやすい記事になります。",
+       "Covering these three points makes articles that readers can act on:"
+      ]
+     },
+     {
+      "point": [
+       ["", ""],
+       ["**予算別に提案する**：「5万円以内」「10万円前後」「15万円以上」のように、予算帯で目的地を分けると読者が選びやすい。", "**Propose by budget**: Grouping destinations by budget bands like「under ¥50,000」「around ¥100,000」「¥150,000+」helps readers choose."]
+      ]
+     },
+     {
+      "point": [
+       ["", ""],
+       ["**気候の違いを明記する**：「寒い日本を離れて暖かい場所へ」と「冬景色を楽しむヨーロッパ」では読者の目的が違う。それぞれの魅力を分けて書く。", "**Specify climate differences**: Readers seeking「warm escape from cold Japan」versus「enjoying European winter scenery」have different goals. Write each appeal separately."]
+      ]
+     },
+     {
+      "point": [
+       ["", ""],
+       ["**セール情報を早めに伝える**：航空券のセールは11月〜12月に集中する。セール開始直後に記事を更新すると、読者が予約タイミングを逃さない。", "**Share sale info early**: Flight sales concentrate in November-December. Updating articles right after sale starts helps readers not miss booking timing."]
+      ]
+     },
+     {
+      "p": [
+       "冬の国内旅行も選択肢に入れる場合は、[冬国内旅行で稼ぐアフィリエイト戦略](/articles/winter-domestic-travel/)の記事も参考になります。商品選びの基本的な考え方は、[アフィリエイト商品選びのコツ](/articles/product-selection/)でも解説しています。",
+       "If including winter domestic travel as an option, see [winter domestic travel affiliate strategy](/articles/winter-domestic-travel/). Basic product selection thinking is also covered in [affiliate product selection tips](/articles/product-selection/)."
+      ]
+     }
+    ]
+   }
+  ],
+  "faq": [
+   [
+    ["冬の海外旅行、いつ予約するのがお得ですか？", "When is the best time to book winter overseas travel?"],
+    ["11月から12月初旬がセールのピークです。航空会社が冬季キャンペーンを集中的に実施する時期なので、この期間に予約すると割引価格で購入できることが多いです。", "November to early December is the peak sale period. Airlines concentrate winter campaigns during this time, so booking then often secures discounted prices."]
+   ],
+   [
+    ["初心者におすすめの冬の海外旅行先はどこですか？", "What winter overseas destinations are recommended for beginners?"],
+    ["韓国（ソウル）が最も手軽です。距離が近く、週末だけで旅行できます。もう少し暖かい場所を求めるなら、タイ（バンコク）やマレーシア（クアラルンプール）も人気です。", "Korea (Seoul) is the easiest. Close distance, doable as a weekend trip. If seeking warmer places, Thailand (Bangkok) and Malaysia (Kuala Lumpur) are also popular."]
+   ],
+   [
+    ["冬の海外旅行で気をつけることは何ですか？", "What should I watch out for with winter overseas travel?"],
+    ["目的地の気候を確認することが重要です。東南アジアは暖かい（25〜30度）ですが、韓国やヨーロッパは氷点下になることもあります。防寒具の準備と、体調管理に注意しましょう。", "Checking destination climate is important. Southeast Asia is warm (25-30°C), but Korea and Europe can go below zero. Prepare cold-weather gear and pay attention to condition management."]
+   ],
+   [
+    ["航空券のセール情報はどこで見つかりますか？", "Where can I find flight sale information?"],
+    ["旅行業界ニュースサイト（TRAICYなど）や、航空会社の公式サイト・SNSアカウントをフォローすると、セール開始の情報を早めにキャッチできます。", "Following travel industry news sites (like TRAICY) or airlines' official sites and SNS accounts helps catch sale start information early."]
+   ]
+  ],
+  "matome": [
+   [
+    "冬の海外旅行先は、**温暖な東南アジア**（バンコク・クアラルンプール方面へ25%割引）、**近場の韓国**（片道18,200円から）、**ヨーロッパの冬景色**（パリ往復143,500円から）の3タイプに分かれます。",
+    "Winter overseas destinations fall into three types: **warm Southeast Asia** (Bangkok/Kuala Lumpur with 25% off), **nearby Korea** (from ¥18,200 one-way), and **European winter scenery** (Paris round-trip from ¥143,500)."
+   ],
+   [
+    "航空券のセールは11月〜12月初旬に集中します。セール開始直後に予約すると、希望の日程と価格枠を確保しやすくなります。",
+    "Flight sales concentrate in November to early December. Booking right after sale starts makes it easier to secure desired dates and price slots."
+   ],
+   [
+    "旅行ブログで紹介するときは、読者の予算・休暇日数・気候の好みに合わせて提案すると、成約につながりやすくなります。",
+    "When introducing on travel blogs, proposing based on reader budget, holiday length, and climate preference increases conversion."
+   ]
+  ],
+  "sources": ["tvout_oct", "tr1", "tr2", "tr5", "tr7", "tr9", "jao25"],
+  "related": ["winter-domestic-travel", "year-end-travel-booking", "product-selection", "travel-blog-income"],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10",
+  "update_log": [
+   {
+    "date": "2026-12-10",
+    "public": {
+     "ja": "初版を公開",
+     "en": "First published"
+    },
+    "internal_note": {
+     "ja": "JNTO Oct 2026データ（tvout_oct）で日本人出国者数127.8万人（+2.3% YoY）を示した。国別の内訳はtier 1ソースに含まれないため、角度を「航空会社の冬季セールから見る3タイプの目的地」に絞った。東南アジア（AirAsia 25%割引、tr9）、韓国（Trinity片道18,200円、tr7）、ヨーロッパ（Etihad/KLM、tr1/tr5）の実例価格を提示。初心者向けに予算・気候・アクセスで分類。JAO 2025（jao25）でブロガー視点を追加。",
+     "en": "Showed Japanese outbound travelers at 1.278 million in October 2026 (+2.3% YoY) with JNTO Oct 2026 data (tvout_oct). Country-by-country breakdown not available in tier 1 sources, so narrowed angle to three destination types seen in airline winter sales. Presented actual prices for Southeast Asia (AirAsia 25% off, tr9), Korea (Trinity from ¥18,200 one-way, tr7), Europe (Etihad/KLM, tr1/tr5). Classified by budget, climate, access for beginners. Added blogger perspective with JAO 2025 (jao25)."
+    }
+   }
+  ],
+  "review_status": "draft",
+  "icon": "globe",
+  "image_brief": {
+   "biome": "tropical",
+   "gender": "woman",
+   "device": "phone",
+   "action": "a traveler checking winter flight deals on phone at a warm beach destination with palm trees"
   }
  }
 ]
