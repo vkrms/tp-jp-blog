@@ -839,7 +839,15 @@
     "tr11",
     "jao25"
    ],
-   "sources_used": ["tvout_oct", "tr1", "tr2", "tr5", "tr7", "tr9", "jao25"],
+   "sources_used": [
+    "tvout_oct",
+    "tr1",
+    "tr2",
+    "tr5",
+    "tr7",
+    "tr9",
+    "jao25"
+   ],
    "published_slug": "winter-overseas-travel",
    "published_at": "2026-12-10",
    "score": 8,
@@ -878,6 +886,45 @@
     "jao25"
    ],
    "score": 7
+  },
+  {
+   "keyword": "温泉 冬 ブログ",
+   "topic": "冬の温泉リゾート：ブログで紹介しやすい施設選びとアフィリエイト機会",
+   "intent": "冬は温泉が人気シーズン。ブログで温泉リゾートを紹介する場合、どのリゾートを選べば読者の予約に繋がるか。訪日客の国別データと実際の予約需要を知りたい。",
+   "status": "idea",
+   "origin": "agent",
+   "demand_estimate": "Google提案で「温泉」「冬」「おすすめ」。検索結果：10以上のサイト（旅行ガイド、メディア、ブログ）。冬は温泉の季節性需要が高い。",
+   "serp_gap": "結果は『温泉地ランキング』『冬のおすすめ温泉10選』という汎用リスト。訪日客の実データ（JNTO Oct 2026）から見た『どの温泉が実際に人気か』『国別のニーズ（Taiwan=luxury onsen, Korea=ginseng spa など）』がない。ブログで紹介しやすい温泉の選び方が不明。",
+   "angle": "JNTO Oct 2026訪日データ（tvin_oct）から国別の訪日客数・成長率を提示（韓国 +19.4%、台湾 +6.5% など）。各国の温泉に対する需要（台湾向け：高級温泉・インスタ映え、韓国向け：有名温泉など）を推測。TRAICY（tr1-tr11）でこれらの国への航空券セール情報を確認し、市場の実需を裏付け。冬シーズンにブログで紹介しやすい温泉施設の属性（高単価、良質なホテル・ツアー affiliate、訪日客の国別ニーズ対応）を列挙。初級ブロガーが冬の温泉コンテンツで月1-5万円の成約を達成するガイド。",
+   "evidence": [
+    {
+     "query": "温泉 冬 おすすめ",
+     "urls": [
+      "https://www.jtb.co.jp/season/winter/onsen/",
+      "https://www.tour.ne.jp/j_special/ranking/index_onsen/",
+      "https://tabimame.com/archives/27391"
+     ],
+     "checked_at": "2026-12-11"
+    },
+    {
+     "query": "訪日客 温泉 国別 需要",
+     "urls": [
+      "https://www.jnto.go.jp/news/press/",
+      "https://www.tourism.jp/tourism-statistics/monthly/"
+     ],
+     "checked_at": "2026-12-11"
+    }
+   ],
+   "sources_planned": [
+    "tvin_oct",
+    "jnto",
+    "tr1",
+    "tr2",
+    "tr6",
+    "tr7",
+    "jao25"
+   ],
+   "score": 9
   }
  ],
  "blocked_topics": [
