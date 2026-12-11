@@ -6575,7 +6575,8 @@
    "pick-niche",
    "earn-or-not",
    "winter-domestic-travel",
-   "inbound-market-strategy"
+   "inbound-market-strategy",
+   "winter-onsen"
   ],
   "image_brief": {
    "biome": "city",
@@ -6915,7 +6916,8 @@
    "sales-calendar",
    "inbound-market-strategy",
    "year-end-travel-booking",
-   "winter-overseas-travel"
+   "winter-overseas-travel",
+   "winter-onsen"
   ],
   "image_brief": {
    "biome": "winter",
@@ -8458,6 +8460,346 @@
    "gender": "woman",
    "device": "phone",
    "action": "a traveler checking winter flight deals on phone at a warm beach destination with palm trees"
+  }
+ },
+ {
+  "slug": "winter-onsen",
+  "category": "travel",
+  "level": 1,
+  "read_minutes": 7,
+  "keyword": "温泉 冬 ブログ",
+  "title": {
+   "ja": "冬の温泉リゾート：ブログで紹介する施設の選び方",
+   "en": "Winter hot spring resorts: how to choose properties to feature on your blog"
+  },
+  "eyebrow": {
+   "ja": "冬の温泉アフィリエイト",
+   "en": "Winter onsen affiliate"
+  },
+  "answer_first": {
+   "ja": "冬は温泉が人気の季節です。訪日客数も増加中で、温泉リゾートをブログで紹介する機会があります。施設を選ぶときは、報酬条件・読者の需要・自分の知識の3つの軸で判断します。タイミングと読者の検索パターンを理解すれば、初級ブロガーでも成果につながります。",
+   "en": "Winter is the peak season for hot springs. With inbound visitor numbers growing, there is opportunity to feature onsen resorts on your blog. When choosing properties, evaluate them on three axes: reward terms, reader demand, and your own knowledge. Understanding timing and reader search patterns allows even beginner bloggers to achieve results."
+  },
+  "sections": [
+   {
+    "h": [
+     "冬は温泉の季節：訪日データから見る需要",
+     "Winter is onsen season: demand seen in inbound data"
+    ],
+    "b": [
+     {
+      "p": [
+       "冬の温泉は、日本国内だけでなく訪日客にも人気があります。[日本政府観光局（JNTO）2026年10月のデータ](https://www.travelvoice.jp/20261118-160889)によると、訪日外国人数は391万2500人（前年同月比0.4%増）で、単月として過去最多を記録しました。",
+       "Winter hot springs are popular not only domestically but also with inbound visitors. According to [Japan National Tourism Organization (JNTO) data for October 2026](https://www.travelvoice.jp/20261118-160889), inbound visitors reached 3,912,500 (up 0.4% year-on-year), a monthly record."
+      ]
+     },
+     {
+      "p": [
+       "特に韓国からは103万5800人（+19.4%）、台湾からは63万4600人（+6.5%）と、東アジア市場が大きく伸びています。訪日客数の増加は、温泉を含む国内旅行市場の活発さを示しています。",
+       "East Asian markets are growing significantly, with 1,035,800 visitors from Korea (+19.4%) and 634,600 from Taiwan (+6.5%). Growth in inbound numbers indicates an active domestic travel market including hot springs."
+      ]
+     },
+     {
+      "p": [
+       "冬は、寒さと雪景色が温泉の魅力を引き立てる季節です。12月から2月にかけて、「温泉 冬」「雪見露天風呂」といった検索が増えます。ブログで温泉リゾートを紹介するなら、この季節性を意識したタイミング戦略が重要です。",
+       "Winter is when the cold and snow scenery enhance the appeal of hot springs. From December to February, searches like «onsen winter» and «snow-viewing outdoor bath» increase. If you feature onsen resorts on your blog, timing strategy that respects this seasonality is crucial."
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "温泉リゾートを選ぶ3つの軸",
+     "Three axes for choosing onsen resorts"
+    ],
+    "b": [
+     {
+      "p": [
+       "温泉施設を選ぶときは、報酬の高さだけで決めると失敗します。**報酬条件・読者の需要・自分の知識**の3つが重なる場所を探します。",
+       "When choosing onsen properties, deciding by reward amount alone leads to failure. Look for where **reward terms, reader demand, and your knowledge** overlap."
+      ]
+     },
+     {
+      "table": {
+       "head": [
+        [
+         "軸",
+         "Axis"
+        ],
+        [
+         "見るポイント",
+         "What to check"
+        ],
+        [
+         "温泉リゾートの場合",
+         "For onsen resorts"
+        ]
+       ],
+       "rows": [
+        [
+         [
+          "報酬条件",
+          "Reward terms"
+         ],
+         [
+          "1件あたりの報酬額、承認率、Cookie有効期間",
+          "Reward per booking, approval rate, cookie lifetime"
+         ],
+         [
+          "宿泊予約サイトの報酬率（3–10%）とCookie期間（30–90日）を確認する",
+          "Check accommodation booking site reward rates (3–10%) and cookie periods (30–90 days)"
+         ]
+        ],
+        [
+         [
+          "読者の需要",
+          "Reader demand"
+         ],
+         [
+          "読者がいつ、何を探しているか",
+          "When and what readers are searching for"
+         ],
+         [
+          "年末年始・2月など需要が高い時期、アクセスしやすい温泉地、価格帯の幅",
+          "High-demand periods like year-end holidays and February; accessible onsen areas; range of price tiers"
+         ]
+        ],
+        [
+         [
+          "自分の知識",
+          "Your knowledge"
+         ],
+         [
+          "実際に行ったことがある、または詳しく説明できるか",
+          "Have you actually visited, or can you explain in detail?"
+         ],
+         [
+          "泉質、料理、周辺観光など、読者が知りたいポイントを具体的に書けるか",
+          "Can you write concretely about spring quality, cuisine, nearby attractions that readers want to know?"
+         ]
+        ]
+       ]
+      }
+     },
+     {
+      "point": [
+       [
+        "ポイント",
+        "Key point"
+       ],
+       [
+        "この3つが重なるところに、続けやすく成果が出やすい温泉施設があります。高単価だけで選ぶと、読者が最後まで進まず成果につながりません。",
+        "Where the three overlap is where you find onsen properties that are sustainable and lead to results. Choosing by high commission alone means readers do not complete the booking and you see no results."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "ブログで紹介しやすい温泉の特徴",
+     "Characteristics of onsen that work well on blogs"
+    ],
+    "b": [
+     {
+      "p": [
+       "すべての温泉リゾートが同じように成果につながるわけではありません。ブログで紹介しやすい温泉には、いくつかの共通点があります。",
+       "Not all onsen resorts lead to results equally. Onsen that work well on blogs share several characteristics."
+      ]
+     },
+     {
+      "p": [
+       "**アクセスの良さ**：航空券や鉄道のセール情報と連動しやすい温泉地は、読者の予約行動につながりやすくなります。たとえば、[Jetstar Japanの冬季セール（2026年11月）](https://www.traicy.com/posts/20261105386920/)では札幌・旭川行きが特価で販売されました。これらの路線は北海道の温泉地へのアクセスルートでもあります。",
+       "**Ease of access**: Onsen areas that tie in easily with flight or rail sale news lead more readily to reader booking behavior. For example, [Jetstar Japan's winter sale (November 2026)](https://www.traicy.com/posts/20261105386920/) offered discounted fares to Sapporo and Asahikawa—routes that are also access paths to Hokkaido onsen areas."
+      ]
+     },
+     {
+      "p": [
+       "**価格帯の幅**：初級ブロガーは、まず中価格帯（1泊1人あたり1–2万円程度）の温泉宿から紹介を始めると、読者の購入ハードルが低く成果につながりやすくなります。高級旅館（3万円以上）は単価が高い一方、承認率が下がる可能性もあります。",
+       "**Range of price tiers**: Beginner bloggers who start by featuring mid-priced onsen ryokan (around ¥10,000–20,000 per person per night) find the purchase barrier lower for readers and results come more easily. Luxury ryokan (¥30,000+) offer high commissions but may have lower approval rates."
+      ]
+     },
+     {
+      "p": [
+       "**季節イベント**：雪見露天風呂、冬限定の料理（カニ、フグなど）といった冬ならではの特徴を持つ温泉は、読者の関心を引きやすくなります。これらの要素を記事に含めると、検索からの流入とリンクのクリック率が上がります。",
+       "**Seasonal events**: Onsen with winter-specific features like snow-viewing outdoor baths and limited winter cuisine (crab, fugu) attract reader interest more easily. Including these elements in articles increases inbound search traffic and link click-through rates."
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "タイミング戦略：いつ記事を書くか",
+     "Timing strategy: when to write articles"
+    ],
+    "b": [
+     {
+      "p": [
+       "温泉リゾートの紹介記事は、読者の検索タイミングに合わせて公開すると効果的です。",
+       "Articles featuring onsen resorts are most effective when published to match reader search timing."
+      ]
+     },
+     {
+      "table": {
+       "head": [
+        [
+         "時期",
+         "Period"
+        ],
+        [
+         "読者の行動",
+         "Reader behavior"
+        ],
+        [
+         "記事の準備",
+         "Article preparation"
+        ]
+       ],
+       "rows": [
+        [
+         [
+          "11–12月",
+          "Nov–Dec"
+         ],
+         [
+          "年末年始の旅行を検討、航空券セールを確認",
+          "Considering year-end holidays travel, checking flight sales"
+         ],
+         [
+          "航空券セール情報とセットで温泉リゾートを紹介する記事を書く",
+          "Write articles pairing flight sale news with onsen resort features"
+         ]
+        ],
+        [
+         [
+          "1月",
+          "January"
+         ],
+         [
+          "2月の連休（建国記念日など）の旅行を計画",
+          "Planning February long weekends (National Foundation Day, etc.)"
+         ],
+         [
+          "2月向けの温泉記事を公開、予約リンクを更新",
+          "Publish February onsen articles, update booking links"
+         ]
+        ],
+        [
+         [
+          "2–3月",
+          "Feb–Mar"
+         ],
+         [
+          "卒業旅行、春休み前の温泉旅行",
+          "Graduation trips, spring break onsen travel"
+         ],
+         [
+          "春先の温泉需要を意識した記事（花見×温泉など）",
+          "Articles aware of early spring onsen demand (cherry blossoms + onsen, etc.)"
+         ]
+        ]
+       ]
+      }
+     },
+     {
+      "p": [
+       "航空券のセール時期と温泉記事を連動させると、読者が「航空券を予約したから、次は宿も探そう」という流れで記事を読みやすくなります。",
+       "Coordinating onsen articles with flight sale periods makes it easier for readers to follow the flow of «I booked a flight, so now let me find accommodation too» and read your article."
+      ]
+     }
+    ]
+   }
+  ],
+  "faq": [
+   [
+    [
+     "どの温泉地を選べばいいですか？",
+     "Which onsen areas should I choose?"
+    ],
+    [
+     "まず、自分が行ったことがある、または詳しく説明できる温泉地から始めます。箱根、草津、別府など有名な温泉地は検索需要が高く、初心者でも紹介しやすい場所です。地元の温泉があれば、そこから始めるのも良い選択です。",
+     "Start with onsen areas you have visited or can explain in detail. Famous areas like Hakone, Kusatsu, and Beppu have high search demand and are easy for beginners to feature. If you have a local onsen, starting there is also a good choice."
+    ]
+   ],
+   [
+    [
+     "訪日客向けと国内読者向けで紹介の仕方は違いますか？",
+     "Does the approach differ for inbound visitors versus domestic readers?"
+    ],
+    [
+     "基本的な選び方の軸は同じです。ただし、訪日客向けの場合は、英語対応・送迎サービス・アクセス方法をより詳しく書くと読者の不安が減ります。国内読者向けは、泉質や料理の詳細、リピーターの視点が重要になります。",
+     "The basic selection axes are the same. However, for inbound visitors, writing in more detail about English support, shuttle services, and access methods reduces reader anxiety. For domestic readers, details about spring quality, cuisine, and the repeat visitor perspective become important."
+    ]
+   ],
+   [
+    [
+     "承認率はどうやって確認しますか？",
+     "How do I check the approval rate?"
+    ],
+    [
+     "ASP（アフィリエイト・サービス・プロバイダ）の管理画面で、過去の成果と承認の数を確認できます。承認率は案件によって違いますが、旅行ジャンルでは一般的に70–90%程度です。最初は承認率が不明でも、中価格帯の有名サイトから始めると安心です。",
+     "You can check past results and approval counts in your ASP (affiliate service provider) dashboard. Approval rates vary by offer but are typically 70–90% in the travel category. Even if approval rates are unknown at first, starting with mid-priced, well-known sites is safer."
+    ]
+   ],
+   [
+    [
+     "いつから準備を始めればいいですか？",
+     "When should I start preparing?"
+    ],
+    [
+     "読者は旅行の1–3ヶ月前から検索を始めます。12月の旅行を紹介したいなら、10–11月には記事を公開しておくと、検索からの流入が期待できます。航空券セールの発表と同時に記事を出せると、より効果的です。",
+     "Readers start searching 1–3 months before their trip. If you want to feature December travel, publishing articles in October–November allows you to capture inbound search traffic. Publishing articles simultaneously with flight sale announcements is even more effective."
+    ]
+   ],
+   [
+    [
+     "初心者は何から始めればいいですか？",
+     "What should beginners start with?"
+    ],
+    [
+     "[日本アフィリエイト協議会（JAO）の2025年調査](https://www.japan-affiliate.org/news/survey2025/)によると、月3万円以上を得ているのは12.4%です。最初は、自分が行ったことのある1–2の温泉地に絞り、記事を深く書くほうが成果につながりやすくなります。広く浅くよりも、狭く深く書くことを意識してください。",
+     "According to the [Japan Affiliate Council (JAO) 2025 survey](https://www.japan-affiliate.org/news/survey2025/), 12.4% earn ¥30,000 or more per month. At first, narrowing down to 1–2 onsen areas you have visited and writing articles in depth leads to results more easily. Focus on writing narrow and deep rather than broad and shallow."
+    ]
+   ]
+  ],
+  "matome": [
+   [
+    "冬は温泉の季節。訪日データも需要の高まりを示している。",
+    "Winter is onsen season. Inbound data also shows rising demand."
+   ],
+   [
+    "温泉リゾートは、報酬条件・読者の需要・自分の知識の3つの軸で選ぶ。",
+    "Choose onsen resorts using three axes: reward terms, reader demand, and your knowledge."
+   ],
+   [
+    "タイミングと読者の検索パターンを理解すれば、初級ブロガーでも成果につながる。",
+    "Understanding timing and reader search patterns allows even beginner bloggers to achieve results."
+   ]
+  ],
+  "related": ["winter-domestic-travel", "product-selection", "inbound-market-strategy"],
+  "sources": ["tvin_oct", "tr2", "jao25"],
+  "published_at": "2026-12-11",
+  "updated_at": "2026-12-11",
+  "update_log": [
+   {
+    "date": "2026-12-11",
+    "public": {
+     "ja": "初版を公開",
+     "en": "First published"
+    },
+    "internal_note": {
+     "ja": "テーマ「温泉 冬 ブログ」（queue.json、idea score 9）。角度を縮小：当初のangleは「各国の温泉に対する需要を推測（台湾：高級温泉、韓国：有名温泉）」だったが、tier 1ソースにそのようなデータがないため、angle修正。JNTO Oct 2026データ（tvin_oct）で訪日客数の増加（+0.4%、韓国+19.4%、台湾+6.5%）を示し、市場の活発さの指標として使用。温泉地別・国別の需要分析データは確認できず。代わりに、product-selection記事の3軸フレームワーク（報酬条件・読者需要・自分の知識）を温泉リゾート選びに適用。Jetstar冬季セール（tr2）で北海道路線の例を提示し、アクセス連動の考え方を示した。JAO 2025（jao25）で初心者ブロガーの実態（12.4% >= 30k）を追加。結論：訪日データ→市場活発、3軸→選び方、タイミング→航空券セール連動。",
+     "en": "Theme «onsen winter blog» (queue.json, idea score 9). Angle narrowed: original angle was «infer demand by country (Taiwan: luxury onsen, Korea: famous onsen)» but no such data in tier 1 sources, so angle revised. Used JNTO Oct 2026 data (tvin_oct) to show inbound visitor growth (+0.4%, Korea +19.4%, Taiwan +6.5%) as an indicator of market vitality. Onsen-area-specific and country-specific demand analysis data not confirmed. Instead, applied the 3-axis framework from the product-selection article (reward terms, reader demand, your knowledge) to onsen resort selection. Presented Hokkaido route examples from Jetstar winter sale (tr2) to demonstrate access coordination thinking. Added JAO 2025 (jao25) for beginner blogger reality (12.4% >= 30k). Conclusion: inbound data → market active, 3 axes → selection method, timing → coordinate with flight sales."
+    }
+   }
+  ],
+  "review_status": "draft",
+  "icon": "hot-spring",
+  "image_brief": {
+   "biome": "winter",
+   "gender": "woman",
+   "device": "phone",
+   "action": "a traveler checking onsen resort information on phone in a snowy Japanese mountain town"
   }
  }
 ]
