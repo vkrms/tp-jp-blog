@@ -2289,8 +2289,8 @@
    "en": "Following travel sales"
   },
   "answer_first": {
-   "ja": "セール記事は、**セールの期間と旅行できる期間**をセットで書くと、読者の役に立ちます。期限が来たら更新するのが基本です。2026年12月時点では、年末年始に向けた日韓線やアジア路線のセールが続いています。",
-   "en": "For sale articles, give readers **the sale period and the travel period together**. Update the article once the sale ends. As of December 2026, Japan-Korea and Asia route sales for the year-end and New Year period are running."
+   "ja": "セール記事は、**セールの期間と旅行できる期間**をセットで書くと、読者の役に立ちます。期限が来たら更新するのが基本です。2026年12月時点では、年末年始に向けた日韓線、アジア路線、香港・台湾路線のセールが続いています。",
+   "en": "For sale articles, give readers **the sale period and the travel period together**. Update the article once the sale ends. As of December 2026, Japan-Korea, Asia, Hong Kong and Taiwan route sales for the year-end and New Year period are running."
   },
   "sections": [
    {
@@ -2307,8 +2307,8 @@
      },
      {
       "p": [
-       "TRAICYが伝えた、12月のセールの例です。いずれも2026年12月11日に確認した内容で、**期限が過ぎると変わります**。",
-       "Examples reported by TRAICY in December, checked on 11 December 2026. **They change once they expire.**"
+       "TRAICYが伝えた、12月のセールの例です。いずれも2026年12月12日に確認した内容で、**期限が過ぎると変わります**。",
+       "Examples reported by TRAICY in December, checked on 12 December 2026. **They change once they expire.**"
       ]
      },
      {
@@ -2355,7 +2355,7 @@
         [
          [
           "[ソラシドエア「ソラシドスペシャル」](https://www.traicy.com/posts/20261204394728/)",
-          "[Solaseed Air “Solaseed Special”](https://www.traicy.com/posts/20261204394728/)"
+          "[Solaseed Air「Solaseed Special」](https://www.traicy.com/posts/20261204394728/)"
          ],
          [
           "12/8〜12/13",
@@ -2372,44 +2372,26 @@
         ],
         [
          [
-          "[チェジュ航空「東日本3路線セール」](https://www.traicy.com/posts/20261204394704/)（終了12/8）",
-          "[Jeju Air “3 eastern Japan routes sale”](https://www.traicy.com/posts/20261204394704/) (ended 8 Dec)"
+          "[ジェットスター・ジャパン「台湾4路線セール」](https://www.traicy.com/?p=395877)",
+          "[Jetstar Japan「Taiwan 4 routes sale」](https://www.traicy.com/?p=395877)"
          ],
          [
-          "12/2 10:00〜12/8 16:59",
-          "2 Dec 10:00 – 8 Dec 16:59"
+          "12/11 12:00〜12/14 16:59",
+          "11 Dec 12:00 – 14 Dec 16:59"
          ],
          [
-          "2026/12/2〜2027/1/31",
-          "2 Dec 2026 – 31 Jan 2027"
+          "2027/1/5〜5/13",
+          "5 Jan – 13 May 2027"
          ],
          [
-          "成田・静岡・仙台発、ソウル/仁川・釜山行き。片道15,570円から（預入荷物15kg・燃油・空港税込み。会員割引コード HIGASHIJP で最大20%オフ）",
-          "From Narita, Shizuoka and Sendai to Seoul/Incheon and Busan; from ¥15,570 one way (includes 15kg baggage, fuel and airport fees; up to 20% off with member code HIGASHIJP)"
-         ]
-        ],
-        [
-         [
-          "[チェジュ航空「仙台-ソウル/仁川線セール」](https://www.traicy.com/posts/20261202394479/)（終了12/6）",
-          "[Jeju Air “Sendai-Seoul/Incheon sale”](https://www.traicy.com/posts/20261202394479/) (ended 6 Dec)"
-         ],
-         [
-          "11/23 10:00〜12/6",
-          "23 Nov 10:00 – 6 Dec"
-         ],
-         [
-          "2027/1/8〜3/27",
-          "8 Jan – 27 Mar 2027"
-         ],
-         [
-          "仙台発着。片道総額16,240円から（預入荷物・燃油・空港税込み）",
-          "From/to Sendai; from ¥16,240 one way (includes baggage, fuel and airport fees)"
+          "台湾4路線（成田・関西発着、桃園・高雄行き）。エコノミー Starter 片道7,990円から（那覇-高雄、手数料は別）",
+          "Four Taiwan routes (from Narita/Kansai to Taoyuan/Kaohsiung); Economy Starter from ¥7,990 one way (Naha-Kaohsiung, fees extra)"
          ]
         ],
         [
          [
           "[トリニティ航空「日韓線セール」](https://www.traicy.com/posts/20261202394303/)",
-          "[Trinity Airlines “Japan-Korea sale”](https://www.traicy.com/posts/20261202394303/)"
+          "[Trinity Airlines「Japan-Korea sale」](https://www.traicy.com/posts/20261202394303/)"
          ],
          [
           "12/1〜12/13",
@@ -2426,8 +2408,44 @@
         ],
         [
          [
+          "[香港エクスプレス航空「香港行きセール」](https://www.traicy.com/?p=395935)",
+          "[Hong Kong Express Airways「Hong Kong sale」](https://www.traicy.com/?p=395935)"
+         ],
+         [
+          "12/11 11:00〜12/15 23:45",
+          "11 Dec 11:00 – 15 Dec 23:45"
+         ],
+         [
+          "2027/1/11〜7/15",
+          "11 Jan – 15 Jul 2027"
+         ],
+         [
+          "羽田・成田・関西・福岡発、香港行き。ウルトラライト片道3,000円から（燃油サーチャージ片道12,600円・諸税は別）",
+          "From Haneda/Narita/Kansai/Fukuoka to Hong Kong; Ultra Light from ¥3,000 one way (fuel surcharge ¥12,600, taxes extra)"
+         ]
+        ],
+        [
+         [
+          "[チェジュ航空「日韓線セール」](https://www.traicy.com/?p=395751)",
+          "[Jeju Air「Japan-Korea sale」](https://www.traicy.com/?p=395751)"
+         ],
+         [
+          "12/9 10:00〜12/15 16:59",
+          "9 Dec 10:00 – 15 Dec 16:59"
+         ],
+         [
+          "2026/12/9〜2027/3/27",
+          "9 Dec 2026 – 27 Mar 2027"
+         ],
+         [
+          "日本9都市発着、ソウル/仁川・釜山行き。片道総額13,530円から（松山発、預入荷物15kg・燃油・空港税込み。会員割引コード ARIGATO26 で最大5%オフ）",
+          "From nine Japanese cities to Seoul/Incheon and Busan; from ¥13,530 one way total (from Matsuyama, includes 15kg baggage, fuel and airport fees; up to 5% off with member code ARIGATO26)"
+         ]
+        ],
+        [
+         [
           "[エアソウル「冬の韓国旅行キャンペーン」](https://www.traicy.com/posts/20261202394282/)",
-          "[Air Seoul “winter Korea travel”](https://www.traicy.com/posts/20261202394282/)"
+          "[Air Seoul「winter Korea travel」](https://www.traicy.com/posts/20261202394282/)"
          ],
          [
           "11/16〜12/15",
@@ -2444,20 +2462,20 @@
         ],
         [
          [
-          "[エアアジア・グループ「バースデーセール」](https://www.traicy.com/posts/20261130392165/)（終了12/8）",
-          "[AirAsia Group “birthday sale”](https://www.traicy.com/posts/20261130392165/) (ended 8 Dec)"
+          "[トリニティ航空「年末大感謝祭」](https://www.traicy.com/?p=395765)",
+          "[Trinity Airlines「Year-End Thanksgiving」](https://www.traicy.com/?p=395765)"
          ],
          [
-          "11/30〜12/8",
-          "30 Nov – 8 Dec"
+          "12/10〜12/20",
+          "10–20 Dec"
          ],
          [
-          "2027/1/11〜10/30",
-          "11 Jan – 30 Oct 2027"
+          "2027/3/1〜10/30（一部除外日あり）",
+          "1 Mar – 30 Oct 2027 (some dates excluded)"
          ],
          [
-          "日本5都市発着、東南アジア・台湾各都市。全便全席25%オフ（基本運賃）",
-          "From five Japanese cities to Southeast Asia and Taiwan; 25% off all flights and seats (base fares)"
+          "韓国各都市・グアム（日本各都市発着）。プロモコード DEC26 で最大20%オフ。ソウル/仁川往復25,160円から（東京発、燃油・空港税込み、往復韓国線に3,000円クーポン）",
+          "Korean cities and Guam (from Japanese cities); up to 20% off with promo code DEC26. Seoul/Incheon round trip from ¥25,160 (from Tokyo, includes fuel and airport fees, ¥3,000 coupon for round-trip Korea)"
          ]
         ]
        ]
@@ -3390,6 +3408,10 @@
    "tr9",
    "tr10",
    "tr11",
+   "tr12",
+   "tr13",
+   "tr14",
+   "tr15",
    "a8yearend",
    "a8bf"
   ],
@@ -3397,7 +3419,7 @@
    "travel-demand",
    "travel-blog-income"
   ],
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "update_log": [
    {
     "date": "2026-11-09",
@@ -3474,6 +3496,17 @@
     "internal_note": {
      "ja": "更新前: チェジュ航空（東日本3路線、12/2-12/8）、エアアジア・グループ（バースデーセール、11/30-12/8）。更新後: 両セールとも期限切れに「終了12/8」を追記。確認日を12/11に更新。",
      "en": "Before: Jeju Air (3 eastern Japan routes, 2-8 Dec), AirAsia Group (birthday sale, 30 Nov-8 Dec). After: marked both as expired with 'ended 8 Dec'. Updated check date to 11 Dec."
+    }
+   },
+   {
+    "date": "2026-12-12",
+    "public": {
+     "ja": "新規セール4件を追加",
+     "en": "Added four new sales"
+    },
+    "internal_note": {
+     "ja": "追加: 香港エクスプレス航空（香港行き、12/11-12/15）、ジェットスター・ジャパン（台湾4路線、12/11-12/14）、チェジュ航空（日韓線、12/9-12/15）、トリニティ航空（年末大感謝祭、12/10-12/20）。終了済みのセール（tr6/tr9/tr11）は表から削除。確認日を12/12に更新。出典: TRAICY 2026-12-10/11",
+     "en": "Added: Hong Kong Express (Hong Kong, 11-15 Dec), Jetstar Japan (Taiwan 4 routes, 11-14 Dec), Jeju Air (Japan-Korea, 9-15 Dec), Trinity Air (Year-End Thanksgiving, 10-20 Dec). Removed expired sales (tr6/tr9/tr11) from table. Updated check date to 12 Dec. Sources: TRAICY 10-11 Dec 2026"
     }
    }
   ],
