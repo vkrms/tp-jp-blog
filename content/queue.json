@@ -933,6 +933,63 @@
    "published_at": "2026-12-11",
    "score": 9,
    "reason": "Опубликовано 2026-12-11 (slug: winter-onsen). Угол скорректирован: исходный angle предполагал «推測» (inference) национальных предпочтений в温泉 на основе訪日客数, но tier 1 источники не содержат данных о温泉 preferences по странам (JNTO дает訪日客数, но не цели поездки). Следуя правилу «источник подтверждает именно вывод» (agents/rules.md 2026-12-08), angle сужен до подтверждённых данных:訪日客数 рост как индикатор общей активности рынка, сезонность зимы для温泉, 3 оси выбора温泉 (product-selection framework), timing стратегия и связь с航空券セール (TRAICY tr2 показывает зимние направления Hokkaido). Не делаются утверждения о том, какие温泉 предпочитают корейцы vs тайваньцы — данных нет."
+  },
+  {
+   "keyword": "旅行ブログ SEO",
+   "topic": "旅行ブログの検索順位を上げるSEO最適化：Googleアルゴリズムの変化と2026年の対策",
+   "intent": "ブロガーが Google 検索でランキング上位を目指すために、どの SEO テクニックを重視すべきか知りたい。品質シグナル（E-E-A-T）、CTR、内部リンク構造が実際にどう影響するか、旅行ブロガー向けの具体的な対策を知りたい。",
+   "status": "proposed",
+   "origin": "agent",
+   "demand_estimate": "Google提案で「旅行ブログ SEO」「検索順位」「タイトル」。検索結果：9以上のサイト（英語が大多数）。日本語での実践的 SEO ガイドは少ない。",
+   "serp_gap": "英語圏では「Topical Authority」「E-E-A-T」に関する詳細なコンテンツが充実しているが、日本語で旅行ブログに特化した SEO ガイドは稀。個人ブログが多く、実データに基づく分析がない。",
+   "angle": "Suzuki SEO blog (suzmu: AI 記事と信頼性, suzhr: 専門家の重要性, suzctr: CTR 最適化) から、2026 年の Google アルゴリズムの重点をまとめ、旅行ブログで具体的に何をすべきかを説明。JAO 2025 データから、SEO-optimized ブログと非最適化ブログの収入差を推測。旅行ブログ固有の「地域情報＋信頼性＋実体験」の重要性を強調。初心者ブロガーが今からできる SEO チェックリスト。",
+   "evidence": [
+    {
+     "query": "旅行ブログ SEO 検索順位",
+     "urls": [
+      "https://aryanjalan.com/seo-for-travel-blogs/",
+      "https://behindrankings.com/seo-for-travel-bloggers/",
+      "https://www.tripixo.ai/blog/travel-blog-seo"
+     ],
+     "checked_at": "2026-12-12"
+    }
+   ],
+   "sources_planned": [
+    "suzmu",
+    "suzhr",
+    "suzctr",
+    "jao25"
+   ],
+   "score": 9
+  },
+  {
+   "keyword": "ブログ 季節 コンテンツ計画 カレンダー",
+   "topic": "旅行ブログの季節別コンテンツ戦略：1年間の営業カレンダーを設計して収入を最大化する方法",
+   "intent": "旅行ブログを始めたが、どの時期に何を書くべきか計画が立たない。春と秋では同じ『温泉』でも需要が違う。1年間のコンテンツカレンダーを設計して、訪れる検索のピークに記事を間に合わせたい。",
+   "status": "proposed",
+   "origin": "agent",
+   "demand_estimate": "Google提案で「季節 コンテンツ」「ブログ カレンダー」「計画」。検索結果：7～8 のサイト。ブログ運営者の常連検索。",
+   "serp_gap": "結果は『コンテンツカレンダーの一般的な使い方』が大多数。旅行ブログに特化して『春は花見（3 月検索ピーク）→ 1 月に執筆』『冬は温泉（11 月ピーク）→ 8 月に執筆』という『逆算スケジュール』を提示するコンテンツがない。複数の時期パターンもない。",
+   "angle": "JNTO Oct 2026訪日データ (tvin_oct, tvout_oct) から月別の訪日客数トレンド、TRAICY (tr1-tr11) から月別のセール周期、JAO 2025 から ブロガーの収入パターンを組み合わせ、『1 年間の営業カレンダー』を設計。春夏秋冬×月別に『どの地域・テーマを狙うべきか』『いつまでに執筆すべきか』を具体的に提示。初級ブロガーが『3～4 ヶ月先の記事を計画して、ピーク検索に間に合わせる』実装ステップ。",
+   "evidence": [
+    {
+     "query": "ブログ 季節 コンテンツ計画",
+     "urls": [
+      "https://note.com/ai60life/n/ne8d12c79373c",
+      "https://machibun.co.jp/media/tourism-ai-blog/",
+      "https://re-birth-ai.com/seasonal-content-seo-strategy/"
+     ],
+     "checked_at": "2026-12-12"
+    }
+   ],
+   "sources_planned": [
+    "tvin_oct",
+    "tvout_oct",
+    "tr1",
+    "tr2",
+    "jao25"
+   ],
+   "score": 8
   }
  ],
  "blocked_topics": [
