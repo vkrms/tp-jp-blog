@@ -281,6 +281,46 @@
    "type": "news"
   },
   {
+   "id": "tr12",
+   "name": {
+    "ja": "TRAICY「香港エクスプレス航空 香港行きセール」",
+    "en": "TRAICY: Hong Kong Express Airways Hong Kong sale"
+   },
+   "url": "https://www.traicy.com/?p=395935",
+   "published": "2026-12-11",
+   "type": "news"
+  },
+  {
+   "id": "tr13",
+   "name": {
+    "ja": "TRAICY「ジェットスター・ジャパン 台湾4路線セール」",
+    "en": "TRAICY: Jetstar Japan Taiwan 4 routes sale"
+   },
+   "url": "https://www.traicy.com/?p=395877",
+   "published": "2026-12-11",
+   "type": "news"
+  },
+  {
+   "id": "tr14",
+   "name": {
+    "ja": "TRAICY「トリニティ航空 年末大感謝祭」",
+    "en": "TRAICY: Trinity Air year-end thanksgiving sale"
+   },
+   "url": "https://www.traicy.com/?p=395765",
+   "published": "2026-12-10",
+   "type": "news"
+  },
+  {
+   "id": "tr15",
+   "name": {
+    "ja": "TRAICY「チェジュ航空 日韓線セール」",
+    "en": "TRAICY: Jeju Air Japan-Korea routes sale"
+   },
+   "url": "https://www.traicy.com/?p=395751",
+   "published": "2026-12-10",
+   "type": "news"
+  },
+  {
    "id": "suzctr",
    "name": {
     "ja": "鈴木謙一「AI OverviewsとAIモードのCTR（28日間のオプトアウト実験）」",
