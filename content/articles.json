@@ -2354,8 +2354,8 @@
        "rows": [
         [
          [
-          "[ソラシドエア「ソラシドスペシャル」](https://www.traicy.com/posts/20261204394728/)",
-          "[Solaseed Air “Solaseed Special”](https://www.traicy.com/posts/20261204394728/)"
+          "[ソラシドエア「ソラシドスペシャル」](https://www.traicy.com/posts/20261204394728/)（終了12/13）",
+          "[Solaseed Air “Solaseed Special”](https://www.traicy.com/posts/20261204394728/) (ended 13 Dec)"
          ],
          [
           "12/8〜12/13",
@@ -2408,8 +2408,8 @@
         ],
         [
          [
-          "[トリニティ航空「日韓線セール」](https://www.traicy.com/posts/20261202394303/)",
-          "[Trinity Airlines “Japan-Korea sale”](https://www.traicy.com/posts/20261202394303/)"
+          "[トリニティ航空「日韓線セール」](https://www.traicy.com/posts/20261202394303/)（終了12/13）",
+          "[Trinity Airlines “Japan-Korea sale”](https://www.traicy.com/posts/20261202394303/) (ended 13 Dec)"
          ],
          [
           "12/1〜12/13",
@@ -3397,7 +3397,7 @@
    "travel-demand",
    "travel-blog-income"
   ],
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-14",
   "update_log": [
    {
     "date": "2026-11-09",
@@ -3474,6 +3474,17 @@
     "internal_note": {
      "ja": "更新前: チェジュ航空（東日本3路線、12/2-12/8）、エアアジア・グループ（バースデーセール、11/30-12/8）。更新後: 両セールとも期限切れに「終了12/8」を追記。確認日を12/11に更新。",
      "en": "Before: Jeju Air (3 eastern Japan routes, 2-8 Dec), AirAsia Group (birthday sale, 30 Nov-8 Dec). After: marked both as expired with 'ended 8 Dec'. Updated check date to 11 Dec."
+    }
+   },
+   {
+    "date": "2026-12-14",
+    "public": {
+     "ja": "セール情報を更新",
+     "en": "Updated sale information"
+    },
+    "internal_note": {
+     "ja": "更新前: ソラシドエア（12/8-12/13）、トリニティ航空（12/1-12/13）。更新後: 両セールとも期限切れに「終了12/13」を追記。agentによる自動更新。",
+     "en": "Before: Solaseed Air (8-13 Dec), Trinity Airlines (1-13 Dec). After: marked both as expired with 'ended 13 Dec'. Automated update by agent."
     }
    }
   ],
