@@ -1026,6 +1026,84 @@
     "jao25"
    ],
    "score": 7
+  },
+  {
+   "keyword": "春休み 旅行 予約 タイミング",
+   "topic": "春休み旅行を格安で予約する戦略：JNTO訪日データから見る最適な予約タイミングと目的地選び",
+   "intent": "春休み旅行を計画しているが、どの時期にどこへ行くと格安で予約できるか知りたい。3月下旬の桜シーズンと3月中旬の穴場を比較して、アフィリエイトで紹介しやすい目的地を知りたい。",
+   "status": "proposed",
+   "origin": "agent",
+   "demand_estimate": "Google提案で「春休み 旅行」「予約」「タイミング」。検索結果：10以上のサイト（旅行代理店、ブログ、メディア）。3月は春休み需要ピーク。",
+   "serp_gap": "結果は『おすすめ観光地10選』『いつまでに予約すべきか』という一般的な説明。JNTO訪日データから見た『実際にどの地域に外国人が来ているか』『その地域の需要が高まる時期』『ブロガーが紹介しやすいホテル・ツアー単価』の組み合わせがない。最適な予約タイミング（2-3ヶ月前）は述べられているが、春の特殊性（桜シーズン vs オフピーク）の差を活かした戦略がない。",
+   "angle": "JNTO Oct 2026訪日外客数データ（tvin_oct）から、春に人気の訪問地と国別の特性を提示（例：台湾向け桜ツアー高単価、Korea向けショッピング体験）。TRAICY（tr3, tr6, tr7, tr8）の3月-4月航空券セール情報で春の実需を確認。予約タイミング『3月下旬の桜（2-3ヶ月前の1月に予約）』と『3月中旬の穴場（4週間前予約でも可）』で費用差を提示。JAO 2025データから、春休みシーズンのアフィリエイト成約パターン（家族向け vs カップル向け vs 女性ソロ向け）。初級ブロガーが春休みコンテンツで月2-5万円を目指すロードマップ。",
+   "evidence": [
+    {
+     "query": "春休み 旅行 予約 タイミング",
+     "urls": [
+      "https://www.jtb.co.jp/kokunai/theme/spring/",
+      "https://www.nta.co.jp/kokunai/season/spring/",
+      "https://travel.jr-central.co.jp/plan/tokushu/season/spring/"
+     ],
+     "checked_at": "2026-12-14"
+    },
+    {
+     "query": "春 訪日客 増加 観光地",
+     "urls": [
+      "https://www.tourism.jp/tourism-statistics/monthly/",
+      "https://www.jnto.go.jp/news/press/"
+     ],
+     "checked_at": "2026-12-14"
+    }
+   ],
+   "sources_planned": [
+    "tvin_oct",
+    "tvout_oct",
+    "tr3",
+    "tr6",
+    "tr7",
+    "tr8",
+    "jao25"
+   ],
+   "score": 9
+  },
+  {
+   "keyword": "ゴールデンウィーク 旅行 戦略",
+   "topic": "ゴールデンウィーク旅行を最大収益化する戦略：JTB訪日データと2027年セール情報で最適な目的地を選ぶ",
+   "intent": "ゴールデンウィークは旅行需要ピーク。ブログで何を紹介すれば成約しやすいか知りたい。訪日客の増加パターン（2026年5月は前年比どれくらい）と、実際に航空券セールが開催される目的地を組み合わせて、アフィリエイト機会を最大化したい。",
+   "status": "proposed",
+   "origin": "agent",
+   "demand_estimate": "Google提案で「ゴールデンウィーク」「旅行」「予約」「セール」。検索結果：10以上のサイト。GWは年間で最大級の旅行シーズン。JTBデータで2426年GW：2,447万人旅行者、1.2兆円消費。",
+   "serp_gap": "結果は『おすすめ目的地5選』『子連れガイド』『温泉ランキング』という目的別のコンテンツ。JTBの2026年GW訪日外客数・消費データと実際のセール情報（TRAICY）を組み合わせた『ブログで紹介すべき目的地の優先順位』がない。国内向け vs 訪日客向けの旅行ブログの書き分けもない。段階別ブロガー向けに『月PV別・段階別の推奨目的地とアフィリエイト単価』も不明。",
+   "angle": "JTB 2026年ゴールデンウィーク旅行動向（jtbnews）から：訪日外客57.2万人（+8.5% vs前年）、国内旅行2,390万人、平均費用46,000円を提示。TRAICY（tr3, tr4, tr5）の5月航空券セール（Toki Air冬タイムセール、ANA/IHG新プログラム、KLM Real Deal）で実際に需要があるルートを列挙。JNTO Oct訪日データから国別のGW向け目的地（Koreans向けスキー、Taiwan向け温泉など）を推測。国内旅行vs訪日客向けのコンテンツの書き分け方。初級ブロガーがGWコンテンツで月3-8万円を達成するタイムライン（予約記事は2月末、目的地ガイドは3月中に公開）。",
+   "evidence": [
+    {
+     "query": "ゴールデンウィーク 旅行 2026年 動向",
+     "urls": [
+      "https://www.jtbcorp.jp/jp/newsroom/2026/04/02_jtb_2026gw-travel-trend-outlook.html",
+      "https://www.tourism.jp/research-reports/tourism-trend-gw2026/",
+      "https://prtimes.jp/main/html/rd/p/000001538.000031978.html"
+     ],
+     "checked_at": "2026-12-14"
+    },
+    {
+     "query": "5月 航空券セール LCC GW",
+     "urls": [
+      "https://www.traicy.com/posts/20261106386983/",
+      "https://www.traicy.com/posts/20261106386985/",
+      "https://www.traicy.com/posts/20261107387035/"
+     ],
+     "checked_at": "2026-12-14"
+    }
+   ],
+   "sources_planned": [
+    "jtbnews",
+    "tvout_oct",
+    "tr3",
+    "tr4",
+    "tr5",
+    "jao25"
+   ],
+   "score": 9
   }
  ],
  "blocked_topics": [
