@@ -938,7 +938,7 @@
    "keyword": "旅行ブログ SEO",
    "topic": "旅行ブログの検索順位を上げるSEO最適化：Googleアルゴリズムの変化と2026年の対策",
    "intent": "ブロガーが Google 検索でランキング上位を目指すために、どの SEO テクニックを重視すべきか知りたい。品質シグナル（E-E-A-T）、CTR、内部リンク構造が実際にどう影響するか、旅行ブロガー向けの具体的な対策を知りたい。",
-   "status": "proposed",
+   "status": "published",
    "origin": "agent",
    "demand_estimate": "Google提案で「旅行ブログ SEO」「検索順位」「タイトル」。検索結果：9以上のサイト（英語が大多数）。日本語での実践的 SEO ガイドは少ない。",
    "serp_gap": "英語圏では「Topical Authority」「E-E-A-T」に関する詳細なコンテンツが充実しているが、日本語で旅行ブログに特化した SEO ガイドは稀。個人ブログが多く、実データに基づく分析がない。",
@@ -960,6 +960,15 @@
     "suzctr",
     "jao25"
    ],
+   "sources_used": [
+    "suzmu",
+    "suzhr",
+    "suzctr",
+    "jao25"
+   ],
+   "published_slug": "travel-blog-seo",
+   "published_at": "2026-12-14",
+   "reason": "Опубликовано 2026-12-14 (slug: travel-blog-seo). Источники: Kenichi Suzuki SEO blog — suzmu (John Mueller interview 2026-11-04 о listicles и AI content), suzhr (Google guidance 2026-10-05 о human review), suzctr (Cyrus Shepard CTR experiment 2026-11-06: AI CTR ~0.9% vs regular ~0.4%, halo +2.3%); JAO 2025 survey (jao25) для контекста о доходах блогеров (12.4% >= 30k yen). Все цифры с датами и ссылками на первоисточники. Статья фокусируется на 3 элементах (Experience/Accuracy/Trust), AI Overviews, практический чеклист для начинающих. Угол выполнен: Google algorithm changes объяснены через Mueller interview + guidance updates, CTR data из эксперимента, JAO показывает перспективу блогера.",
    "score": 9
   },
   {
