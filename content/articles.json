@@ -2289,8 +2289,8 @@
    "en": "Following travel sales"
   },
   "answer_first": {
-   "ja": "セール記事は、**セールの期間と旅行できる期間**をセットで書くと、読者の役に立ちます。期限が来たら更新するのが基本です。2026年12月時点では、年末年始に向けた日韓線やアジア路線のセールが続いています。",
-   "en": "For sale articles, give readers **the sale period and the travel period together**. Update the article once the sale ends. As of December 2026, Japan-Korea and Asia route sales for the year-end and New Year period are running."
+   "ja": "セール記事は、**セールの期間と旅行できる期間**をセットで書くと、読者の役に立ちます。期限が来たら更新するのが基本です。2026年12月中旬時点では、カタール航空の年末大感謝セール（12/12-18）、トリニティ航空の年末大感謝祭（12/10-20）など、年末年始に向けたセールが続いています。",
+   "en": "For sale articles, give readers **the sale period and the travel period together**. Update the article once the sale ends. As of mid-December 2026, year-end sales are running, including Qatar Airways' year-end gratitude sale (12–18 Dec) and Trinity Airlines' year-end thanksgiving festival (10–20 Dec)."
   },
   "sections": [
    {
@@ -2307,8 +2307,8 @@
      },
      {
       "p": [
-       "TRAICYが伝えた、12月のセールの例です。いずれも2026年12月11日に確認した内容で、**期限が過ぎると変わります**。",
-       "Examples reported by TRAICY in December, checked on 11 December 2026. **They change once they expire.**"
+       "TRAICYが伝えた、12月のセールの例です。いずれも2026年12月15日に確認した内容で、**期限が過ぎると変わります**。",
+       "Examples reported by TRAICY in December, checked on 15 December 2026. **They change once they expire.**"
       ]
      },
      {
@@ -2352,6 +2352,114 @@
         ]
        ],
        "rows": [
+        [
+         [
+          "[カタール航空「年末大感謝セール」](https://www.traicy.com/posts/20261215396486/)",
+          "[Qatar Airways “year-end gratitude sale”](https://www.traicy.com/posts/20261215396486/)"
+         ],
+         [
+          "12/12〜12/18",
+          "12–18 Dec"
+         ],
+         [
+          "2026/12/12〜2027/7/31（一部除外日あり）",
+          "12 Dec 2026 – 31 Jul 2027 (some dates excluded)"
+         ],
+         [
+          "世界各地へ最大15%オフ（エコノミー・ビジネス、東京・大阪・名古屋発）。ヨーロッパ・中東・アフリカ・北米など32都市以上",
+          "Up to 15% off worldwide (economy and business, from Tokyo, Osaka, Nagoya); Europe, Middle East, Africa, Americas, over 32 cities"
+         ]
+        ],
+        [
+         [
+          "[トリニティ航空「年末大感謝祭」](https://www.traicy.com/posts/20261210395765/)",
+          "[Trinity Airlines “year-end thanksgiving festival”](https://www.traicy.com/posts/20261210395765/)"
+         ],
+         [
+          "12/10 10:00〜12/20 23:59",
+          "10 Dec 10:00 – 20 Dec 23:59"
+         ],
+         [
+          "2026/12/10〜2027/3/31",
+          "10 Dec 2026 – 31 Mar 2027"
+         ],
+         [
+          "日韓線、最大20%割引",
+          "Japan-Korea routes; up to 20% off"
+         ]
+        ],
+        [
+         [
+          "[エティハド航空「ビジネスクラスセール」](https://www.traicy.com/posts/20261214396371/)（終了12/15）",
+          "[Etihad Airways “business class sale”](https://www.traicy.com/posts/20261214396371/) (ended 15 Dec)"
+         ],
+         [
+          "12/10〜12/15",
+          "10–15 Dec"
+         ],
+         [
+          "2026/12/15〜2027/3/31",
+          "15 Dec 2026 – 31 Mar 2027"
+         ],
+         [
+          "ビジネスクラス最大20%オフ（基本運賃）。成田発リスボン420,750円、ウィーン421,470円など42都市（諸税込み）",
+          "Business class up to 20% off (base fare); Narita to Lisbon ¥420,750, Vienna ¥421,470, 42 cities (taxes included)"
+         ]
+        ],
+        [
+         [
+          "[香港エクスプレス航空「エクスプレスセール」](https://www.traicy.com/posts/20261211395935/)（終了12/15）",
+          "[Hong Kong Express “Express Sale”](https://www.traicy.com/posts/20261211395935/) (ended 15 Dec)"
+         ],
+         [
+          "12/11 11:00〜12/15 23:45",
+          "11 Dec 11:00 – 15 Dec 23:45"
+         ],
+         [
+          "2027/1/11〜7/15",
+          "11 Jan – 15 Jul 2027"
+         ],
+         [
+          "羽田・成田・関西・福岡⇔香港。片道3,000円から（ウルトラライト、燃油12,600円と諸税は別）",
+          "Haneda, Narita, Kansai, Fukuoka ⇔ Hong Kong; from ¥3,000 one way (Ultra Light; fuel ¥12,600 and taxes extra)"
+         ]
+        ],
+        [
+         [
+          "[チェジュ航空「日韓線セール」](https://www.traicy.com/posts/20261210395751/)（終了12/15）",
+          "[Jeju Air “Japan-Korea routes sale”](https://www.traicy.com/posts/20261210395751/) (ended 15 Dec)"
+         ],
+         [
+          "12/9 10:00〜12/15 16:59",
+          "9 Dec 10:00 – 15 Dec 16:59"
+         ],
+         [
+          "2026/12/9〜2027/2/28",
+          "9 Dec 2026 – 28 Feb 2027"
+         ],
+         [
+          "片道総額13,530円から",
+          "From ¥13,530 one way total"
+         ]
+        ],
+        [
+         [
+          "[エアソウル「冬の韓国旅行キャンペーン」](https://www.traicy.com/posts/20261202394282/)（終了12/15）",
+          "[Air Seoul “winter Korea travel”](https://www.traicy.com/posts/20261202394282/) (ended 15 Dec)"
+         ],
+         [
+          "11/16〜12/15",
+          "16 Nov – 15 Dec"
+         ],
+         [
+          "2026/11/16〜2027/2/15",
+          "16 Nov 2026 – 15 Feb 2027"
+         ],
+         [
+          "成田⇔ソウル/仁川。先着500名に3,200円割引（プロモコード RSKTOKOREA）",
+          "Narita ⇔ Seoul/Incheon; ¥3,200 off for first 500 (promo code RSKTOKOREA)"
+         ]
+        ],
         [
          [
           "[ソラシドエア「ソラシドスペシャル」](https://www.traicy.com/posts/20261204394728/)（終了12/13）",
@@ -2422,24 +2530,6 @@
          [
           "日本⇔韓国各都市。片道18,200円から（燃油・空港税込み。プロモコード DEC26 で最大10%オフ）",
           "Japan ⇔ Korean cities; from ¥18,200 one way (includes fuel and airport fees; up to 10% off with promo code DEC26)"
-         ]
-        ],
-        [
-         [
-          "[エアソウル「冬の韓国旅行キャンペーン」](https://www.traicy.com/posts/20261202394282/)",
-          "[Air Seoul “winter Korea travel”](https://www.traicy.com/posts/20261202394282/)"
-         ],
-         [
-          "11/16〜12/15",
-          "16 Nov – 15 Dec"
-         ],
-         [
-          "2026/11/16〜2027/2/15",
-          "16 Nov 2026 – 15 Feb 2027"
-         ],
-         [
-          "成田⇔ソウル/仁川。先着500名に3,200円割引（プロモコード RSKTOKOREA）",
-          "Narita ⇔ Seoul/Incheon; ¥3,200 off for first 500 (promo code RSKTOKOREA)"
          ]
         ],
         [
@@ -3390,6 +3480,11 @@
    "tr9",
    "tr10",
    "tr11",
+   "tr12",
+   "tr13",
+   "tr14",
+   "tr15",
+   "tr16",
    "a8yearend",
    "a8bf"
   ],
@@ -3397,7 +3492,7 @@
    "travel-demand",
    "travel-blog-income"
   ],
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "update_log": [
    {
     "date": "2026-11-09",
@@ -3485,6 +3580,17 @@
     "internal_note": {
      "ja": "更新前: ソラシドエア（12/8-12/13）、トリニティ航空（12/1-12/13）。更新後: 両セールとも期限切れに「終了12/13」を追記。agentによる自動更新。",
      "en": "Before: Solaseed Air (8-13 Dec), Trinity Airlines (1-13 Dec). After: marked both as expired with 'ended 13 Dec'. Automated update by agent."
+    }
+   },
+   {
+    "date": "2026-12-15",
+    "public": {
+     "ja": "セール情報を更新",
+     "en": "Updated sale information"
+    },
+    "internal_note": {
+     "ja": "新規追加: カタール航空（年末大感謝、12/12-18）、トリニティ航空（年末大感謝祭、12/10-20）、エティハド航空（ビジネスクラス、12/10-15）、香港エクスプレス（12/11-15）、チェジュ航空（日韓線、12/9-15）。終了12/15を追記: エティハド、香港エクスプレス、チェジュ、エアソウル。出典: TRAICY 2026-12-15/14/11/10（tr12/13/14/15/16）",
+     "en": "Added: Qatar Airways (year-end gratitude, 12-18 Dec), Trinity Airlines (year-end thanksgiving festival, 10-20 Dec), Etihad Airways (business class, 10-15 Dec), Hong Kong Express (11-15 Dec), Jeju Air (Japan-Korea, 9-15 Dec). Marked ended 15 Dec: Etihad, Hong Kong Express, Jeju, Air Seoul. Sources: TRAICY 2026-12-15/14/11/10 (tr12/13/14/15/16)"
     }
    }
   ],

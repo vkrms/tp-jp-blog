@@ -599,6 +599,56 @@
    "url": "https://www.suzukikenichi.com/blog/december-2026-spam-update-google-rolls-out-its-fifth-spam-update-of-the-year/",
    "published": "2026-12-09",
    "type": "seo"
+  },
+  {
+   "id": "tr12",
+   "name": {
+    "ja": "TRAICY「カタール航空 年末大感謝セール」",
+    "en": "TRAICY: Qatar Airways year-end gratitude sale"
+   },
+   "url": "https://www.traicy.com/posts/20261215396486/",
+   "published": "2026-12-15",
+   "type": "news"
+  },
+  {
+   "id": "tr13",
+   "name": {
+    "ja": "TRAICY「エティハド航空 ビジネスクラスセール」",
+    "en": "TRAICY: Etihad Airways business class sale"
+   },
+   "url": "https://www.traicy.com/posts/20261214396371/",
+   "published": "2026-12-14",
+   "type": "news"
+  },
+  {
+   "id": "tr14",
+   "name": {
+    "ja": "TRAICY「香港エクスプレス航空 エクスプレスセール」",
+    "en": "TRAICY: Hong Kong Express Airways Express Sale"
+   },
+   "url": "https://www.traicy.com/posts/20261211395935/",
+   "published": "2026-12-11",
+   "type": "news"
+  },
+  {
+   "id": "tr15",
+   "name": {
+    "ja": "TRAICY「トリニティ航空 年末大感謝祭」",
+    "en": "TRAICY: Trinity Airlines year-end thanksgiving festival"
+   },
+   "url": "https://www.traicy.com/posts/20261210395765/",
+   "published": "2026-12-10",
+   "type": "news"
+  },
+  {
+   "id": "tr16",
+   "name": {
+    "ja": "TRAICY「チェジュ航空 日韓線セール」",
+    "en": "TRAICY: Jeju Air Japan-Korea routes sale"
+   },
+   "url": "https://www.traicy.com/posts/20261210395751/",
+   "published": "2026-12-10",
+   "type": "news"
   }
  ]
 }
