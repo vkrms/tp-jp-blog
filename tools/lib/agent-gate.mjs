@@ -129,6 +129,10 @@ export function postCheck({ task, slug, policy, baseArticles, newArticles, chang
       }
     }
     if (added.length > 1) reject.push(`за запуск больше одной новой статьи: ${added.join(', ')}`);
+    // 2026-12-14: writer отметил тему published и добавил факты, а саму статью в articles.json не добавил
+    // (писал её во временный файл и скрипт, который не мог запустить) — гейт влил это как merge.
+    // Пустой прогон writer'а не вливаем: изменения отбрасываются целиком, тема остаётся в очереди.
+    if (!added.length) reject.push('writer не создал новую статью: в content/articles.json не появилось ни одной новой статьи');
     const week = publishedLastWeek(baseArticles, now).length + added.length;
     if (week > policy.max_new_articles_per_week) hold.push(`лимит новых статей за 7 дней: ${week} > ${policy.max_new_articles_per_week}`);
   } else if (added.length) {

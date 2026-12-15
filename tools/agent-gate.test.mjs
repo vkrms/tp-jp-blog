@@ -108,6 +108,17 @@ test('writer: one new article per run, weekly cap holds', () => {
   assert.equal(run({ task: 'writer', baseArticles: overCap, newArticles: [...overCap, article('over-cap', '2026-11-26')] }).decision, 'hold');
 });
 
+test('writer run that added no article is rejected, not merged', () => {
+  // 2026-12-14: the writer marked the topic published and added facts, but the article never reached
+  // articles.json (it wrote a python script it could not run). The gate merged it as if it were fine.
+  const r = run({ task: 'writer', baseArticles: stable, newArticles: stable, changedFiles: ['content/facts.yaml', 'content/queue.json'] });
+  assert.equal(r.decision, 'reject');
+  assert.match(r.reasons.join(' '), /не создал новую статью/);
+  // a writer run that adds an article and touches queue/facts is still fine
+  const good = run({ task: 'writer', baseArticles: stable, newArticles: [...stable, article('ok-one', '2026-11-26')], changedFiles: ['content/articles.json', 'content/facts.yaml', 'content/queue.json'] });
+  assert.equal(good.decision, 'merge');
+});
+
 test('updater and editor may not create articles', () => {
   assert.equal(run({ newArticles: [...real, article('x', '2026-11-26')] }).decision, 'reject');
   assert.equal(run({ task: 'editor', slug: 'ai-seo', newArticles: [...real, article('x', '2026-11-26')] }).decision, 'reject');
