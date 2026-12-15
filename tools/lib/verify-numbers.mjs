@@ -68,6 +68,9 @@ export function buildMessages(figures, pages) {
     'status: "ok" = every figure is stated by a source; "mismatch" = a source states a DIFFERENT value for the same thing;',
     '"unverifiable" = the figure is not in the provided pages; "not_applicable" = no factual figure (update dates, step counts, reading time, years used as labels).',
     'Check every statement separately and consistently: a Japanese line and its English twin carry the same figures.',
+    'If a statement links to one of the source pages, compare it ONLY with that page: another page may describe a different campaign of the same airline with the same promo code and other dates/figures.',
+    'A date or number is a mismatch only if it contradicts the SAME event on that page (that sale period, that figure). Not a mismatch: the page publication date, the article own "checked on <date>" line, a boarding period, or dates of another campaign.',
+    'A lower bound is not a mismatch: "32都市以上" / "over 32 cities" is fine when the page lists 32 or more cities — count the items and answer "ok". Give article_value/source_value only for one measured figure, not for a count you derived.',
     'For "mismatch" give both values as plain numbers in the same unit (article_value, source_value), e.g. 1663710 and 1663474, or 23.5 and 23.6.',
     'Answer with JSON only: {"results":[{"id":number,"status":"ok|mismatch|unverifiable|not_applicable","figure":"the figure in the article","article_value":number|null,"source_value":number|null,"source_says":"what the source says, quoted, or empty","url":"source url or empty"}]}',
   ].join('\n');

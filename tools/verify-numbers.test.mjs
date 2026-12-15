@@ -1,7 +1,7 @@
 // node --test tools/*.test.mjs — автосверка цифр (tools/lib/verify-numbers.mjs), без сети.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { changedFigures, sourceUrls, htmlToText, parseResults, holdReasons, isRealMismatch, roundingUnit } from './lib/verify-numbers.mjs';
+import { changedFigures, sourceUrls, htmlToText, buildMessages, parseResults, holdReasons, isRealMismatch, roundingUnit } from './lib/verify-numbers.mjs';
 
 const art = (slug, paragraphs, extra = {}) => ({ slug, title: ['t', 't'], eyebrow: ['e', 'e'], answer_first: ['a', 'a'],
   sections: [{ h: ['h', 'h'], b: paragraphs.map((p) => ({ p })) }], faq: [], matome: [], sources: [], ...extra });
@@ -71,4 +71,19 @@ test('rounding unit is the smallest place written in the figure', () => {
 test('no figures → nothing to hold; verifier error with figures → hold', () => {
   assert.deepEqual(holdReasons({ statements: 0 }), []);
   assert.equal(holdReasons({ statements: 2, error: 'timeout' }).length, 1);
+});
+
+test('checker prompt: linked statement → its own page, not a look-alike campaign or a check date or a lower bound', () => {
+  // 2026-12-12..15: three updater PRs held on false positives — a new Trinity sale matched to the old one
+  // (same promo code DEC26), "checked on 13 Dec" matched to a publication date, "32都市以上" rejected against a 46-city list.
+  const [system, user] = buildMessages(
+    [{ slug: 'sales-calendar', text: '[年末大感謝祭](https://www.traicy.com/?p=395765) 12/10〜12/20、最大20%オフ' }],
+    [{ url: 'https://www.traicy.com/?p=395765', text: 'page' }],
+  );
+  assert.match(system.content, /links to one of the source pages.*ONLY with that page/i);
+  assert.match(system.content, /page publication date/i);
+  assert.match(system.content, /checked on <date>/);
+  assert.match(system.content, /lower bound/i);
+  assert.match(system.content, /32都市以上/);
+  assert.match(user.content, /p=395765/);
 });
