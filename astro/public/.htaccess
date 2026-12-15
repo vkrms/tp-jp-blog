@@ -9,11 +9,9 @@ DirectoryIndex index.html
 ErrorDocument 404 /404.html
 
 # Force HTTPS
-<IfModule mod_rewrite.c>
-  RewriteEngine On
-  RewriteCond %{HTTPS} !=on
-  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
-</IfModule>
+# 2026-12-15: НЕ использовать RewriteCond %{HTTPS} !=on — за прокси Hostinger %{HTTPS} = off, и это
+# правило превращается в 301 на тот же самый URL (бесконечный редирект, LiteSpeed закэшировал его для /).
+# http → https уже делает сама платформа (проверено до включения .htaccess).
 
 # EN moved from /en/<page>/ to /<page>/en/ (2026-11-26): permanent redirects for the old URLs. The EN home stays /en/.
 <IfModule mod_alias.c>
