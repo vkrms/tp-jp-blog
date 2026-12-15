@@ -9212,6 +9212,9 @@
    "device": "laptop",
    "action": "planning a content calendar on a laptop with seasonal travel images around her"
   },
-  "published_at": "2026-12-15"
+  "published_at": "2026-12-15",
+  "updated_at": "2026-12-15",
+  "review_status": "draft",
+  "icon": "list"
  }
 ]
