@@ -21,6 +21,9 @@ const text = a => JSON.stringify([a.title, a.answer_first, a.sections, a.faq, a.
 for (const a of articles) {
   const e = m => errors.push(`${a.slug}: ${m}`), w = m => warns.push(`${a.slug}: ${m}`);
   for (const f of rules.required_fields) if (a[f] == null || (Array.isArray(a[f]) && !a[f].length && f !== 'sources')) e(`нет поля ${f}`);
+  // updated_at о́бязателен и в формате ГГГГ-ММ-ДД: ArticleHeader рендерит дату обновления, а без поля сборка
+  // падает на dateDots(undefined).replace (2026-12-15: seasonal-content-calendar прошёл validate и сломал деплой).
+  if (typeof a.updated_at !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(a.updated_at)) e(`updated_at: нужна дата ГГГГ-ММ-ДД (сейчас ${JSON.stringify(a.updated_at)})`);
   // Категория должна быть из реестра: 2026-12-08 writer придумал "niche", сборка прошла, а обложка упала
   // с TypeError (tools/featured-image/generate.mjs искала цвет по id).
   if (!catIds.has(a.category)) e(`category «${a.category}» нет в content/categories.json (есть: ${[...catIds].join(', ')})`);
