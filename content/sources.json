@@ -601,6 +601,26 @@
    "type": "seo"
   },
   {
+   "id": "suzga",
+   "name": {
+    "ja": "鈴木謙一「GoogleアナリティクスでAI OverviewsとAI Modeの表示回数・クリック数が確認可能に」",
+    "en": "Kenichi Suzuki: Google Analytics now shows impressions and clicks for AI Overviews and AI Mode"
+   },
+   "url": "https://www.suzukikenichi.com/blog/google-analytics-now-shows-impressions-and-clicks-for-ai-overviews-and-ai-mode/",
+   "published": "2026-12-16",
+   "type": "seo"
+  },
+  {
+   "id": "suzfav",
+   "name": {
+    "ja": "鈴木謙一「Google、優先ソースとフォローを「Favorites」に統合」",
+    "en": "Kenichi Suzuki: Google merges Preferred Sources and Following into Favorites"
+   },
+   "url": "https://www.suzukikenichi.com/blog/google-merges-preferred-sources-and-following-into-favorites/",
+   "published": "2026-12-15",
+   "type": "seo"
+  },
+  {
    "id": "tr12",
    "name": {
     "ja": "TRAICY「カタール航空 年末大感謝セール」",
