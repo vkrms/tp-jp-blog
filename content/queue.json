@@ -1045,6 +1045,91 @@
     "jao25"
    ],
    "score": 7
+  },
+  {
+   "keyword": "Google Search Console AI クリック数",
+   "topic": "Google Search ConsoleでAI OverviewsとAI Modeのクリック数が見える2026年12月新機能：ブログトラフィック管理のポイント",
+   "intent": "ブログを運営している人が、自分のサイトがAI検索（AI OverviewsやAI Mode）からどれだけクリックを受けているのか知りたい。Google Search Consoleの新しい機能の使い方と、AIが自分のトラフィックにどう影響するかを理解したい。",
+   "status": "proposed",
+   "origin": "agent",
+   "demand_estimate": "Google提案で「Search Console AI」「クリック数」「見える」。検索結果：10以上の異なるサイト（マーケティング企業、SEOブログ、ツール評判など）。2026年12月の新機能についての解説が次々と出ている。需要は高い。",
+   "serp_gap": "結果はGoogle公式説明か、マーケティング企業のツール比較。旅行ブログを書く初心者向けに『AI Overviewsのクリックがあなたのサイトから何%奪われているか』『それに対して何ができるか』という実践的な指南がない。",
+   "angle": "Google Search Consoleで2026年12月に追加された『生成AIパフォーマンスレポート』（suzgsc）ではAI OverviewsとAI Modeでのクリック数とCTRが見えるようになった。さらにGoogle Analytics（suzga、2026年12月16日）でもAI Overviewsのデータが確認できるようになった。旅行ブログ向けに『あなたのトラフィックのどれくらいがAIに取られているか』を計測する方法と、その結果を使ってコンテンツ戦略を修正するステップを説明。Google Search ConsoleとGoogle Analyticsの両方の見方を初心者向けに整理。",
+   "evidence": [
+    {
+     "query": "Google Search Console AI クリック数 2026年12月",
+     "urls": [
+      "https://powerdrill.ai/ja/blog/search-console-generative-ai-report",
+      "https://www.glad-cube.com/insightcube/archives/4325",
+      "https://www.dr-aiseo.co.jp/column/search-console-ai-clicks"
+     ],
+     "checked_at": "2026-12-17"
+    },
+    {
+     "query": "Google Analytics AI Overviews クリック 2026年12月",
+     "urls": [
+      "https://growing-scale.com/blog/aio-ai/ai-mode-search-console.html",
+      "https://www.digital-reclame.co.jp/blog/search-console-ai-mode-clicks/"
+     ],
+     "checked_at": "2026-12-17"
+    }
+   ],
+   "sources_planned": [
+    "suzgsc",
+    "suzga"
+   ],
+   "score": 9
+  },
+  {
+   "keyword": "AI Overviews CTR 減少 ブログ対策",
+   "topic": "AI Overviewsは検索順位を変えない、でもクリック数が50%減。ブログトラフィック損失に対抗する5つの施策",
+   "intent": "ブログのアクセス数が減少しているが、Google検索での順位は下がっていない。これはAI Overviewsが原因かもしれない。なぜ起きているのか、どう対抗するのかを知りたい。",
+   "status": "idea",
+   "origin": "agent",
+   "demand_estimate": "Google提案で「AI Overviews」「CTR」「減少」「対策」。検索結果：9以上のサイト（SEOブログ、マーケティングサイト）。ブログ運営者の実感的な課題であり、解決方法を探している人が多い。",
+   "serp_gap": "結果は『AI Overviewsはこれからどうなる』という予想か、『AI Overviews対策』という一般的な内容。ただし、実験データを基にした『自分のサイトでいくらのクリック損失が起きているか』『段階的な改善方法』を提示した記事は少ない。",
+   "angle": "Cyrus Shepard実験（suzctr、2026年11月6日）によると、AI OverviewsのクリックレートはAI Modeで約0.9%、一般的な検索で約0.4%。ただしhaloエフェクトで検索全体のクリック数が+2.3%増加する可能性もある。つまり『順位は変わらないが、AI Overviewsがクリック数を奪う』という仕組みが数字で明確になった。Google提供の『AI Overviewsで視認性を上げる5つの施策』（suzaio、2026年12月14日）をベースに、旅行ブログ向けに実装するステップを説明。",
+   "evidence": [
+    {
+     "query": "AI Overviews CTR 実験 Cyrus Shepard",
+     "urls": [
+      "https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/",
+      "https://dsk.ne.jp/news/trinity_sale_20261210.html"
+     ],
+     "checked_at": "2026-12-17"
+    }
+   ],
+   "sources_planned": [
+    "suzctr",
+    "suzaio"
+   ],
+   "score": 8
+  },
+  {
+   "keyword": "Google品質評価ガイドライン 古いコンテンツ リライト",
+   "topic": "Google品質評価ガイドライン2026年12月更新：古い旅行ブログ記事をGoogleが許す条件とリライト優先順位",
+   "intent": "2024年・2025年に書いた旅行ブログ記事が『古い』と評価されないか不安。Google Search Consoleで順位が落ちているのは古さのせいなのか？どの記事をリライトすべきか優先順位を知りたい。",
+   "status": "idea",
+   "origin": "agent",
+   "demand_estimate": "Google提案で「Google品質評価ガイドライン」「2026年12月」「古いコンテンツ」。検索結果：9以上のサイト（SEOブログ、マーケティングエージェンシー）。12月10-11日の更新直後で検索ボリュームが高い。",
+   "serp_gap": "結果はGoogleの公式説明か、マーケティング企業のツール説明。旅行ブログに特化して『どの種類の旅行記事は古くなりやすいか』『どんなシグナルが古さを示すか』『優先度をつけるには』という実装レベルの指南がない。",
+   "angle": "Google検索品質評価ガイドライン2026年12月更新（suzqrg、2026年12月11日）では『古いコンテンツ』の評価基準が明文化された。ポイント：過去の大会報道など古くても価値あるコンテンツはOK。ただし『企業連絡先』『医療ガイダンス』『旅行者の注意喚起』など、最新性が求められるコンテンツは古いと低評価。旅行ブログでは『観光地のおすすめ』『季節イベント情報』『宿泊施設の営業状況』が最新性を必要とする。JAO 2025調査（jao25）をベースに『どの旅行ブログ記事が古さで失点しやすいか』を分類し、リライト優先順位のフレームワークを提示。",
+   "evidence": [
+    {
+     "query": "Google品質評価ガイドライン 2026年12月 古いコンテンツ",
+     "urls": [
+      "https://www.suzukikenichi.com/blog/googles-updated-search-quality-rater-guidelines-clarify-how-to-rate-outdated-and-mildly-misleading-content/",
+      "https://dmp.intimatemerger.com/media/posts/23758/google-sqrg-202612/",
+      "https://blog.nb-a.jp/seo/google-quality-rater-guidelines-eeat-guide-2026/"
+     ],
+     "checked_at": "2026-12-17"
+    }
+   ],
+   "sources_planned": [
+    "suzqrg",
+    "jao25"
+   ],
+   "score": 7
   }
  ],
  "blocked_topics": [
