@@ -2290,8 +2290,8 @@
    "en": "Following travel sales"
   },
   "answer_first": {
-   "ja": "セール記事は、**セールの期間と旅行できる期間**をセットで書くと、読者の役に立ちます。期限が来たら更新するのが基本です。2026年12月中旬時点では、カタール航空の年末大感謝セール（12/12-18）、トリニティ航空の年末大感謝祭（12/10-20）など、年末年始に向けたセールが続いています。",
-   "en": "For sale articles, give readers **the sale period and the travel period together**. Update the article once the sale ends. As of mid-December 2026, year-end sales are running, including Qatar Airways' year-end gratitude sale (12–18 Dec) and Trinity Airlines' year-end thanksgiving festival (10–20 Dec)."
+   "ja": "セール記事は、**セールの期間と旅行できる期間**をセットで書くと、読者の役に立ちます。期限が来たら更新するのが基本です。2026年12月17日時点では、スターラックス航空のJXmas Sale（12/16-1/3、台湾・米国・欧州）、ジンエアーのEARLY BIRD SALE（12/14-28、日韓路線）など年末年始向けのセールが公開されています。",
+   "en": "For sale articles, give readers **the sale period and the travel period together**. Update the article once the sale ends. As of 17 December 2026, year-end sales are running, including Starlux's JXmas Sale (16 Dec – 3 Jan, Taiwan/US/Europe) and Jin Air's Early Bird Sale (14–28 Dec, Japan-Korea routes)."
   },
   "sections": [
    {
@@ -2308,8 +2308,8 @@
      },
      {
       "p": [
-       "TRAICYが伝えた、12月のセールの例です。いずれも2026年12月15日に確認した内容で、**期限が過ぎると変わります**。",
-       "Examples reported by TRAICY in December, checked on 15 December 2026. **They change once they expire.**"
+       "TRAICYが伝えた、12月のセールの例です。いずれも2026年12月17日に確認した内容で、**期限が過ぎると変わります**。",
+       "Examples reported by TRAICY in December, checked on 17 December 2026. **They change once they expire.**"
       ]
      },
      {
@@ -2355,8 +2355,62 @@
        "rows": [
         [
          [
-          "[カタール航空「年末大感謝セール」](https://www.traicy.com/posts/20261215396486/)",
-          "[Qatar Airways “year-end gratitude sale”](https://www.traicy.com/posts/20261215396486/)"
+          "[スターラックス航空「JXmas SALE」](https://www.traicy.com/posts/20261216396761/)",
+          "[Starlux Airlines “JXmas Sale”](https://www.traicy.com/posts/20261216396761/)"
+         ],
+         [
+          "12/16〜2027/1/3",
+          "16 Dec – 3 Jan 2027"
+         ],
+         [
+          "2026/12/16〜2027/6/30（プラハ6/14まで）",
+          "16 Dec 2026 – 30 Jun 2027 (Prague to 14 Jun)"
+         ],
+         [
+          "台湾20%オフ、米国・プラハ50%オフ。成田〜台北往復49,800円、千歳〜プラハ173,200円など",
+          "Taiwan 20% off, US/Prague 50% off; Narita-Taipei RT ¥49,800, Chitose-Prague ¥173,200"
+         ]
+        ],
+        [
+         [
+          "[ジンエアー「EARLY BIRD SALE」](https://www.traicy.com/posts/20261217397123/)",
+          "[Jin Air “Early Bird Sale”](https://www.traicy.com/posts/20261217397123/)"
+         ],
+         [
+          "12/14〜12/28",
+          "14–28 Dec"
+         ],
+         [
+          "2027/1/12〜3/27（一部除外日あり）",
+          "12 Jan – 27 Mar 2027 (some dates excluded)"
+         ],
+         [
+          "日韓線、最大3,000円割引（プロモコード 2612EARLY）",
+          "Japan-Korea routes; up to ¥3,000 off (promo code 2612EARLY)"
+         ]
+        ],
+        [
+         [
+          "[チェジュ航空「函館〜ソウル/仁川線セール」](https://www.traicy.com/posts/20261216396759/)",
+          "[Jeju Air “Hakodate-Seoul/Incheon sale”](https://www.traicy.com/posts/20261216396759/)"
+         ],
+         [
+          "12/16〜12/22",
+          "16–22 Dec"
+         ],
+         [
+          "2026/12/16〜2027/3/27",
+          "16 Dec 2026 – 27 Mar 2027"
+         ],
+         [
+          "函館発着、片道20,000円（STANDARD運賃、荷物15kg・燃油・空港税込み）",
+          "From/to Hakodate; ¥20,000 one way (STANDARD, includes 15kg baggage, fuel, taxes)"
+         ]
+        ],
+        [
+         [
+          "[カタール航空「年末大感謝セール」](https://www.traicy.com/posts/20261215396486/)（終了12/18）",
+          "[Qatar Airways “year-end gratitude sale”](https://www.traicy.com/posts/20261215396486/) (ends 18 Dec)"
          ],
          [
           "12/12〜12/18",
@@ -2373,8 +2427,8 @@
         ],
         [
          [
-          "[トリニティ航空「年末大感謝祭」](https://www.traicy.com/posts/20261210395765/)",
-          "[Trinity Airlines “year-end thanksgiving festival”](https://www.traicy.com/posts/20261210395765/)"
+          "[トリニティ航空「年末大感謝祭」](https://www.traicy.com/posts/20261210395765/)（終了12/20）",
+          "[Trinity Airlines “year-end thanksgiving festival”](https://www.traicy.com/posts/20261210395765/) (ends 20 Dec)"
          ],
          [
           "12/10 10:00〜12/20 23:59",
@@ -3486,6 +3540,9 @@
    "tr14",
    "tr15",
    "tr16",
+   "tr17",
+   "tr18",
+   "tr19",
    "a8yearend",
    "a8bf"
   ],
@@ -3494,7 +3551,7 @@
    "travel-blog-income",
    "seasonal-content-calendar"
   ],
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-17",
   "update_log": [
    {
     "date": "2026-11-09",
@@ -3594,6 +3651,17 @@
      "ja": "新規追加: カタール航空（年末大感謝、12/12-18）、トリニティ航空（年末大感謝祭、12/10-20）、エティハド航空（ビジネスクラス、12/10-15）、香港エクスプレス（12/11-15）、チェジュ航空（日韓線、12/9-15）。終了12/15を追記: エティハド、香港エクスプレス、チェジュ、エアソウル。出典: TRAICY 2026-12-15/14/11/10（tr12/13/14/15/16）",
      "en": "Added: Qatar Airways (year-end gratitude, 12-18 Dec), Trinity Airlines (year-end thanksgiving festival, 10-20 Dec), Etihad Airways (business class, 10-15 Dec), Hong Kong Express (11-15 Dec), Jeju Air (Japan-Korea, 9-15 Dec). Marked ended 15 Dec: Etihad, Hong Kong Express, Jeju, Air Seoul. Sources: TRAICY 2026-12-15/14/11/10 (tr12/13/14/15/16)"
     }
+   },
+   {
+    "date": "2026-12-17",
+    "public": {
+     "ja": "セール情報を更新",
+     "en": "Updated sale information"
+    },
+    "internal_note": {
+     "ja": "新規追加: スターラックス航空（JXmas、12/16-1/3、台湾・米国・欧州）、ジンエアー（Early Bird、12/14-28、日韓路線）、チェジュ航空（函館-ソウル/仁川、12/16-22）。答えの冒頭と確認日を12/17に更新。出典: TRAICY 2026-12-17/16（tr17/18/19）",
+     "en": "Added: Starlux Airlines (JXmas, 16 Dec-3 Jan, Taiwan/US/Europe), Jin Air (Early Bird, 14-28 Dec, Japan-Korea), Jeju Air (Hakodate-Seoul/Incheon, 16-22 Dec). Updated answer_first and check date to 17 Dec. Sources: TRAICY 2026-12-17/16 (tr17/18/19)"
+    }
    }
   ],
   "review_status": "draft",
@@ -3614,14 +3682,14 @@
    "en": "Outbound travel data"
   },
   "answer_first": {
-   "ja": "2026年10月の日本人出国者数は**127万1,800人**（前年同月比+2.3%）で、2か月連続で増えました。ただし2019年10月と比べると23.5%少なく、1〜10月累計も2019年比で25.4%少ない状況です。数字は毎月更新されます。",
-   "en": "Japanese outbound travellers in October 2026 were **1,271,800** (+2.3% year on year), the second consecutive monthly rise. That is still 23.5% below October 2019, and January–October is 25.4% below 2019. The numbers update monthly."
+   "ja": "2026年11月の日本人出国者数は**129万5,800人**（前年同月比−2.6%）で、3か月ぶりに前年を下回りました。ただし、1〜11月累計は**1,377万4,000人**（+2.6%）と回復傾向は続いています。数字は毎月更新されます。",
+   "en": "Japanese outbound travellers in November 2026 were **1,295,800** (−2.6% year on year), the first decline in three months. However, the January–November total of **13,774,000** (+2.6%) shows recovery continuing. The numbers update monthly."
   },
   "sections": [
    {
     "h": [
-     "2026年10月の出国者数",
-     "Outbound travellers, October 2026"
+     "2026年11月の出国者数",
+     "Outbound travellers, November 2026"
     ],
     "b": [
      {
@@ -3647,38 +3715,38 @@
        "rows": [
         [
          [
-          "2026年10月",
-          "Oct 2026"
+          "2026年11月",
+          "Nov 2026"
          ],
          [
-          "1,271,800人",
-          "1,271,800"
+          "1,295,800人",
+          "1,295,800"
          ],
          [
-          "+2.3%",
-          "+2.3%"
+          "−2.6%",
+          "−2.6%"
          ],
          [
-          "−23.5%（2019年10月は1,663,474人）",
-          "−23.5% (Oct 2019: 1,663,474)"
+          "−21.1%（2019年11月は1,641,854人）",
+          "−21.1% (Nov 2019: 1,641,854)"
          ]
         ],
         [
          [
-          "2026年1〜10月累計",
-          "Jan–Oct 2026"
+          "2026年1〜11月累計",
+          "Jan–Nov 2026"
          ],
          [
-          "12,478,300人",
-          "12,478,300"
+          "13,774,000人",
+          "13,774,000"
          ],
          [
-          "+3.1%",
-          "+3.1%"
+          "+2.6%",
+          "+2.6%"
          ],
          [
-          "−25.4%",
-          "−25.4%"
+          "−25.0%",
+          "−25.0%"
          ]
         ]
        ]
@@ -3686,8 +3754,8 @@
      },
      {
       "p": [
-       "10月は2か月連続で前年を超えました。出典は[JNTO（日本政府観光局）の発表](https://www.travelvoice.jp/20261118-160890)を、TravelVoiceが図解したものです（2026年11月18日公表）。",
-       "October marks the second consecutive month above the previous year. The figures are the [JNTO’s announcement as illustrated by TravelVoice](https://www.travelvoice.jp/20261118-160890) (published 18 November 2026)."
+       "11月は3か月ぶりに前年同月を下回りました。出典は[JNTO（日本政府観光局）の発表](https://www.travelvoice.jp/20261216-161044)を、TravelVoiceが図解したものです（2026年12月16日公表）。",
+       "November is the first month in three to fall below the previous year. The figures are the [JNTO’s announcement as illustrated by TravelVoice](https://www.travelvoice.jp/20261216-161044) (published 16 December 2026)."
       ]
      }
     ]
@@ -3713,12 +3781,12 @@
        "rows": [
         [
          [
-          "訪日外客数（2026年10月）",
-          "Inbound visitors, Oct 2026"
+          "訪日外客数（2026年11月）",
+          "Inbound visitors, Nov 2026"
          ],
          [
-          "[3,912,500人（前年同月比+0.4%、単月の過去最多を記録）](https://www.travelvoice.jp/20261118-160889)",
-          "[3,912,500 (+0.4% year on year, record monthly high)](https://www.travelvoice.jp/20261118-160889)"
+          "[3,623,300人（前年同月比+3.0%、11月として過去最多）](https://www.travelvoice.jp/20261216-161043)",
+          "[3,623,300 (+3.0% year on year, record for November)](https://www.travelvoice.jp/20261216-161043)"
          ]
         ],
         [
@@ -3831,8 +3899,8 @@
   ],
   "matome": [
    [
-    "2026年10月の出国者数は127万1,800人（+2.3%）。ただし2019年10月より23.5%少ない。",
-    "October 2026 outbound travellers: 1,271,800 (+2.3%), still 23.5% below October 2019."
+    "2026年11月の出国者数は129万5,800人（−2.6%）。ただし1〜11月累計は+2.6%と回復傾向。",
+    "November 2026 outbound travellers: 1,295,800 (−2.6%), but Jan–Nov total +2.6% shows recovery trend."
    ],
    [
     "数字は、月と出典を書いて使う。",
@@ -3844,8 +3912,8 @@
    ]
   ],
   "sources": [
-   "tvout_oct",
-   "tvin_oct",
+   "tvout_nov",
+   "tvin_nov",
    "tvwtm"
   ],
   "related": [
@@ -3853,7 +3921,7 @@
    "travel-blog-income",
    "earn-or-not"
   ],
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-12-17",
   "update_log": [
    {
     "date": "2026-11-09",
@@ -3875,6 +3943,17 @@
     "internal_note": {
      "ja": "更新前：2026年9月 1,481,900人（+6.3%）。更新後：2026年10月 1,271,800人（+2.3%、2019年比−23.5%）。訪日外客数も10月データに更新（3,912,500人、+0.4%、過去最多）。出典：TravelVoice 2026年11月18日公表。出典リンクを追加。",
      "en": "Before: Sep 2026 1,481,900 (+6.3%). After: Oct 2026 1,271,800 (+2.3%, −23.5% vs 2019). Inbound also updated to Oct (3,912,500, +0.4%, record high). Source: TravelVoice 18 Nov 2026. Added source links."
+    }
+   },
+   {
+    "date": "2026-12-17",
+    "public": {
+     "ja": "2026年11月の出国者数に更新",
+     "en": "Updated to November 2026 outbound travellers"
+    },
+    "internal_note": {
+     "ja": "更新前：2026年10月 1,271,800人（+2.3%）。更新後：2026年11月 1,295,800人（−2.6%、2019年比−21.1%）。累計1〜11月 13,774,000人（+2.6%）。訪日外客数も11月データに更新（3,623,300人、+3.0%、11月最多）。出典：TravelVoice 2026年12月16日公表。",
+     "en": "Before: Oct 2026 1,271,800 (+2.3%). After: Nov 2026 1,295,800 (−2.6%, −21.1% vs 2019). Jan–Nov total 13,774,000 (+2.6%). Inbound also updated to Nov (3,623,300, +3.0%, November record). Source: TravelVoice 16 Dec 2026."
     }
    }
   ],
@@ -6753,8 +6832,8 @@
      },
      {
       "p": [
-       "[TravelVoice（2026年11月）](https://www.travelvoice.jp/20261118-160890)によると、2026年10月の日本人出国者数は127万1,800人で、前年同月比+2.3%でした。一方で2019年と比べると−23.5%と、海外旅行はまだ回復途中です。国内旅行への関心が相対的に高い状況が続いています。",
-       "According to [TravelVoice (November 2026)](https://www.travelvoice.jp/20261118-160890), the number of Japanese outbound travelers in October 2026 was 1,271,800, up 2.3% year-over-year. However, it remains 23.5% below 2019 levels, indicating that international travel is still recovering. Interest in domestic travel remains relatively high."
+       "[TravelVoice（2026年12月）](https://www.travelvoice.jp/20261216-161044)によると、2026年11月の日本人出国者数は129万5,800人で、前年同月比−2.6%と3か月ぶりに減少しました。一方で1〜11月累計は+2.6%と回復傾向が続いており、国内旅行への関心も相対的に高い状況です。",
+       "According to [TravelVoice (December 2026)](https://www.travelvoice.jp/20261216-161044), the number of Japanese outbound travelers in November 2026 was 1,295,800, down 2.6% year-over-year, the first decline in three months. However, the January–November total is up 2.6%, showing recovery continuing, and interest in domestic travel remains relatively high."
       ]
      },
      {
@@ -7026,7 +7105,7 @@
   ],
   "sources": [
    "jao25",
-   "tvout_oct",
+   "tvout_nov",
    "tr2"
   ],
   "related": [
@@ -7044,7 +7123,7 @@
    "device": "phone",
    "action": "researching ski resort options on smartphone at cozy indoor setting"
   },
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-17",
   "update_log": [
    {
     "date": "2026-12-09",
@@ -7066,6 +7145,17 @@
     "internal_note": {
      "ja": "出典と突き合わせて修正：TravelVoice（tvout_oct、2026年11月）は 2026年10月の日本人出国者数として 127万1800人 を公表している。記事にあった「127.8万人」は桁の読み違いで、正しくは 127万1,800人。数値の出典・時点は変わらない。",
      "en": "Corrected against the source: TravelVoice (tvout_oct, November 2026) reports 1,271,800 Japanese outbound travellers for October 2026. The article had '127.8万' (a misread digit); the correct figure is 127万1,800人. Source and its date unchanged."
+    }
+   },
+   {
+    "date": "2026-12-17",
+    "public": {
+     "ja": "出国者数を2026年11月に更新",
+     "en": "Updated outbound travellers to November 2026"
+    },
+    "internal_note": {
+     "ja": "更新前：2026年10月 1,271,800人（+2.3%）。更新後：2026年11月 1,295,800人（−2.6％、3か月ぶり減少）。累計1〜11月は+2.6%と回復傾向継続。出典：TravelVoice 2026年12月16日公表。sources: tvout_oct → tvout_nov。",
+     "en": "Before: Oct 2026 1,271,800 (+2.3%). After: Nov 2026 1,295,800 (−2.6%, first decline in 3 months). Jan–Nov total +2.6%, recovery trend continues. Source: TravelVoice 16 Dec 2026. sources: tvout_oct → tvout_nov."
     }
    }
   ],

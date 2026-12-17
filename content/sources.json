@@ -669,6 +669,56 @@
    "url": "https://www.traicy.com/posts/20261210395751/",
    "published": "2026-12-10",
    "type": "news"
+  },
+  {
+   "id": "tr17",
+   "name": {
+    "ja": "TRAICY「ジンエアー 韓国行き EARLY BIRD SALE」",
+    "en": "TRAICY: Jin Air Korea routes Early Bird Sale"
+   },
+   "url": "https://www.traicy.com/posts/20261217397123/",
+   "published": "2026-12-17",
+   "type": "news"
+  },
+  {
+   "id": "tr18",
+   "name": {
+    "ja": "TRAICY「スターラックス航空 台湾・アメリカ・プラハ行き特別運賃」",
+    "en": "TRAICY: Starlux Airlines special fares to Taiwan, US, Prague"
+   },
+   "url": "https://www.traicy.com/posts/20261216396761/",
+   "published": "2026-12-16",
+   "type": "news"
+  },
+  {
+   "id": "tr19",
+   "name": {
+    "ja": "TRAICY「チェジュ航空 函館〜ソウル/仁川線セール」",
+    "en": "TRAICY: Jeju Air Hakodate-Seoul/Incheon sale"
+   },
+   "url": "https://www.traicy.com/posts/20261216396759/",
+   "published": "2026-12-16",
+   "type": "news"
+  },
+  {
+   "id": "tvout_nov",
+   "name": {
+    "ja": "TravelVoice「JNTO 訪日・出国者数（出国者）2026年11月」",
+    "en": "TravelVoice: JNTO outbound travellers, Nov 2026"
+   },
+   "url": "https://www.travelvoice.jp/20261216-161044",
+   "published": "2026-12-16",
+   "type": "news"
+  },
+  {
+   "id": "tvin_nov",
+   "name": {
+    "ja": "TravelVoice「JNTO 訪日外客数 2026年11月」",
+    "en": "TravelVoice: JNTO inbound visitors, Nov 2026"
+   },
+   "url": "https://www.travelvoice.jp/20261216-161043",
+   "published": "2026-12-16",
+   "type": "news"
   }
  ]
 }
