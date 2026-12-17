@@ -1,6 +1,6 @@
 # Для devops: настройки хостинга jp-blog.travelpayouts.com (временный документ)
 
-Дата: 2026-11-26, обновлено 2026-12-15. Удалить после того, как вопросы закрыты.
+Дата: 2026-11-26, обновлено 2026-12-17. Удалить после того, как вопросы закрыты.
 
 Сайт `https://jp-blog.travelpayouts.com/` — статический (HTML/CSS/JS, сборка Astro), выкладывается из GitHub Actions по SSH (rsync в `public_html`). Файл `.htaccess` лежит в корне сайта (исходник `astro/public/.htaccess`) и выкладывается деплоем.
 
@@ -19,7 +19,7 @@
 
 ### Что осталось нужно
 
-1. **Кэш HTML.** Сейчас в ответах нет `Cache-Control` вовсе — браузеры и промежуточные кэши переходят на эвристический кэш (~10% от возраста с `Last-Modified`), а хэшированные `/_astro/*` потеряли длинный кэш. Нужно одно из:
+1. **Кэш HTML.** Сейчас в ответах нет `Cache-Control` вовсе — браузеры и промежуточные кэши переходят на эвристический кэш (~10% от возраста с `Last-Modified`), а хэшированные `/_astro/*` потеряли длинный кэш. Проявилось 2026-12-17 (см. «Симптом» ниже). Нужно одно из:
    - включить `mod_headers` (и/или `mod_expires`) для кастомного `.htaccess` — тогда уже написанный блок в `astro/public/.htaccess` начнёт отдавать `Cache-Control: public, max-age=0, must-revalidate` для `*.html` и `public, max-age=31536000, immutable` для `/_astro/*`;
    - либо выставить TTL кэша по типам файлов в панели (LiteSpeed cache), если такая настройка есть.
 2. **Edge перед сайтом (к Travelpayouts devops).** DNS `jp-blog.travelpayouts.com` указывает не на Hostinger, а на edge Travelpayouts: `135.106.198.37/114` (AS50340 Selectel, Москва) и `94.131.81.109` / `94.131.82.6` (AS208795 Cloud Services Kazakhstan, Алматы); TLS-сертификат — `*.travelpayouts.com` (Let's Encrypt, до 18.01.2027). Заголовки Hostinger (`platform: hostinger`, `x-litespeed-cache`) просто проксируются. Вопросы: кэширует ли этот прокси HTML (если да — какой TTL и есть ли purge-хук, который можно дёргать из деплоя); он же, судя по всему, делает http → https.
@@ -35,6 +35,22 @@ RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 ```
 
 за прокси Hostinger ведёт себя как **бесконечный редирект на тот же URL**: `%{HTTPS}` на бэкенде = `off`, поэтому на каждый некэшированный запрос отдаётся `301 Location: https://<тот же адрес>`. LiteSpeed успел закэшировать этот `301` для `/` (`x-litespeed-cache: HIT`), и главная была в цикле. Вдобавок `RewriteRule` срабатывает раньше `RedirectMatch`, поэтому старые EN-адреса получали тот же self-301 вместо редиректа. Правило удалено (коммит `a532ba3`) — http → https и так делает платформа/edge. **Не возвращать.**
+
+## Симптом: главная и `/articles/` показывают разный порядок статей после деплоя (2026-12-17)
+
+После деплоя бэкфилла `inbound-vs-outbound-strategy` (13:16 JST) владелец увидел, что на главной первой стоит `seasonal-content-calendar`, а в `/articles/` — уже новая статья. Это **не ошибка сортировки**: обе страницы сортируют по дате первой публикации (`astro/src/data/content.ts` → `publishedAt`), и на сервере обе отдают новую статью первой (первая ссылка на `/` — `sales-calendar` — это тикер «お知らせ», не список статей).
+
+Проверено: все четыре edge-IP отдают одинаковый свежий HTML одного билда (одинаковые `etag` и `last-modified: 2026-12-17 04:16:33 GMT`), а `Cache-Control` в ответах нет — значит, дело в эвристическом кэше браузера (или промежуточного кэша) без заголовков, как в п.1 «Что осталось нужно». У владельца лечится жёсткой перезагрузкой (`Cmd+Shift+R`) / приватным окном; серверный фикс — `Cache-Control` через `mod_headers` (см. п.1).
+
+Диагностика (сравнить все edge-IP):
+
+```sh
+for ip in 135.106.198.114 94.131.82.6 135.106.198.37 94.131.81.109; do
+  echo "== $ip"
+  curl -s --resolve jp-blog.travelpayouts.com:443:$ip https://jp-blog.travelpayouts.com/ | grep -o 'href="/articles/[a-z0-9-]*/"' | head -5
+  curl -sI --resolve jp-blog.travelpayouts.com:443:$ip https://jp-blog.travelpayouts.com/ | grep -iE 'etag|last-modified|cache-control'
+done
+```
 
 ## Как проверить после изменений
 
