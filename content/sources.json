@@ -719,6 +719,46 @@
    "url": "https://www.travelvoice.jp/20261216-161043",
    "published": "2026-12-16",
    "type": "news"
+  },
+  {
+   "id": "tr20",
+   "name": {
+    "ja": "TRAICY「アイベックスエアラインズ タイムセール」",
+    "en": "TRAICY: Ibex Airlines Time Sale"
+   },
+   "url": "https://www.traicy.com/posts/20261217396668/",
+   "published": "2026-12-17",
+   "type": "news"
+  },
+  {
+   "id": "tr21",
+   "name": {
+    "ja": "TRAICY「タイガーエア台湾 小松路線セール」",
+    "en": "TRAICY: Tiger Air Taiwan Komatsu routes sale"
+   },
+   "url": "https://www.traicy.com/posts/20261217397143/",
+   "published": "2026-12-17",
+   "type": "news"
+  },
+  {
+   "id": "suzjan27",
+   "name": {
+    "ja": "鈴木謙一「Google、2027年1月のコアアップデートを事前告知。初の3か月連続リリース」",
+    "en": "Kenichi Suzuki: Google preannounces January 2027 core update, first three-month streak"
+   },
+   "url": "https://www.suzukikenichi.com/blog/google-preannounces-january-2027-core-update-set-to-be-the-first-ever-third-consecutive-monthly-release/",
+   "published": "2026-12-18",
+   "type": "seo"
+  },
+  {
+   "id": "suzdec26",
+   "name": {
+    "ja": "鈴木謙一「事前告知なのに事後報告？ Googleの2026年12月コアアップデートはすでに展開中」",
+    "en": "Kenichi Suzuki: Google December 2026 core update already underway"
+   },
+   "url": "https://www.suzukikenichi.com/blog/announced-in-advance-but-confirmed-after-the-fact-googles-december-2026-core-update-is-already-underway/",
+   "published": "2026-12-17",
+   "type": "seo"
   }
  ]
 }
