@@ -1058,7 +1058,7 @@
    "keyword": "Google Search Console AI クリック数",
    "topic": "Google Search ConsoleでAI OverviewsとAI Modeのクリック数が見える2026年12月新機能：ブログトラフィック管理のポイント",
    "intent": "ブログを運営している人が、自分のサイトがAI検索（AI OverviewsやAI Mode）からどれだけクリックを受けているのか知りたい。Google Search Consoleの新しい機能の使い方と、AIが自分のトラフィックにどう影響するかを理解したい。",
-   "status": "proposed",
+   "status": "published",
    "origin": "agent",
    "demand_estimate": "Google提案で「Search Console AI」「クリック数」「見える」。検索結果：10以上の異なるサイト（マーケティング企業、SEOブログ、ツール評判など）。2026年12月の新機能についての解説が次々と出ている。需要は高い。",
    "serp_gap": "結果はGoogle公式説明か、マーケティング企業のツール比較。旅行ブログを書く初心者向けに『AI Overviewsのクリックがあなたのサイトから何%奪われているか』『それに対して何ができるか』という実践的な指南がない。",
@@ -1068,7 +1068,7 @@
      "query": "Google Search Console AI クリック数 2026年12月",
      "urls": [
       "https://powerdrill.ai/ja/blog/search-console-generative-ai-report",
-      "https://www.glad-cube.com/insightcube/archives/4325",
+      "https://www.glad-cube.com/insightcub/archives/4325",
       "https://www.dr-aiseo.co.jp/column/search-console-ai-clicks"
      ],
      "checked_at": "2026-12-17"
@@ -1086,7 +1086,17 @@
     "suzgsc",
     "suzga"
    ],
-   "score": 9
+   "sources_used": [
+    "suzgsc",
+    "suzga",
+    "suzalt",
+    "suzaio",
+    "jao25"
+   ],
+   "published_slug": "gsc-ai-search-metrics",
+   "published_at": "2026-12-18",
+   "score": 9,
+   "reason": "Опубликовано 2026-12-18 (slug: gsc-ai-search-metrics). Источники: suzgsc (Kenichi Suzuki 2026-12-02: GSC 4 updates — AI query groups с impression share в 5 уровнях для 100+ impressions, clicks/CTR для AI search, platform properties для YouTube/Instagram/TikTok/X, cross-property reports, gradual rollout), suzga (Kenichi Suzuki 2026-12-16: GA Generative AI report adds impressions/clicks/CTR с 18 мая 2026, dimensions: page/country/device без queries, cannot link with sessions/conversions, GSC linkage required, gradual rollout), suzalt (image alt still important 2024-09-24), suzaio (Danny Sullivan 5 strategies 2026-12-14), jao25 (12.4% earn >=30k yen/mo). Угол выполнен полностью: GSC и GA оба объяснены, как измерить влияние AI на трафик, ограничения (GA не связывает с конверсиями, query groups только 100+, gradual rollout), практические шаги для блогеров, стратегия дифференциации (опыт + актуальные цены + визуал)."
   },
   {
    "keyword": "AI Overviews CTR 減少 ブログ対策",
