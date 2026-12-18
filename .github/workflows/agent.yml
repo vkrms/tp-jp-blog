@@ -61,6 +61,17 @@ jobs:
             --output-format json > agent-out/claude.json || echo "::warning::agent exited with an error; the gate decides what happens"
           node -e 'const d=require("./agent-out/claude.json"); console.log(`cost ~$${(d.total_cost_usd??0).toFixed(2)}, turns ${d.num_turns}, error ${d.is_error}`)' || true
 
+      # Страховка: если агент не смог вызвать add-article (например, команда не прошла permission-проверку),
+      # но черновик остался в agent-out/draft-article.json — дописываем его здесь. Гейт ниже всё равно проверит.
+      - name: Add draft article if the agent left one
+        if: steps.pre.outputs.run == 'true' && inputs.task == 'writer'
+        run: |
+          if [ -f agent-out/draft-article.json ]; then
+            node tools/add-article.mjs --if-new || echo "::warning::draft-article.json не добавлен автоматически; решит гейт"
+          else
+            echo "draft-article.json не найден — добавлять нечего"
+          fi
+
       - name: Repair JSON quotes
         if: steps.pre.outputs.run == 'true'
         run: node tools/repair-json.mjs --base "$(git rev-parse HEAD)" || echo "::warning::JSON still broken after repair; the gate will reject"

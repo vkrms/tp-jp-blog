@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 // Добавить черновик статьи в content/articles.json.
-//   node tools/add-article.mjs [--draft agent-out/draft-article.json]
+//   node tools/add-article.mjs [--draft agent-out/draft-article.json] [--if-new]
 // Разрешено агенту-автору (tools/agent-run.mjs): агент пишет один JSON-объект статьи в agent-out/draft-article.json
 // через Write и запускает эту команду без аргументов. Файл не переформатируется — статья дописывается в конец.
+// --if-new: если статья со slug уже есть — молча выйти с кодом 0 (страховка в workflow, когда агент уже добавил статью).
 import fs from 'node:fs';
 import { appendArticle, draftErrors } from './lib/add-article.mjs';
 
@@ -21,6 +22,10 @@ try {
 }
 const text = read(articlesPath);
 const existing = JSON.parse(text);
+if (process.argv.includes('--if-new') && existing.some((a) => a.slug === draft?.slug)) {
+  console.log(`статья «${draft.slug}» уже есть в content/articles.json — пропускаю`);
+  process.exit(0);
+}
 const errs = draftErrors(draft, existing.map((a) => a.slug));
 if (errs.length) {
   console.error('черновик не подходит:\n- ' + errs.join('\n- '));

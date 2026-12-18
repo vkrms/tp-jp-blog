@@ -152,7 +152,22 @@ if (cmd === 'prompt') {
     read(file),
   ].filter(Boolean);
   out('agent-out/prompt.md', parts.join('\n\n---\n\n'));
-  const tools = ['Read', 'Glob', 'Grep', 'Edit', 'Write', 'WebSearch', 'Bash(node tools/validate.mjs)', 'Bash(node tools/repair-json.mjs)', 'Bash(node tools/add-article.mjs)', ...fetchDomains().map((d) => `WebFetch(domain:${d})`)];
+  // Claude Code Bash-правила — точное совпадение или префикс с `:*`; агент называет один и тот же скрипт
+  // то относительным, то абсолютным путём (2026-12-17 writer вызвал `node /home/runner/.../tools/add-article.mjs`,
+  // не совпало с точным правилом — и запуск остался без статьи), поэтому перечисляем пути.
+  const root = process.cwd();
+  const bashRules = (cmd) => [`Bash(${cmd})`, `Bash(${cmd}:*)`];
+  const toolRules = ['validate.mjs', 'repair-json.mjs', 'add-article.mjs'].flatMap((f) => [
+    ...bashRules(`node tools/${f}`),
+    ...bashRules(`node ./tools/${f}`),
+    ...bashRules(`node ${root}/tools/${f}`),
+  ]);
+  const tools = [
+    'Read', 'Glob', 'Grep', 'Edit', 'Write', 'WebSearch',
+    ...toolRules,
+    'Bash(mkdir -p agent-out)', `Bash(mkdir -p ${root}/agent-out)`,
+    ...fetchDomains().map((d) => `WebFetch(domain:${d})`),
+  ];
   out('agent-out/tools.txt', tools.join(','));
   console.log(`prompt: ${parts.join('').length} chars; tools: ${tools.length} (${fetchDomains().length} fetch domains)`);
 } else if (cmd === 'pr-body') {
