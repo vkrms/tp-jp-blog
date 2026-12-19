@@ -2290,8 +2290,8 @@
    "en": "Following travel sales"
   },
   "answer_first": {
-   "ja": "セール記事は、**セールの期間と旅行できる期間**をセットで書くと、読者の役に立ちます。期限が来たら更新するのが基本です。2026年12月18日時点では、アイベックスエアラインズのタイムセール（12/18-24、国内線）、タイガーエア台湾の小松路線セール（12/17-18、台湾行き）、スターラックス航空のJXmas Sale（12/16-1/3、台湾・米国・欧州）など年末年始向けのセールが公開されています。",
-   "en": "For sale articles, give readers **the sale period and the travel period together**. Update the article once the sale ends. As of 18 December 2026, year-end sales are running, including Ibex Airlines' Time Sale (18–24 Dec, domestic routes), Tiger Air Taiwan's Komatsu sale (17–18 Dec, to Taiwan), and Starlux's JXmas Sale (16 Dec – 3 Jan, Taiwan/US/Europe)."
+   "ja": "セール記事は、**セールの期間と旅行できる期間**をセットで書くと、読者の役に立ちます。期限が来たら更新するのが基本です。2026年12月19日時点では、アイベックスエアラインズのタイムセール（12/18-24、国内線）、ジンエアーのEarly Bird Sale（12/14-28、日韓線）、スターラックス航空のJXmas Sale（12/16-1/3、台湾・米国・欧州）など年末年始向けのセールが公開されています。",
+   "en": "For sale articles, give readers **the sale period and the travel period together**. Update the article once the sale ends. As of 19 December 2026, year-end sales are running, including Ibex Airlines' Time Sale (18–24 Dec, domestic routes), Jin Air's Early Bird Sale (14–28 Dec, Japan-Korea routes), and Starlux's JXmas Sale (16 Dec – 3 Jan, Taiwan/US/Europe)."
   },
   "sections": [
    {
@@ -2308,8 +2308,8 @@
      },
      {
       "p": [
-       "TRAICYが伝えた、12月のセールの例です。いずれも2026年12月18日に確認した内容で、**期限が過ぎると変わります**。",
-       "Examples reported by TRAICY in December, checked on 18 December 2026. **They change once they expire.**"
+       "TRAICYが伝えた、12月のセールの例です。いずれも2026年12月19日に確認した内容で、**期限が過ぎると変わります**。",
+       "Examples reported by TRAICY in December, checked on 19 December 2026. **They change once they expire.**"
       ]
      },
      {
@@ -2373,8 +2373,8 @@
         ],
         [
          [
-          "[タイガーエア台湾「小松路線セール」](https://www.traicy.com/posts/20261217397143/)",
-          "[Tiger Air Taiwan “Komatsu routes sale”](https://www.traicy.com/posts/20261217397143/)"
+          "[タイガーエア台湾「小松路線セール」](https://www.traicy.com/posts/20261217397143/)（終了12/18）",
+          "[Tiger Air Taiwan “Komatsu routes sale”](https://www.traicy.com/posts/20261217397143/) (ended 18 Dec)"
          ],
          [
           "12/17 11:00〜12/18",
@@ -2853,8 +2853,8 @@
      },
      {
       "p": [
-       "表の出典欄には、A8スタッフブログとTRAICYが並んでいます。A8スタッフブログの特集は、2026/10/21〜12/2のふるさと納税・年末売れ筋サービス特集と、11/27（金）が中心のブラックフライデーのように、時期の長さが違います。特集ごとに、どの時期に何を扱っているかを見比べると参考になります。",
-       "The source column lists the A8 staff blog and TRAICY. The A8 staff blog’s features differ in how long they run, such as the Furusato Nozei and year-end feature (21 Oct – 2 Dec 2026) and Black Friday, centred on Fri 27 Nov. Comparing what each feature covers and when is a useful guide."
+       "表の出典欄には、A8スタッフブログとTRAICYが並んでいます。A8スタッフブログの特集は、2026/10/21〜12/2の[ふるさと納税・年末売れ筋サービス特集](https://a8pr.jp/2026/10/21/yearend2026/)と、11/27（金）が中心の[ブラックフライデー](https://a8pr.jp/2026/10/07/blackfriday2026/)のように、時期の長さが違います。特集ごとに、どの時期に何を扱っているかを見比べると参考になります。",
+       "The source column lists the A8 staff blog and TRAICY. The A8 staff blog’s features differ in how long they run, such as the [Furusato Nozei and year-end feature](https://a8pr.jp/2026/10/21/yearend2026/) (21 Oct – 2 Dec 2026) and [Black Friday](https://a8pr.jp/2026/10/07/blackfriday2026/), centred on Fri 27 Nov. Comparing what each feature covers and when is a useful guide."
       ]
      },
      {
@@ -3587,7 +3587,7 @@
    "travel-blog-income",
    "seasonal-content-calendar"
   ],
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "update_log": [
    {
     "date": "2026-11-09",
@@ -3708,6 +3708,17 @@
     "internal_note": {
      "ja": "新規追加: アイベックスエアラインズ（タイムセール、12/18-24、国内16路線）、タイガーエア台湾（小松路線、12/17-18、台湾行き）。終了: カタール航空（年末大感謝、12/18）。答えの冒頭と確認日を12/18に更新。出典: TRAICY 2026-12-17（tr20/tr21）。agentによる自動更新。",
      "en": "Added: Ibex Airlines (Time Sale, 18-24 Dec, 16 domestic routes), Tiger Air Taiwan (Komatsu routes, 17-18 Dec, to Taiwan). Ended: Qatar Airways (year-end gratitude, 18 Dec). Updated answer_first and check date to 18 Dec. Sources: TRAICY 2026-12-17 (tr20/tr21). Automated update by agent."
+    }
+   },
+   {
+    "date": "2026-12-19",
+    "public": {
+     "ja": "セール情報と出典リンクを更新",
+     "en": "Updated sale information and source links"
+    },
+    "internal_note": {
+     "ja": "更新前: タイガーエア台湾（小松路線、12/17-18）。更新後: 終了12/18を追記。答えの冒頭と確認日を12/19に更新。A8yearend/a8bfへのリンクを追加（ふるさと納税・年末特集、ブラックフライデー）。agentによる自動更新。",
+     "en": "Before: Tiger Air Taiwan (Komatsu routes, 17-18 Dec). After: marked as ended 18 Dec. Updated answer_first and check date to 19 Dec. Added links to a8yearend/a8bf sources (Furusato Nozei feature, Black Friday). Automated update by agent."
     }
    }
   ],
