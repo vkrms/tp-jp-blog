@@ -759,6 +759,26 @@
    "url": "https://www.suzukikenichi.com/blog/announced-in-advance-but-confirmed-after-the-fact-googles-december-2026-core-update-is-already-underway/",
    "published": "2026-12-17",
    "type": "seo"
+  },
+  {
+   "id": "tr22",
+   "name": {
+    "ja": "TRAICY「トリニティ航空 トリどきセール」",
+    "en": "TRAICY: Trinity Airlines Tri-doki Sale"
+   },
+   "url": "https://www.traicy.com/posts/20261220398312/",
+   "published": "2026-12-20",
+   "type": "news"
+  },
+  {
+   "id": "tr23",
+   "name": {
+    "ja": "TRAICY「エアソウル×韓国観光公社 関西-ソウル割引キャンペーン」",
+    "en": "TRAICY: Air Seoul x Korean Tourism Organization Kansai-Seoul discount campaign"
+   },
+   "url": "https://www.traicy.com/posts/20261219398103/",
+   "published": "2026-12-19",
+   "type": "news"
   }
  ]
 }
