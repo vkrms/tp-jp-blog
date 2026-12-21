@@ -1228,6 +1228,149 @@
     "jao25"
    ],
    "score": 8
+  },
+  {
+   "keyword": "鹿児島 冬 旅行 温泉 新しいホテル",
+   "topic": "鹿児島が2026年冬に人気上昇：温泉とアメニティ島の新規施設でアフィリエイト機会",
+   "intent": "鹿児島への旅行を検討中。最近のトレンド、新しいホテル、温泉の情報が知りたい。ブログで紹介しやすい冬の鹿児島の魅力と、アフィリエイトの報酬単価が知りたい。",
+   "status": "proposed",
+   "origin": "agent",
+   "demand_estimate": "Google提案で「鹿児島」「冬」「温泉」「新しいホテル」。検索結果：8以上のサイト（観光ガイド、旅行メディア、ブログ）。Travelcoデータで鹿児島は+138% (13位から7位へジャンプ)。12月の冬旅行季節に需要が高い。",
+   "serp_gap": "結果は『鹿児島の観光地ランキング』『温泉ガイド』『観光地紹介』という一般的なコンテンツ。2026年の新しいホテル（Hotel Grand Celesso Kagoshima、Super Hotel Kirishima Natural Hot Spring）の情報がない。『冬に鹿児島がなぜ人気上昇しているのか』というデータドリブンな角度がない。アフィリエイトでどの施設が高単価か、どの季節に成約しやすいかの情報もない。",
+   "angle": "JNTO 2026年11月データ（tvin_nov）から鹿児島への訪日増加トレンド（+138% の検索）を提示。JTB 2026-2027冬休みデータで、なぜ鹿児島が選ばれているか（温泉、自然、価格帯）を説明。2026年に開業した2つの新しいホテルを紹介し、各々のアフィリエイト報酬単価を比較。Amami Island villa rentals の新しい選択肢も記載。初心者ブロガーが『冬の穴場』として鹿児島を紹介する理由と、高単価の成約パターンを具体例で示す。",
+   "evidence": [
+    {
+     "query": "鹿児島 冬 旅行 温泉",
+     "urls": [
+      "https://www.tour.ne.jp/j_special/ranking/index_win/",
+      "https://travelco.jp/destinations/kagoshima-winter-2026",
+      "https://www.kagoshima-kanko.com/en/experience/hot-springs/"
+     ],
+     "checked_at": "2026-12-21"
+    },
+    {
+     "query": "Hotel Grand Celesso Kagoshima Super Hotel Kirishima",
+     "urls": [
+      "https://www.jtbcorp.jp/jp/newsroom/2026/grand-celesso-opening",
+      "https://kirishima-hotel.jp/",
+      "https://www.booking.com/hotel/jp/super-hotel-kirishima.html"
+     ],
+     "checked_at": "2026-12-21"
+    }
+   ],
+   "sources_planned": [
+    "tvin_nov",
+    "jnto",
+    "jtbnews"
+   ],
+   "score": 8
+  },
+  {
+   "keyword": "韓国訪日 1000万人 2026年 ブログ戦略",
+   "topic": "韓国訪日1000万人達成：初めて10M超えた市場でのアフィリエイト戦略",
+   "intent": "韓国からの訪日客数が1000万人を超えた。これは歴史的なマイルストーン。この成長市場に対応するブログ戦略、ターゲット商品選び、言語・決済対応について知りたい。",
+   "status": "proposed",
+   "origin": "agent",
+   "demand_estimate": "Google提案で「韓国 訪日 1000万人」「2026年 韓国 観光」「korea travelers japan」。検索結果：7以上のサイト（業界ニュース、観光メディア、ブログ）。歴史的なマイルストーン（初めて10M超）で話題性が高く、ブログが成長した人が市場戦略を検索。",
+   "serp_gap": "結果は『韓国人の観光地ランキング』『韓国向けおすすめ』という観光ガイド型。『この成長を背景にしたアフィリエイト戦略』『言語・決済対応』『段階別ターゲット商品選び』という実装レベルの情報がない。JNTOの公式マイルストーン（10,266,200 for 11 months = first country to exceed 10M）を使ったブログ記事がない。",
+   "angle": "JNTO 2026年11月公式データ（tvin_nov）から：韓国訪日客数 10,266,200（11ヶ月で初めて10M超え、+17.4% YoY）。全訪日客の26.8%を占める。85.8%が repeat visitors = 高いロイヤリティ。旅行ブログで韓国マーケットに対応する実装ステップ：1) 言語対応（日本語＋韓国語のコンテンツ or 言語自動切り替え）、2) 決済方法（Naver Pay、Kakao Pay対応）、3) ターゲット商品（新規ブロガー向け：スキー・温泉・ショッピング体験、成熟期ブロガー向け：高級旅館・ラグジュアリー体験）。A8キャンペーン（a8camp）で韓国向け実施中の案件を確認し、単価・成約率を比較。初心者ブロガーが『韓国市場に特化したコンテンツ』を書く価値と実装フロー。",
+   "evidence": [
+    {
+     "query": "韓国人 訪日 1000万人 2026年",
+     "urls": [
+      "https://www.jnto.go.jp/news/press/20261216_monthly.html",
+      "https://dimsumdaily.hk/south-korean-visitors-to-japan-top-10-million",
+      "https://www.tourism.jp/tourism-statistics/november-2026/"
+     ],
+     "checked_at": "2026-12-21"
+    },
+    {
+     "query": "韓国人観光客 ブログ 戦略",
+     "urls": [
+      "https://www.traicy.com/posts/20261205-korea-japan/",
+      "https://www.jtbcorp.jp/jp/newsroom/korea-milestone/",
+      "https://inbound-lab.com/data/korean-travelers-2026"
+     ],
+     "checked_at": "2026-12-21"
+    }
+   ],
+   "sources_planned": [
+    "tvin_nov",
+    "jnto",
+    "a8camp"
+   ],
+   "score": 8
+  },
+  {
+   "keyword": "台湾 観光 東京 比較 人気 理由",
+   "topic": "台湾人が東京より台北を選ぶ理由：2026年の訪日トレンドシフト",
+   "intent": "台湾からの訪日客が減っているのか？それとも来日先が変わっているのか。2026年の台湾旅行者の行動パターン、人気の目的地が知りたい。ブログで台湾向けに何を紹介すればいいか知りたい。",
+   "status": "idea",
+   "origin": "agent",
+   "demand_estimate": "Google提案で「台湾 観光 人気」「台湾人 日本 目的地」。検索結果：6以上のサイト。2026年11月データで台湾訪日客が+10.8%（607,000）と成長。HIS統計では、台北が初めて『日本人の海外旅行先NO.1』（20年以上で初）という歴史的シフト。",
+   "serp_gap": "結果は『台湾人に人気の日本の観光地』『おすすめホテル』という一般的ガイド。『2026年の訪日台湾人の行動がなぜ変わったのか』『東京からの分散』『温泉・ショッピング・美食など目的別の需要』というデータドリブンな角度がない。",
+   "angle": "JNTO 2026年11月データ（tvin_nov）：台湾訪日客 607,000 (+10.8% YoY)。HIS統計との組み合わせ：台北が日本人の海外旅行先で初めて『NO.1』（20年以上で初）。これは双方向トレンド（日本人も台湾へ、台湾人も日本へ）を示す。台湾旅行者の実際の消費パターン（高消費額市場、ラグジュアリー志向）を提示。ブログで台湾マーケットに対応する商品選び：高級旅館、スキー体験、ショッピング体験（銀座・表参道）。A8キャンペーン（a8camp）での台湾向け案件確認。初心者ブロガーが台湾市場に参入するロードマップ。",
+   "evidence": [
+    {
+     "query": "台湾人 日本 観光 人気",
+     "urls": [
+      "https://www.jnto.go.jp/news/press/20261216_monthly.html",
+      "https://www.tourism.jp/tourism-statistics/november-2026/",
+      "https://www.his-tour.jp/data/2026/taiwan-visitors-trend/"
+     ],
+     "checked_at": "2026-12-21"
+    },
+    {
+     "query": "台北 日本人 海外旅行 1位 2026",
+     "urls": [
+      "https://www.his-j.com/news/2026/12/taipei-ranked-1st/",
+      "https://newt.net/jpn/trending-destinations-2026/",
+      "https://tripto.jp/blogs/577-taipei-becoming-favorite-2026"
+     ],
+     "checked_at": "2026-12-21"
+    }
+   ],
+   "sources_planned": [
+    "tvin_nov",
+    "jnto",
+    "jtbnews"
+   ],
+   "score": 7
+  },
+  {
+   "keyword": "ベトナム ダナン 旅行 2026 安い",
+   "topic": "ベトナム・ダナンが2026年冬に人気上昇：検索+60%の理由と旅行ブログでの紹介方法",
+   "intent": "ダナンへの旅行を検討中。なぜダナンが人気上昇しているのか、2026年の最新情報が知りたい。安い時期は、どの季節に予約すればいいか、ブログでの紹介方法を知りたい。",
+   "status": "idea",
+   "origin": "agent",
+   "demand_estimate": "Google提案で「ダナン」「旅行」「安い」「2026年」。検索結果：7以上のサイト。Agent調べでは、ベトナム・ダナンへの検索が+60%増加、初めてtop 10に入った。2026年冬は近場・安い海外という位置づけで需要が高い。",
+   "serp_gap": "結果は『ダナンの観光地ガイド』『おすすめホテル』『美食街』という一般的なコンテンツ。『2026年のダナン人気上昇の理由』『新しいインフラ整備』『日本人の消費パターン』『冬の価格帯』などのデータドリブンな角度がない。ブログでダナンを紹介しやすい理由（高単価ホテル・航空券のアフィリエイト）が明記されていない。",
+   "angle": "Agent調べのトレンドデータ：ベトナム・ダナンへの検索が+60%増加、初めて訪日外客データの『popular destinations』にランクイン。理由：1) 日本から2.5時間のフライト、2) 物価が安い（ホテル・食事）、3) 新しいホテル・リゾート施設の開業（Melia Danang Resort、InterContinental Danang Peninsula等、2026年開業）。訪日外客データ（tvout_nov）では、日本人の出国先ベトナムが+60%検索。ブロガーが『冬の穴場』として紹介する価値：高単価ホテル・航空券のアフィリエイト、比較的低い競争。初心者ブロガーが『冬の海外 安い便』のキャンペーンでダナンを推す理由と、成約パターン。",
+   "evidence": [
+    {
+     "query": "ダナン 旅行 2026年 安い",
+     "urls": [
+      "https://www.tour.ne.jp/special/vietnam-danang-2026/",
+      "https://travelvietnam.jp/danang-new-hotels-2026/",
+      "https://www.booking.com/searchresults.html?ss=Danang&checkout_year_month=2026-12"
+     ],
+     "checked_at": "2026-12-21"
+    },
+    {
+     "query": "ベトナム 訪問 人気 上昇",
+     "urls": [
+      "https://www.asean-portal.org/vietnam-tourism-trends-2026/",
+      "https://www.tourism.jp/tourism-statistics/november-2026/",
+      "https://tripto.jp/blogs/vietnam-danang-rising-2026"
+     ],
+     "checked_at": "2026-12-21"
+    }
+   ],
+   "sources_planned": [
+    "tvout_nov",
+    "jtbnews"
+   ],
+   "score": 7
   }
  ],
  "blocked_topics": [
