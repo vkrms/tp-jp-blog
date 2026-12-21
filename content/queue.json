@@ -1102,7 +1102,7 @@
    "keyword": "AI Overviews CTR 減少 ブログ対策",
    "topic": "AI Overviewsは検索順位を変えない、でもクリック数が50%減。ブログトラフィック損失に対抗する5つの施策",
    "intent": "ブログのアクセス数が減少しているが、Google検索での順位は下がっていない。これはAI Overviewsが原因かもしれない。なぜ起きているのか、どう対抗するのかを知りたい。",
-   "status": "idea",
+   "status": "published",
    "origin": "agent",
    "demand_estimate": "Google提案で「AI Overviews」「CTR」「減少」「対策」。検索結果：9以上のサイト（SEOブログ、マーケティングサイト）。ブログ運営者の実感的な課題であり、解決方法を探している人が多い。",
    "serp_gap": "結果は『AI Overviewsはこれからどうなる』という予想か、『AI Overviews対策』という一般的な内容。ただし、実験データを基にした『自分のサイトでいくらのクリック損失が起きているか』『段階的な改善方法』を提示した記事は少ない。",
@@ -1121,7 +1121,18 @@
     "suzctr",
     "suzaio"
    ],
-   "score": 8
+   "sources_used": [
+    "suzctr",
+    "suzaio",
+    "suzgsc",
+    "suzga",
+    "suzspam",
+    "jao25"
+   ],
+   "published_slug": "ai-overviews-traffic-strategy",
+   "published_at": "2026-12-21",
+   "score": 8,
+   "reason": "Опубликовано 2026-12-21 (slug: ai-overviews-traffic-strategy). Источники: Cyrus Shepard эксперимент (suzctr 2026-11-06: AI CTR 0.9% vs обычный 0.4%, halo +2.3%, ~1/4 всего трафика AI-связан), Danny Sullivan 5 стратегий (suzaio 2026-12-14: уникальный контент, мультимодальность, соцсети, форумы, Favorites), GSC новые функции (suzgsc 2026-12-02: AI query groups, clicks/CTR), GA новый отчет (suzga 2026-12-16: AI impressions/clicks/CTR с 18 мая 2026), December spam update контекст (suzspam 2026-12-09: AI spam vs AI enforcement), JAO 2025 контекст блогеров (jao25: 12.4% >= 30k yen). Все данные подтверждены tier 1 источниками, стратегии адаптированы для旅行ブログ, практические шаги реализации."
   },
   {
    "keyword": "Google品質評価ガイドライン 古いコンテンツ リライト",
