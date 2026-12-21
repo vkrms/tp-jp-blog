@@ -1,7 +1,7 @@
 // node --test tools/*.test.mjs — автосверка цифр (tools/lib/verify-numbers.mjs), без сети.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { changedFigures, sourceUrls, htmlToText, buildMessages, parseResults, holdReasons, isRealMismatch, roundingUnit } from './lib/verify-numbers.mjs';
+import { changedFigures, sourceUrls, htmlToText, buildMessages, parseResults, holdReasons, isRealMismatch, roundingUnit, datesIn } from './lib/verify-numbers.mjs';
 
 const art = (slug, paragraphs, extra = {}) => ({ slug, title: ['t', 't'], eyebrow: ['e', 'e'], answer_first: ['a', 'a'],
   sections: [{ h: ['h', 'h'], b: paragraphs.map((p) => ({ p })) }], faq: [], matome: [], sources: [], ...extra });
@@ -71,6 +71,36 @@ test('rounding unit is the smallest place written in the figure', () => {
 test('no figures → nothing to hold; verifier error with figures → hold', () => {
   assert.deepEqual(holdReasons({ statements: 0 }), []);
   assert.equal(holdReasons({ statements: 2, error: 'timeout' }).length, 1);
+});
+
+test('dates are extracted from numeric, Japanese and English formats', () => {
+  assert.deepEqual(datesIn('12/16-1/3'), [{ m: 12, d: 16 }, { m: 1, d: 3 }]);
+  assert.deepEqual(datesIn('16 Dec – 3 Jan'), [{ m: 12, d: 16 }, { m: 1, d: 3 }]);
+  assert.deepEqual(datesIn('12月16日から2027年1月3日まで'), [{ m: 12, d: 16 }, { y: 2027, m: 1, d: 3 }]);
+  assert.deepEqual(datesIn('2026/10/21〜12/2'), [{ y: 2026, m: 10, d: 21 }, { m: 12, d: 2 }]);
+  assert.deepEqual(datesIn('127万人'), []);
+  assert.deepEqual(datesIn('3,912,500'), []);
+});
+
+test('date ranges are compared by dates, not by the model numeric values (2026-12-19 PR #61)', () => {
+  const src = 'スターラックス航空は、台湾・アメリカ・プラハ行きを対象とした「JXmas SALE」を、12月16日から2027年1月3日まで販売している。';
+  const mm = (figure, source_says = src, a = 20261216, b = 20270103) => isRealMismatch({ status: 'mismatch', figure, article_value: a, source_value: b, source_says });
+  assert.equal(mm('12/16-1/3'), false);
+  assert.equal(mm('16 Dec – 3 Jan'), false);
+  assert.equal(mm('12月16日〜2027年1月3日'), false);
+  assert.equal(mm('12/16-1/4'), true); // a genuinely different end date
+  assert.equal(mm('2025/12/16-2026/1/3'), true); // wrong year when the article states one
+  // a single date (sale end) that occurs in the source range is fine too
+  assert.equal(isRealMismatch({ status: 'mismatch', figure: '終了12/18', article_value: 1218, source_value: 1217, source_says: '12月17日午前11時から18日まで開催する。' }), false);
+  // numeric mismatches are still mismatches
+  assert.equal(isRealMismatch({ status: 'mismatch', figure: '391万2500人', article_value: 3912500, source_value: 3900000 }), true);
+});
+
+test('checker prompt: date ranges in other formats are equal, not start/end numbers', () => {
+  const [system] = buildMessages([{ slug: 'sales-calendar', text: '12/16-1/3' }], [{ url: 'https://www.traicy.com/x', text: 'page' }]);
+  assert.match(system.content, /12\/16-1\/3/);
+  assert.match(system.content, /12月16日から2027年1月3日/);
+  assert.match(system.content, /do NOT put its start date in article_value/i);
 });
 
 test('checker prompt: linked statement → its own page, not a look-alike campaign or a check date or a lower bound', () => {
