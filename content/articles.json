@@ -2775,8 +2775,8 @@
           "21 Oct – 2 Dec 2026"
          ],
          [
-          "A8スタッフブログ",
-          "A8 staff blog"
+          "[A8スタッフブログ](https://a8pr.jp/2026/10/21/yearend2026/)",
+          "[A8 staff blog](https://a8pr.jp/2026/10/21/yearend2026/)"
          ]
         ],
         [
@@ -2789,8 +2789,8 @@
           "Centred on Fri 27 Nov in 2026"
          ],
          [
-          "A8スタッフブログ",
-          "A8 staff blog"
+          "[A8スタッフブログ](https://a8pr.jp/2026/10/07/blackfriday2026/)",
+          "[A8 staff blog](https://a8pr.jp/2026/10/07/blackfriday2026/)"
          ]
         ],
         [
@@ -3627,7 +3627,7 @@
    "travel-blog-income",
    "seasonal-content-calendar"
   ],
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "update_log": [
    {
     "date": "2026-11-09",
@@ -3759,6 +3759,17 @@
     "internal_note": {
      "ja": "新規追加: トリニティ航空（トリどきセール、12/20-31、日韓線）、エアソウル×韓国観光公社（関西-ソウル割引、11/28-12/24）。終了: タイガーエア台湾（小松路線、12/17-18）、トリニティ航空（年末大感謝祭、12/10-20）。答えの冒頭と確認日を12/20に更新。出典: TRAICY 2026-12-20/19（tr22/tr23）。agentによる自動更新。",
      "en": "Added: Trinity Airlines (Tri-doki Sale, 20-31 Dec, Japan-Korea), Air Seoul x Korean Tourism (Kansai-Seoul discount, 28 Nov-24 Dec). Ended: Tiger Air Taiwan (Komatsu routes, 17-18 Dec), Trinity Airlines (year-end thanksgiving festival, 10-20 Dec). Updated answer_first and check date to 20 Dec. Sources: TRAICY 2026-12-20/19 (tr22/tr23). Automated update by agent."
+    }
+   },
+   {
+    "date": "2026-12-21",
+    "public": {
+     "ja": "出典リンクを追加",
+     "en": "Added source links"
+    },
+    "internal_note": {
+     "ja": "更新前: A8スタッフブログの2エントリー（ふるさと納税・年末、ブラックフライデー）はテキストのみ。更新後: 出典欄に両方のリンク追加（a8yearend、a8bf）。agentによる自動更新。",
+     "en": "Before: A8 staff blog entries (Furusato Nozei/year-end, Black Friday) text only. After: added links to both sources in the table (a8yearend, a8bf). Automated update by agent."
     }
    }
   ],
