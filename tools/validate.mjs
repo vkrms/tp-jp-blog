@@ -1,6 +1,7 @@
 // Валидатор контента. Запуск: node tools/validate.mjs   (exit code 1, если есть ошибки)
 import fs from 'node:fs';
 import { validateFigure } from './lib/figures.mjs';
+import { articleShapeErrors } from './lib/article-schema.mjs';
 const read = p => JSON.parse(fs.readFileSync(new URL('../content/' + p, import.meta.url), 'utf8'));
 const articles = read('articles.json');
 const categories = read('categories.json');
@@ -38,11 +39,13 @@ for (const a of articles) {
   for (const f of ['title', 'eyebrow', 'answer_first']) if (a[f] != null && !isText(a[f])) e(`${f}: нужен текст на обоих языках (ja и en)`);
   if (!Array.isArray(a.faq) || !a.faq.every(isTextPair)) e('faq: каждый элемент должен быть парой [вопрос, ответ], оба — текст на обоих языках');
   if (!Array.isArray(a.matome) || !a.matome.every(isText)) e('matome: каждый пункт должен быть текстом на обоих языках');
+  // Форма статьи, которую требуют компоненты: level 0/1, sections {h, b}, update_log.public (tools/lib/article-schema.mjs).
+  for (const m of articleShapeErrors(a)) e(m);
   // Блоки (docs/spec-stage1.md §3.2): один ключ, известный тип, и форма значения соответствует типу;
   // фигуры — по реестру шаблонов (docs/figures.md).
   const dataFigures = [];
   for (const s of a.sections || []) {
-    if (s.h != null && !isText(s.h)) e('sections[].h: нужен текст на обоих языках (ja и en)');
+    if (!s || typeof s !== 'object' || Array.isArray(s)) continue;
     for (const b of s.b || []) {
       const keys = Object.keys(b || {});
       if (keys.length !== 1) { e(`блок должен иметь один ключ, а их ${keys.length}${keys.length ? ` (${keys.join(', ')})` : ''}`); continue; }
