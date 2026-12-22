@@ -230,6 +230,8 @@ test('discover: pre-check gated by topic_discovery flag and backlog cap', () => 
   const below = Array.from({ length: cap - 1 }, (_, i) => ({ keyword: `k${i}`, status: 'proposed', score: 8 }));
   assert.equal(preCheck({ task: 'discover', policy: on, articles: stable, queue: below, now: NOW }).run, true, 'still under the cap');
   assert.equal(preCheck({ task: 'discover', policy: on, articles: stable, queue: [...below, { keyword: 'extra', status: 'idea', score: 8 }], now: NOW }).run, false, 'backlog cap counts ideas too');
+  const placeholder = { keyword: '(next)', status: 'idea' };
+  assert.equal(preCheck({ task: 'discover', policy: on, articles: stable, queue: [...below, placeholder], now: NOW }).run, true, 'the (next) placeholder does not take a backlog slot');
   const used = [{ keyword: 'x', status: 'published' }, { keyword: 'y', status: 'held' }];
   assert.equal(preCheck({ task: 'discover', policy: on, articles: stable, queue: [...below, ...used], now: NOW }).run, true, 'published/held do not count toward the cap');
 });

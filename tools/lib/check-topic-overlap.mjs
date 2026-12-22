@@ -1,7 +1,9 @@
-// Проверка: не дублирует ли предложенная агентом-discover тема интент уже опубликованной статьи. Модель,
-// которая и предлагает тему, плохо проверяет сама себя на это (запуск 2026-11-26: travel-blog-affiliate
-// дублировал travel-blog-income, несмотря на явное требование проверить уникальность в agents/discover.md) —
-// отдельный вызов с единственной этой задачей надёжнее. Чистые функции; сеть — tools/check-topic-overlap.mjs.
+// Проверка: не дублирует ли предложенная агентом-discover тема интент уже опубликованной статьи или другой
+// открытой темы очереди. Модель, которая и предлагает тему, плохо проверяет сама себя на это (запуск 2026-11-26:
+// travel-blog-affiliate дублировал travel-blog-income, несмотря на явное требование проверить уникальность в
+// agents/discover.md) — отдельный вызов с единственной этой задачей надёжнее. Проверка по открытым темам
+// добавлена 2026-12-22: discover предложил две темы про Korea 10M в разных запусках, дубль относительно
+// ещё не опубликованной очереди не ловился. Чистые функции; сеть — tools/check-topic-overlap.mjs.
 
 /** Текст статьи как краткий контекст интента: slug, ключ, заголовок, ответ в начале (без markdown). */
 const ja = (t) => (Array.isArray(t) ? t[0] : t?.ja) ?? '';
@@ -16,21 +18,29 @@ export function newProposals(baseQueue, newQueue) {
   return (newQueue ?? []).filter((q) => q.keyword && !baseKeywords.has(q.keyword));
 }
 
-export function buildMessages(proposals, articles) {
+/** Открытые темы очереди (не плейсхолдер) — контекст, чтобы ловить дубли между запусками discover. */
+export function queuedContext(queue) {
+  return (queue ?? []).filter((q) => q.keyword && q.keyword !== '(next)' && ['ready', 'approved', 'proposed', 'idea'].includes(q.status));
+}
+
+export function buildMessages(proposals, articles, queued = []) {
   const system = [
     'You check whether a newly proposed blog topic (for a Japanese travel-affiliate blog) duplicates the search',
-    'intent an existing article already covers — a different keyword string can still be the same intent',
-    '(e.g. "how to start a travel blog" vs "first steps to monetising a travel blog").',
-    'Flag a proposal only if an existing article already substantially answers the same reader question/intent.',
+    'intent an existing article already covers, or another topic already queued (listed as `queued:<keyword>`).',
+    'A different keyword string can still be the same intent (e.g. "how to start a travel blog" vs "first steps to',
+    'monetising a travel blog"). Flag a proposal only if an existing article or queued topic already substantially',
+    'answers the same reader question/intent.',
     'Do NOT flag a proposal that covers a different angle, a narrower or broader question, or a different intent',
     '(definition vs how-to vs comparison), even on a similar general subject.',
+    'Put the NEW proposal keyword in "keyword"; put the existing article slug or `queued:<keyword>` in "existing_slug".',
     'Answer with JSON only: {"findings":[{"keyword":"...","existing_slug":"...","reason":"one sentence: what intent they share"}]}',
-    'Return {"findings":[]} if every proposal is distinct from all existing articles.',
+    'Return {"findings":[]} if every proposal is distinct from all existing articles and queued topics.',
   ].join('\n');
   const user = [
     '## Existing articles',
     ...articles.map((a) => `- ${a.slug} | keyword: ${a.keyword} | ${a.title} | ${a.answer_first}`),
     '',
+    ...(queued.length ? ['## Already queued topics (not published yet)', ...queued.map((q) => `- queued:${q.keyword} | ${q.topic ?? ''} | ${q.angle ?? ''}`), ''] : []),
     '## New proposals to check',
     ...proposals.map((p, i) => `[${i}] keyword: ${p.keyword} | topic: ${p.topic ?? ''} | angle: ${p.angle ?? ''}`),
   ].join('\n');
@@ -48,7 +58,9 @@ export function parseFindings(content) {
 export function holdReasons(check) {
   if (!check || !check.items) return [];
   if (check.error) return [`проверка пересечения тем не выполнена (${check.error}) — новые темы проверить вручную`];
-  return (check.findings ?? []).map((f) => `тема «${f.keyword}» пересекается со статьёй ${f.existing_slug}: ${String(f.reason ?? '').slice(0, 140)}`);
+  return (check.findings ?? []).map((f) => (String(f.existing_slug ?? '').startsWith('queued:')
+    ? `тема «${f.keyword}» пересекается с темой в очереди «${String(f.existing_slug).slice(7)}»: ${String(f.reason ?? '').slice(0, 140)}`
+    : `тема «${f.keyword}» пересекается со статьёй ${f.existing_slug}: ${String(f.reason ?? '').slice(0, 140)}`));
 }
 
 /**
@@ -56,8 +68,9 @@ export function holdReasons(check) {
  * Один дубль не должен держать весь PR discover — остальные кандидаты получают шанс.
  * @returns {{ dropped: object[], kept: object[] }}
  */
-export function pruneDuplicates(queue, findings) {
+export function pruneDuplicates(queue, findings, onlyKeywords = null) {
   const dupes = new Set((findings ?? []).map((f) => f.keyword));
-  const droppable = (q) => dupes.has(q.keyword) && ['proposed', 'idea'].includes(q.status);
+  const allow = onlyKeywords ? new Set(onlyKeywords) : null;
+  const droppable = (q) => dupes.has(q.keyword) && ['proposed', 'idea'].includes(q.status) && (!allow || allow.has(q.keyword));
   return { dropped: (queue ?? []).filter(droppable), kept: (queue ?? []).filter((q) => !droppable(q)) };
 }

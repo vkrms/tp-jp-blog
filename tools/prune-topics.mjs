@@ -23,7 +23,7 @@ if (check.error) {
 }
 
 const file = JSON.parse(read('content/queue.json'));
-const { dropped, kept } = pruneDuplicates(file.queue, check.findings);
+const { dropped, kept } = pruneDuplicates(file.queue, check.findings, check.newKeywords ?? null);
 if (!dropped.length) {
   console.log('дублей в очереди нет — чистить нечего');
   process.exit(0);

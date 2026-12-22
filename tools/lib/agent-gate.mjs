@@ -69,7 +69,9 @@ export const writableTopics = (queue, policy) => (queue ?? []).filter((q) =>
   (policy?.topic_discovery && policy?.topic_auto_approve &&
    ['proposed', 'idea'].includes(q.status) && (q.score ?? 0) >= policy.topic_min_score));
 /** Неиспользованные темы в очереди: сколько discover может ещё добавить, прежде чем упрётся в cap. */
-export const openTopics = (queue) => (queue ?? []).filter((q) => ['ready', 'approved', 'proposed', 'idea'].includes(q.status));
+/** Неиспользованные темы в очереди: сколько discover может ещё добавить, прежде чем упрётся в cap. Плейсхолдер
+ *  «(next)» — не тема и не занимает место в backlog-капе (2026-12-22 из-за него реальный лимит был 6 при cap 7). */
+export const openTopics = (queue) => (queue ?? []).filter((q) => ['ready', 'approved', 'proposed', 'idea'].includes(q.status) && q.keyword !== '(next)');
 
 /** Можно ли вообще запускать задачу. @returns {{run: boolean, reason?: string}} */
 export function preCheck({ task, policy, articles, queue = null, now = new Date() }) {

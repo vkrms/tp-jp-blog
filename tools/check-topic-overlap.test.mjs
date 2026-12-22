@@ -2,7 +2,7 @@
 // (tools/lib/check-topic-overlap.mjs), без сети.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { articleContext, newProposals, buildMessages, parseFindings, holdReasons, pruneDuplicates } from './lib/check-topic-overlap.mjs';
+import { articleContext, newProposals, queuedContext, buildMessages, parseFindings, holdReasons, pruneDuplicates } from './lib/check-topic-overlap.mjs';
 
 const art = (slug, keyword, title, answerFirst) => ({ slug, keyword, title: [title, title + ' (en)'], answer_first: [answerFirst, answerFirst + ' (en)'] });
 
@@ -16,6 +16,29 @@ test('only queue entries with a keyword unseen in the base queue are proposals',
   const next = [...base, { keyword: 'c', status: 'proposed', topic: 't', angle: 'ang' }];
   assert.deepEqual(newProposals(base, next), [{ keyword: 'c', status: 'proposed', topic: 't', angle: 'ang' }]);
   assert.deepEqual(newProposals(base, base), []);
+});
+
+test('queuedContext keeps open topics except the (next) placeholder', () => {
+  const q = [
+    { keyword: '(next)', status: 'idea' },
+    { keyword: 'a', status: 'proposed' },
+    { keyword: 'b', status: 'idea' },
+    { keyword: 'c', status: 'published' },
+    { keyword: 'd', status: 'ready' },
+  ];
+  assert.deepEqual(queuedContext(q).map((x) => x.keyword), ['a', 'b', 'd']);
+});
+
+test('overlap prompt also lists already queued topics and asks for the new keyword in "keyword"', () => {
+  const [system, user] = buildMessages(
+    [{ keyword: 'new kw', topic: 'new topic', angle: 'new angle' }],
+    [articleContext(art('existing-slug', 'old kw', 'Old Title', 'Old answer'))],
+    queuedContext([{ keyword: 'queued-kw', status: 'proposed', topic: 'queued topic', angle: 'queued angle' }, { keyword: '(next)', status: 'idea' }]),
+  );
+  assert.match(system.content, /queued:<keyword>/);
+  assert.match(system.content, /NEW proposal keyword/);
+  assert.match(user.content, /queued:queued-kw/);
+  assert.doesNotMatch(user.content, /queued:\(next\)/);
 });
 
 test('the prompt lists existing articles and the new proposals, distinguishes intent not just subject', () => {
@@ -56,4 +79,7 @@ test('one duplicate costs one proposal, not the whole batch', () => {
   // no findings → nothing changes
   assert.deepEqual(pruneDuplicates(queue, []).kept, queue);
   assert.deepEqual(pruneDuplicates(queue, null).kept, queue);
+  // only new proposals may be dropped: a finding naming another queued topic must not remove it
+  assert.deepEqual(pruneDuplicates(queue, [{ keyword: 'keep-2' }], ['dupe']).dropped, []);
+  assert.deepEqual(pruneDuplicates(queue, [{ keyword: 'dupe' }], ['dupe']).dropped.map((q) => q.keyword), ['dupe']);
 });

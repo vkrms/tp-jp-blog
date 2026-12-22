@@ -5,7 +5,7 @@
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { chat } from './lib/openrouter.mjs';
-import { articleContext, newProposals, buildMessages, parseFindings } from './lib/check-topic-overlap.mjs';
+import { articleContext, newProposals, queuedContext, buildMessages, parseFindings } from './lib/check-topic-overlap.mjs';
 
 const ROOT = new URL('../', import.meta.url);
 const read = (p) => fs.readFileSync(new URL(p, ROOT), 'utf8');
@@ -19,9 +19,10 @@ try {
   const newQueue = JSON.parse(read('content/queue.json')).queue;
   const articles = JSON.parse(read('content/articles.json')).map(articleContext);
   const proposals = newProposals(baseQueue, newQueue);
-  check = { items: proposals.length, model: MODEL };
+  const queued = queuedContext(baseQueue);
+  check = { items: proposals.length, model: MODEL, newKeywords: proposals.map((p) => p.keyword) };
   if (proposals.length) {
-    let messages = buildMessages(proposals, articles);
+    let messages = buildMessages(proposals, articles, queued);
     for (let attempt = 1; ; attempt++) {
       const r = await chat({ model: MODEL, messages, temperature: 0, max_tokens: 1500, title: 'seo-blog-overlap', json: true });
       check.model = r.model; // могла ответить fallback-модель
