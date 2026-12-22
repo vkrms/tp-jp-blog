@@ -118,6 +118,23 @@ jobs:
           AGENT_PUBLISH_DATE: ${{ inputs.publish_date }}
         run: node tools/agent-gate.mjs post --task "${{ inputs.task }}" --slug "$AGENT_SLUG" --base "$(git rev-parse HEAD)"
 
+      # Pre-merge build check: deploy runs the same type check + production build after merge; without this
+      # a validate-green change can still break the site build (2026-12-21) and only fail on deploy.
+      - name: Build check (type check + production build)
+        if: steps.gate.outputs.decision == 'merge'
+        run: |
+          npm ci --no-audit --no-fund
+          npm exec -w astro -- astro check
+          npm run build:prod
+
+      # A writer run that changed nothing (gate: empty) must not look green: missed days passed silently
+      # (2026-12-16, 2026-12-17). Other tasks may legitimately have nothing to do.
+      - name: Writer produced no article
+        if: inputs.task == 'writer' && steps.pre.outputs.run == 'true' && steps.gate.outputs.decision == 'empty'
+        run: |
+          echo "::error::writer finished without adding an article (gate: empty); see the agent-out artifact"
+          exit 1
+
       - name: Featured images for new articles
         id: images
         if: inputs.task == 'writer' && (steps.gate.outputs.decision == 'merge' || steps.gate.outputs.decision == 'hold')
