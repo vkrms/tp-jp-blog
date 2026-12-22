@@ -8242,7 +8242,8 @@
    "travel-blog-data-sources",
    "winter-domestic-travel",
    "winter-overseas-travel",
-   "inbound-vs-outbound-strategy"
+   "inbound-vs-outbound-strategy",
+   "korea-10m-milestone"
   ],
   "updated_at": "2026-12-07",
   "update_log": [
@@ -10964,6 +10965,289 @@
    "gender": "woman",
    "device": "laptop",
    "action": "analyzing search analytics dashboard with AI metrics on screen"
+  }
+ },
+ {
+  "slug": "korea-10m-milestone",
+  "category": "strategy",
+  "level": 0,
+  "read_minutes": 6,
+  "keyword": "韓国訪日 1000万人 ブログ 市場",
+  "title": {
+   "ja": "韓国訪日1000万人達成：市場の変化とブログ戦略",
+   "en": "Korea Reaches 10M Visitors: Market Shift and Blog Strategy"
+  },
+  "eyebrow": {
+   "ja": "マイルストーン分析",
+   "en": "Milestone analysis"
+  },
+  "answer_first": {
+   "ja": "2026年11月、韓国から日本への訪日客数が**年間累計1000万人を突破**しました。これは単独市場として初めての達成です。訪日客数トップの韓国市場に対応したブログ戦略が、いま重要になっています。",
+   "en": "In November 2026, visitors from South Korea to Japan **surpassed 10 million cumulatively for the year**—the first time any single market has achieved this milestone. Blog strategies addressing Korea, the top inbound market, are now critical."
+  },
+  "sections": [
+   {
+    "h": [
+     "韓国訪日1000万人の実績：2026年11月データ",
+     "Korea's 10 million milestone: November 2026 data"
+    ],
+    "b": [
+     {
+      "p": [
+       "[日本政府観光局（JNTO）が2026年12月16日に公表した2026年11月の訪日外客データ](https://www.travelvoice.jp/20261216-161043)によると、韓国からの訪日客数は96万7700人で、前年同月比+17.4%の伸びを記録しました。",
+       "According to [November 2026 inbound visitor data published by JNTO on December 16, 2026](https://www.travelvoice.jp/20261216-161043), visitors from South Korea numbered 967,700, up 17.4% year-over-year."
+      ]
+     },
+     {
+      "p": [
+       "2026年1月から11月までの累計では1026万6000人となり、単独市場として初めて**年間1000万人を超えました**。これは訪日外客全体の約27%を占め、韓国は訪日客数で他のどの国・地域よりも大きな市場となっています。",
+       "From January to November 2026, cumulative visitors reached 10.266 million, **the first time any single market has exceeded 10 million annually**. This accounts for roughly 27% of all inbound visitors, making Korea the largest source market by far."
+      ]
+     },
+     {
+      "p": [
+       "11月の訪日外客総数は362万3300人（+3.0%）で11月として過去最高を記録しましたが、その中でも韓国の成長率+17.4%は台湾（+10.8%）や米国（+6.8%）を大きく上回っています。",
+       "Total November inbound visitors were 3.623 million (+3.0%), a November record, but Korea's +17.4% growth rate far exceeded Taiwan (+10.8%) and the United States (+6.8%)."
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "なぜ韓国市場が重要なのか：3つの理由",
+     "Why the Korean market matters: three reasons"
+    ],
+    "b": [
+     {
+      "h3": [
+       "理由1：規模と成長率",
+       "Reason 1: Scale and growth rate"
+      ]
+     },
+     {
+      "p": [
+       "韓国は訪日客数で他の市場を圧倒しています。2位の台湾は11月までの累計で621万8000人ですから、韓国はその1.65倍の規模です。さらに成長率も+17.4%と高く、今後も市場の拡大が見込まれます。",
+       "Korea overwhelms other markets in visitor numbers. Taiwan, in second place, had a cumulative 6.218 million visitors through November—Korea's market is 1.65 times larger. With a +17.4% growth rate, further expansion is expected."
+      ]
+     },
+     {
+      "h3": [
+       "理由2：距離と渡航頻度",
+       "Reason 2: Proximity and travel frequency"
+      ]
+     },
+     {
+      "p": [
+       "韓国から日本へは2時間前後のフライトで、週末旅行も可能です。距離が近いため、同じ人が年に複数回訪日するリピーターの割合が高く、旅行計画の検討期間も短い傾向があります。ブログの記事が「今週末に行く」読者の意思決定に直接影響しやすい市場です。",
+       "Korea to Japan is roughly a two-hour flight, making weekend trips feasible. The proximity leads to high repeat-visitor rates—the same person may visit multiple times per year—and shorter planning windows. Blog posts can directly influence readers deciding \"this weekend.\""
+      ]
+     },
+     {
+      "h3": [
+       "理由3：アフィリエイト機会の多様性",
+       "Reason 3: Diverse affiliate opportunities"
+      ]
+     },
+     {
+      "p": [
+       "韓国市場向けの商品は、航空券・ホテル・ツアーだけでなく、ショッピング体験（コスメ・電化製品）、テーマパーク、温泉、スキーなど多岐にわたります。訪日頻度が高いため、初回訪問者向けの定番コンテンツと、リピーター向けの専門的なコンテンツの両方が需要を持ちます。",
+       "Products for the Korean market span flights, hotels, and tours, but also shopping experiences (cosmetics, electronics), theme parks, hot springs, and skiing. High visit frequency means both first-time visitor content (classic spots) and repeat-visitor content (specialized themes) find demand."
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "ブロガーがいま考えるべき3つのポイント",
+     "Three points bloggers should consider now"
+    ],
+    "b": [
+     {
+      "h3": [
+       "ポイント1：コンテンツの優先順位を見直す",
+       "Point 1: Reassess content priorities"
+      ]
+     },
+     {
+      "p": [
+       "韓国市場が他の市場と比べて突出して大きいことは、ブログの記事構成に影響します。たとえば「訪日旅行の準備」をテーマにした記事を書く場合、韓国からの読者を想定した例（ソウル-東京の便、韓国ウォンから円への両替など）を最初に説明し、他の国・地域は後で触れる、という順序が自然です。",
+       "Korea's outsized market share should influence your blog's article structure. For example, in an article on \"preparing for a trip to Japan,\" it's natural to lead with examples assuming Korean readers (Seoul-Tokyo flights, won-to-yen exchange) and address other regions afterward."
+      ]
+     },
+     {
+      "point": [
+       [
+        "初心者ブロガーの場合",
+        "For beginner bloggers"
+       ],
+       [
+        "韓国からの読者が検索しそうなキーワード（「ソウル 東京 航空券」「日本 温泉 おすすめ」など）を記事のテーマに選ぶと、市場の大きさから検索ボリュームも期待できます。",
+        "Choosing keywords Korean readers are likely to search (\"Seoul Tokyo flights,\" \"Japan hot springs recommended\") taps into high search volume thanks to market size."
+       ]
+      ]
+     },
+     {
+      "h3": [
+       "ポイント2：言語とローカライズ",
+       "Point 2: Language and localization"
+      ]
+     },
+     {
+      "p": [
+       "韓国市場を意識する場合、ブログを韓国語で書くべきかという疑問が出ますが、必ずしも必要ではありません。多くの韓国人旅行者は日本語または英語で情報を検索します。ただし、記事の中で使う例（都市名、価格、ルート）は韓国の読者にとって身近なものを選ぶことが重要です。",
+       "While you might wonder if you should write in Korean, it's not always necessary—many Korean travelers search in Japanese or English. However, examples within articles (city names, prices, routes) should be relatable to Korean readers."
+      ]
+     },
+     {
+      "point": [
+       [
+        "参考",
+        "Reference"
+       ],
+       [
+        "日本アフィリエイト協議会（JAO）の2025年調査では、アフィリエイターの[12.4%が月3万円以上を稼いでいます](https://www.japan-affiliate.org/news/survey2025/)。市場規模が大きい韓国向けコンテンツは、この上位層を目指すための有力な選択肢です。",
+        "According to the [JAO 2025 survey](https://www.japan-affiliate.org/news/survey2025/), 12.4% of affiliates earn ¥30,000 or more per month. Content targeting the large Korean market is a strong option for reaching this upper tier."
+       ]
+      ]
+     },
+     {
+      "h3": [
+       "ポイント3：商品の選び方",
+       "Point 3: Product selection"
+      ]
+     },
+     {
+      "p": [
+       "韓国市場向けの商品を選ぶ際は、以下の3つの軸を考えます。",
+       "When selecting products for the Korean market, consider these three axes."
+      ]
+     },
+     {
+      "steps": [
+       [
+        "**需要の軸**: 韓国からの旅行者が実際に求めているもの（航空券、ホテル、ショッピング体験など）を選びます。訪日頻度が高いため、リピーター向けの専門的な商品（地方の温泉、スキーリゾート）も成約しやすいです。",
+        "**Demand axis**: Choose what Korean travelers actually seek (flights, hotels, shopping experiences). High visit frequency means specialized products for repeat visitors (regional hot springs, ski resorts) also convert well."
+       ],
+       [
+        "**報酬の軸**: 航空券やホテル予約は単価が高めで、成約1件あたりの報酬も期待できます。ただし承認率（予約後のキャンセルなどで報酬が確定しない割合）も確認しましょう。",
+        "**Commission axis**: Flights and hotel bookings have higher payouts per conversion, but check approval rates (the percentage of bookings that don't get canceled)."
+       ],
+       [
+        "**自分の経験の軸**: 自分が実際に利用した商品や訪れた場所を紹介すると、記事に説得力が出ます。まだ経験がない場合は、公式データや他のブロガーのレビューを参考にして、記事の中で出典を明示します。",
+        "**Experience axis**: Recommending products or places you've actually used adds credibility. If you lack firsthand experience, cite official data or other bloggers' reviews, clearly stating your sources."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "いつから始めるべきか",
+     "When to start"
+    ],
+    "b": [
+     {
+      "p": [
+       "韓国市場を意識したブログ記事は、今すぐ始めても遅くありません。訪日客数は2026年11月時点で過去最高を更新し続けており、2027年も成長が続く見通しです。",
+       "It's not too late to start blog content focused on the Korean market. Visitor numbers continued to set records through November 2026, and growth is expected into 2027."
+      ]
+     },
+     {
+      "p": [
+       "ただし、ブログ記事が検索結果に表示されるまでには通常3～6か月かかります。今から記事を書き始めれば、2027年春の旅行シーズン（桜の季節など）に間に合う可能性があります。",
+       "However, it typically takes three to six months for blog posts to appear in search results. Starting now means you could be ready for spring 2027 travel season (cherry blossoms, etc.)."
+      ]
+     },
+     {
+      "point": [
+       [
+        "具体的な次の一歩",
+        "Concrete next step"
+       ],
+       [
+        "韓国から日本への航空券セール情報を定期的にチェックし、セール開始と同時に記事を公開します。たとえば[TRIACYの航空券セール情報](https://www.traicy.com/posts/20261202394303/)では、2026年12月初旬にトリニティ航空の日韓線セールが報じられました。こうしたタイミングに合わせて記事を書くことで、読者の「今すぐ予約したい」というニーズに応えられます。",
+        "Regularly check for Korea-Japan flight sales and publish articles as soon as sales start. For example, [TRAICY's flight sale coverage](https://www.traicy.com/posts/20261202394303/) reported Trinity Airlines' Japan-Korea sale in early December 2026. Writing articles timed with such sales addresses readers' \"book now\" needs."
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "faq": [
+   [
+    [
+     "韓国市場向けのブログは韓国語で書くべきですか？",
+     "Should I write my blog in Korean for the Korean market?"
+    ],
+    [
+     "必ずしも必要ではありません。多くの韓国人旅行者は日本語または英語で情報を検索します。ただし、記事の中で使う例（都市名、価格、ルート）は韓国の読者にとって身近なものを選ぶことが重要です。日本語のブログであっても、韓国からの読者を意識した記事構成にすることで、市場の大きさから検索ボリュームが期待できます。",
+     "Not necessarily. Many Korean travelers search for information in Japanese or English. However, it's important that examples within articles (city names, prices, routes) are relatable to Korean readers. Even a Japanese-language blog can tap into high search volume by structuring articles with Korean readers in mind, given the market's size."
+    ]
+   ],
+   [
+    [
+     "韓国市場が大きいことは、初心者ブロガーにとってどういう意味がありますか？",
+     "What does Korea's market size mean for beginner bloggers?"
+    ],
+    [
+     "市場が大きいということは、検索ボリュームも大きいということです。韓国からの訪日客が検索しそうなキーワード（「ソウル 東京 航空券」「日本 温泉 おすすめ」など）をテーマにした記事を書けば、同じテーマの他の国・地域向け記事よりも多くの読者にリーチする可能性があります。ただし、競争も激しいため、記事の内容に独自性や最新データを盛り込むことが重要です。",
+     "A large market means high search volume. Writing articles on keywords Korean visitors are likely to search (\"Seoul Tokyo flights,\" \"Japan hot springs recommended\") can reach more readers than articles targeting other regions on the same theme. However, competition is fierce, so it's crucial to include unique insights and up-to-date data."
+    ]
+   ],
+   [
+    [
+     "1000万人突破は一時的なものですか？",
+     "Is the 10 million milestone temporary?"
+    ],
+    [
+     "2026年11月時点では、韓国からの訪日客数は前年同月比+17.4%と高い成長率を維持しています。距離が近く、リピーター率が高いため、今後も市場の拡大が見込まれます。ただし、為替レートや経済状況、航空便の増減などの要因で変動する可能性があるため、JNTOなどの公式データを定期的に確認することが大切です。",
+     "As of November 2026, visitors from Korea grew +17.4% year-over-year, maintaining a high growth rate. Proximity and high repeat-visitor rates suggest continued market expansion. However, fluctuations due to exchange rates, economic conditions, and flight availability are possible, so regularly checking official data from sources like JNTO is wise."
+    ]
+   ]
+  ],
+  "matome": [
+   [
+    "韓国からの訪日客数は2026年11月時点で年間累計1026万人を達成し、単独市場として初めて1000万人を超えました。",
+    "Visitors from South Korea reached a cumulative 10.26 million through November 2026, the first time any single market exceeded 10 million."
+   ],
+   [
+    "韓国市場の規模と成長率は他の市場を圧倒しており、訪日旅行ブログにとって最優先のターゲット市場です。",
+    "Korea's market size and growth rate dwarf other markets, making it the top priority target for Japan travel blogs."
+   ],
+   [
+    "韓国市場を意識したブログ戦略は、コンテンツの優先順位、使用する例、商品選びの3つの軸で考えることができます。",
+    "A blog strategy focused on the Korean market can be built on three axes: content priorities, relatable examples, and product selection."
+   ]
+  ],
+  "sources": [
+   "tvin_nov",
+   "jao25"
+  ],
+  "related": [
+   "inbound-market-strategy",
+   "product-selection"
+  ],
+  "updated_at": "2026-12-22",
+  "update_log": [
+   {
+    "date": "2026-12-22",
+    "public": {
+     "ja": "初版を公開",
+     "en": "First published"
+    },
+    "internal_note": {
+     "ja": "JNTO 2026年11月データ（韓国 967,700人 +17.4% YoY、年間累計10.27M）に基づく韓国市場1000万人突破の分析。単独市場初の10M達成という歴史的マイルストーン。ブログ戦略3軸（優先順位・ローカライズ・商品選び）を提示。JAO 2025データは一般的ブロガー収入分布の文脈のみ（韓国市場固有データなし）。支払方法・CVR等の一次資料未確認データは記載せず。",
+     "en": "Analysis of Korea's 10M milestone based on JNTO Nov 2026 data (967,700 visitors +17.4% YoY, cumulative 10.27M). Historic first for any single market. Presents three-axis blog strategy (priorities, localization, product selection). JAO 2025 data used only as general blogger income context (no Korea-specific data). Did not include unverified data on payment methods, CVR, etc."
+    }
+   }
+  ],
+  "review_status": "draft",
+  "icon": "trending",
+  "image_brief": {
+   "biome": "city",
+   "gender": "woman",
+   "device": "phone",
+   "action": "booking flight on travel app while looking at Seoul cityscape"
   }
  }
 ]
