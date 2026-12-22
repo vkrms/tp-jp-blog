@@ -2463,8 +2463,8 @@
         ],
         [
          [
-          "[チェジュ航空「函館〜ソウル/仁川線セール」](https://www.traicy.com/posts/20261216396759/)",
-          "[Jeju Air “Hakodate-Seoul/Incheon sale”](https://www.traicy.com/posts/20261216396759/)"
+          "[チェジュ航空「函館〜ソウル/仁川線セール」](https://www.traicy.com/posts/20261216396759/)（終了12/22）",
+          "[Jeju Air “Hakodate-Seoul/Incheon sale”](https://www.traicy.com/posts/20261216396759/) (ended 22 Dec)"
          ],
          [
           "12/16〜12/22",
@@ -3627,7 +3627,7 @@
    "travel-blog-income",
    "seasonal-content-calendar"
   ],
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "update_log": [
    {
     "date": "2026-11-09",
@@ -3770,6 +3770,17 @@
     "internal_note": {
      "ja": "更新前: A8スタッフブログの2エントリー（ふるさと納税・年末、ブラックフライデー）はテキストのみ。更新後: 出典欄に両方のリンク追加（a8yearend、a8bf）。agentによる自動更新。",
      "en": "Before: A8 staff blog entries (Furusato Nozei/year-end, Black Friday) text only. After: added links to both sources in the table (a8yearend, a8bf). Automated update by agent."
+    }
+   },
+   {
+    "date": "2026-12-22",
+    "public": {
+     "ja": "セール情報を更新",
+     "en": "Updated sale information"
+    },
+    "internal_note": {
+     "ja": "終了: チェジュ航空（函館-ソウル/仁川、12/16-22）。予約期間が12/22終了。「終了12/22」を追記。agentによる自動更新。",
+     "en": "Ended: Jeju Air (Hakodate-Seoul/Incheon, 16-22 Dec). Booking period ended 22 Dec. Marked with 'ended 22 Dec'. Automated update by agent."
     }
    }
   ],
