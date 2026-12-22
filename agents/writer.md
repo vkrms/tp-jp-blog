@@ -42,6 +42,8 @@
 
 Форму проверяет `tools/validate.mjs` (`tools/lib/article-schema.mjs`) и ждут компоненты сайта: `level` — **число** 0 или 1 (не строка «中級»), `read_minutes` — число, `keyword` — строка; у секции только `h` и `b`, каждый блок — объект с **одним** ключом (`p`, `h3`, `table`, `steps`, `list`, `point`, `warn`, `img`, `figure`, `diff`). Полей `heading`, `blocks`, `kind`, `keywords`, `created_at` не существует — с ними статья не пройдёт валидатор (2026-12-21 такая статья сломала сборку сайта).
 
+Формы блоков: `list` и `steps` — массив текстов `[ja, en]`; `point`, `warn`, `diff` — **пара** `[[label ja, label en], [body ja, body en]]` (два текста, каждый на обоих языках; не `[jaString, enString]` и не объект — 2026-12-22 на этом writer получил reject).
+
 ```json
 {
  "slug": "kebab-case-slug",
@@ -58,7 +60,8 @@
    "b": [
     { "p": ["段落", "Paragraph"] },
     { "h3": ["小見出し", "Subheading"] },
-    { "table": { "head": [["列", "Col"]], "rows": [[["値", "Value"]]] } }
+    { "table": { "head": [["列", "Col"]], "rows": [[["値", "Value"]]] } },
+    { "point": [["ポイント", "Key point"], ["本文", "Body"]] }
    ]
   }
  ],

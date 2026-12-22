@@ -53,7 +53,7 @@ for (const a of articles) {
       if (!BLOCK_KEYS.has(type)) { e(`неизвестный тип блока «${type}»`); continue; }
       if (['p', 'h3', 'say'].includes(type) && !isText(b[type])) e(`${type}: нужен текст на обоих языках (ja и en)`);
       if (['steps', 'list'].includes(type) && !isTextArray(b[type])) e(`${type}: нужен список текстов, каждый на обоих языках`);
-      if (['point', 'warn', 'diff'].includes(type) && !isTextPair(b[type])) e(`${type}: нужна пара [текст, текст], каждый на обоих языках — не объект`);
+      if (['point', 'warn', 'diff'].includes(type) && !isTextPair(b[type])) e(`${type}: нужна пара [[label ja, label en], [body ja, body en]] — два текста на обоих языках (пример: agents/writer.md, «Схема статьи»)`);
       if (type === 'img') {
         const img = b.img;
         if (!img || Array.isArray(img) || typeof img.src !== 'string' || !img.src || !isText(img.alt) || !isText(img.caption)) {
