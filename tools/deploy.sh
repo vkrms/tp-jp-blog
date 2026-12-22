@@ -90,7 +90,7 @@ fi
 RSYNC_ARGS="-avz --delete-delay --itemize-changes --exclude-from=tools/rsync-exclude.txt"
 [ "$DEPLOY" -eq 0 ] && RSYNC_ARGS="$RSYNC_ARGS --dry-run"
 
-SSH_CMD="ssh -i $SSH_KEY -p $DEPLOY_PORT -o BatchMode=yes -o ConnectTimeout=10 -o StrictHostKeyChecking=accept-new"
+SSH_CMD="ssh -i $SSH_KEY -p $DEPLOY_PORT -o BatchMode=yes -o ConnectTimeout=20 -o StrictHostKeyChecking=accept-new"
 
 echo "==> source:      $DIST/ ($(du -sh "$DIST" | cut -f1))"
 echo "==> destination: $DEPLOY_USER@$DEPLOY_HOST:$DEPLOY_PATH"
@@ -98,8 +98,22 @@ if [ "$DEPLOY" -eq 0 ]; then
   echo "==> DRY RUN (pass --yes to deploy)"
 fi
 
-# shellcheck disable=SC2086 # args are intentionally word-split
-rsync $RSYNC_ARGS -e "$SSH_CMD" "$DIST/" "$DEPLOY_USER@$DEPLOY_HOST:$DEPLOY_PATH"
+# Hostinger SSH periodically drops connections ("Connection timed out" at connect: 2026-12-16, 12-19, 12-20);
+# retry the transfer a few times instead of failing the whole deploy on one flaky attempt.
+attempt=1
+max_attempts=3
+while :; do
+  # shellcheck disable=SC2086 # args are intentionally word-split
+  if rsync $RSYNC_ARGS -e "$SSH_CMD" "$DIST/" "$DEPLOY_USER@$DEPLOY_HOST:$DEPLOY_PATH"; then
+    break
+  fi
+  if [ "$attempt" -ge "$max_attempts" ]; then
+    die "rsync failed after $max_attempts attempts"
+  fi
+  echo "warning: rsync failed (attempt $attempt/$max_attempts), retrying in 20s..." >&2
+  attempt=$((attempt + 1))
+  sleep 20
+done
 
 if [ "$DEPLOY" -eq 0 ]; then
   echo "==> dry run finished, nothing changed"
