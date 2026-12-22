@@ -1,0 +1,19 @@
+# Daily pipeline digest: last 24h of workflow runs (writer/updater/discover, deploys, validates), articles
+# published, queue state and open PRs, posted as a comment on the "Pipeline digest" issue (created on first run)
+# and in the job summary. Visibility only: changes no content and deploys nothing.
+name: "agent: digest"
+on:
+  schedule: [{cron: "30 15 * * *"}] # 00:30 JST — after the day's agent slots and the 00:05 JST deploy cron
+  workflow_dispatch: {}
+permissions: {}
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    permissions: {contents: read, actions: read, pull-requests: read, issues: write}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: {node-version: 24}
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: node tools/digest.mjs
