@@ -82,9 +82,26 @@ update, not a separate measure against AI, and gives no guarantee a site won't s
 rule and examples; writer/editor prompts include `rules.md`. `tools/verify-numbers.mjs` checks figures only;
 `check-topics` checks excluded topics; `check-travelpayouts` checks Travelpayouts claims.
 
-**Gap:** the new article `google-spam-update-dec2026` (published 2026-12-23) appears to contain exactly the
-overclaims the owner warns about (e.g. "AI生成スパムと大量発行サイトを対象とした…"), and the automated checks only
-verify numbers, not unquantified claims.
+**Gap — verified against the source (`suzspam`, fetched 2026-12-23):** the new article `google-spam-update-dec2026`
+(published 2026-12-23, same day as this note) contains two overclaims, and one of them is a direct contradiction,
+not just an unsupported nuance:
+1. The article states three times, as flat fact — `answer_first`, a body sentence, and a `point` block —
+   「正しいSEO実践をしているサイトは影響を受けません」 ("sites with proper SEO practices won't be affected").
+   The source only offers this as the author's own hedged opinion ("unlike core updates, if you do legitimate
+   SEO you can watch spam updates from the sidelines") — not a guarantee, and not Google's statement. This is
+   exactly the "no guarantee a site won't suffer" case the owner's instruction names.
+2. The article frames the update as targeting AI content: 「AI生成スパムと大量発行サイトを対象とした…更新」 (repeated
+   in `answer_first` and `matome`). The source's author (Suzuki, not Google) says the opposite —
+   「特定のスパムをターゲットにしたわけではありません」 ("did not target any particular kind of spam") — and separately
+   quotes Google's own description as 「通常のスパムアップデート」 (a routine spam update, all languages/regions).
+   So this isn't merely unconfirmed; it contradicts an explicit source statement. (The AI-content framing seems to
+   come from a different remark in the same source, about Google raising update *frequency* generally because of
+   AI-driven content growth — that is not the same claim as "this update targets AI content.")
+
+Net: this is a second, same-day instance of precisely the failure mode the owner's note calls out, which argues
+for fixing this article promptly (editor run) rather than waiting for the M1 tooling, in addition to building the
+claim checker. The automated checks today only verify numbers, not unquantified claims — the claim checker (below)
+closes that gap going forward.
 
 **Planned:**
 1. Add the owner's example to the existing `rules.md` rule (no duplicate rule).
@@ -97,8 +114,8 @@ verify numbers, not unquantified claims.
    (`suzspam` / Google post) actually say (editor run or manual).
 4. Note: this is semantic, so the validator cannot catch it; the LLM check is the enforcement path.
 
-**Acceptance:** rules example present; claim checker flags the spam-update sentence and passes a properly hedged
-version; existing spam article audited/fixed.
+**Acceptance:** rules example present; claim checker flags both spam-update sentences above (the guarantee and the
+AI-targeting claim) and passes a properly hedged version; existing spam article audited/fixed.
 
 ### O3 — Travelpayouts blog and help center in the source registry
 
@@ -106,8 +123,11 @@ version; existing spam article audited/fixed.
 > статьи, статьи, похожие на SEO) и справочный центр TP. Пометка 公式サイト記載 (EN: stated on the official website).»
 
 **Facts checked:** `https://www.travelpayouts.com/blog` → 200 (`/jp/blog/` 301 → `/blog/`; specific articles live
-under it). Help center: `https://support.travelpayouts.com/` → 302 `/hc` (Zendesk; our sandbox got 403 on
-`/hc/ja` and `/hc/en-us` — confirm the working locale URL at implementation). There are currently **no**
+under it). Help center: `https://support.travelpayouts.com/` → 302 `/hc` (Zendesk; also tried `/hc/ja-jp` directly
+— still 403, same as `/hc/ja` and `/hc/en-us`). The consistent 403 across three locale paths, with no page body
+returned, looks like this specific sandbox being blocked as an automated client (Zendesk/Cloudflare bot check),
+not a wrong locale slug — confirm the working locale URL from a normal browser or the writer/editor's own
+WebFetch at implementation, rather than re-testing the same way from here. There are currently **no**
 Travelpayouts entries in `content/sources.json`.
 
 **Planned:**
@@ -120,19 +140,40 @@ Travelpayouts entries in `content/sources.json`.
 - `fetchDomains()` derives WebFetch permissions from `sources.json`, so `travelpayouts.com`,
   `www.travelpayouts.com`, `support.travelpayouts.com` become fetchable automatically; `validate.mjs` accepts
   links to these hosts and still warns on homepage links.
-- **Interaction with Travelpayouts claims check** (`tools/check-travelpayouts.mjs`): any changed sentence
-  mentioning Travelpayouts is checked against `agents/rules.md` § «О Travelpayouts (только это)» +
-  `content/rules.json` notes; new official-source citations would be held. Options:
-  1. Extend the static approved-facts list from TP blog/help (hard: unreviewed claims).
-  2. Allow sentences that link an official TP page and only state what that page says to be verified against
-     the page (O2 claim checker), while still enforcing forbidden numbers, competitors and no income promises.
-  **Recommendation: 2**, documented in `rules.md`: facts cited from the official blog/Help Center are labelled
-  公式サイト記載 / stated on the official website and verified against the linked page; generic Travelpayouts
-  claims still go through the approved-facts list.
+- **Interaction with Travelpayouts claims check** (`tools/check-travelpayouts.mjs`): **decided 2026-12-23.** The
+  check only matters for sentences that assert something *about Travelpayouts the platform itself* (capabilities,
+  conditions, numbers, availability) — not every sentence that merely cites or links a Travelpayouts-owned page.
+  General travel-affiliate content from `tpblog` (partner case studies, how-to content, SEO-style articles) is
+  not a claim about the company, so it never enters this gate at all — it's a normally-sourced claim, subject
+  only to the usual citation rule (O2: link the specific page next to the fact) and, once built, O2's general
+  claim checker. That removes most of the apparent conflict: the bulk of what O3 wants to unlock (blog content)
+  was never really in this check's scope.
+
+  For the narrower slice that is a claim about Travelpayouts itself:
+  - **`tphelp` (Help Center) → treated as equal to the pre-approved facts list.** A claim attributed to a
+    specific Help Center page (labelled 公式サイト記載, linked in the same sentence) passes the TP check without
+    needing to already be on the static list. No page-fetch verifier needs to be built for this — just one line
+    added to the approved-facts text/prompt (`agents/rules.md` / `check-travelpayouts.mjs`'s `approved.notes`)
+    telling the checker to treat properly-cited Help-Center claims as approved. It still goes through O1/O2's
+    general sourcing rules (must link the exact page; O2's claim checker, once built, verifies it against that
+    page like any other sourced claim) — it's exempt only from "must already be on the fixed list," nothing else.
+  - **`tpblog` does NOT get that treatment.** A claim about the company itself sourced from the blog (as opposed
+    to a partner-case/how-to claim about something else) stays on the strict path: hold unless it already
+    matches the approved list, same as today.
+  - **Absolute bans still apply regardless of source**: no income promises, no competitor names, no forbidden
+    numbers ("11年", "90+ブランド", "600,000+パートナー"). The Help Center exemption is only from "must already be
+    on the list," never from these blanket rules.
+  - **Implementation nuance:** `tpSentences()` currently selects any sentence containing the word "Travelpayouts"
+    for review; the LLM prompt already tells the checker to flag only claims about TP's own capabilities/
+    conditions/numbers (not every mention), but that instruction needs to explicitly say a sentence citing a
+    `tpblog` case study/how-to about something else is not something to flag — otherwise the keyword-based
+    selection pulls it in and the prompt has to get the "not actually about TP" judgment right on its own.
 - `agents/rules.md`: add the owner line; `writer.md` / `editor.md` point to the registry and attribution.
 
-**Acceptance:** entries exist; fetch works; a fixture article citing TP blog/help passes `validate` and the TP
-check when attributed 公式サイト記載; an unsupported TP claim still holds.
+**Acceptance:** entries exist; fetch works; a `tpblog` citation about a general (non-company) topic passes
+`validate` without ever hitting the TP check; a `tphelp`-attributed claim about Travelpayouts passes the TP check
+without being on the static approved list; a `tpblog`-attributed claim about Travelpayouts that isn't on the
+list still holds; forbidden numbers/income promises/competitor names still hold regardless of source.
 
 ### O4 — Travel-affiliate article quota (Jan 2027 → 2/week, from Feb 2027 → 1/week)
 
@@ -147,11 +188,21 @@ changing the overall article frequency; main info from the TP blog and Help Cent
 **from 2027-02-01**) — **1 per week**.
 
 **Design:**
-- **Classification:** add `kind` to queue entries (`travel_affiliate` | `travel_general`; define
-  `travel_affiliate` = travel-blog affiliate monetization: programs/verticals, niche/product choice, content that
-  converts for travel blogs, Travelpayouts tools/partner cases; not general travel/SEO/news). Discover tags what
-  it proposes; open queue rows need initial tagging; published articles map via queue `published_slug` (optionally
+- **Classification:** add `kind` to queue entries (`travel_affiliate` | `travel_general`). Discover tags what it
+  proposes; open queue rows need initial tagging; published articles map via queue `published_slug` (optionally
   mirror `kind` onto the article for history).
+- **Rule (decided 2026-12-23):** a topic is `travel_affiliate` only if all three hold:
+  1. *Reader* — someone who already runs a travel blog. Test: swapping travel for another niche would mean
+     rewriting most of the article.
+  2. *Purpose* — helps them grow the blog or earn from it: topic/programme choice within travel, content that
+     sells, SEO and traffic, sale tracking, tools, partner cases.
+  3. *Substance* — concrete steps, examples or data the reader can apply to their blog, not general tips.
+
+  Not counted: general affiliate/SEO advice with a few travel examples; articles that only persuade the reader to
+  choose the travel niche; travel news/statistics without steps for a blogger; guides for travellers. When in
+  doubt, `travel_general`.
+  Calibration examples: yes — `travel-blog-seo`, `sales-calendar`, `travel-blog-income`; no — `pick-niche`,
+  `start-guide`, `income-guide`; borderline, leaning no — `ai-travel-planning`.
 - **Policy config:** `content/policy.yaml`:
   ```yaml
   owner_quotas:
@@ -163,12 +214,27 @@ changing the overall article frequency; main info from the TP blog and Help Cent
   ```
   Parse in `tools/lib/agent-gate.mjs → parsePolicy` (with date-boundary tests).
 - **Week:** calendar week Mon–Sun in JST (matches writer slots); count articles published that week whose queue
-  row is `kind: travel_affiliate` (first publication date; decide how `publish_at` delayed articles count — use
-  the effective publication date). Add helpers (`affiliateQuotaForWeek`, `affiliatePublishedInWeek`) and tests.
-- **Writer selection:** `tools/agent-run.mjs writerTopicsSection` computes remaining quota for the current week
-  and, when short, marks the available topics and instructs the writer to pick a `travel_affiliate` topic.
-  Gate (`postCheck`, writer) gets a hard check for the week's last writer slot (Friday): if the quota is still
-  unmet and the new article is not `travel_affiliate` → hold. (Alt: soft-only with digest warning — decide.)
+  row is `kind: travel_affiliate` (first publication date; an article scheduled by hand with `publish_at` counts in
+  the week it goes live). Add helpers (`affiliateQuotaForWeek`, `affiliatePublishedInWeek`) and tests.
+- **Writer brief (RU: «задание автору») — brief first, check after (decided 2026-12-23):** code assigns the topic before the writer starts; today the
+  writer gets the whole `writableTopics` list and picks one itself.
+  - *Assignment:* a pure, tested function picks one topic from `writableTopics`. While the week's quota is unmet it
+    picks `travel_affiliate`, so quota articles land early in the week and later slots are backup; otherwise best
+    score/demand. Topics that already have an article are skipped.
+  - *Brief:* `writerTopicsSection` passes only that topic: `keyword`, `topic`, `kind`, `intent`, `angle`,
+    `sources_planned` (already in the queue), plus new fields for the target reader, what the reader can do
+    afterwards, and expected depth. Discover fills them; `agents/writer.md` step 1 changes from "pick one" to
+    "write this one".
+  - *Fallback:* if registry sources do not cover the topic, the writer marks it `held` with a reason and code
+    assigns the next one (max 1 reassignment per run; same `kind` while the quota is unmet).
+  - *No suitable topic:* detected before any writing cost. Run `discover` for `travel_affiliate` topics first; if
+    there is still none, write a `travel_general` topic and warn in the digest, except in the week's last slot.
+  - *Gate:* `postCheck` holds if the article is not the assigned topic. The fact, claim and topic checks stay:
+    a brief does not prevent wrong claims.
+- **Friday safety net (hard, option A):** in the week's last writer slot, quota unmet and the new article is not
+  `travel_affiliate` → hold. With briefs this should be rare; it mainly fires when the queue has no suitable
+  topic. A `policy.yaml` flag switches it to a digest warning. Discover should start building a
+  `travel_affiliate` backlog as soon as O3's sources land.
 - **Discovery:** `agents/discover.md` must propose `travel_affiliate` topics (from TP blog/Help Center, O3) while
   the quota is active so the writer always has candidates; plan/discover rescue considers quota shortage.
 - **Frequency unchanged:** writer slots (5 workdays) and `max_new_articles_per_week` stay as-is; the quota is
@@ -177,7 +243,12 @@ changing the overall article frequency; main info from the TP blog and Help Cent
 
 **Acceptance:** Jan 2027 weeks (Mon–Sun) with 5 slots have ≥2 `travel_affiliate` articles; from Feb 2027 ≥1;
 overall count unchanged; tests around 2027-01-31 / 2027-02-01; digest shows quota progress; initial queue tagging
-reviewed.
+reviewed; the writer receives exactly one assigned topic; assignment, fallback and empty-queue cases are tested.
+
+**Timeline note:** today is 2026-12-23 and the ≥2/week window closes 2027-01-31 — about 5.5 weeks, roughly 4
+remaining full writer weeks once this ships. O4 (classification + policy config + selection/gate + discover
+topics, writer brief) should ship early and independently of W1/W2/W3, which don't block it — every week O4 lands late is a
+week of the 2/week quota that can't be met at all, not just a smaller shortfall.
 
 ## 3. Engineering workstreams (rest of the autonomy backlog)
 
@@ -189,9 +260,13 @@ small file. Highest structural leverage; plan ~half a day (already detailed in t
 ### W2. Writer reliability: repair pass + rescue slot + draft-only flow
 - **Bounded auto-repair** after the agent run, for schema-only rejects: deterministic normalizer for known drift
   (`heading/blocks` → `h/b`; `{kind,ja,en}` blocks; `point [ja,en]` with `**label**: body` → `[[label,label],[body,body]]`;
-  string `update_log.public`/`internal_note`; `level: "中級"` → 1; missing `read_minutes`/`keyword`/`eyebrow`) or
-  one cheap model pass with validator errors + draft. Never touches numbers; max 1 attempt; logged to
-  `agent-out/repair.md`; still failing → human.
+  string `update_log.public`/`internal_note`; `level: "中級"` → 1; missing `keyword`/`eyebrow`).
+  **Decided 2026-12-23:** if the normalizer is not enough, one cheap model pass (validator errors + draft): max 1
+  attempt, capped at $0.50, structure only. Code compares text, numbers and links before and after and discards the
+  repair if any changed (fields that were missing may be added). Wrong facts or numbers are never repaired here →
+  human. Logged to `agent-out/repair.md` with its cost; still failing → human. **Naming:** `tools/repair-json.mjs` already exists and fixes a
+  different thing (typographic-quote JSON syntax breaks) — give the new schema-drift normalizer a distinct name
+  (e.g. `tools/repair-schema.mjs`) so the two aren't confused or merged by accident.
 - **Draft-only writer:** model writes `agent-out/draft-article.json` (+ facts/queue patches); code appends to
   `articles.json` (existing fallback becomes the primary path). Template via `tools/new-draft.mjs`.
 - **Same-day rescue slot:** `tools/lib/agent-plan.mjs` adds a second writer slot when no article was published
@@ -204,6 +279,15 @@ small file. Highest structural leverage; plan ~half a day (already detailed in t
   no drift between gate and deploy).
 - Claim checker from O2; editor date checks from O1.
 - Deploy smoke check: after deploy verify the latest article URL and sitemap return 200; "site stale" in digest.
+- **Calculated reading time (decided 2026-12-23):** `read_minutes` is a stored guess; the `agents/writer.md` example
+  hardcodes 7. Measured 2026-12-23 at 500 Japanese characters/min: 11 of 30 articles claim at least double the
+  estimate (`start-guide` 7 vs ~1, `pick-niche` 6 vs ~2), `sales-calendar` claims 9 vs ~16. Compute it from the
+  text in one shared function (all text blocks, FAQ, matome; no URLs/markup; minimum 1) used by the site and tools;
+  drop the field from the writer's template. Rate: 500 chars/min (decided);
+  switch `tools/expand-article.mjs` from 700 to the shared function.
+  Changing the number is not a substantive edit, so no `updated_at` bump.
+- **Thin-article report:** the same character count lists articles to expand (first: `start-guide`, `click-reward`,
+  `instagram`, `income-guide`, `pick-niche`).
 
 ### W4. Queue, discovery, ops
 - O3/O4 kinds and quota; `discover` proposals for travel-affiliate topics; duplicate check (done 12-22).
@@ -224,7 +308,8 @@ small file. Highest structural leverage; plan ~half a day (already detailed in t
 ## 4. Milestones
 
 - **M1 — owner inputs & safety:** O1 (date checks + rules/editor prompt), O2 (rules example + claim checker +
-  spam article audit), O3 (TP sources + TP-check approach), O4 (kind + quota config + selection/gate + digest);
+  spam article audit), O3 (TP sources + TP-check approach), O4 (kind + quota config + writer brief + gate + digest);
+  calculated reading time;
   bounded repair pass; same-day rescue slot; deploy smoke check; auto-close stale PRs.
 - **M2 — structure:** per-article JSON split, `new-draft` template, draft-only writer, shared check script.
 - **M3 — hardening:** structured output, dashboard/notifications, stage 2.
@@ -232,10 +317,16 @@ small file. Highest structural leverage; plan ~half a day (already detailed in t
 ## 5. Open questions / decisions needed
 
 1. Help Center canonical URL/locale and access (sandbox got 403 on `/hc/ja` and `/hc/en-us`).
-2. Travelpayouts claims check: accept option 2 (official-page citations verified against the page, 公式サイト記載)
-   or extend static approved facts? Who maintains approved facts as the TP blog changes?
-3. Definition and initial tagging of `travel_affiliate` topics; do existing published articles count for the
-   quota, or does it start from the first enforced week?
-4. Quota enforcement: soft (selection + digest) vs hard Friday gate hold; how delayed `publish_at` articles count.
-5. Repair model/budget limits; acceptable extra cost per writer run.
-6. Merge this spec/backlog branch into main after planning (docs only) or keep it separate until M1 is ready?
+2. ~~Travelpayouts claims check approach~~ — **decided 2026-12-23**: `tphelp` claims about the company are
+   treated as equal to the pre-approved facts list (no page-fetch verifier needed); `tpblog` general-topic
+   content never enters this gate at all; `tpblog` claims about the company itself stay strict (see O3).
+3. ~~Definition of `travel_affiliate`~~ — **decided 2026-12-23 (Pavel; the owner has not reviewed it yet)**: see the
+   rule in O4. SEO/traffic articles for travel blogs count. Existing published articles never count toward the
+   quota, only new ones from the enforcement start date. Still to do: tag the open queue rows.
+4. ~~Quota enforcement: soft vs hard Friday gate hold~~ — **decided 2026-12-23: hard (option A), try it and
+   watch** (see O4). Scheduled (`publish_at`) articles count in the week they go live.
+5. ~~Repair model/budget limits~~ — **decided 2026-12-23**: code first, then one cheap model attempt, max $0.50
+   (see W2). The exact model is picked by testing at implementation.
+6. ~~When to merge this spec~~ — **decided 2026-12-23**: now, docs only.
+7. ~~`google-spam-update-dec2026` overclaims~~ — **fixed 2026-12-23**, out-of-band edit (see O2), ahead of the
+   M1 claim-checker tooling.
