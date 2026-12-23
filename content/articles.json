@@ -2245,7 +2245,8 @@
   "related": [
    "earn-or-not",
    "travel-blog-income",
-   "ai-travel-planning"
+   "ai-travel-planning",
+   "google-spam-update-dec2026"
   ],
   "updated_at": "2026-12-08",
   "update_log": [
@@ -5731,7 +5732,8 @@
    "travel-blog-income",
    "travel-blog-data-sources",
    "gsc-ai-search-metrics",
-   "ai-overviews-traffic-strategy"
+   "ai-overviews-traffic-strategy",
+   "google-spam-update-dec2026"
   ],
   "image_brief": {
    "biome": "city",
@@ -11248,6 +11250,419 @@
    "gender": "woman",
    "device": "phone",
    "action": "booking flight on travel app while looking at Seoul cityscape"
+  }
+ },
+ {
+  "slug": "google-spam-update-dec2026",
+  "category": "seo",
+  "level": 1,
+  "read_minutes": 7,
+  "keyword": "Google スパムアップデート 旅行ブログ 対策",
+  "title": {
+   "ja": "Googleスパムアップデート2026年12月：旅行ブログ対策",
+   "en": "Google December 2026 Spam Update: travel blog strategy"
+  },
+  "eyebrow": {
+   "ja": "スパムアップデート対策",
+   "en": "Spam update strategy"
+  },
+  "answer_first": {
+   "ja": "2026年12月のGoogleスパムアップデートは、AI生成スパムと大量発行サイトを対象とした今年5回目の更新です。旅行ブログで避けるべきは、**AI自動生成した記事の量産、他ブログのAIリライト、キーワード詰め込み**の3つです。正しいSEO実践をしているサイトは影響を受けません。",
+   "en": "Google's December 2026 spam update, the fifth this year, targets AI-generated spam and mass-produced sites. Travel blogs should avoid mass AI article generation, AI-rewritten content from other blogs, and keyword stuffing. Sites following proper SEO practices won't be affected."
+  },
+  "sections": [
+   {
+    "h": [
+     "2026年12月スパムアップデートの概要",
+     "December 2026 spam update overview"
+    ],
+    "b": [
+     {
+      "p": [
+       "まず今回のアップデートの基本情報を確認しましょう。",
+       "Let's start with the basics of this update."
+      ]
+     },
+     {
+      "h3": [
+       "実施期間と対象",
+       "Timeline and scope"
+      ]
+     },
+     {
+      "p": [
+       "[2026年12月のスパムアップデート](https://www.suzukikenichi.com/blog/december-2026-spam-update-google-rolls-out-its-fifth-spam-update-of-the-year/)は、2026年12月8日（太平洋時間）に開始され、12月9日に完了しました。全言語で適用される通常のスパムアップデートです。",
+       "The December 2026 spam update started on December 8 (Pacific Time) and completed on December 9. It applies globally across all languages as a standard spam update."
+      ]
+     },
+     {
+      "point": [
+       [
+        "今年5回目の実施",
+        "Fifth update of 2026"
+       ],
+       [
+        "Googleは2026年に5回のスパムアップデートを実施しました。2025年は1回、2024年は3回でした。AI生成コンテンツとスパムの増加に対応するため、更新頻度が上がっています。今後も2-3ヶ月ごとの高頻度な実施が続く見込みです。",
+        "Google deployed five spam updates in 2026, up from one in 2025 and three in 2024. The increased frequency responds to proliferating AI-generated content and spam. Expect ongoing high-frequency updates every 2-3 months."
+       ]
+      ]
+     },
+     {
+      "h3": [
+       "主な対象",
+       "Primary targets"
+      ]
+     },
+     {
+      "p": [
+       "今回のアップデートが主に対象とするのは以下の3つです。",
+       "This update primarily targets three types of content:"
+      ]
+     },
+     {
+      "list": [
+       [
+        "AI生成スパム：大量にAIで生成した記事",
+        "AI-generated spam: Mass-produced AI articles"
+       ],
+       [
+        "大量発行サイト：短期間に大量のページを公開するサイト",
+        "Mass-produced sites: Sites publishing large volumes of pages rapidly"
+       ],
+       [
+        "リライトコンテンツ：他サイトの記事をAIでリライトしただけの記事",
+        "Rewritten content: AI-rewritten articles from other sites"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "旅行ブログで避けるべき5つの落とし穴",
+     "Five pitfalls travel blogs must avoid"
+    ],
+    "b": [
+     {
+      "p": [
+       "旅行ブログで具体的に危険な実装を見ていきます。該当する場合は改善が必要です。",
+       "Let's examine specific risky practices for travel blogs. If any apply, improvements are needed."
+      ]
+     },
+     {
+      "h3": [
+       "1. AIで自動生成した記事の量産",
+       "1. Mass AI article generation"
+      ]
+     },
+     {
+      "warn": [
+       [
+        "最も危険",
+        "Most dangerous"
+       ],
+       [
+        "『おすすめ観光地10選』『ホテル比較50選』などのリスト記事をAIで大量生成し、短期間に公開する行為は、スパム判定のリスクが高くなります。リスト記事自体はスパムではありませんが、**独自の価値を加える必要があります**。",
+        "Mass-generating listicles like 'Top 10 destinations' or '50 hotel comparisons' using AI and publishing them rapidly carries high spam risk. Listicles aren't spam themselves, but they need to add unique value."
+       ]
+      ]
+     },
+     {
+      "p": [
+       "[2026年のSearch Central Liveで、ジョン・ミューラー氏は、リスト記事や大量のAIコンテンツは長続きしない](https://www.suzukikenichi.com/blog/john-mueller-interview-seo-shortcuts-like-listicles-and-mass-ai-content-dont-last/)と述べました。",
+       "At Search Central Live in 2026, John Mueller said listicles and mass AI content don't last."
+      ]
+     },
+     {
+      "h3": [
+       "2. 他ブログのAIリライト",
+       "2. AI-rewritten content from other blogs"
+      ]
+     },
+     {
+      "p": [
+       "他の旅行ブログの記事をAIツールで自動的にリライトし、自分のブログで公開する行為です。表面的には異なる文章でも、内容が同じである場合、Googleは重複コンテンツまたはスパムと判定します。",
+       "Using AI tools to automatically rewrite articles from other travel blogs and publishing them on your own blog. Even if the wording differs superficially, if the content is identical, Google identifies it as duplicate content or spam."
+      ]
+     },
+     {
+      "h3": [
+       "3. キーワードの詰め込み",
+       "3. Keyword stuffing"
+      ]
+     },
+     {
+      "p": [
+       "記事の中に同じキーワードを不自然に繰り返す行為です。『東京 旅行 おすすめ』というキーワードを、記事の各段落の最初に機械的に挿入するような実装がこれに該当します。",
+       "Unnaturally repeating the same keyword throughout an article. This includes mechanically inserting keywords like 'Tokyo travel recommendations' at the start of every paragraph."
+      ]
+     },
+     {
+      "h3": [
+       "4. 低品質な翻訳コンテンツ",
+       "4. Low-quality translated content"
+      ]
+     },
+     {
+      "p": [
+       "英語の旅行ガイド記事をAI翻訳ツールで日本語に変換し、そのまま公開する行為です。翻訳自体は問題ありませんが、**人間による確認と編集が必要です**。",
+       "Using AI translation tools to convert English travel guide articles to Japanese and publishing them as-is. Translation itself isn't a problem, but human review and editing are required."
+      ]
+     },
+     {
+      "h3": [
+       "5. 自動生成されたメタデータ",
+       "5. Auto-generated metadata"
+      ]
+     },
+     {
+      "p": [
+       "タイトルタグや説明文をAIで大量生成し、各ページに機械的に割り当てる行為です。メタデータも記事本文と同じく、**事実確認と正確性のチェックが必要です**。",
+       "Mass-generating title tags and descriptions with AI and mechanically assigning them to pages. Like article content, metadata requires fact-checking and accuracy verification."
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "影響を受けるブロガーとリスク",
+     "Affected bloggers and risks"
+    ],
+    "b": [
+     {
+      "p": [
+       "どのようなブロガーがリスクを抱えているのか、データから見てみます。",
+       "Let's examine which bloggers face risk, based on data."
+      ]
+     },
+     {
+      "p": [
+       "[日本アフィリエイト協議会（JAO）の2025年調査](https://www.japan-affiliate.org/news/survey2025/)によると、アフィリエイトで月3万円以上稼ぐ人は全体の12.4%、月1,000円未満が52.5%です。",
+       "According to the Japan Affiliate Council's 2025 survey, 12.4% earn ¥30,000+ monthly from affiliate marketing, while 52.5% earn under ¥1,000."
+      ]
+     },
+     {
+      "point": [
+       [
+        "小規模ブロガーのリスク",
+        "Risk for small bloggers"
+       ],
+       [
+        "収入が少ないブロガーほど、『早く稼ぎたい』という焦りから、AIツールで記事を量産する誘惑に駆られやすくなります。しかし、**短期的な量産は長期的な信頼を失います**。正しい方法で地道に記事を作ることが、結果的に安定した収入につながります。",
+        "Bloggers with lower income are more tempted to mass-produce articles with AI tools out of impatience to earn quickly. However, short-term mass production destroys long-term trust. Building articles properly and steadily ultimately leads to stable income."
+       ]
+      ]
+     },
+     {
+      "warn": [
+       [
+        "スパム判定されると",
+        "If flagged as spam"
+       ],
+       [
+        "一度スパム判定を受けると、回復には1-3ヶ月の改善期間が必要です。その間、検索順位は大幅に低下し、読者流入が減少します。予防が最も重要です。",
+        "Once flagged as spam, recovery requires 1-3 months of improvements. During that time, search rankings drop significantly and reader traffic declines. Prevention is crucial."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "Google Search Consoleで確認する方法",
+     "How to check in Google Search Console"
+    ],
+    "b": [
+     {
+      "p": [
+       "自分のブログがスパム判定を受けているかどうか、Google Search Consoleで確認できます。",
+       "You can check whether your blog has been flagged for spam in Google Search Console."
+      ]
+     },
+     {
+      "steps": [
+       [
+        "Google Search Consoleにログイン",
+        "Log in to Google Search Console"
+       ],
+       [
+        "左メニューから『セキュリティと手動による対策』→『手動による対策』を選択",
+        "Select 'Security & Manual Actions' → 'Manual Actions' from the left menu"
+       ],
+       [
+        "『問題は検出されませんでした』と表示されていれば、手動ペナルティは受けていません",
+        "If it shows 'No issues detected,' you have no manual penalties"
+       ],
+       [
+        "もし問題が表示された場合、具体的な指摘内容を確認し、該当ページを改善",
+        "If issues appear, review the specific details and improve the flagged pages"
+       ],
+       [
+        "改善後、『審査をリクエスト』を送信",
+        "After improvements, submit 'Request Review'"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "スパムアップデートの影響を受けない実践方法",
+     "Practices to avoid spam update impact"
+    ],
+    "b": [
+     {
+      "p": [
+       "正しいSEO実践をしているサイトは、スパムアップデートの影響を受けません。以下の原則を守りましょう。",
+       "Sites following proper SEO practices won't be affected by spam updates. Follow these principles:"
+      ]
+     },
+     {
+      "h3": [
+       "独自性のあるコンテンツ",
+       "Original content"
+      ]
+     },
+     {
+      "p": [
+       "他のサイトにない情報を提供します。実際に旅行した体験、現地で撮影した写真、現地の人から聞いた話など、あなたにしか書けない内容が独自性です。",
+       "Provide information unavailable elsewhere. Actual travel experiences, photos taken on-site, stories from locals—content only you can write represents originality."
+      ]
+     },
+     {
+      "h3": [
+       "人間による事実確認",
+       "Human fact-checking"
+      ]
+     },
+     {
+      "p": [
+       "AIが生成した記事であっても、公開前に人間が事実確認と正確性をチェックする必要があります。日付、料金、営業時間などの具体的な情報は、公式サイトや一次情報源で確認しましょう。",
+       "Even AI-generated articles require human fact-checking and accuracy verification before publication. Verify specific details like dates, prices, and opening hours against official sites and primary sources."
+      ]
+     },
+     {
+      "h3": [
+       "段階的な公開",
+       "Gradual publishing"
+      ]
+     },
+     {
+      "p": [
+       "一度に大量の記事を公開するのではなく、週に2-3記事程度の安定したペースで公開します。急激な増加はGoogleに不自然と判断される可能性があります。",
+       "Rather than publishing many articles at once, maintain a steady pace of 2-3 articles per week. Sudden surges may be flagged as unnatural by Google."
+      ]
+     },
+     {
+      "h3": [
+       "公式情報へのリンク",
+       "Links to official sources"
+      ]
+     },
+     {
+      "p": [
+       "記事内で言及する統計データや公式情報には、必ず出典へのリンクを付けます。信頼性の証明になります。",
+       "Always link to sources for statistics and official information mentioned in articles. This demonstrates credibility."
+      ]
+     }
+    ]
+   }
+  ],
+  "faq": [
+   [
+    [
+     "スパムアップデートとコアアップデートの違いは？",
+     "What's the difference between spam updates and core updates?"
+    ],
+    [
+     "スパムアップデートは事前通知なしで実施され、スパムサイトのみを対象とします。コアアップデートは事前に告知され、すべてのサイトの品質を評価します。正しいSEO実践をしているサイトは、スパムアップデートで順位が下がることはありません。",
+     "Spam updates launch without advance notice and target only spam sites. Core updates are announced beforehand and evaluate quality across all sites. Sites following proper SEO won't see ranking drops from spam updates."
+    ]
+   ],
+   [
+    [
+     "AIで記事を書くこと自体が禁止されているのですか？",
+     "Is writing articles with AI itself prohibited?"
+    ],
+    [
+     "いいえ。AIを使って記事を書くこと自体は問題ありません。ただし、**人間による事実確認と編集が必要です**。大量に自動生成し、確認なしで公開する行為がスパムと判定されます。",
+     "No. Using AI to write articles isn't a problem. However, human fact-checking and editing are required. Mass auto-generating and publishing without review gets flagged as spam."
+    ]
+   ],
+   [
+    [
+     "まだ収入がほとんどない初心者ブロガーも対象ですか？",
+     "Are beginner bloggers with little income also targeted?"
+    ],
+    [
+     "はい。Googleは収入額ではなく、コンテンツの品質と作成方法を評価します。収入が少なくても、正しい方法で記事を作っていれば問題ありません。逆に、収入が多くても、スパム的な方法を使えば影響を受けます。",
+     "Yes. Google evaluates content quality and creation methods, not income. Even with low income, proper article creation poses no problem. Conversely, even high-earning sites using spam methods will be affected."
+    ]
+   ],
+   [
+    [
+     "被ペナルティから回復するにはどれくらいかかりますか？",
+     "How long does recovery from a penalty take?"
+    ],
+    [
+     "スパム判定から回復するには、通常1-3ヶ月の改善期間が必要です。該当するページを削除または改善し、Google Search Consoleで審査をリクエストします。審査には数週間かかることがあります。",
+     "Recovery from spam penalties typically requires 1-3 months of improvements. Delete or improve flagged pages and request review in Google Search Console. Review can take several weeks."
+    ]
+   ],
+   [
+    [
+     "2027年も同じペースでスパムアップデートが続きますか？",
+     "Will spam updates continue at the same pace in 2027?"
+    ],
+    [
+     "はい。AI生成スパムが継続する限り、高頻度なスパムアップデート（2-3ヶ月ごと）が続く見込みです。正しい実践をしているサイトは心配する必要はありません。",
+     "Yes. As long as AI-generated spam persists, high-frequency spam updates (every 2-3 months) are expected to continue. Sites following proper practices need not worry."
+    ]
+   ]
+  ],
+  "matome": [
+   [
+    "2026年12月のスパムアップデートは、AI生成スパムと大量発行サイトを対象とした今年5回目の更新です。",
+    "The December 2026 spam update, the fifth this year, targets AI-generated spam and mass-produced sites."
+   ],
+   [
+    "旅行ブログで避けるべきは、AI記事の量産、他ブログのリライト、キーワード詰め込み、低品質な翻訳、自動生成メタデータの5つです。",
+    "Travel blogs should avoid five practices: mass AI articles, rewritten content, keyword stuffing, low-quality translation, and auto-generated metadata."
+   ],
+   [
+    "正しいSEO実践（独自性、人間による確認、段階的公開、公式情報リンク）をしているサイトは影響を受けません。",
+    "Sites following proper SEO practices (originality, human review, gradual publishing, official source links) won't be affected."
+   ]
+  ],
+  "sources": [
+   "suzspam",
+   "jao25"
+  ],
+  "related": [
+   "ai-travel-planning",
+   "travel-blog-seo"
+  ],
+  "updated_at": "2026-12-23",
+  "update_log": [
+   {
+    "date": "2026-12-23",
+    "public": {
+     "ja": "初版を公開",
+     "en": "First published"
+    },
+    "internal_note": {
+     "ja": "December 2026スパムアップデートに関する初版。suzspamから基本情報、JAO 2025から小規模ブロガーのリスク文脈。具体的な旅行ブログの落とし穴5つを提示。Manual Actions確認手順を追加。",
+     "en": "First version on December 2026 spam update. Basic info from suzspam, small blogger risk context from JAO 2025. Five specific pitfalls for travel blogs. Added Manual Actions check procedure."
+    }
+   }
+  ],
+  "review_status": "draft",
+  "icon": "alert-triangle",
+  "image_brief": {
+   "biome": "city",
+   "gender": "woman",
+   "device": "laptop",
+   "action": "reviewing website analytics with concerned expression"
   }
  }
 ]
