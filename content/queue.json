@@ -1,5 +1,5 @@
 {
- "_comment": "Очередь тем для агента-автора. status: held = сознательно не пишем (спрос около нуля); idea = кандидат, нужна проверка ключа и источников. Ключи — от Аси (Google Sheet «Travelpayouts Japan», вкладки Translation Queries и SEO Articles JP). Статусы для автора: ready/approved — писать; proposed/idea — тоже, если topic_discovery.auto_approve и score >= min_score; idea — кандидат без проверки; held — не писать; published/used — уже написано. Автор берёт только темы из списка, который ему выдаёт код (см. tools/lib/agent-gate.mjs → writableTopics).",
+ "_comment": "Очередь тем для агента-автора. status: held = сознательно не пишем (спрос около нуля); idea = кандидат, нужна проверка ключа и источников. Ключи — от Аси (Google Sheet «Travelpayouts Japan», вкладки Translation Queries и SEO Articles JP). Статусы для автора: ready/approved — писать; proposed/idea — тоже, если topic_discovery.auto_approve и score >= min_score; idea — кандидат без проверки; held — не писать; published/used — уже написано. kind: travel_affiliate = засчитывается в квоту «про тревел-аффилиатку» (правило — agents/rules.md), travel_general = нет. Тему автору выбирает код (tools/lib/writer-brief.mjs).",
  "queue": [
   {
    "keyword": "AI 旅行 計画",
@@ -745,7 +745,8 @@
     "jnto",
     "jao25"
    ],
-   "score": 7
+   "score": 7,
+   "kind": "travel_affiliate"
   },
   {
    "keyword": "年末年始 旅行 アフィリエイト セール 予約",
@@ -885,7 +886,8 @@
     "tvin_oct",
     "jao25"
    ],
-   "score": 7
+   "score": 7,
+   "kind": "travel_general"
   },
   {
    "keyword": "温泉 冬 ブログ",
@@ -1158,7 +1160,8 @@
     "suzqrg",
     "jao25"
    ],
-   "score": 7
+   "score": 7,
+   "kind": "travel_affiliate"
   },
   {
    "keyword": "韓国訪日 1000万人 ブログ 市場",
@@ -1296,7 +1299,8 @@
     "jnto",
     "jtbnews"
    ],
-   "score": 8
+   "score": 8,
+   "kind": "travel_general"
   },
   {
    "keyword": "台湾 観光 東京 比較 人気 理由",
@@ -1332,7 +1336,8 @@
     "jnto",
     "jtbnews"
    ],
-   "score": 7
+   "score": 7,
+   "kind": "travel_general"
   },
   {
    "keyword": "ベトナム ダナン 旅行 2026 安い",
@@ -1367,7 +1372,8 @@
     "tvout_nov",
     "jtbnews"
    ],
-   "score": 7
+   "score": 7,
+   "kind": "travel_general"
   }
  ],
  "blocked_topics": [

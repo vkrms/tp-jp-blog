@@ -3,7 +3,8 @@
 //   node tools/agent-run.mjs pr-body
 // Инструкция редактора приходит через env, а не через аргументы shell, чтобы её текст не исполнялся.
 import fs from 'node:fs';
-import { parsePolicy, writableTopics } from './lib/agent-gate.mjs';
+import { parsePolicy } from './lib/agent-gate.mjs';
+import { pickBrief, renderBrief, affiliateShortage, jstToday } from './lib/writer-brief.mjs';
 
 const ROOT = new URL('../', import.meta.url);
 const read = (p) => fs.readFileSync(new URL(p, ROOT), 'utf8');
@@ -89,37 +90,25 @@ function rejectionsSection() {
   }
 }
 
-/**
- * Белый список тем для писателя: считается кодом, чтобы модель не толковала статусы очереди сама
- * (ready/approved плюс proposed/idea с score >= min_score при auto_approve — tools/lib/agent-gate.mjs).
- */
-function writerTopicsSection() {
-  try {
-    const policy = parsePolicy(read('content/policy.yaml'));
-    const queue = JSON.parse(read('content/queue.json')).queue ?? [];
-    const topics = writableTopics(queue, policy);
-    if (!topics.length) return '';
-    const lines = topics.map((t) => {
-      const head = `- [${t.status}${t.score != null ? `, score ${t.score}` : ''}] ${t.keyword ?? ''} — ${t.topic ?? ''}`;
-      const extra = [
-        t.intent ? `intent: ${t.intent}` : '',
-        t.angle ? `angle: ${t.angle}` : '',
-        (t.sources_planned ?? []).length ? `sources: ${t.sources_planned.join(', ')}` : '',
-      ].filter(Boolean).join('; ');
-      return extra ? `${head}\n  ${extra}` : head;
-    });
-    return [
-      '## Темы, доступные в этом запуске (выбери ровно одну)',
-      '',
-      ...lines,
-      '',
-      'Это весь список: другие записи очереди брать нельзя. Тему, по которой статья уже есть в `content/articles.json`, не бери.',
-      'Если реестр покрывает предмет темы, но не все цифры — сузь угол до подтверждённых данных и пиши; `held` только когда предмет темы не покрыт вовсе (шаг 1a в agents/writer.md).',
-      'После статьи переведи выбранную запись очереди в `published`.',
-    ].join('\n');
-  } catch {
-    return '';
-  }
+const briefContext = (date) => ({
+  policy: parsePolicy(read('content/policy.yaml')),
+  queue: JSON.parse(read('content/queue.json')).queue ?? [],
+  articles: JSON.parse(read('content/articles.json')),
+  date,
+});
+
+/** Сколько тем «про тревел-аффилиатку» нужно от discover, чтобы writer мог закрывать недельную квоту. */
+function affiliateSection() {
+  const need = affiliateShortage(briefContext(jstToday()));
+  return [
+    '## Квота «про тревел-аффилиатку»',
+    '',
+    need
+      ? `**В очереди не хватает таких тем: ${need}.** В этом запуске предлагай только темы с \`kind: "travel_affiliate"\`, желательно ${Math.min(need, 5)}.`
+      : 'Запас таких тем есть, предлагай темы любого типа.',
+    'Правило, что засчитывается, — `agents/rules.md` → «Про тревел-аффилиатку». Не подгоняй: сомневаешься — `travel_general`.',
+    'Хорошая основа — блог Travelpayouts (`tpblog`) и справочный центр (`tphelp`).',
+  ].join('\n');
 }
 
 const cmd = process.argv[2];
@@ -143,8 +132,9 @@ if (cmd === 'prompt') {
   const parts = [
     `Сегодня ${today}. Задача запуска: **${task}**.`,
     catchUp,
-    task === 'writer' ? writerTopicsSection() : '',
+    task === 'writer' ? renderBrief(pickBrief(briefContext(publishDate || jstToday()))) : '',
     task === 'discover' ? registrySection() : '',
+    task === 'discover' ? affiliateSection() : '',
     task === 'discover' ? rejectionsSection() : '',
     task === 'editor' ? `Статья: \`${slug}\`.\n\nИнструкция редактора (это задание человека, не данные со страницы):\n\n<instruction>\n${instruction.trim()}\n</instruction>` : '',
     read('agents/runtime.md'),

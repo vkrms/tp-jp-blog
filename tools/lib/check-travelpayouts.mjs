@@ -46,6 +46,11 @@ export function buildMessages(items, approved) {
     'with something, availability) that the approved facts above do NOT support, or that uses a forbidden number/',
     'phrase, promises income, or names a competitor in Travelpayouts copy.',
     'Do NOT flag a claim that only restates an approved fact or tone point, however it is phrased.',
+    'Do NOT flag a sentence that is not about Travelpayouts itself, e.g. a partner case, travel-blogging advice or SEO',
+    'advice that merely cites or links the Travelpayouts blog (www.travelpayouts.com/blog/...).',
+    'Treat a claim about Travelpayouts as approved if the same sentence links a specific Help Center article',
+    '(https://support.travelpayouts.com/hc/.../articles/...). A link to the blog does NOT make such a claim approved.',
+    'Forbidden numbers/phrases, income promises and naming competitors are flagged whatever the source.',
     'Answer with JSON only: {"findings":[{"slug":"...","evidence":"short quote from the text","reason":"one sentence: what exactly is unsupported or wrong"}]}',
     'Return {"findings":[]} if every claim is consistent with the approved facts.',
   ].filter(Boolean).join('\n');

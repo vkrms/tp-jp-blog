@@ -6,6 +6,7 @@
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { parsePolicy, openTopics, writableTopics } from './lib/agent-gate.mjs';
+import { quotaState, affiliateShortage, jstToday } from './lib/writer-brief.mjs';
 
 const ROOT = new URL('../', import.meta.url);
 const read = (p) => fs.readFileSync(new URL(p, ROOT), 'utf8');
@@ -58,11 +59,20 @@ for (const q of queue) counts[q.status] = (counts[q.status] || 0) + 1;
 const open = openTopics(queue).length;
 const writable = writableTopics(queue, policy).length;
 
+// The digest runs just after midnight JST, so it reports the day (and week) that has just ended.
+const quotaDate = jstToday(new Date(now.getTime() - 3600e3));
+const quota = quotaState({ policy, articles, queue, date: quotaDate });
+const shortage = affiliateShortage({ policy, articles, queue, date: quotaDate });
+
 const lines = [];
 lines.push(`## Pipeline digest — ${jst(now)}`, '');
 lines.push(`**Articles published in the last 24h:**${fresh.length ? '' : ' none'}`);
 for (const a of fresh) lines.push(`- \`${a.slug}\` (${a.date}) — ${a.title}`);
 lines.push('', `**Queue:** published ${counts.published ?? 0} · held ${counts.held ?? 0} · proposed ${counts.proposed ?? 0} · idea ${counts.idea ?? 0} — open ${open}/${policy.discover_backlog_cap} (writable ${writable})`, '');
+
+if (quota.min) lines.push(`**Travel-affiliate quota (week of ${quota.monday}):** ${quota.done.length}/${quota.min}${quota.lastSlot && quota.remaining ? ' — **not met**' : ''}${quota.done.length ? ` (${quota.done.join(', ')})` : ''}`);
+if (shortage) lines.push(`**Travel-affiliate topics missing from the queue:** ${shortage}`);
+if (quota.min || shortage) lines.push('');
 
 const byWf = new Map();
 for (const r of runs) {

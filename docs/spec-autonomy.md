@@ -1,6 +1,6 @@
 # Spec: autonomy backlog — pipeline self-sufficiency & owner inputs (2026-12-23)
 
-Status: **draft, planning only** (branch `spec/autonomy-backlog`). Nothing described here is implemented yet.
+Status: O3 (sources) and O4 (quota, writer brief) are implemented (2026-12-23); the rest is planned.
 Related: `docs/autonomy-backlog.md` (what shipped 2026-12-22 and the short intention list), `docs/plan-2026-12-21.md` (per-article JSON split).
 
 ## 1. Problem and goal
@@ -225,8 +225,8 @@ changing the overall article frequency; main info from the TP blog and Help Cent
     `sources_planned` (already in the queue), plus new fields for the target reader, what the reader can do
     afterwards, and expected depth. Discover fills them; `agents/writer.md` step 1 changes from "pick one" to
     "write this one".
-  - *Fallback:* if registry sources do not cover the topic, the writer marks it `held` with a reason and code
-    assigns the next one (max 1 reassignment per run; same `kind` while the quota is unmet).
+  - *Fallback:* the brief carries one reserve topic, also chosen by code. If no registry source covers the main
+    topic, the writer marks it `held` with a reason and writes the reserve.
   - *No suitable topic:* detected before any writing cost. Run `discover` for `travel_affiliate` topics first; if
     there is still none, write a `travel_general` topic and warn in the digest, except in the week's last slot.
   - *Gate:* `postCheck` holds if the article is not the assigned topic. The fact, claim and topic checks stay:
@@ -316,7 +316,9 @@ small file. Highest structural leverage; plan ~half a day (already detailed in t
 
 ## 5. Open questions / decisions needed
 
-1. Help Center canonical URL/locale and access (sandbox got 403 on `/hc/ja` and `/hc/en-us`).
+1. ~~Help Center URL and access~~ — **resolved 2026-12-23**: `https://support.travelpayouts.com/hc/en-us` (locales: en-us, ru;
+   no Japanese). Pages return 403 to bots; agents and `verify-numbers` read the same articles through the public API
+   `/api/v2/help_center/...`.
 2. ~~Travelpayouts claims check approach~~ — **decided 2026-12-23**: `tphelp` claims about the company are
    treated as equal to the pre-approved facts list (no page-fetch verifier needed); `tpblog` general-topic
    content never enters this gate at all; `tpblog` claims about the company itself stay strict (see O3).

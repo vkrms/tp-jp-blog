@@ -36,6 +36,13 @@ export function parsePolicy(yaml) {
     topic_auto_approve: val(/^\s+auto_approve:\s*(true|false)/m, 'false') === 'true',
     topic_min_score: num(/^\s+min_score:\s*(\d+)/m, 7),
     discover_backlog_cap: num(/^\s+discover_backlog_cap:\s*(\d+)/m, 7),
+    // Квота «про тревел-аффилиатку» (tools/lib/writer-brief.mjs). Нет блока — нет квоты.
+    affiliate_quota: {
+      mode: val(/^\s+travel_affiliate_mode:\s*(hard|soft)/m, 'hard'),
+      stock: num(/^\s+travel_affiliate_stock:\s*(\d+)/m, 0),
+      steps: [...yaml.matchAll(/^\s+-\s*\{\s*from:\s*(\d{4}-\d{2}-\d{2}),\s*min_per_week:\s*(\d+)\s*\}/gm)]
+        .map((m) => ({ from: m[1], min: Number(m[2]) })),
+    },
   };
 }
 
@@ -74,7 +81,7 @@ export const writableTopics = (queue, policy) => (queue ?? []).filter((q) =>
 export const openTopics = (queue) => (queue ?? []).filter((q) => ['ready', 'approved', 'proposed', 'idea'].includes(q.status) && q.keyword !== '(next)');
 
 /** Можно ли вообще запускать задачу. @returns {{run: boolean, reason?: string}} */
-export function preCheck({ task, policy, articles, queue = null, now = new Date() }) {
+export function preCheck({ task, policy, articles, queue = null, affiliateShortage = 0, now = new Date() }) {
   if (policy.paused) return { run: false, reason: 'policy.yaml: paused = true' };
   if (task === 'writer' && queue && !writableTopics(queue, policy).length) {
     return { run: false, reason: 'в content/queue.json нет доступных тем (ready/approved, либо proposed/idea с score >= min_score при auto_approve)' };
@@ -82,7 +89,8 @@ export function preCheck({ task, policy, articles, queue = null, now = new Date(
   if (task === 'discover') {
     if (!policy.topic_discovery) return { run: false, reason: 'policy.yaml: topic_discovery.enabled = false' };
     const n = openTopics(queue).length;
-    if (n >= policy.discover_backlog_cap) return { run: false, reason: `в очереди уже ${n} неиспользованных тем (ready/approved/proposed/idea) — discover ждёт, пока writer их разберёт` };
+    // Нехватка тем для квоты важнее общего капа: иначе полная очередь общих тем не пускала бы нужные.
+    if (n >= policy.discover_backlog_cap && !affiliateShortage) return { run: false, reason: `в очереди уже ${n} неиспользованных тем (ready/approved/proposed/idea) — discover ждёт, пока writer их разберёт` };
   }
   if (task === 'writer') {
     const n = publishedLastWeek(articles, now).length;
@@ -99,7 +107,7 @@ export function preCheck({ task, policy, articles, queue = null, now = new Date(
  *   reject — нарушение границ (чужие файлы, удаление статей, ошибки валидатора): PR не открывать;
  *   empty  — агент ничего не изменил.
  */
-export function postCheck({ task, slug, policy, baseArticles, newArticles, changedFiles, untrackedFiles = [], validatorOk, report, numberCheck = null, topicCheck = null, tpCheck = null, overlapCheck = null, publishDate = '', now = new Date() }) {
+export function postCheck({ task, slug, policy, baseArticles, newArticles, changedFiles, untrackedFiles = [], validatorOk, report, numberCheck = null, topicCheck = null, tpCheck = null, overlapCheck = null, briefCheck = null, publishDate = '', now = new Date() }) {
   const reject = [], hold = [], notes = [];
   const allowedFiles = allowedFilesFor(task);
   // Новые неотслеживаемые файлы вне content/ — черновики агента (скрипты и т. п.): не коммитятся, только отмечаем.
@@ -166,6 +174,10 @@ export function postCheck({ task, slug, policy, baseArticles, newArticles, chang
   // discover: новая тема не должна дублировать интент уже опубликованной статьи (tools/check-topic-overlap.mjs) —
   // модель, которая сама предложила тему, плохо замечает это за собой (travel-blog-affiliate, 2026-11-26).
   hold.push(...overlapHoldReasons(overlapCheck));
+
+  // Статья должна быть по заданию, которое выдал код, и не ломать недельную квоту (tools/lib/writer-brief.mjs).
+  hold.push(...(briefCheck?.holds ?? []));
+  notes.push(...(briefCheck?.notes ?? []));
 
   if (!report) hold.push('нет отчёта агента (agent-out/report.json)');
   else {

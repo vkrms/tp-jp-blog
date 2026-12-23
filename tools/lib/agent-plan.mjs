@@ -88,10 +88,15 @@ export function planDays(count = 14, now = new Date(), salt = '') {
  * Чистая функция: очередь и policy читает CLI, здесь — только решение.
  *
  * @param {string[]} tasks задачи, чей час наступил
- * @param {{ hour: number, writable: number, discoveryEnabled: boolean }} ctx
+ * `quotaStarved`: темы есть, но ни одной для незакрытой квоты «про тревел-аффилиатку» — writer остаётся, а discover
+ * добавляется в первый час окна.
+ *
+ * @param {{ hour: number, writable: number, discoveryEnabled: boolean, quotaStarved: boolean }} ctx
  */
-export function rescueTasks(tasks, { hour = 0, writable = 1, discoveryEnabled = false } = {}) {
-  if (writable > 0) return tasks;
+export function rescueTasks(tasks, { hour = 0, writable = 1, discoveryEnabled = false, quotaStarved = false } = {}) {
+  if (writable > 0) {
+    return quotaStarved && discoveryEnabled && hour === WINDOW.from && !tasks.includes('discover') ? [...tasks, 'discover'] : tasks;
+  }
   const withoutWriter = tasks.filter((t) => t !== 'writer');
   if (!discoveryEnabled) return withoutWriter;
   if (hour !== WINDOW.from && !tasks.includes('writer')) return withoutWriter;

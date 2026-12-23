@@ -48,6 +48,15 @@ export function sourceUrls(figures, newArticles, sources, max = 5) {
 }
 
 /** HTML → плоский текст (скрипты, стили и теги вырезаются). */
+/**
+ * Страницы справочного центра Travelpayouts закрыты проверкой на ботов (403), а его публичный API отдаёт тот же
+ * текст. Для ссылки на статью возвращает адрес API, для остальных адресов — null.
+ */
+export function helpCenterApiUrl(url) {
+  const m = /^https:\/\/support\.travelpayouts\.com\/hc\/([a-z-]+)\/articles\/(\d+)/.exec(url);
+  return m ? `https://support.travelpayouts.com/api/v2/help_center/${m[1]}/articles/${m[2]}.json` : null;
+}
+
 export function htmlToText(html) {
   return html
     .replace(/<(script|style|noscript|svg)[\s\S]*?<\/\1>/gi, ' ')
