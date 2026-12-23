@@ -11267,8 +11267,8 @@
    "en": "Spam update strategy"
   },
   "answer_first": {
-   "ja": "2026年12月のGoogleスパムアップデートは、AI生成スパムと大量発行サイトを対象とした今年5回目の更新です。旅行ブログで避けるべきは、**AI自動生成した記事の量産、他ブログのAIリライト、キーワード詰め込み**の3つです。正しいSEO実践をしているサイトは影響を受けません。",
-   "en": "Google's December 2026 spam update, the fifth this year, targets AI-generated spam and mass-produced sites. Travel blogs should avoid mass AI article generation, AI-rewritten content from other blogs, and keyword stuffing. Sites following proper SEO practices won't be affected."
+   "ja": "2026年12月のGoogleスパムアップデートは今年5回目です。Googleは、すべての言語と地域を対象とする「通常のスパムアップデート」と説明しています。旅行ブログが避けたいのは、**AI自動生成した記事の量産、他ブログのAIリライト、キーワード詰め込み**の3つ。正しいSEO実践はスパム判定のリスクを下げますが、影響を受けない保証ではありません。",
+   "en": "Google's December 2026 spam update is the fifth this year. Google describes it as a regular spam update covering all languages and regions. Travel blogs should avoid mass AI article generation, AI-rewritten content from other blogs, and keyword stuffing. Proper SEO practices lower the risk of being flagged, but they're not a guarantee against impact."
   },
   "sections": [
    {
@@ -11309,14 +11309,14 @@
      },
      {
       "h3": [
-       "主な対象",
-       "Primary targets"
+       "注意すべきスパムの種類",
+       "Types of spam to watch for"
       ]
      },
      {
       "p": [
-       "今回のアップデートが主に対象とするのは以下の3つです。",
-       "This update primarily targets three types of content:"
+       "Googleの説明は「通常のスパムアップデート」で、AI対策に特化した更新とは発表していません。そのうえで、旅行ブログで見直しておきたいのは次の3つです。",
+       "Google describes this as a regular spam update and has not announced it as an AI-specific measure. With that in mind, these are three things worth reviewing on a travel blog:"
       ]
      },
      {
@@ -11507,14 +11507,14 @@
    },
    {
     "h": [
-     "スパムアップデートの影響を受けない実践方法",
-     "Practices to avoid spam update impact"
+     "スパムアップデートのリスクを減らす実践方法",
+     "Practices to reduce spam update risk"
     ],
     "b": [
      {
       "p": [
-       "正しいSEO実践をしているサイトは、スパムアップデートの影響を受けません。以下の原則を守りましょう。",
-       "Sites following proper SEO practices won't be affected by spam updates. Follow these principles:"
+       "正しいSEO実践をしているサイトほど、スパム判定のリスクは下がります。影響を受けない保証ではありませんが、次の原則を守ることでリスクを抑えられます。",
+       "Sites following proper SEO practices generally carry lower risk of being flagged. It's not a guarantee against impact, but following these principles helps reduce the risk."
       ]
      },
      {
@@ -11575,8 +11575,8 @@
      "What's the difference between spam updates and core updates?"
     ],
     [
-     "スパムアップデートは事前通知なしで実施され、スパムサイトのみを対象とします。コアアップデートは事前に告知され、すべてのサイトの品質を評価します。正しいSEO実践をしているサイトは、スパムアップデートで順位が下がることはありません。",
-     "Spam updates launch without advance notice and target only spam sites. Core updates are announced beforehand and evaluate quality across all sites. Sites following proper SEO won't see ranking drops from spam updates."
+     "スパムアップデートは事前通知なしで実施され、スパムサイトを対象とします。コアアップデートは事前に告知され、すべてのサイトの品質を評価します。正しいSEO実践をしているサイトは順位低下のリスクが低いですが、影響を受けない保証ではありません。",
+     "Spam updates launch without advance notice and target spam sites. Core updates are announced beforehand and evaluate quality across all sites. Sites following proper SEO carry lower risk of ranking drops, but there's no guarantee against impact."
     ]
    ],
    [
@@ -11595,8 +11595,8 @@
      "Are beginner bloggers with little income also targeted?"
     ],
     [
-     "はい。Googleは収入額ではなく、コンテンツの品質と作成方法を評価します。収入が少なくても、正しい方法で記事を作っていれば問題ありません。逆に、収入が多くても、スパム的な方法を使えば影響を受けます。",
-     "Yes. Google evaluates content quality and creation methods, not income. Even with low income, proper article creation poses no problem. Conversely, even high-earning sites using spam methods will be affected."
+     "はい。Googleは収入額ではなく、コンテンツの品質と作成方法を評価します。収入が少なくても、正しい方法で記事を作っていればリスクは低くなります。逆に、収入が多くても、スパム的な方法を使えば影響を受けるリスクがあります。",
+     "Yes. Google evaluates content quality and creation methods, not income. Even with low income, building articles properly keeps the risk low. Conversely, even high-earning sites using spam methods carry that risk."
     ]
    ],
    [
@@ -11615,23 +11615,23 @@
      "Will spam updates continue at the same pace in 2027?"
     ],
     [
-     "はい。AI生成スパムが継続する限り、高頻度なスパムアップデート（2-3ヶ月ごと）が続く見込みです。正しい実践をしているサイトは心配する必要はありません。",
-     "Yes. As long as AI-generated spam persists, high-frequency spam updates (every 2-3 months) are expected to continue. Sites following proper practices need not worry."
+     "はい。AI生成コンテンツやスパムの増加が続く限り、高頻度なスパムアップデート（2-3ヶ月ごと）が続く見込みです。正しい実践をしているサイトはリスクが低いですが、心配不要と言い切れるわけではありません。",
+     "Yes. As long as AI-generated content and spam keep increasing, high-frequency spam updates (every 2-3 months) are expected to continue. Sites following proper practices carry lower risk, but that's not the same as having nothing to worry about."
     ]
    ]
   ],
   "matome": [
    [
-    "2026年12月のスパムアップデートは、AI生成スパムと大量発行サイトを対象とした今年5回目の更新です。",
-    "The December 2026 spam update, the fifth this year, targets AI-generated spam and mass-produced sites."
+    "2026年12月のスパムアップデートは今年5回目で、Googleは「通常のスパムアップデート」と説明しています。",
+    "The December 2026 spam update is the fifth this year; Google describes it as a regular spam update."
    ],
    [
     "旅行ブログで避けるべきは、AI記事の量産、他ブログのリライト、キーワード詰め込み、低品質な翻訳、自動生成メタデータの5つです。",
     "Travel blogs should avoid five practices: mass AI articles, rewritten content, keyword stuffing, low-quality translation, and auto-generated metadata."
    ],
    [
-    "正しいSEO実践（独自性、人間による確認、段階的公開、公式情報リンク）をしているサイトは影響を受けません。",
-    "Sites following proper SEO practices (originality, human review, gradual publishing, official source links) won't be affected."
+    "正しいSEO実践（独自性、人間による確認、段階的公開、公式情報リンク）は、スパム判定のリスクを下げますが、影響を受けない保証ではありません。",
+    "Proper SEO practices (originality, human review, gradual publishing, official source links) lower the risk of being flagged, but aren't a guarantee against impact."
    ]
   ],
   "sources": [
@@ -11653,6 +11653,17 @@
     "internal_note": {
      "ja": "December 2026スパムアップデートに関する初版。suzspamから基本情報、JAO 2025から小規模ブロガーのリスク文脈。具体的な旅行ブログの落とし穴5つを提示。Manual Actions確認手順を追加。",
      "en": "First version on December 2026 spam update. Basic info from suzspam, small blogger risk context from JAO 2025. Five specific pitfalls for travel blogs. Added Manual Actions check procedure."
+    }
+   },
+   {
+    "date": "2026-12-23",
+    "public": {
+     "ja": "出典に合わせて、対象と影響に関する記述を修正",
+     "en": "Corrected the statements on scope and impact to match the source"
+    },
+    "internal_note": {
+     "ja": "初版は①今回のアップデートが『AI生成スパムと大量発行サイトを対象』としていたが、suzspamが引用するGoogleの説明は『通常のスパムアップデート』（全言語・全地域）で、『特定のスパムをターゲットにしたわけではない』は著者（鈴木氏）の見解。出典と矛盾していたため修正。②『正しいSEO実践をしているサイトは影響を受けません』という断定（answer_first、本文、FAQ×3、matome）は、出典では著者個人の見解（保証ではない）だったため、『リスクは下がるが保証ではない』という表現に統一。該当箇所（answer_first、セクション1見出し/本文、セクション5見出し/本文、FAQ3問、matome 2点）を修正。数値・リンク・記事構成は変更なし。",
+     "en": "The first version said this update 'targeted AI-generated spam and mass-produced sites,' but suzspam quotes Google calling it a regular spam update (all languages and regions), and its author (Suzuki) adds that it did not target any particular kind of spam — corrected. It also stated as flat fact that 'sites with proper SEO won't be affected' (answer_first, body, 3 FAQ answers, matome), but the source only offers that as the author's personal, unguaranteed opinion — reworded throughout to 'lowers risk, not a guarantee'. Numbers, links, and article structure unchanged."
     }
    }
   ],
