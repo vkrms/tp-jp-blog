@@ -741,6 +741,36 @@
    "type": "news"
   },
   {
+   "id": "suzadobe",
+   "name": {
+    "ja": "鈴木謙一「AI経由の流入は訪問あたり売上が83%、コンバージョン率が90%高い。米小売サイトで広がるAI以外の流入との差」",
+    "en": "Kenichi Suzuki: AI-driven traffic generates 83% higher revenue per visit and 90% better conversion"
+   },
+   "url": "https://www.suzukikenichi.com/blog/ai-traffic-generates-83-more-revenue-per-visit-and-converts-90-better-than-non-ai-traffic-on-u-s-retail-sites-and-the-gap-is-widening/",
+   "published": "2026-12-22",
+   "type": "seo"
+  },
+  {
+   "id": "suzcomm",
+   "name": {
+    "ja": "鈴木謙一「AI検索で最も重要なのは『コモディティではないコンテンツ』、Googleのサリバン氏が語るローカル検索とAI」",
+    "en": "Kenichi Suzuki: Non-commodity content matters most in AI search, says Google's Danny Sullivan"
+   },
+   "url": "https://www.suzukikenichi.com/blog/non-commodity-content-matters-most-in-ai-search-googles-danny-sullivan-on-local-search-and-ai/",
+   "published": "2026-12-23",
+   "type": "seo"
+  },
+  {
+   "id": "suzllms",
+   "name": {
+    "ja": "鈴木謙一「Google Cloudがllms.txtとMarkdownを推奨、Google検索チームの『不要』と矛盾するのか？」",
+    "en": "Kenichi Suzuki: Google Cloud advocates llms.txt and Markdown"
+   },
+   "url": "https://www.suzukikenichi.com/blog/google-cloud-recommends-llms-txt-and-markdown-does-it-contradict-google-search-saying-theyre-unnecessary/",
+   "published": "2026-12-21",
+   "type": "seo"
+  },
+  {
    "id": "suzjan27",
    "name": {
     "ja": "鈴木謙一「Google、2027年1月のコアアップデートを事前告知。初の3か月連続リリース」",
