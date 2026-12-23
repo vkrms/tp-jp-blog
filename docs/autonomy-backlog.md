@@ -1,5 +1,7 @@
 # Autonomy backlog — done and intended
 
+Planning spec for the remaining work (including the new owner inputs of 2026-12-23): `docs/spec-autonomy.md`.
+
 Decision 2026-12-22: the pipeline is not autonomous enough — in the previous ~7 workdays the writer needed
 manual rescue on 12-16 (stall → backfill), 12-17 (absolute-path permission → missed), 12-21 (wrong schema →
 deploy broke → repair) and 12-22 (`point` blocks + a number error → gate reject → salvage). Only 12-18 went
