@@ -5,6 +5,7 @@
 import fs from 'node:fs';
 import { execFileSync, spawnSync } from 'node:child_process';
 import { parsePolicy, preCheck, postCheck } from './lib/agent-gate.mjs';
+import { pickBrief, checkBrief, affiliateShortage, jstToday } from './lib/writer-brief.mjs';
 
 const ROOT = new URL('../', import.meta.url);
 const read = (p) => fs.readFileSync(new URL(p, ROOT), 'utf8');
@@ -22,6 +23,7 @@ const output = (pairs) => {
   if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, Object.entries(pairs).map(([k, v]) => `${k}=${v}\n`).join(''));
 };
 const policy = parsePolicy(read('content/policy.yaml'));
+const date = process.env.AGENT_PUBLISH_DATE || jstToday();
 let articles = null;
 let articlesError = '';
 try { articles = JSON.parse(read('content/articles.json')); } catch (e) { articlesError = e.message; }
@@ -29,7 +31,9 @@ if (mode === 'pre' && !articles) { console.error(`content/articles.json не р�
 
 if (mode === 'pre') {
   const queue = JSON.parse(read('content/queue.json')).queue;
-  const r = preCheck({ task, policy, articles, queue });
+  const ctx = { policy, articles, queue, date };
+  let r = preCheck({ task, policy, articles, queue, affiliateShortage: affiliateShortage(ctx) });
+  if (r.run && task === 'writer' && !pickBrief(ctx).primary) r = { run: false, reason: 'по всем доступным темам уже есть статьи' };
   console.log(r.run ? `pre-check: ok (${task})` : `pre-check: skip — ${r.reason}`);
   output({ run: r.run, reason: r.reason ?? '' });
   process.exit(0);
@@ -52,13 +56,24 @@ try { tpCheck = JSON.parse(read('agent-out/travelpayouts.json')); } catch { /* �
 let overlapCheck = null;
 try { overlapCheck = JSON.parse(read('agent-out/overlap.json')); } catch { /* проверка пересечения тем не запускалась */ }
 
+let briefCheck = null;
+const known = new Set(baseArticles.map((a) => a.slug));
+const addedSlugs = (articles ?? []).map((a) => a.slug).filter((s) => !known.has(s));
+if (task === 'writer' && addedSlugs.length === 1) {
+  try {
+    const baseQueue = JSON.parse(git('show', `${base}:content/queue.json`)).queue;
+    const brief = pickBrief({ policy, queue: baseQueue, articles: baseArticles, date });
+    briefCheck = checkBrief({ brief, baseQueue, newQueue: JSON.parse(read('content/queue.json')).queue, slug: addedSlugs[0], mode: policy.affiliate_quota.mode });
+  } catch (e) { briefCheck = { holds: [`сверка с заданием не выполнена: ${e.message.slice(0, 120)}`], notes: [] }; }
+}
+
 // Сломанный JSON (агент испортил файл и ремонт не помог) — это отказ, а не падение скрипта.
 const brokenJson = ['content/articles.json', 'content/queue.json', 'content/sources.json', 'content/glossary.json']
   .filter((f) => changedFiles.includes(f))
   .filter((f) => { try { JSON.parse(read(f)); return false; } catch { return true; } });
 const r = brokenJson.length
   ? { decision: 'reject', reasons: brokenJson.map((f) => `${f}: не разбирается как JSON (см. agent-out/repairs.md)`), summary: {} }
-  : postCheck({ task, slug: arg('slug'), policy, baseArticles, newArticles: articles, changedFiles, untrackedFiles, validatorOk: validator.status === 0, report, numberCheck, topicCheck, tpCheck, overlapCheck, publishDate: process.env.AGENT_PUBLISH_DATE ?? '' });
+  : postCheck({ task, slug: arg('slug'), policy, baseArticles, newArticles: articles, changedFiles, untrackedFiles, validatorOk: validator.status === 0, report, numberCheck, topicCheck, tpCheck, overlapCheck, briefCheck, publishDate: process.env.AGENT_PUBLISH_DATE ?? '' });
 
 const md = [
   `### Gate: **${r.decision}**`,

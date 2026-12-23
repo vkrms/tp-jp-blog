@@ -76,6 +76,13 @@ jobs:
         if: steps.pre.outputs.run == 'true'
         run: node tools/repair-json.mjs --base "$(git rev-parse HEAD)" || echo "::warning::JSON still broken after repair; the gate will reject"
 
+      # The queue row of the new article is marked by code (status, published_slug, kind): the quota counts on it.
+      - name: Mark the briefed topic as published
+        if: steps.pre.outputs.run == 'true' && inputs.task == 'writer'
+        env:
+          AGENT_PUBLISH_DATE: ${{ inputs.publish_date }}
+        run: node tools/writer-brief.mjs finalize --base "$(git rev-parse HEAD)" || echo "::warning::queue not finalized; the gate decides"
+
       - name: Verify changed figures against sources
         if: steps.pre.outputs.run == 'true'
         env:

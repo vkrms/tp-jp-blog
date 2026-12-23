@@ -809,6 +809,28 @@
    "url": "https://www.traicy.com/posts/20261219398103/",
    "published": "2026-12-19",
    "type": "news"
+  },
+  {
+   "id": "tpblog",
+   "name": {
+    "ja": "Travelpayouts公式ブログ",
+    "en": "Travelpayouts official blog"
+   },
+   "url": "https://www.travelpayouts.com/blog/",
+   "published": null,
+   "type": "platform",
+   "note": "В тексте помечать 公式サイト記載 (EN: stated on the official website). Ссылаться на конкретную статью, не на главную; для цифр — первоисточник. Кейсы партнёров, советы для тревел-блогеров, SEO. Утверждения о самой компании Travelpayouts из блога не считаются одобренными (agents/rules.md → «О Travelpayouts»)."
+  },
+  {
+   "id": "tphelp",
+   "name": {
+    "ja": "Travelpayoutsヘルプセンター",
+    "en": "Travelpayouts Help Center"
+   },
+   "url": "https://support.travelpayouts.com/hc/en-us",
+   "published": null,
+   "type": "platform",
+   "note": "В тексте помечать 公式サイト記載 (EN: stated on the official website). Ссылаться на конкретную статью, не на главную; для цифр — первоисточник. Есть только на английском и русском. Страницы /hc/ для WebFetch закрыты (403), читать через публичный API: поиск https://support.travelpayouts.com/api/v2/help_center/articles/search.json?locale=en-us&per_page=5&query=СЛОВА, статья https://support.travelpayouts.com/api/v2/help_center/en-us/articles/ID.json. В тексте ссылка на html_url, не на API. Условия выплат, минимумы и правила размещения — исключённая тема; правила акций и конкурсов — не источник."
   }
  ]
 }
