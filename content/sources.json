@@ -831,6 +831,36 @@
    "type": "news"
   },
   {
+   "id": "gshelpful",
+   "name": {
+    "ja": "Google検索セントラル「有用で信頼性の高い、ユーザー第一のコンテンツの作成」",
+    "en": "Google Search Central: creating helpful, reliable, people-first content"
+   },
+   "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+   "published": null,
+   "type": "platform"
+  },
+  {
+   "id": "gscore",
+   "name": {
+    "ja": "Google検索セントラル「コアアップデートとウェブサイト」",
+    "en": "Google Search Central: core updates and your website"
+   },
+   "url": "https://developers.google.com/search/docs/appearance/core-updates",
+   "published": null,
+   "type": "platform"
+  },
+  {
+   "id": "gsdrop",
+   "name": {
+    "ja": "Google検索セントラル「検索トラフィックの減少の調査」",
+    "en": "Google Search Central: debugging drops in Search traffic"
+   },
+   "url": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops",
+   "published": null,
+   "type": "platform"
+  },
+  {
    "id": "tpblog",
    "name": {
     "ja": "Travelpayouts公式ブログ",
