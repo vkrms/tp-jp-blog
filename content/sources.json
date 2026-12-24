@@ -791,6 +791,16 @@
    "type": "seo"
   },
   {
+   "id": "suz2027",
+   "name": {
+    "ja": "鈴木謙一「Google検索チームが語る2027年のSEO：独自コンテンツ、自社データ、AIエージェント対策」",
+    "en": "Kenichi Suzuki: Google Search team on SEO in 2027"
+   },
+   "url": "https://www.suzukikenichi.com/blog/google-search-team-on-seo-in-2027-original-content-your-own-data-and-preparing-for-ai-agents/",
+   "published": "2026-12-24",
+   "type": "seo"
+  },
+  {
    "id": "tr22",
    "name": {
     "ja": "TRAICY「トリニティ航空 トリどきセール」",
@@ -808,6 +818,16 @@
    },
    "url": "https://www.traicy.com/posts/20261219398103/",
    "published": "2026-12-19",
+   "type": "news"
+  },
+  {
+   "id": "tr24",
+   "name": {
+    "ja": "TRAICY「チェジュ航空 48時間限定セール」",
+    "en": "TRAICY: Jeju Air 48-hour limited sale"
+   },
+   "url": "https://www.traicy.com/posts/20261224401310/",
+   "published": "2026-12-23",
    "type": "news"
   },
   {

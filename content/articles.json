@@ -2291,8 +2291,8 @@
    "en": "Following travel sales"
   },
   "answer_first": {
-   "ja": "セール記事は、**セールの期間と旅行できる期間**をセットで書くと、読者の役に立ちます。期限が来たら更新するのが基本です。2026年12月20日時点では、トリニティ航空のトリどきセール（12/20-31、日韓線）、アイベックスエアラインズのタイムセール（12/18-24、国内線）、スターラックス航空のJXmas Sale（12/16-1/3、台湾・米国・欧州）など年末年始向けのセールが公開されています。",
-   "en": "For sale articles, give readers **the sale period and the travel period together**. Update the article once the sale ends. As of 20 December 2026, year-end sales are running, including Trinity Airlines' Tri-doki Sale (20–31 Dec, Japan-Korea routes), Ibex Airlines' Time Sale (18–24 Dec, domestic routes), and Starlux's JXmas Sale (16 Dec – 3 Jan, Taiwan/US/Europe)."
+   "ja": "セール記事は、**セールの期間と旅行できる期間**をセットで書くと、読者の役に立ちます。期限が来たら更新するのが基本です。2026年12月24日時点では、チェジュ航空48時間限定セール（12/23-25の09:59まで、福岡-釜山など）、トリニティ航空のトリどきセール（12/20-31、日韓線）、ジンエアーEarly Bird Sale（12/14-28、日韓線）など年末年始向けのセールが公開されています。",
+   "en": "For sale articles, give readers **the sale period and the travel period together**. Update the article once the sale ends. As of 24 December 2026, year-end sales are running, including Jeju Air's 48-hour limited sale (23-25 Dec until 09:59, Fukuoka-Busan etc.), Trinity Airlines' Tri-doki Sale (20–31 Dec, Japan-Korea routes), and Jin Air's Early Bird Sale (14-28 Dec, Japan-Korea routes)."
   },
   "sections": [
    {
@@ -2309,8 +2309,8 @@
      },
      {
       "p": [
-       "TRAICYが伝えた、12月のセールの例です。いずれも2026年12月20日に確認した内容で、**期限が過ぎると変わります**。",
-       "Examples reported by TRAICY in December, checked on 20 December 2026. **They change once they expire.**"
+       "TRAICYが伝えた、12月のセール の例です。いずれも2026年12月24日に確認した内容で、**期限が過ぎると変わります**。",
+       "Examples reported by TRAICY in December, checked on 24 December 2026. **They change once they expire.**"
       ]
      },
      {
@@ -2356,6 +2356,24 @@
        "rows": [
         [
          [
+          "[チェジュ航空「48時間限定セール」](https://www.traicy.com/posts/20261224401310/)",
+          "[Jeju Air “48-hour limited sale”](https://www.traicy.com/posts/20261224401310/)"
+         ],
+         [
+          "12/23〜12/25 09:59",
+          "23 Dec – 25 Dec 09:59"
+         ],
+         [
+          "2026/12/23〜2027/1/31",
+          "23 Dec 2026 – 31 Jan 2027"
+         ],
+         [
+          "福岡-釜山14,630円、静岡/仙台-ソウル/仁川15,850〜16,240円（片道、荷物15kg・燃油・空港税込み）",
+          "Fukuoka-Busan ¥14,630, Shizuoka/Sendai-Seoul/Incheon ¥15,850-16,240 (one way, includes 15kg baggage, fuel and airport fees)"
+         ]
+        ],
+        [
+         [
           "[トリニティ航空「トリどきセール」](https://www.traicy.com/posts/20261220398312/)",
           "[Trinity Airlines “Tri-doki Sale”](https://www.traicy.com/posts/20261220398312/)"
          ],
@@ -2374,8 +2392,8 @@
         ],
         [
          [
-          "[エアソウル×韓国観光公社「関西-ソウル割引キャンペーン」](https://www.traicy.com/posts/20261219398103/)",
-          "[Air Seoul x Korean Tourism “Kansai-Seoul discount campaign”](https://www.traicy.com/posts/20261219398103/)"
+          "[エアソウル×韓国観光公社「関西-ソウル割引キャンペーン」](https://www.traicy.com/posts/20261219398103/)（終了12/24）",
+          "[Air Seoul x Korean Tourism “Kansai-Seoul discount campaign”](https://www.traicy.com/posts/20261219398103/) (ended 24 Dec)"
          ],
          [
           "11/28 00:00〜12/24 23:59",
@@ -2392,8 +2410,8 @@
         ],
         [
          [
-          "[アイベックスエアラインズ「タイムセール」](https://www.traicy.com/posts/20261217396668/)",
-          "[Ibex Airlines “Time Sale”](https://www.traicy.com/posts/20261217396668/)"
+          "[アイベックスエアラインズ「タイムセール」](https://www.traicy.com/posts/20261217396668/)（終了12/24）",
+          "[Ibex Airlines “Time Sale”](https://www.traicy.com/posts/20261217396668/) (ended 24 Dec)"
          ],
          [
           "12/18〜12/24",
@@ -3620,6 +3638,7 @@
    "tr21",
    "tr22",
    "tr23",
+   "tr24",
    "a8yearend",
    "a8bf"
   ],
@@ -3628,7 +3647,7 @@
    "travel-blog-income",
    "seasonal-content-calendar"
   ],
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-24",
   "update_log": [
    {
     "date": "2026-11-09",
@@ -3782,6 +3801,17 @@
     "internal_note": {
      "ja": "終了: チェジュ航空（函館-ソウル/仁川、12/16-22）。予約期間が12/22終了。「終了12/22」を追記。agentによる自動更新。",
      "en": "Ended: Jeju Air (Hakodate-Seoul/Incheon, 16-22 Dec). Booking period ended 22 Dec. Marked with 'ended 22 Dec'. Automated update by agent."
+    }
+   },
+   {
+    "date": "2026-12-24",
+    "public": {
+     "ja": "セール情報を更新",
+     "en": "Updated sale information"
+    },
+    "internal_note": {
+     "ja": "新規追加: チェジュ航空（48時間限定セール、12/23-25 09:59、福岡-釜山など）。終了: アイベックスエアラインズ（タイムセール、12/18-24）、エアソウル×韓国観光公社（関西-ソウル割引、11/28-12/24）。答えの冒頭と確認日を12/24に更新。出典: TRAICY 2026-12-23（tr24）。agentによる自動更新。",
+     "en": "Added: Jeju Air (48-hour limited sale, 23-25 Dec 09:59, Fukuoka-Busan etc.). Ended: Ibex Airlines (Time Sale, 18-24 Dec), Air Seoul x Korean Tourism (Kansai-Seoul discount, 28 Nov-24 Dec). Updated answer_first and check date to 24 Dec. Sources: TRAICY 2026-12-23 (tr24). Automated update by agent."
     }
    }
   ],
