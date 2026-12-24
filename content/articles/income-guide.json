@@ -1,0 +1,258 @@
+{
+ "slug": "income-guide",
+ "category": "strategy",
+ "level": 0,
+ "read_minutes": 6,
+ "keyword": "アフィリエイト 収入 平均 目安",
+ "title": {
+  "ja": "アフィリエイトの収入の目安：調査データと、自分の数字の見積もり方",
+  "en": "What affiliate income looks like: survey data and how to estimate your own numbers"
+ },
+ "eyebrow": {
+  "ja": "収入の目安",
+  "en": "Income benchmarks"
+ },
+ "answer_first": {
+  "ja": "[JAOの2025年調査](https://www.japan-affiliate.org/news/survey2025/)では、アフィリエイトで**月3万円以上**を得ている人は12.4%、**月1,000円未満**は52.5%でした。目安として見るときは、調査の対象と時期を必ず確認してください。",
+  "en": "In [JAO’s 2025 survey](https://www.japan-affiliate.org/news/survey2025/), **12.4%** of respondents earned **¥30,000 or more a month** and **52.5%** earned **under ¥1,000**. When using such figures, always check who was surveyed and when."
+ },
+ "sections": [
+  {
+   "h": [
+    "調査データで見る収入の分布",
+    "The income distribution in the survey"
+   ],
+   "b": [
+    {
+     "table": {
+      "head": [
+       [
+        "月の収益",
+        "Monthly earnings"
+       ],
+       [
+        "2021年",
+        "2021"
+       ],
+       [
+        "2023年",
+        "2023"
+       ],
+       [
+        "2025年",
+        "2025"
+       ]
+      ],
+      "rows": [
+       [
+        [
+         "3万円以上",
+         "¥30,000+"
+        ],
+        [
+         "8.7%",
+         "8.7%"
+        ],
+        [
+         "9.4%",
+         "9.4%"
+        ],
+        [
+         "12.4%",
+         "12.4%"
+        ]
+       ],
+       [
+        [
+         "1,000円未満",
+         "Under ¥1,000"
+        ],
+        [
+         "68.6%",
+         "68.6%"
+        ],
+        [
+         "66.2%",
+         "66.2%"
+        ],
+        [
+         "52.5%",
+         "52.5%"
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "p": [
+      "2025年の調査は、1,000人の回答（スクリーニング対象21,054人）で、2025年12月1〜4日に実施されました。調査は[JAO（日本アフィリエイト協議会）](https://www.japan-affiliate.org/news/survey2025/)によるものです。",
+      "The 2025 survey had 1,000 respondents (from 21,054 screened) and ran 1–4 December 2025. It was conducted for [JAO](https://www.japan-affiliate.org/news/survey2025/), the Japan Affiliate Council."
+     ]
+    },
+    {
+     "warn": [
+      [
+       "注意",
+       "Caution"
+      ],
+      [
+       "この数字は「回答者」の分布で、すべてのアフィリエイターの平均ではありません。収入を保証するものでもありません。",
+       "These figures describe survey respondents, not all affiliates, and do not promise any income."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "自分の収益を見積もる式",
+    "A simple formula for your own estimate"
+   ],
+   "b": [
+    {
+     "p": [
+      "収益は、おおまかに「**訪問数 × クリック率 × 成約率 × 1件あたりの報酬**」で考えられます。",
+      "Earnings can be roughly thought of as **visits × click rate × conversion rate × reward per sale**."
+     ]
+    },
+    {
+     "steps": [
+      [
+       "記事ごとの月間訪問数を、アクセス解析で確認する",
+       "Check monthly visits per article in your analytics"
+      ],
+      [
+       "リンクのクリック率を確認する",
+       "Check the link click rate"
+      ],
+      [
+       "成約率と報酬額を、ASPの管理画面で確認する",
+       "Check conversion rate and reward in your ASP dashboard"
+      ],
+      [
+       "1つずつ変えて、数字がどう動くか見る",
+       "Change one factor at a time and watch the numbers"
+      ]
+     ]
+    },
+    {
+     "point": [
+      [
+       "ポイント",
+       "Key point"
+      ],
+      [
+       "数字を伸ばせるのは、多くの場合「訪問数」か「クリック率」です。報酬額は案件で決まります。",
+       "Usually it is visits or click rate you can improve; the reward amount is set by the programme."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "「稼げない」と感じたときに見る順番",
+    "What to check when it feels like it is not working"
+   ],
+   "b": [
+    {
+     "list": [
+      [
+       "記事に、そもそも読者が来ているか",
+       "Are readers reaching the article at all?"
+      ],
+      [
+       "読者の検索意図と、記事の内容が合っているか",
+       "Does the content match what readers searched for?"
+      ],
+      [
+       "リンクが、読者の迷わない位置にあるか",
+       "Is the link where readers can find it easily?"
+      ],
+      [
+       "案件が、読者のジャンルに合っているか",
+       "Does the programme fit the readers’ topic?"
+      ]
+     ]
+    },
+    {
+     "p": [
+      "詳しくは「アフィリエイトは稼げない？」の記事もご覧ください。",
+      "See also the article “Is affiliate marketing not profitable?”"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  [
+   [
+    "初心者の平均収入はいくらですか？",
+    "What is a beginner’s average income?"
+   ],
+   [
+    "この調査は初心者だけの平均を示していません。分布（上の表）を目安にしてください。",
+    "The survey does not give a beginners-only average; use the distribution above as a guide."
+   ]
+  ],
+  [
+   [
+    "数字はどのくらいの頻度で変わりますか？",
+    "How often do the numbers change?"
+   ],
+   [
+    "JAOの調査は年1回です。新しい調査が出たら更新します。",
+    "JAO’s survey is yearly. This article is updated when a new one appears."
+   ]
+  ]
+ ],
+ "matome": [
+  [
+   "JAO調査：月3万円以上は12.4%、1,000円未満は52.5%（2025年）。",
+   "JAO: 12.4% at ¥30,000+, 52.5% under ¥1,000 (2025)."
+  ],
+  [
+   "調査の数字は、平均でも保証でもない。",
+   "Survey figures are neither an average nor a promise."
+  ],
+  [
+   "収益は、訪問数・クリック率・成約率・報酬で見積もる。",
+   "Estimate with visits, click rate, conversion rate and reward."
+  ]
+ ],
+ "sources": [
+  "jao25"
+ ],
+ "related": [
+  "earn-or-not",
+  "travel-blog-income",
+  "start-guide"
+ ],
+ "updated_at": "2026-12-05",
+ "update_log": [
+  {
+   "date": "2026-11-09",
+   "public": {
+    "ja": "初版を公開",
+    "en": "First published"
+   },
+   "internal_note": {
+    "ja": "初版を作成。JAO 2025年調査（既存記事と同じ出典）にもとづく。",
+    "en": "First version based on the JAO 2025 survey (same source as the existing article)."
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "public": {
+    "ja": "出典リンクを追加",
+    "en": "Added source links"
+   },
+   "internal_note": {
+    "ja": "JAO調査へのリンクを追加（answer_first、本文）。",
+    "en": "Added links to JAO survey (answer_first, body)."
+   }
+  }
+ ],
+ "review_status": "draft",
+ "icon": "chart"
+}

@@ -20,6 +20,17 @@ class ContentFiles
         return json_decode(file_get_contents($this->file($file)), true, flags: JSON_THROW_ON_ERROR);
     }
 
+    /** Every *.json file of a folder, in file-name order (content/articles/<slug>.json). */
+    public function jsonDir(string $dir): array
+    {
+        $files = glob(rtrim($this->path, '/')."/{$dir}/*.json");
+        if (! $files) {
+            throw new RuntimeException("no content files in: {$this->path}/{$dir}");
+        }
+
+        return array_map(fn ($f) => $this->json("{$dir}/".basename($f)), $files);
+    }
+
     public function yaml(string $file): array
     {
         return Yaml::parseFile($this->file($file));

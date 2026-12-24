@@ -4,6 +4,7 @@
 // Пишет решение в $GITHUB_OUTPUT (если есть) и в agent-out/gate.md; код выхода 0, кроме сбоев самого скрипта.
 import fs from 'node:fs';
 import { execFileSync, spawnSync } from 'node:child_process';
+import { ARTICLES_DIR, loadArticles, loadArticlesAt } from './lib/articles.mjs';
 import { parsePolicy, preCheck, postCheck } from './lib/agent-gate.mjs';
 import { pickBrief, checkBrief, affiliateShortage, jstToday } from './lib/writer-brief.mjs';
 
@@ -26,8 +27,8 @@ const policy = parsePolicy(read('content/policy.yaml'));
 const date = process.env.AGENT_PUBLISH_DATE || jstToday();
 let articles = null;
 let articlesError = '';
-try { articles = JSON.parse(read('content/articles.json')); } catch (e) { articlesError = e.message; }
-if (mode === 'pre' && !articles) { console.error(`content/articles.json не разбирается: ${articlesError}`); process.exit(1); }
+try { articles = loadArticles(); } catch (e) { articlesError = e.message; }
+if (mode === 'pre' && !articles) { console.error(`статьи не разбираются: ${articlesError}`); process.exit(1); }
 
 if (mode === 'pre') {
   const queue = JSON.parse(read('content/queue.json')).queue;
@@ -43,7 +44,7 @@ if (mode === 'pre') {
 const base = arg('base') || git('rev-parse', 'HEAD').trim();
 const untrackedFiles = git('ls-files', '--others', '--exclude-standard').split('\n').filter(Boolean);
 const changedFiles = [...new Set([...git('diff', '--name-only', base).split('\n'), ...untrackedFiles].filter(Boolean))];
-const baseArticles = JSON.parse(git('show', `${base}:content/articles.json`));
+const baseArticles = loadArticlesAt(base);
 const validator = spawnSync('node', ['tools/validate.mjs'], { cwd: ROOT, encoding: 'utf8' });
 let report = null;
 try { report = JSON.parse(read('agent-out/report.json')); } catch { /* нет отчёта → hold */ }
@@ -81,8 +82,9 @@ if (task === 'writer' && addedSlugs.length === 1) {
 }
 
 // Сломанный JSON (агент испортил файл и ремонт не помог) — это отказ, а не падение скрипта.
-const brokenJson = ['content/articles.json', 'content/queue.json', 'content/sources.json', 'content/glossary.json']
-  .filter((f) => changedFiles.includes(f))
+const brokenJson = changedFiles
+  .filter((f) => ['content/queue.json', 'content/sources.json', 'content/glossary.json'].includes(f)
+    || (f.startsWith(`${ARTICLES_DIR}/`) && f.endsWith('.json') && fs.existsSync(new URL(f, ROOT)))) // удалённую статью отклонит postCheck
   .filter((f) => { try { JSON.parse(read(f)); return false; } catch { return true; } });
 const r = brokenJson.length
   ? { decision: 'reject', reasons: brokenJson.map((f) => `${f}: не разбирается как JSON (см. agent-out/repairs.md)`), summary: {} }

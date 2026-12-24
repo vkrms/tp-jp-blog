@@ -1,0 +1,473 @@
+{
+ "slug": "earn-or-not",
+ "category": "strategy",
+ "level": 0,
+ "read_minutes": 6,
+ "keyword": "アフィリエイト 稼げない / 稼げる / やめとけ",
+ "title": {
+  "ja": "アフィリエイトは稼げない？そう言われる理由と、続けている人の共通点",
+  "en": "Is affiliate marketing a dead end? Why people say so, and what keeps people going"
+ },
+ "eyebrow": {
+  "ja": "稼げない？",
+  "en": "A dead end?"
+ },
+ "answer_first": {
+  "ja": "[JAOの2025年調査](https://www.japan-affiliate.org/news/survey2025/)では、アフィリエイトで**月3万円以上**を得ている人は12.4%、**月1,000円未満**の人は52.5%でした。「稼げない」という声が多い背景は数字にも表れていますが、調査は、時間と手間をかけて運営している人ほど収入が高い傾向にあるとも伝えています。",
+  "en": "In the [JAO 2025 survey](https://www.japan-affiliate.org/news/survey2025/), **12.4%** of site owners earned **¥30,000 or more a month** and **52.5%** earned **under ¥1,000**. The numbers reflect why many say “you can’t earn”, but the survey also reports that people who put in more time and effort tend to earn more."
+ },
+ "sections": [
+  {
+   "h": [
+    "調査で見る：アフィリエイトの収入の実態",
+    "What the survey says about income"
+   ],
+   "b": [
+    {
+     "p": [
+      "[JAO](https://www.japan-affiliate.org/news/survey2025/)は、クロス・マーケティングに調査を委託し、2025年12月1日〜4日に調査しました。サイトやブログにアフィリエイト広告を載せている人のうち、スクリーニングの21,054人から、有効回答1,000人を集めた調査です。",
+      "The [JAO](https://www.japan-affiliate.org/news/survey2025/) commissioned Cross Marketing and ran the survey on 1–4 December 2025: 1,000 valid answers from site owners who run affiliate ads, drawn from 21,054 screened respondents."
+     ]
+    },
+    {
+     "table": {
+      "head": [
+       [
+        "項目",
+        "Item"
+       ],
+       [
+        "2013年",
+        "2013"
+       ],
+       [
+        "2021年",
+        "2021"
+       ],
+       [
+        "2023年",
+        "2023"
+       ],
+       [
+        "2025年",
+        "2025"
+       ]
+      ],
+      "rows": [
+       [
+        [
+         "月3万円以上",
+         "¥30,000+ per month"
+        ],
+        [
+         "2.4%",
+         "2.4%"
+        ],
+        [
+         "8.7%",
+         "8.7%"
+        ],
+        [
+         "9.4%",
+         "9.4%"
+        ],
+        [
+         "12.4%",
+         "12.4%"
+        ]
+       ],
+       [
+        [
+         "月1,000円未満",
+         "Under ¥1,000 per month"
+        ],
+        [
+         "—",
+         "—"
+        ],
+        [
+         "68.6%",
+         "68.6%"
+        ],
+        [
+         "66.2%",
+         "66.2%"
+        ],
+        [
+         "52.5%",
+         "52.5%"
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "point": [
+      [
+       "ポイント",
+       "Key point"
+      ],
+      [
+       "月3万円以上の人の割合は、2013年の2.4%から**5倍以上**に増えました（JAOの表現）。月1,000円未満の人は、2023年より13.7ポイント減っています。",
+       "The share earning ¥30,000 or more a month has grown **more than five times** since 2013 (the JAO’s wording). The share under ¥1,000 is 13.7 points lower than in 2023."
+      ]
+     ]
+    },
+    {
+     "p": [
+      "そのほか、運営歴が5年以上の人は32.0%、1人あたりの運営サイト数は平均2.4でした。",
+      "Also, 32.0% have run their sites for five years or more, and the average is 2.4 sites per person."
+     ]
+    },
+    {
+     "warn": [
+      [
+       "注意",
+       "Caution"
+      ],
+      [
+       "これは「サイト運営者」への調査で、収入を保証するものではありません。年齢、職業、媒体、ジャンルなどの詳しい内訳は、JAO会員向けの報告書にあり、ここでは使っていません。",
+       "This is a survey of site owners and no guarantee of income. Breakdowns by age, occupation, channel and genre are in the members-only report and are not used here."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "なぜ「稼げない」と検索されるのか",
+    "Why people search for “can’t earn”"
+   ],
+   "b": [
+    {
+     "p": [
+      "始めたものの成果が出ず、やめてしまう人は少なくありません。そうした声が多いため、検索でも否定的な言葉が目立ちます。ただし、理由を分けて見ると、対策できるものがほとんどです。",
+      "Many people start, see no results and quit, so negative wording is common in search. But when you separate the reasons, most can be addressed."
+     ]
+    },
+    {
+     "table": {
+      "head": [
+       [
+        "よくある理由",
+        "Common reason"
+       ],
+       [
+        "起きていること",
+        "What happens"
+       ],
+       [
+        "見直し方",
+        "How to fix it"
+       ]
+      ],
+      "rows": [
+       [
+        [
+         "記事が読者の疑問とずれている",
+         "Articles miss readers’ questions"
+        ],
+        [
+         "検索されない、読まれても離脱される",
+         "Not found, or readers leave"
+        ],
+        [
+         "検索結果の上位記事を読み、足りない情報を探す",
+         "Read the top results and find what is missing"
+        ]
+       ],
+       [
+        [
+         "更新が続かない",
+         "Updates stop"
+        ],
+        [
+         "記事が増えず、評価が育たない",
+         "Too few articles to build trust"
+        ],
+        [
+         "1週間に書ける量を決めて、小さく続ける",
+         "Set a weekly amount you can sustain"
+        ]
+       ],
+       [
+        [
+         "ジャンルが合っていない",
+         "Wrong topic"
+        ],
+        [
+         "書くこと自体が苦しくなる",
+         "Writing becomes a chore"
+        ],
+        [
+         "好き・詳しい・需要の3つで選び直す",
+         "Re-pick using interest, expertise and demand"
+        ]
+       ],
+       [
+        [
+         "成果が出る前にやめる",
+         "Quitting too early"
+        ],
+        [
+         "検索経由の評価は時間がかかる",
+         "Search trust takes time"
+        ],
+        [
+         "数ヶ月単位で数字を見る",
+         "Review over months, not days"
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": [
+    "成果が出るまでの時間",
+    "How long results take"
+   ],
+   "b": [
+    {
+     "p": [
+      "検索から読まれる記事は、公開してすぐには評価されません。短期間の収益だけで判断せず、記事ごとの表示回数とクリックを見て改善していきます。",
+      "An article found through search is not rewarded the moment it is published. Instead of judging by short-term income, review impressions and clicks per article and improve from there."
+     ]
+    },
+    {
+     "point": [
+      [
+       "ポイント",
+       "Key point"
+      ],
+      [
+       "収益の前に、まず「表示回数」と「クリック」を見ます。収益は、その結果として後からついてきます。",
+       "Look at impressions and clicks before income. Income follows as a result."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "続けている人がしていること",
+    "What people who continue do"
+   ],
+   "b": [
+    {
+     "list": [
+      [
+       "読者の質問に、具体的に答えている",
+       "They answer readers’ questions specifically"
+      ],
+      [
+       "自分の体験を入れて、ほかの記事との違いを出している",
+       "They add personal experience to stand out"
+      ],
+      [
+       "公開後も、数字を見て記事を書き直している",
+       "They rewrite articles after publishing, guided by numbers"
+      ],
+      [
+       "複数のことを一度に始めず、1つずつ試している",
+       "They test one thing at a time"
+      ]
+     ]
+    },
+    {
+     "p": [
+      "最初の記事で成果が出ないのは、ごく普通のことです。**書き直せる前提で、まず公開する**ほうが前に進めます。",
+      "It is completely normal for the first article to bring no results. **Publish with the expectation of rewriting** and you move forward faster."
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "数字で振り返る：見る指標",
+    "Reviewing by numbers: what to look at"
+   ],
+   "b": [
+    {
+     "table": {
+      "head": [
+       [
+        "指標",
+        "Metric"
+       ],
+       [
+        "意味",
+        "Meaning"
+       ],
+       [
+        "低いときに疑うこと",
+        "If it is low"
+       ]
+      ],
+      "rows": [
+       [
+        [
+         "表示回数",
+         "Impressions"
+        ],
+        [
+         "検索結果に表示された回数",
+         "How often the page appeared in search"
+        ],
+        [
+         "キーワードや記事のテーマが合っていない",
+         "Keyword or topic mismatch"
+        ]
+       ],
+       [
+        [
+         "クリック率",
+         "Click-through rate"
+        ],
+        [
+         "表示された中で、クリックされた割合",
+         "Share of impressions that were clicked"
+        ],
+        [
+         "タイトルや説明文が魅力的でない",
+         "Title or description is unappealing"
+        ]
+       ],
+       [
+        [
+         "リンクのクリック",
+         "Link clicks"
+        ],
+        [
+         "記事内のリンクが押された回数",
+         "How often your in-article link was pressed"
+        ],
+        [
+         "リンクの位置や、前後の説明が弱い",
+         "Weak link placement or lead-in"
+        ]
+       ],
+       [
+        [
+         "成果",
+         "Results"
+        ],
+        [
+         "購入や登録など",
+         "Purchases or sign-ups"
+        ],
+        [
+         "紹介する商品と読者の目的が合っていない",
+         "Product and reader intent do not match"
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": [
+    "立ち止まって見直すタイミング",
+    "When to pause and rethink"
+   ],
+   "b": [
+    {
+     "warn": [
+      [
+       "注意",
+       "Caution"
+      ],
+      [
+       "広告費の持ち出しが続く場合や、本業や生活に支障が出ている場合は、いったん立ち止まって方法を見直してください。無理に続ける必要はありません。",
+       "If ad costs keep exceeding income or it is affecting your job or daily life, pause and rethink. There is no need to push through."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  [
+   [
+    "アフィリエイトは本当に稼げますか？",
+    "Can you really earn with affiliate marketing?"
+   ],
+   [
+    "[JAOの2025年調査](https://www.japan-affiliate.org/news/survey2025/)では、月3万円以上の人は12.4%、月1,000円未満は52.5%でした。稼いでいる人はいますが、誰でも簡単に稼げるわけではありません。",
+    "In the [JAO 2025 survey](https://www.japan-affiliate.org/news/survey2025/), 12.4% earned ¥30,000 or more a month and 52.5% under ¥1,000. Some people do earn, but it is not easy for everyone."
+   ]
+  ],
+  [
+   [
+    "どのくらい続ければ成果が見えますか？",
+    "How long until I see results?"
+   ],
+   [
+    "一概には言えません。数ヶ月単位で、表示回数やクリックの変化を見ることをおすすめします。",
+    "It varies. Watch the change in impressions and clicks over a few months."
+   ]
+  ],
+  [
+   [
+    "「やめとけ」と言われるのはなぜですか？",
+    "Why do people say “don’t do it”?"
+   ],
+   [
+    "成果が出る前にやめた人の声が多いことと、誇大な宣伝への警戒が背景にあります。冷静に条件を確認することが大切です。",
+    "Partly because many people quit before results, and partly wariness about exaggerated promotion. Check the conditions calmly."
+   ]
+  ]
+ ],
+ "matome": [
+  [
+   "数字で見ると、約半数は月1,000円未満。ただし、月3万円以上の人は増えている。",
+   "About half earn under ¥1,000, but the share earning ¥30,000 or more is growing."
+  ],
+  [
+   "時間と手間をかけて運営している人ほど、収入が高い傾向がある。",
+   "People who put in more time and effort tend to earn more."
+  ],
+  [
+   "最初は表示回数とクリックを見て、書き直しながら続ける。",
+   "At first watch impressions and clicks, and keep rewriting."
+  ]
+ ],
+ "sources": [
+  "jao25"
+ ],
+ "related": [
+  "pick-niche",
+  "what-is-affiliate",
+  "blog-pv-guide",
+  "product-selection"
+ ],
+ "updated_at": "2026-12-05",
+ "update_log": [
+  {
+   "date": "2026-11-09",
+   "public": {
+    "ja": "初版を公開",
+    "en": "First published"
+   },
+   "internal_note": {
+    "ja": "JAO「アフィリエイト市場調査2025」の数字を追加し、冒頭と「よくある質問」を差し替え。",
+    "en": "Added figures from the JAO 2025 survey and rewrote the lead and FAQ."
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "public": {
+    "ja": "出典リンクを追加",
+    "en": "Added source links"
+   },
+   "internal_note": {
+    "ja": "JAO調査へのリンクを追加（answer_first、本文、FAQ）。jaoguideを削除（本文で未使用）。",
+    "en": "Added links to JAO survey (answer_first, body, FAQ). Removed jaoguide (not used in text)."
+   }
+  }
+ ],
+ "review_status": "draft",
+ "icon": "chart"
+}

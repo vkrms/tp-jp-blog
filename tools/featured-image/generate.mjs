@@ -5,6 +5,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { loadArticles } from '../lib/articles.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 // Ключ: env OPENROUTER_KEY (GitHub Actions) или .env (локально).
@@ -281,9 +282,8 @@ async function main() {
   const model = arg('model', 'google/gemini-3.1-flash-image');
   const outDir = resolve(ROOT, arg('out', 'out/featured'));
   const cats = JSON.parse(readFileSync(resolve(ROOT, 'content/categories.json'), 'utf8'));
-  const arts = JSON.parse(readFileSync(resolve(ROOT, 'content/articles.json'), 'utf8'));
-  const art = (Array.isArray(arts) ? arts : arts.articles).find((a) => a.slug === slug);
-  if (!art) throw new Error(`no article "${slug}" in content/articles.json`);
+  const art = loadArticles().find((a) => a.slug === slug);
+  if (!art) throw new Error(`no article "${slug}" in content/articles/`);
   if (!env.OPENROUTER_KEY) throw new Error('OPENROUTER_KEY is not set (env or .env)');
   const baseBrief = resolveBrief(slug, art);
   const brief = { ...baseBrief, scene: baseBrief.scene ?? pickScene(slug, baseBrief.biome, num('scene')) };

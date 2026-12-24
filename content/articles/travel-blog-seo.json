@@ -1,0 +1,306 @@
+{
+ "slug": "travel-blog-seo",
+ "category": "seo",
+ "level": 1,
+ "read_minutes": 7,
+ "keyword": "旅行ブログ SEO",
+ "title": {
+  "ja": "旅行ブログのSEO最適化：2026年のGoogleアルゴリズムと対策",
+  "en": "Travel blog SEO optimisation: 2026 Google algorithm and strategy"
+ },
+ "eyebrow": {
+  "ja": "旅行ブログ SEO",
+  "en": "Travel blog SEO"
+ },
+ "answer_first": {
+  "ja": "2026年のSEOは、AI時代の変化に適応することが重要です。Googleは**人間が確認した質の高いコンテンツ**を評価し、AI Overviewsへの表示がクリック率を2倍以上に引き上げます。旅行ブログでは、実体験・正確なデータ・信頼性の3つが検索順位を左右します。",
+  "en": "In 2026, SEO success depends on adapting to the AI era. Google rewards **human-reviewed, high-quality content**, and appearing in AI Overviews more than doubles click-through rates. For travel blogs, three factors drive rankings: first-hand experience, accurate data, and trustworthiness."
+ },
+ "sections": [
+  {
+   "h": [
+    "Googleアルゴリズムの変化：AI時代のSEO",
+    "Google algorithm shift: SEO in the AI era"
+   ],
+   "b": [
+    {
+     "p": [
+      "2026年、GoogleはAI Overviews（検索結果上部のAI要約）を本格展開しています。[検索行動調査](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/)によると、AI Overviewsに表示されたサイトのクリック率は**通常の検索結果の2倍以上**（約0.9%対0.4%）に達します。",
+      "In 2026, Google fully rolled out AI Overviews (AI summaries at the top of search results). [Search behaviour research](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/) shows that sites appearing in AI Overviews achieve **more than double the click-through rate** of regular results (around 0.9% vs 0.4%)."
+     ]
+    },
+    {
+     "p": [
+      "さらに、AI Overviewsに表示されると**通常のオーガニック検索結果のクリック率も約2.3%改善**する「ハロー効果」が確認されています（2026年11月）。つまり、AI時代のSEOは「AIに選ばれる情報源になること」が新たな目標です。",
+      "Moreover, a halo effect was confirmed: when your site appears in AI Overviews, **your regular organic CTR improves by approximately 2.3%** (November 2026). In other words, the new SEO goal in the AI era is to become a source AI chooses."
+     ]
+    },
+    {
+     "p": [
+      "しかし、Googleの検索品質担当者ジョン・ミューラー氏は[2026年11月のインタビュー](https://www.suzukikenichi.com/blog/john-mueller-interview-seo-shortcuts-like-listicles-and-mass-ai-content-dont-last/)で警告しています：「リスト記事や大量のAIコンテンツのような近道は長続きしない」。短期的に効果があった手法は、すぐに他の人が真似をし、品質が下がり、システムが適応します。",
+      "However, John Mueller, Google's search quality representative, warned in a [November 2026 interview](https://www.suzukikenichi.com/blog/john-mueller-interview-seo-shortcuts-like-listicles-and-mass-ai-content-dont-last/): 'Shortcuts like listicles and mass AI content don't last'. When a technique works short-term, others copy it, quality degrades, and the system adapts."
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "旅行ブログで重視すべき3つの要素",
+    "Three essential elements for travel blogs"
+   ],
+   "b": [
+    {
+     "p": [
+      "Googleは2026年10月、[AIコンテンツに関するガイダンスを更新](https://www.suzukikenichi.com/blog/human-review-for-ai-articles-no-fake-experts-google-reinforces-content-trustworthiness/)し、すべてのAI生成コンテンツに「**人間による事実確認とレビュー**」を求めました。旅行ブログで特に重要なのは次の3要素です。",
+      "In October 2026, Google [updated its guidance on AI content](https://www.suzukikenichi.com/blog/human-review-for-ai-articles-no-fake-experts-google-reinforces-content-trustworthiness/), requiring **human fact-checking and review** for all AI-generated content. For travel blogs, three elements are especially critical."
+     ]
+    },
+    {
+     "point": [
+      [
+       "実体験（Effort）",
+       "First-hand experience (Effort)"
+      ],
+      [
+       "自分で訪れた場所、実際に撮影した写真、現地で確認した情報。誰でも書ける一般論ではなく、あなたにしか書けない具体的な体験を記録します。",
+       "Places you visited yourself, photos you took, information you confirmed on location. Not generic descriptions anyone could write, but specific experiences only you can share."
+      ]
+     ]
+    },
+    {
+     "point": [
+      [
+       "正確なデータ（Accuracy）",
+       "Accurate data (Accuracy)"
+      ],
+      [
+       "訪日客数や旅行需要の数字は、必ず[公的機関の一次情報](https://www.travelvoice.jp/)を引用します。「誰が・いつ・何を測ったか」を明記し、推測と事実を区別します。旅行ブログでデータを正しく引用する方法は、[旅行ブログで使える公的統計](/articles/travel-blog-data-sources/)で詳しく解説しています。",
+       "For visitor numbers and travel demand, always cite [primary sources from official bodies](https://www.travelvoice.jp/). State who measured what and when, and distinguish inference from fact. See [Public stats for travel blogs](/articles/travel-blog-data-sources/) for how to cite data correctly."
+      ]
+     ]
+    },
+    {
+     "point": [
+      [
+       "信頼性（Originality & Talent）",
+       "Trustworthiness (Originality & Talent)"
+      ],
+      [
+       "偽の専門家プロフィールは禁止されました。旅行ブログでは、実際に旅行した証拠（写真、現地の具体的な観察）が信頼性を支えます。",
+       "Fake expert profiles are now banned. For travel blogs, evidence of actual travel—photos, specific on-site observations—underpins trustworthiness."
+      ]
+     ]
+    },
+    {
+     "p": [
+      "[日本アフィリエイト協議会の2025年調査](https://www.japan-affiliate.org/news/survey2025/)によると、月3万円以上稼ぐブロガーは全体の12.4%です。上位のブロガーは、単に記事数を増やすのではなく、**読者が他で得られない独自の情報**を提供しています。",
+      "According to the [Japan Affiliate Council 2025 survey](https://www.japan-affiliate.org/news/survey2025/), 12.4% of bloggers earn ¥30,000 or more per month. Top bloggers don't just increase article count—they provide **unique information readers can't find elsewhere**."
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "AI Overviewsへの対応とCTR最適化",
+    "Adapting to AI Overviews and optimising CTR"
+   ],
+   "b": [
+    {
+     "p": [
+      "AI Overviewsに選ばれるためには、AIが「要約しやすく、引用しやすい」構造が必要です。旅行ブログで効果的な施策を3つ挙げます。",
+      "To be selected for AI Overviews, your content needs a structure that's 'easy to summarise and cite'. Three effective tactics for travel blogs:"
+     ]
+    },
+    {
+     "point": [
+      [
+       "冒頭で結論を述べる",
+       "State the conclusion upfront"
+      ],
+      [
+       "「この記事の答え」を最初の2～3行に書きます。AIは冒頭部分を重視して要約を生成します。",
+       "Write 'the article's answer' in the first two or three lines. AI prioritises the opening when generating summaries."
+      ]
+     ]
+    },
+    {
+     "point": [
+      [
+       "数字と日付を明記",
+       "Include numbers and dates"
+      ],
+      [
+       "「2026年10月のJNTOデータによると」のように、いつ・誰が発表したデータかを具体的に示します。曖昧な表現（「最近」「多くの人が」）は避けます。",
+       "Specify when and who published data, like 'According to JNTO October 2026 data'. Avoid vague terms like 'recently' or 'many people'."
+      ]
+     ]
+    },
+    {
+     "point": [
+      [
+       "リストと見出しを活用",
+       "Use lists and headings"
+      ],
+      [
+       "ステップ、チェックリスト、比較表など、AIが読みやすい構造を使います。ただし、ジョン・ミューラー氏の警告通り、リスト形式だけに頼るのは危険です。",
+       "Steps, checklists, comparison tables—structures AI can parse easily. However, as Mueller warned, relying on list formats alone is risky."
+      ]
+     ]
+    },
+    {
+     "p": [
+      "また、タイトルの最適化も重要です。日本語のタイトルは**30文字前後**（32文字以内）が目安です。キーワードを最初の15～20文字に配置し、読者が「この記事は自分の疑問に答えてくれる」と判断できるようにします。",
+      "Title optimisation also matters. For Japanese titles, **around 30 characters** (within 32) is the guideline. Place keywords in the first 15–20 characters so readers can judge 'this article answers my question'."
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "初心者が今からできるSEOチェックリスト",
+    "SEO checklist for beginners starting now"
+   ],
+   "b": [
+    {
+     "p": [
+      "旅行ブログを始めたばかりの方へ、今日から実践できる5つのステップをまとめます。",
+      "For those just starting a travel blog, here are five steps you can implement today."
+     ]
+    },
+    {
+     "steps": [
+      [
+       "**記事の冒頭に結論を書く**：読者（とAI）が最初の3行で答えを得られるようにします。",
+       "**Write the conclusion upfront**: Let readers (and AI) get the answer in the first three lines."
+      ],
+      [
+       "**公的機関のデータを引用する**：JNTO、観光庁、e-Statなど、信頼できる一次情報を使います。引用時はリンクと日付を必ず記載します。",
+       "**Cite official data**: Use reliable primary sources like JNTO, the Japan Tourism Agency, e-Stat. Always include links and dates when citing."
+      ],
+      [
+       "**実際に撮影した写真を使う**：現地の様子がわかる自分の写真は、信頼性とオリジナリティの証拠です。[旅行ブログの写真撮影テクニック](/articles/travel-blog-photography/)も参考にしてください。",
+       "**Use photos you took yourself**: Your own on-site photos are proof of trustworthiness and originality. See also [Travel blog photography techniques](/articles/travel-blog-photography/)."
+      ],
+      [
+       "**内部リンクを2～5本追加**：関連する記事同士をつなぎます。読者がサイト内で情報を探しやすくなり、Googleもサイトの構造を理解します。",
+       "**Add 2–5 internal links**: Connect related articles. Readers find information more easily, and Google understands your site structure."
+      ],
+      [
+       "**タイトルは30文字以内に**：検索結果で途切れないように、主要なキーワードを前半に配置します。",
+       "**Keep titles within 30 characters**: Place key keywords early so titles don't get cut off in search results."
+      ]
+     ]
+    },
+    {
+     "p": [
+      "これらはすべて「長く続くSEO」の基礎です。短期的な裏技ではなく、**検索エンジンとAIシステムが人々に見せたいと思うサイト**を作ることが、2026年のSEO戦略の核心です。",
+      "These are all foundations of 'long-lasting SEO'. Not short-term tricks, but building **a site search engines and AI systems want to show people**—that's the core of 2026 SEO strategy."
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  [
+   [
+    "AI Overviewsに表示されると、収入は増えますか？",
+    "If I appear in AI Overviews, will income increase?"
+   ],
+   [
+    "直接的には「クリック数が増える」ことが確認されています。2026年11月の実験では、AI Overviewsからのクリック率は通常の検索結果の2倍以上でした。クリック数が増えれば、成約の機会も増えます。ただし、収入は記事の質と[商品選び](/articles/product-selection/)にも左右されます。",
+    "Directly, an 'increase in clicks' is confirmed. In a November 2026 experiment, AI Overview CTR was more than double regular results. More clicks mean more conversion opportunities. However, income also depends on article quality and [product selection](/articles/product-selection/)."
+   ]
+  ],
+  [
+   [
+    "AIでブログ記事を書いてもいいですか？",
+    "Can I write blog articles with AI?"
+   ],
+   [
+    "Googleは「AIを使うこと自体」を禁止していませんが、**人間が内容を確認し、事実を検証すること**を義務付けています（2026年10月）。AIが生成した文章をそのまま公開すると、事実誤認や不自然な表現が残り、検索順位が下がるリスクがあります。",
+    "Google doesn't ban 'using AI itself', but **requires humans to review content and verify facts** (October 2026). Publishing AI-generated text as-is risks factual errors and unnatural phrasing, which can lower rankings."
+   ]
+  ],
+  [
+   [
+    "旅行ブログで一番重要なSEO施策は何ですか？",
+    "What's the single most important SEO tactic for travel blogs?"
+   ],
+   [
+    "**実体験を記録すること**です。同じ目的地でも、あなたが実際に見た景色、感じた気温、現地で得た情報は、他の誰とも違います。その独自性が、GoogleとAIに評価される最大の要素です。",
+    "**Recording first-hand experience**. Even for the same destination, what you saw, the temperature you felt, information you got on-site—these are unique to you. That originality is the biggest factor Google and AI evaluate."
+   ]
+  ],
+  [
+   [
+    "内部リンクはどのくらい入れればいいですか？",
+    "How many internal links should I include?"
+   ],
+   [
+    "1記事あたり**2～5本**が目安です。多すぎると読者が混乱し、少なすぎるとサイト構造が伝わりません。関連性の高い記事を自然な文脈で紹介します。",
+    "Around **2–5 per article** is the guideline. Too many confuse readers; too few fail to convey site structure. Introduce highly relevant articles in natural context."
+   ]
+  ],
+  [
+   [
+    "新しいブログでも上位表示できますか？",
+    "Can a new blog rank high?"
+   ],
+   [
+    "可能ですが、時間がかかります。Googleは新しいサイトを**3～6ヶ月かけて評価**します。最初の数ヶ月は検索流入が少なくても正常です。焦らず、質の高い記事を積み上げることが重要です。[ブログの月間PV目安](/articles/blog-pv-guide/)で段階別の成長パターンを解説しています。",
+    "Possible, but it takes time. Google **evaluates new sites over 3–6 months**. Low search traffic in the first few months is normal. Don't rush—build up quality articles. See [Blog monthly PV guide](/articles/blog-pv-guide/) for stage-by-stage growth patterns."
+   ]
+  ]
+ ],
+ "matome": [
+  [
+   "2026年のSEOは、AI Overviewsへの対応と人間による品質確認が鍵",
+   "2026 SEO hinges on adapting to AI Overviews and human quality checks"
+  ],
+  [
+   "旅行ブログでは、実体験・正確なデータ・信頼性の3要素が検索順位を左右する",
+   "For travel blogs, three factors drive rankings: first-hand experience, accurate data, trustworthiness"
+  ],
+  [
+   "短期的な裏技ではなく、長く続く基盤作りが最も効果的なSEO戦略",
+   "Not short-term tricks, but building lasting foundations is the most effective SEO strategy"
+  ]
+ ],
+ "sources": [
+  "suzmu",
+  "suzhr",
+  "suzctr",
+  "jao25"
+ ],
+ "related": [
+  "start-guide",
+  "travel-blog-photography",
+  "travel-blog-data-sources",
+  "ai-travel-planning",
+  "product-selection",
+  "gsc-ai-search-metrics",
+  "ai-overviews-traffic-strategy",
+  "google-qrg-outdated-content"
+ ],
+ "updated_at": "2026-12-14",
+ "update_log": [
+  {
+   "date": "2026-12-14",
+   "public": {
+    "ja": "初版を公開",
+    "en": "First published"
+   },
+   "internal_note": {
+    "en": "Sources confirmed: Kenichi Suzuki blog (suzmu 2026-11-04, suzhr 2026-10-05, suzctr 2026-11-06) for Google algorithm changes, AI content requirements, CTR data. JAO 2025 survey (jao25) for blogger income distribution. All numbers cited with dates and source URLs. CTR figures (0.9% AI vs 0.4% regular, +2.3% halo effect) from Cyrus Shepard's 28-day experiment as reported by Suzuki. John Mueller's interview quotes and Google's October 2026 guidance updates confirmed from primary coverage. No unverified claims about SEO techniques or ranking factors beyond what sources state."
+   }
+  }
+ ],
+ "review_status": "draft",
+ "icon": "search",
+ "image_brief": {
+  "biome": "city",
+  "gender": "woman",
+  "device": "laptop",
+  "action": "typing on laptop with analytics dashboard visible on screen"
+ }
+}

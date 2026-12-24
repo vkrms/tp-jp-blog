@@ -9,6 +9,7 @@ import { existsSync, readFileSync, writeFileSync, mkdirSync, appendFileSync } fr
 import { execFileSync } from 'node:child_process';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { loadArticles, loadArticlesAt } from '../lib/articles.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const arg = (k) => { const i = process.argv.indexOf(`--${k}`); return i > 0 ? process.argv[i + 1] : ''; };
@@ -26,10 +27,10 @@ export function hasCover(slug, coversTs, exists = existsSync) {
 }
 
 function main() {
-  const articles = JSON.parse(readFileSync(resolve(ROOT, 'content/articles.json'), 'utf8'));
+  const articles = loadArticles();
   let slugs = arg('slugs') ? arg('slugs').split(',').map((s) => s.trim()).filter(Boolean) : [];
   if (!slugs.length && arg('base')) {
-    const base = JSON.parse(execFileSync('git', ['show', `${arg('base')}:content/articles.json`], { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 << 20 }));
+    const base = loadArticlesAt(arg('base'));
     slugs = addedSlugs(base, articles);
   }
   if (!slugs.length && !arg('base')) { console.error('usage: new-covers.mjs --base <sha> | --slugs a,b'); process.exit(2); }

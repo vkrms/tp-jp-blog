@@ -4,6 +4,7 @@
 // agent-out/numbers.json (читает гейт) и agent-out/numbers.md (идёт в PR). Код выхода 0 всегда: ошибка записывается в отчёт.
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
+import { loadArticles, loadArticlesAt } from './lib/articles.mjs';
 import { chat } from './lib/openrouter.mjs';
 import { changedFigures, sourceUrls, buildMessages, parseResults, isRealMismatch } from './lib/verify-numbers.mjs';
 import { fetchText } from './lib/fetch-page.mjs';
@@ -27,8 +28,8 @@ const write = (check) => {
 const base = arg('base') || execFileSync('git', ['rev-parse', 'HEAD'], { cwd: ROOT, encoding: 'utf8' }).trim();
 let check = { statements: 0 };
 try {
-  const baseArticles = JSON.parse(execFileSync('git', ['show', `${base}:content/articles.json`], { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 << 20 }));
-  const newArticles = JSON.parse(read('content/articles.json'));
+  const baseArticles = loadArticlesAt(base);
+  const newArticles = loadArticles();
   const { sources } = JSON.parse(read('content/sources.json'));
   const figures = changedFigures(baseArticles, newArticles);
   check = { statements: figures.length, figures, model: MODEL, pages: [] };

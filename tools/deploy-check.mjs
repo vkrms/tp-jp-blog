@@ -2,6 +2,7 @@
 //   node tools/deploy-check.mjs retry               # по расписанию: сайт отстал от main — запустить deploy ещё раз
 import fs from 'node:fs';
 import { execFileSync, spawnSync } from 'node:child_process';
+import { loadArticles } from './lib/articles.mjs';
 import { needsDeploy, smokeTargets } from './lib/deploy-state.mjs';
 import { jstToday } from './lib/writer-brief.mjs';
 
@@ -17,7 +18,7 @@ if (mode === 'smoke') {
   const bad = [];
   const live = await liveSha();
   if (live !== sha) bad.push(`version.txt: ${live || 'нет'}, ожидалось ${sha}`);
-  for (const url of smokeTargets(JSON.parse(fs.readFileSync(new URL('content/articles.json', ROOT), 'utf8')), jstToday(), SITE)) {
+  for (const url of smokeTargets(loadArticles(), jstToday(), SITE)) {
     const r = await get(url);
     if (r.status !== 200) bad.push(`${url}: ${r.status}`);
   }

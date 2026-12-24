@@ -1,0 +1,576 @@
+{
+ "slug": "what-is-affiliate",
+ "category": "basics",
+ "level": 0,
+ "read_minutes": 6,
+ "keyword": "アフィリエイト とは / 仕組み",
+ "title": {
+  "ja": "アフィリエイトとは？仕組みと始め方を初心者向けにやさしく解説",
+  "en": "What is affiliate marketing? How it works and how to start, for beginners"
+ },
+ "eyebrow": {
+  "ja": "アフィリエイトとは？",
+  "en": "What is affiliate?"
+ },
+ "answer_first": {
+  "ja": "アフィリエイトは、自分のサイトやSNSで商品・サービスを紹介し、読者がリンク経由で購入や登録をすると**報酬がもらえる仕組み**です。広告主、紹介する人、読者の3者で成り立ち、間にASPが入ることが多くあります。",
+  "en": "Affiliate marketing is a system where you recommend products or services on your own site or social account and **earn a reward** when a reader buys or signs up through your link. It involves an advertiser, the person recommending, and the reader, and an ASP often sits in between."
+ },
+ "sections": [
+  {
+   "h": [
+    "アフィリエイトの流れは5ステップ",
+    "The process in five steps"
+   ],
+   "b": [
+    {
+     "p": [
+      "まず全体の流れをつかみましょう。細かい用語は後から覚えれば大丈夫です。",
+      "Start with the big picture. You can learn the terms later."
+     ]
+    },
+    {
+     "steps": [
+      [
+       "記事やSNS投稿で商品・サービスを紹介し、専用リンクを貼る",
+       "Recommend a product in an article or post and add your own link"
+      ],
+      [
+       "読者がリンクをクリックして、広告主のサイトへ移動する",
+       "A reader clicks the link and lands on the advertiser’s site"
+      ],
+      [
+       "読者が購入や会員登録などの「成果」につながる行動をする",
+       "The reader takes an action that counts as a result, such as buying or signing up"
+      ],
+      [
+       "広告主が内容を確認し、成果を承認する",
+       "The advertiser reviews the result and approves it"
+      ],
+      [
+       "承認された分の報酬が、あなたのアカウントに積み上がる",
+       "Approved rewards add up in your account"
+      ]
+     ]
+    },
+    {
+     "p": [
+      "リンクを貼るだけで終わりではありません。「読者が何に困っていて、この商品でどう解決できるか」を書くことが、成果につながる一番の近道です。",
+      "Placing a link is not the end of it. Explaining what the reader struggles with and how the product helps is the shortest path to results."
+     ]
+    },
+    {
+     "figure": {
+      "kind": "schematic",
+      "template": "stair-steps",
+      "caption": [
+       "5つの流れは、この順に積み上がる",
+       "The five steps stack up in this order"
+      ],
+      "data": {
+       "items": [
+        {
+         "title": [
+          "記事やSNS投稿で商品・サービスを紹介し、専用リンクを貼る",
+          "Recommend a product in an article or post and add your own link"
+         ]
+        },
+        {
+         "title": [
+          "読者がリンクをクリックして、広告主のサイトへ移動する",
+          "A reader clicks the link and lands on the advertiser’s site"
+         ]
+        },
+        {
+         "title": [
+          "読者が購入や会員登録などの「成果」につながる行動をする",
+          "The reader takes an action that counts as a result, such as buying or signing up"
+         ]
+        },
+        {
+         "title": [
+          "広告主が内容を確認し、成果を承認する",
+          "The advertiser reviews the result and approves it"
+         ]
+        },
+        {
+         "title": [
+          "承認された分の報酬が、あなたのアカウントに積み上がる",
+          "Approved rewards add up in your account"
+         ]
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "h": [
+    "登場するのは3者。間に入るのがASP",
+    "Three parties, and the ASP in the middle"
+   ],
+   "b": [
+    {
+     "p": [
+      "アフィリエイトには、広告主、アフィリエイター（紹介する人）、読者の3者が登場します。多くの場合、広告主とアフィリエイターのあいだに**ASP（アフィリエイトサービスプロバイダ）**が入り、広告の提供、成果の確認、報酬の支払いをまとめて担当します。",
+      "Three parties take part: the advertiser, the affiliate who recommends, and the reader. Usually an **ASP (affiliate service provider)** sits between advertiser and affiliate and handles ad supply, result tracking and payouts."
+     ]
+    },
+    {
+     "table": {
+      "head": [
+       [
+        "登場人物",
+        "Party"
+       ],
+       [
+        "役割",
+        "Role"
+       ],
+       [
+        "例",
+        "Example"
+       ]
+      ],
+      "rows": [
+       [
+        [
+         "広告主",
+         "Advertiser"
+        ],
+        [
+         "商品やサービスを提供する会社",
+         "Company that offers the product or service"
+        ],
+        [
+         "ホテル予約サイト、航空券サイトなど",
+         "Hotel booking sites, flight sites"
+        ]
+       ],
+       [
+        [
+         "アフィリエイター",
+         "Affiliate"
+        ],
+        [
+         "自分の媒体で商品を紹介する人",
+         "Person who recommends it on their own channel"
+        ],
+        [
+         "ブロガー、YouTuber、SNS運用者",
+         "Bloggers, YouTubers, social media users"
+        ]
+       ],
+       [
+        [
+         "読者",
+         "Reader"
+        ],
+        [
+         "記事を読み、購入や登録をする人",
+         "Person who reads and buys or signs up"
+        ],
+        [
+         "旅行の計画を立てている人",
+         "Someone planning a trip"
+        ]
+       ],
+       [
+        [
+         "ASP",
+         "ASP"
+        ],
+        [
+         "案件の提供、計測、支払いを担う事業者",
+         "Provides offers, tracking and payouts"
+        ],
+        [
+         "アフィリエイトの運営会社",
+         "An affiliate network operator"
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": [
+    "報酬が発生するタイプ",
+    "How rewards are triggered"
+   ],
+   "b": [
+    {
+     "p": [
+      "報酬の条件は大きく2種類です。どちらを採用するかは案件ごとに決まっているので、提携する前に必ず条件を確認します。",
+      "There are two main kinds. Each offer defines its own type, so always check the terms before you join."
+     ]
+    },
+    {
+     "table": {
+      "head": [
+       [
+        "タイプ",
+        "Type"
+       ],
+       [
+        "報酬が出る条件",
+        "When you are paid"
+       ],
+       [
+        "特徴",
+        "Characteristic"
+       ]
+      ],
+      "rows": [
+       [
+        [
+         "成果報酬型",
+         "Pay per result"
+        ],
+        [
+         "購入、予約、会員登録などの成果",
+         "A purchase, booking or sign-up"
+        ],
+        [
+         "1件あたりの報酬が大きいことが多い",
+         "Often a larger reward per result"
+        ]
+       ],
+       [
+        [
+         "クリック報酬型",
+         "Pay per click"
+        ],
+        [
+         "リンクがクリックされたとき",
+         "A click on your link"
+        ],
+        [
+         "成果が出なくても報酬が発生する場合がある",
+         "May pay even without a purchase"
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "point": [
+      [
+       "ポイント",
+       "Key point"
+      ],
+      [
+       "「承認」されて初めて報酬が確定する案件が多くあります。表示される金額が、そのまま受け取れる金額とは限りません。",
+       "In many programs a reward is only final once it is approved. The amount you see is not always the amount you receive."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "どこで発信する？媒体の選び方",
+    "Where to publish"
+   ],
+   "b": [
+    {
+     "p": [
+      "ブログ、SNS、YouTube など、媒体によって強みが違います。自分が続けやすいものを選ぶのが基本です。",
+      "Blogs, social media and YouTube each have different strengths. Choose the one you can keep going with."
+     ]
+    },
+    {
+     "table": {
+      "head": [
+       [
+        "媒体",
+        "Channel"
+       ],
+       [
+        "強み",
+        "Strength"
+       ],
+       [
+        "向いている人",
+        "Good for"
+       ]
+      ],
+      "rows": [
+       [
+        [
+         "ブログ",
+         "Blog"
+        ],
+        [
+         "検索から長く読まれやすい",
+         "Can be found through search for a long time"
+        ],
+        [
+         "文章で詳しく説明するのが好きな人",
+         "People who like explaining in writing"
+        ]
+       ],
+       [
+        [
+         "SNS",
+         "Social media"
+        ],
+        [
+         "拡散しやすく、反応が早い",
+         "Spreads quickly and gives fast feedback"
+        ],
+        [
+         "短い発信を毎日続けられる人",
+         "People who can post briefly every day"
+        ]
+       ],
+       [
+        [
+         "YouTube",
+         "YouTube"
+        ],
+        [
+         "体験や雰囲気が伝わりやすい",
+         "Conveys experience and atmosphere"
+        ],
+        [
+         "撮影や編集が苦にならない人",
+         "People comfortable filming and editing"
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": [
+    "日本のアフィリエイト市場の規模",
+    "The size of the Japanese affiliate market"
+   ],
+   "b": [
+    {
+     "p": [
+      "[矢野経済研究所](https://www.yano.co.jp/press-release/show/press_id/4056)によると、国内のアフィリエイト市場は拡大を続けています。2024年度は**4,379億円**、2025年度は**4,598億円**（前年度比5.0%増の見込み）です。",
+      "According to [Yano Research Institute](https://www.yano.co.jp/press-release/show/press_id/4056), the domestic affiliate market keeps growing: **¥437.9 billion** in FY2024 and **¥459.8 billion** in FY2025 (an estimated 5.0% increase)."
+     ]
+    },
+    {
+     "table": {
+      "head": [
+       [
+        "年度",
+        "Fiscal year"
+       ],
+       [
+        "市場規模",
+        "Market size"
+       ],
+       [
+        "前年度比",
+        "Year on year"
+       ],
+       [
+        "区分",
+        "Status"
+       ]
+      ],
+      "rows": [
+       [
+        [
+         "2024年度",
+         "FY2024"
+        ],
+        [
+         "4,379億円",
+         "¥437.9bn"
+        ],
+        [
+         "106.5%",
+         "106.5%"
+        ],
+        [
+         "実績",
+         "Actual"
+        ]
+       ],
+       [
+        [
+         "2025年度",
+         "FY2025"
+        ],
+        [
+         "4,598億円",
+         "¥459.8bn"
+        ],
+        [
+         "105.0%",
+         "105.0%"
+        ],
+        [
+         "見込み",
+         "Estimate"
+        ]
+       ],
+       [
+        [
+         "2029年度",
+         "FY2029"
+        ],
+        [
+         "約5,883億円",
+         "About ¥588.3bn"
+        ],
+        [
+         "—",
+         "—"
+        ],
+        [
+         "予測",
+         "Forecast"
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "p": [
+      "2029年度までの年平均成長率は「約6%台」と見られています。一方で、ASP市場については「過去のような年率10%を超える高成長は見込みにくい」と述べられています。",
+      "The average annual growth to FY2029 is put at “about 6%”. For the ASP market the release says growth above 10% a year, as in the past, is hard to expect."
+     ]
+    },
+    {
+     "warn": [
+      [
+       "注意",
+       "Caution"
+      ],
+      [
+       "市場規模は「業界全体」の数字で、個人のブログの収入を示すものではありません。収入の実態は「稼げない？」の記事で、JAOの調査をもとに解説しています。",
+       "Market size describes the whole industry, not a single blog’s income. See the “Is it a dead end?” article for income data from the JAO survey."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "業界団体：日本アフィリエイト協議会（JAO）",
+    "Industry body: Japan Affiliate Organization (JAO)"
+   ],
+   "b": [
+    {
+     "p": [
+      "国内には、広告主、アフィリエイトサイト運営者、ASPが参加する業界団体があります。一般社団法人 [日本アフィリエイト協議会（JAO）](https://www.japan-affiliate.org/about/)は、2012年11月1日に発足し、2020年7月に一般社団法人になりました。",
+      "Japan has an industry body that brings advertisers, site owners and ASPs together. The [JAO](https://www.japan-affiliate.org/about/) was founded on 1 November 2012 and became a general incorporated association in July 2020."
+     ]
+    },
+    {
+     "p": [
+      "[JAO](https://www.japan-affiliate.org/about/)は、アフィリエイトの基礎教育、業界の情報交換、行政との連携、ガイドラインの公開などを行っています。",
+      "The [JAO](https://www.japan-affiliate.org/about/) works on basic education, information exchange, liaison with the authorities and publishing a guideline."
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "始める前のチェックリスト",
+    "Before you start"
+   ],
+   "b": [
+    {
+     "list": [
+      [
+       "扱うジャンルを1つ決めた",
+       "You picked one topic"
+      ],
+      [
+       "発信する媒体を1つ決めた",
+       "You picked one channel"
+      ],
+      [
+       "最初に書く記事のテーマを3つ決めた",
+       "You chose the first three article topics"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  [
+   [
+    "始めるのにお金はかかりますか？",
+    "Does it cost money to start?"
+   ],
+   [
+    "登録が無料のASPは多くありますが、ブログ用のドメインやサーバーの費用がかかる場合があります。",
+    "Many ASPs are free to join, but a blog may need a domain and hosting."
+   ]
+  ],
+  [
+   [
+    "フォロワーやアクセスが少なくても始められますか？",
+    "Can I start with a small audience?"
+   ],
+   [
+    "始められます。まずは、続けられる量の記事を書くところから始めましょう。",
+    "Yes. Start by writing a number of articles you can keep up with."
+   ]
+  ]
+ ],
+ "matome": [
+  [
+   "アフィリエイトは、紹介した商品が買われたり申し込まれたりしたときに、報酬が出る仕組み。",
+   "Affiliate marketing pays a reward when a product you recommended is bought or signed up for."
+  ],
+  [
+   "登場するのは、広告主・アフィリエイター・ASPの3者。",
+   "Three parties take part: the advertiser, the affiliate and the ASP."
+  ],
+  [
+   "始める前に、発信する場所と、報酬が出る条件を確認する。",
+   "Before starting, decide where to publish and check how the reward is triggered."
+  ]
+ ],
+ "sources": [
+  "yano",
+  "jaoabout"
+ ],
+ "related": [
+  "earn-or-not",
+  "market-size",
+  "blog-pv-guide",
+  "product-selection"
+ ],
+ "updated_at": "2026-12-05",
+ "update_log": [
+  {
+   "date": "2026-11-09",
+   "public": {
+    "ja": "初版を公開",
+    "en": "First published"
+   },
+   "internal_note": {
+    "ja": "初版を作成。市場規模の数字を矢野経済研究所の公開情報で追加。",
+    "en": "First version. Market-size figures added from Yano’s public release."
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "public": {
+    "ja": "出典リンクを追加",
+    "en": "Added source links"
+   },
+   "internal_note": {
+    "ja": "矢野経済研究所とJAOへのリンクを追加。moshimo/moshimohelpを削除（本文で未使用）。",
+    "en": "Added links to Yano and JAO. Removed moshimo/moshimohelp (not used in text)."
+   }
+  }
+ ],
+ "review_status": "draft",
+ "icon": "book"
+}

@@ -42,7 +42,7 @@
 
 ## 3. Новые типы блоков (расширение схемы)
 
-В `articles.json` до сих пор были `p, steps, say, table, point, warn, list, diff`. Чтобы повторить эталон, добавлены:
+В статьях до сих пор были `p, steps, say, table, point, warn, list, diff`. Чтобы повторить эталон, добавлены:
 
 - `{"h3": [ja, en]}`: подзаголовок внутри раздела;
 - `{"img": {"src": "images/<slug>/NN.jpg", "alt": [ja, en], "caption": [ja, en], "prompt_scene": "..."}}`: иллюстрация (файл в `content/images/<slug>/`, JPEG ≤1400 px).
@@ -70,7 +70,7 @@
    - генерирует картинки через OpenRouter (`google/gemini-3.1-flash-image`, 3:2, японский персонаж, одежда по биому, без текста), сжимает в JPEG;
    - записывает статью, обновляет `updated_at`, `read_minutes`, `update_log`, запускает `tools/validate.mjs`, при ошибке возвращает файл.
 3. `node tools/preview-article.mjs <slug>`: предпросмотр в браузере (`out/preview/<slug>.html`, новые блоки подсвечены).
-4. Откат: `git checkout content/articles.json && git clean -fd content/images/<slug>`.
+4. Откат: `git checkout content/articles/<slug>.json && git clean -fd content/images/<slug>`.
 
 Для **новых** статей писатель должен выдавать текст сразу по этому профилю (стоит добавить в `agents/writer.md` и в системный промпт писателя в спецификации; сейчас там «3–5 секций» и цель по объёму не указана).
 

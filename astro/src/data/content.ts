@@ -1,7 +1,9 @@
 // Single place where site code reads repo-level content (content/). Stage 2 swaps this for an API.
-import articlesRaw from '../../../content/articles.json';
 import categoriesRaw from '../../../content/categories.json';
 import glossaryRaw from '../../../content/glossary.json';
+
+// One file per article: content/articles/<slug>.json, in file-name order.
+const articlesRaw = Object.values(import.meta.glob('../../../content/articles/*.json', { eager: true, import: 'default' }));
 
 /** Bilingual content text: [ja, en] or { ja, en } (both forms exist in content/). */
 export type Text = unknown;

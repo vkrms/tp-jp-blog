@@ -1,9 +1,10 @@
 // Проверка и починка утверждений со ссылкой на источник после запуска агента (tools/lib/check-claims.mjs).
 //   node tools/check-claims.mjs --base <sha>
-// Правит content/articles.json: неподтверждённое сужает или удаляет. Пишет agent-out/claims.json (читает гейт)
+// Правит файлы статей: неподтверждённое сужает или удаляет. Пишет agent-out/claims.json (читает гейт)
 // и agent-out/claims.md (идёт в PR). Код выхода 0 всегда: ошибка записывается в отчёт.
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
+import { loadArticles, loadArticlesAt, saveChanged } from './lib/articles.mjs';
 import { claimItems, replaceSentences, pruneEmpty, sameFacts, buildTranslateMessages, parseResults, tooMuchCut } from './lib/check-claims.mjs';
 import { MODEL, askJson, runClaims } from './lib/claims-run.mjs';
 
@@ -28,8 +29,8 @@ async function translate(articles, jobs, check) {
 const base = arg('base') || execFileSync('git', ['rev-parse', 'HEAD'], { cwd: ROOT, encoding: 'utf8' }).trim();
 let check = { items: 0 };
 try {
-  const baseArticles = JSON.parse(execFileSync('git', ['show', `${base}:content/articles.json`], { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 << 20 }));
-  const original = JSON.parse(read('content/articles.json'));
+  const baseArticles = loadArticlesAt(base);
+  const original = loadArticles();
   const { sources } = JSON.parse(read('content/sources.json'));
   const items = claimItems(baseArticles, original);
   check = { items: items.length, mode, model: MODEL, cost_usd: 0, pages: [], fixes: [], unchecked: [], failed: [] };
@@ -41,7 +42,7 @@ try {
       await translate(replaced.articles, replaced.jobs, check);
       const { articles, failed } = pruneEmpty(replaced.articles, check.fixes);
       check.failed.push(...failed, ...tooMuchCut(original, articles));
-      fs.writeFileSync(new URL('content/articles.json', ROOT), JSON.stringify(articles, null, 1) + '\n');
+      saveChanged(original, articles);
     }
   }
 } catch (e) {

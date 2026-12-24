@@ -1,0 +1,404 @@
+{
+ "slug": "ad-affiliate",
+ "category": "traffic",
+ "level": 1,
+ "read_minutes": 7,
+ "keyword": "アドアフィリエイト",
+ "title": {
+  "ja": "アドアフィリエイトとは？やり方と、赤字を避けるための考え方",
+  "en": "Ad affiliate (アドアフィリエイト): how it works and how to avoid losing money"
+ },
+ "eyebrow": {
+  "ja": "アドアフィリエイト",
+  "en": "Ad affiliate"
+ },
+ "answer_first": {
+  "ja": "アドアフィリエイトは、**広告費を使って集客し**、アフィリエイト報酬を得る手法です。結果が早く分かる反面、広告費が報酬を上回ると赤字になります。始める前に、損益の計算方法を知っておきましょう。",
+  "en": "Ad affiliate means **paying for ads to bring traffic** and earning affiliate rewards. Results come fast, but you lose money if ad cost exceeds reward. Learn how to calculate profit before you start."
+ },
+ "sections": [
+  {
+   "h": [
+    "アドアフィリエイトとは",
+    "What it is"
+   ],
+   "b": [
+    {
+     "p": [
+      "広告媒体に広告を出し、その広告から紹介したい商品のページへ読者を案内します。広告費を負担するのは広告主ではなく、アフィリエイター自身です。",
+      "You place ads on an ad platform and send readers from them to the page of the product you promote. The affiliate, not the advertiser, pays for the ads."
+     ]
+    },
+    {
+     "p": [
+      "日本では「アドアフィリエイト」という言葉が一般的です。広告主が出す「アフィリエイト広告」とは立場が異なる点に注意してください。",
+      "In Japan the usual term is アドアフィリエイト. It is a different position from the “affiliate ads” (アフィリエイト広告) that advertisers run."
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "記事型との違い",
+    "How it differs from article-based affiliate"
+   ],
+   "b": [
+    {
+     "table": {
+      "head": [
+       [
+        "",
+        ""
+       ],
+       [
+        "記事で集客",
+        "Articles"
+       ],
+       [
+        "広告で集客",
+        "Ads"
+       ]
+      ],
+      "rows": [
+       [
+        [
+         "最初の費用",
+         "Upfront cost"
+        ],
+        [
+         "ほぼ時間のみ",
+         "Mostly time"
+        ],
+        [
+         "広告費が必要",
+         "Ad spend required"
+        ]
+       ],
+       [
+        [
+         "結果が出るまで",
+         "Time to results"
+        ],
+        [
+         "時間がかかる",
+         "Slower"
+        ],
+        [
+         "早く分かる",
+         "Faster"
+        ]
+       ],
+       [
+        [
+         "主なリスク",
+         "Main risk"
+        ],
+        [
+         "読まれない",
+         "Not being read"
+        ],
+        [
+         "広告費が報酬を上回る",
+         "Ad cost exceeds reward"
+        ]
+       ],
+       [
+        [
+         "続け方",
+         "How it continues"
+        ],
+        [
+         "記事が資産として残る",
+         "Articles remain as assets"
+        ],
+        [
+         "広告を止めると流入も止まる",
+         "Traffic stops when ads stop"
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": [
+    "基本の流れ",
+    "The basic flow"
+   ],
+   "b": [
+    {
+     "steps": [
+      [
+       "紹介する案件を選び、提携を申請する",
+       "Choose an offer and apply to join"
+      ],
+      [
+       "広告と、読者が最初に見るページを用意する",
+       "Prepare the ad and the page readers see first"
+      ],
+      [
+       "少額で出稿し、クリックと成果を記録する",
+       "Run a small budget and record clicks and results"
+      ],
+      [
+       "数字を見て、続けるか止めるかを決める",
+       "Decide from the numbers whether to continue or stop"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "損益の考え方：仮の数字で計算してみる",
+    "Profit and loss: a worked example with made-up numbers"
+   ],
+   "b": [
+    {
+     "p": [
+      "必要なのは3つの数字です。**クリック単価**、**成果率**、**1件あたりの報酬**。次の数字は説明のための仮の例で、実際の数字ではありません。",
+      "You need three numbers: **cost per click**, **conversion rate** and **reward per result**. The figures below are made up for explanation and are not real data."
+     ]
+    },
+    {
+     "table": {
+      "head": [
+       [
+        "項目",
+        "Item"
+       ],
+       [
+        "仮の数字",
+        "Example"
+       ],
+       [
+        "計算",
+        "Calculation"
+       ]
+      ],
+      "rows": [
+       [
+        [
+         "クリック単価",
+         "Cost per click"
+        ],
+        [
+         "50円",
+         "¥50"
+        ],
+        [
+         "—",
+         "—"
+        ]
+       ],
+       [
+        [
+         "100クリックの広告費",
+         "Ad cost for 100 clicks"
+        ],
+        [
+         "5,000円",
+         "¥5,000"
+        ],
+        [
+         "50円 × 100",
+         "¥50 × 100"
+        ]
+       ],
+       [
+        [
+         "成果率",
+         "Conversion rate"
+        ],
+        [
+         "2%",
+         "2%"
+        ],
+        [
+         "100クリック中2件",
+         "2 of 100 clicks"
+        ]
+       ],
+       [
+        [
+         "1件あたりの報酬",
+         "Reward per result"
+        ],
+        [
+         "3,000円",
+         "¥3,000"
+        ],
+        [
+         "—",
+         "—"
+        ]
+       ],
+       [
+        [
+         "報酬の合計",
+         "Total reward"
+        ],
+        [
+         "6,000円",
+         "¥6,000"
+        ],
+        [
+         "3,000円 × 2件",
+         "¥3,000 × 2"
+        ]
+       ],
+       [
+        [
+         "差し引き",
+         "Net"
+        ],
+        [
+         "+1,000円",
+         "+¥1,000"
+        ],
+        [
+         "6,000円 − 5,000円",
+         "¥6,000 − ¥5,000"
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "figure": {
+      "kind": "infographic",
+      "template": "balance-scale",
+      "caption": [
+       "仮の数字で見る、広告費と報酬のバランス",
+       "Ad cost against reward, with the example numbers"
+      ],
+      "data": {
+       "cost": {
+        "label": [
+         "100クリックの広告費",
+         "Ad cost for 100 clicks"
+        ],
+        "value": [
+         "5,000円",
+         "¥5,000"
+        ]
+       },
+       "reward": {
+        "label": [
+         "報酬の合計（2件）",
+         "Total reward (2 results)"
+        ],
+        "value": [
+         "6,000円",
+         "¥6,000"
+        ]
+       },
+       "net": {
+        "label": [
+         "差し引き",
+         "Net"
+        ],
+        "value": [
+         "+1,000円",
+         "+¥1,000"
+        ]
+       },
+       "note": [
+        "クリック単価50円・成果率2%・1件3,000円のとき",
+        "At ¥50 per click, 2% conversion and ¥3,000 per result"
+       ]
+      }
+     }
+    },
+    {
+     "p": [
+      "成果率が2%から1%に下がると、報酬は3,000円になって2,000円の赤字です。**成果率の小さな差が、損益を大きく動かします。**",
+      "If the rate drops from 2% to 1%, the reward is ¥3,000 and you are ¥2,000 down. **A small change in conversion rate moves profit a lot.**"
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "小さく試して、やめる基準を先に決める",
+    "Test small and set a stop rule first"
+   ],
+   "b": [
+    {
+     "p": [
+      "最初は少額で出稿し、1週間単位で数字を見ます。「広告費がいくらを超えたら止める」を、始める前に決めておくと、損失が広がりません。",
+      "Start with a small budget and review the numbers weekly. Deciding beforehand “I stop when the ad cost passes this amount” keeps losses contained."
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  [
+   [
+    "初心者でもできますか？",
+    "Can beginners do it?"
+   ],
+   [
+    "できますが、広告費が先に出ていくため、少額から始めることをおすすめします。",
+    "Yes, but ad spend goes out first, so start with a small amount."
+   ]
+  ],
+  [
+   [
+    "アフィリエイト広告とは違うのですか？",
+    "Is it the same as “affiliate ads”?"
+   ],
+   [
+    "違います。アフィリエイト広告は広告主が出す広告を指すことが多く、アドアフィリエイトはアフィリエイター自身が広告費を負担する手法です。",
+    "No. “Affiliate ads” usually means ads an advertiser runs. Ad affiliate is the method in which the affiliate pays for ads."
+   ]
+  ],
+  [
+   [
+    "どの広告媒体を使えばよいですか？",
+    "Which ad platform should I use?"
+   ],
+   [
+    "読者の層に合う媒体を選び、少額から試します。費用と反応を見て、続けるかどうかを決めます。",
+    "Choose a platform that fits your readers and test with a small budget; decide whether to continue from the cost and the response."
+   ]
+  ]
+ ],
+ "matome": [
+  [
+   "アドアフィリエイトは、広告を出して読者を集め、商品を紹介する方法。",
+   "Ad affiliate marketing means buying ads to bring readers to the products you recommend."
+  ],
+  [
+   "出稿前に、仮の数字で損益を計算しておく。",
+   "Before buying ads, work out profit and loss with provisional numbers."
+  ],
+  [
+   "小さく試し、やめる基準を先に決める。",
+   "Start small and set the stop rule first."
+  ]
+ ],
+ "sources": [],
+ "related": [
+  "what-is-affiliate",
+  "earn-or-not"
+ ],
+ "updated_at": "2026-11-09",
+ "update_log": [
+  {
+   "date": "2026-11-09",
+   "public": {
+    "ja": "初版を公開",
+    "en": "First published"
+   },
+   "internal_note": {
+    "ja": "初版を作成。出典の確認は今後の更新で追加。",
+    "en": "First version. Sources will be added in later updates."
+   }
+  }
+ ],
+ "review_status": "draft",
+ "icon": "megaphone"
+}

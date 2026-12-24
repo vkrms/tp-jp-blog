@@ -3,6 +3,7 @@
 //   node tools/agent-run.mjs pr-body
 // Инструкция редактора приходит через env, а не через аргументы shell, чтобы её текст не исполнялся.
 import fs from 'node:fs';
+import { loadArticles } from './lib/articles.mjs';
 import { parsePolicy } from './lib/agent-gate.mjs';
 import { pickBrief, renderBrief, affiliateShortage, jstToday } from './lib/writer-brief.mjs';
 
@@ -93,7 +94,7 @@ function rejectionsSection() {
 const briefContext = (date) => ({
   policy: parsePolicy(read('content/policy.yaml')),
   queue: JSON.parse(read('content/queue.json')).queue ?? [],
-  articles: JSON.parse(read('content/articles.json')),
+  articles: loadArticles(),
   date,
 });
 

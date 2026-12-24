@@ -1,0 +1,303 @@
+{
+ "slug": "pick-niche",
+ "category": "strategy",
+ "level": 0,
+ "read_minutes": 6,
+ "keyword": "アフィリエイト ジャンル / 稼げるジャンル",
+ "title": {
+  "ja": "アフィリエイトのジャンルの選び方：好き・詳しい・需要で決める",
+  "en": "How to choose an affiliate topic: interest, expertise and demand"
+ },
+ "eyebrow": {
+  "ja": "ジャンルの選び方",
+  "en": "Choosing a topic"
+ },
+ "answer_first": {
+  "ja": "ジャンルは、**好きなこと、詳しいこと、検索されていること**の3つが重なるところから選ぶと続けやすくなります。日本では「ニッチ」より「ジャンル」という言葉が一般的です。",
+  "en": "Choose a topic where **what you like, what you know and what people search for** overlap, and it is easier to keep going. In Japan the usual word is ジャンル (genre), not ニッチ."
+ },
+ "sections": [
+  {
+   "h": [
+    "まず「ジャンル」の意味をそろえる",
+    "First, the word ジャンル"
+   ],
+   "b": [
+    {
+     "p": [
+      "日本では、記事やサイトで扱う分野を「ジャンル」と呼びます。「ニッチ」は、競合の少ない小さな市場という別の意味で使われることが多く、ジャンルの言い換えにはなりません。",
+      "In Japan the field an article or site covers is called ジャンル. ニッチ usually means a small market with few competitors, so it is not a substitute for ジャンル."
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "3つの軸で候補を出す",
+    "Shortlist with three questions"
+   ],
+   "b": [
+    {
+     "steps": [
+      [
+       "好き：その話題なら、毎週書いても飽きないか",
+       "Interest: could you write about it every week without getting bored?"
+      ],
+      [
+       "詳しい：自分の体験や知識を、記事に入れられるか",
+       "Expertise: can you put your own experience or knowledge into articles?"
+      ],
+      [
+       "需要：その話題を、検索している人がいるか",
+       "Demand: do people actually search for it?"
+      ]
+     ]
+    },
+    {
+     "point": [
+      [
+       "ポイント",
+       "Key point"
+      ],
+      [
+       "3つのうち1つでも欠けると、続かないか、読まれないかのどちらかになりがちです。",
+       "Missing even one of the three usually means you either stop or are not read."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "候補を表で比べる",
+    "Compare candidates in a table"
+   ],
+   "b": [
+    {
+     "p": [
+      "気になるジャンルを3つほど挙げて、次のように比べます。評価は自分の感覚で構いません（以下は書き方の例です）。",
+      "List about three candidate topics and compare them like this. Your own judgement is fine (the table below is an example of how to fill it in)."
+     ]
+    },
+    {
+     "table": {
+      "head": [
+       [
+        "ジャンル（例）",
+        "Topic (example)"
+       ],
+       [
+        "好き",
+        "Interest"
+       ],
+       [
+        "詳しさ",
+        "Expertise"
+       ],
+       [
+        "需要",
+        "Demand"
+       ],
+       [
+        "競合",
+        "Competition"
+       ]
+      ],
+      "rows": [
+       [
+        [
+         "国内旅行",
+         "Domestic travel"
+        ],
+        [
+         "◎",
+         "◎"
+        ],
+        [
+         "○",
+         "○"
+        ],
+        [
+         "◎",
+         "◎"
+        ],
+        [
+         "強い",
+         "Strong"
+        ]
+       ],
+       [
+        [
+         "海外ひとり旅",
+         "Solo trips abroad"
+        ],
+        [
+         "◎",
+         "◎"
+        ],
+        [
+         "◎",
+         "◎"
+        ],
+        [
+         "○",
+         "○"
+        ],
+        [
+         "中くらい",
+         "Medium"
+        ]
+       ],
+       [
+        [
+         "登山・アウトドア",
+         "Hiking and outdoors"
+        ],
+        [
+         "○",
+         "○"
+        ],
+        [
+         "△",
+         "△"
+        ],
+        [
+         "○",
+         "○"
+        ],
+        [
+         "中くらい",
+         "Medium"
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": [
+    "単価と競合を見る",
+    "Check payout and competition"
+   ],
+   "b": [
+    {
+     "p": [
+      "報酬の単価が高くても、競合が強ければ上位表示は簡単ではありません。検索結果の上位を実際に開き、**自分にしか書けない切り口があるか**を確認します。",
+      "A high payout does not help if competition is strong. Open the top results and check **whether you have an angle only you can write**."
+     ]
+    },
+    {
+     "p": [
+      "「穴場ジャンル」という検索もよく見られます。ただ、誰かが「穴場」と紹介した時点で、競合は増えていきます。**自分の経験で差をつけられるか**のほうが大切です。",
+      "“Hidden-gem topic” (穴場ジャンル) is a common search too. But once someone calls a topic a hidden gem, competition grows. **Whether you can stand out with your own experience** matters more."
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "旅行ジャンルの強み",
+    "Why travel is a good fit"
+   ],
+   "b": [
+    {
+     "p": [
+      "旅行は、宿泊、航空券、現地のアクティビティなど、体験とセットで紹介しやすい商品が多いジャンルです。実際に行った場所の記事は、ほかのサイトとの違いにもなります。",
+      "Travel has many products that pair easily with experience: stays, flights, local activities. Articles about places you actually visited also set you apart from other sites."
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "慎重に考えたいジャンル",
+    "Topics to approach with care"
+   ],
+   "b": [
+    {
+     "warn": [
+      [
+       "注意",
+       "Caution"
+      ],
+      [
+       "健康や金融など、読者の生活に大きく影響する分野では、専門的な知識が必要になる場合があります。扱うかどうかは、自分が責任を持って書けるかで慎重に決めてください。",
+       "Fields such as health or finance can seriously affect readers’ lives and may require real expertise. Decide carefully whether you can write about them responsibly."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  [
+   [
+    "複数のジャンルを同時に扱ってもいいですか？",
+    "Can I cover several topics at once?"
+   ],
+   [
+    "最初は1つに絞るほうが、記事の評価も学びも積み上がりやすくなります。",
+    "Start with one so that both your articles’ standing and your learning build up."
+   ]
+  ],
+  [
+   [
+    "需要はどうやって調べますか？",
+    "How do I check demand?"
+   ],
+   [
+    "検索候補や、キーワードを調べるツールで確認できます。数字は目安として見てください。",
+    "Search suggestions and keyword research tools help. Treat the numbers as a guide."
+   ]
+  ],
+  [
+   [
+    "途中でジャンルを変えてもいいですか？",
+    "Can I change topic later?"
+   ],
+   [
+    "変えられます。ただ、これまでの記事が評価されている場合は、新しいジャンルは別のサイトや媒体に分けることも考えます。",
+    "Yes, but if your existing articles are doing well, consider putting the new topic on a separate site or channel."
+   ]
+  ]
+ ],
+ "matome": [
+  [
+   "まず「ジャンル」の意味をそろえてから、候補を出す。",
+   "Agree what “genre” means first, then list candidates."
+  ],
+  [
+   "候補は、3つの軸で出し、表で比べる。",
+   "List candidates along three axes and compare them in a table."
+  ],
+  [
+   "旅行は紹介できるものが幅広い。ただし、慎重に考えたいジャンルもある。",
+   "Travel offers a wide range to recommend, though some genres call for care."
+  ]
+ ],
+ "sources": [],
+ "related": [
+  "travel-blog-income",
+  "earn-or-not",
+  "what-is-affiliate",
+  "market-size",
+  "travel-blog-photography"
+ ],
+ "updated_at": "2026-11-09",
+ "update_log": [
+  {
+   "date": "2026-11-09",
+   "public": {
+    "ja": "初版を公開",
+    "en": "First published"
+   },
+   "internal_note": {
+    "ja": "初版を作成。",
+    "en": "First version."
+   }
+  }
+ ],
+ "review_status": "draft",
+ "icon": "compass"
+}

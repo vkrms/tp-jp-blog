@@ -88,7 +88,7 @@ jobs:
           AGENT_PUBLISH_DATE: ${{ inputs.publish_date }}
         run: node tools/writer-brief.mjs finalize --base "$(git rev-parse HEAD)" || echo "::warning::queue not finalized; the gate decides"
 
-      # Runs before the other checks: it may edit articles.json, and they must see the repaired text.
+      # Runs before the other checks: it may edit articles, and they must see the repaired text.
       - name: Check claims against sources and repair
         if: steps.pre.outputs.run == 'true' && inputs.task != 'discover'
         env:
@@ -203,7 +203,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$branch"
-          git add content/articles.json content/facts.yaml content/sources.json content/queue.json content/glossary.json
+          git add content/articles content/facts.yaml content/sources.json content/queue.json content/glossary.json
           git add astro/src/assets/home/ 2>/dev/null || true   # featured images generated for new articles
           git commit -q -m "content(${TASK}): ${TITLE:-agent run ${{ github.run_id }}}"
           git push -q origin "$branch"
@@ -235,7 +235,7 @@ jobs:
           # content files too, so a rejected run can be inspected or salvaged
           path: |
             agent-out/
-            content/articles.json
+            content/articles/
             content/facts.yaml
             content/sources.json
             content/queue.json

@@ -5,6 +5,7 @@
 // Использование: node tools/expand-article.mjs <slug> [--model=id] [--dry] [--no-images]
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
+import { loadArticles, saveArticle, articlePath } from './lib/articles.mjs';
 import { stats } from './article-stats.mjs';
 import { BIOMES, pickOutfit, pickCamera } from './featured-image/generate.mjs';
 import { chat, normUrl, registryDomains } from './lib/openrouter.mjs';
@@ -20,7 +21,7 @@ const imageModel = arg('image-model', 'google/gemini-3.1-flash-image');
 const dry = process.argv.includes('--dry');
 const noImages = process.argv.includes('--no-images');
 
-const articles = JSON.parse(read('content/articles.json'));
+const articles = loadArticles();
 const article = articles.find((a) => a.slug === slug);
 if (!article) throw new Error(`no article ${slug}`);
 const profile = JSON.parse(read('content/article-profile.json'));
@@ -283,7 +284,6 @@ edited.update_log = [...edited.update_log, {
     en: `Editor pass (${model}${web ? ', web search on' : ''}). Text ${cur.chars}→${s2.chars} chars, paragraphs ${cur.paragraphs}→${s2.paragraphs}, ${s2.images} images added.${citedUrls.length ? ` New facts cited from ${citedUrls.length} page(s): ${citedUrls.join(' ')}.` : ' Existing blocks and figures unchanged.'} Profile: content/article-profile.json`,
   },
 }];
-const next = articles.map((a) => (a.slug === slug ? edited : a));
 fs.mkdirSync(new URL('out/edits/', ROOT), { recursive: true });
 fs.writeFileSync(new URL(`out/edits/${slug}.before.json`, ROOT), JSON.stringify(article, null, 2));
 fs.writeFileSync(new URL(`out/edits/${slug}.after.json`, ROOT), JSON.stringify(edited, null, 2));
@@ -293,21 +293,21 @@ console.log('after: ', JSON.stringify(s2));
 const textCost = usage.cost || usage.prompt_tokens * 2e-6 + usage.completion_tokens * 1e-5;
 console.log(`tokens ${usage.prompt_tokens}/${usage.completion_tokens}, searches ${usage.searches} (~$${textCost.toFixed(3)} text, ~$${imageCost.toFixed(3)} images)`);
 if (web) console.log(`cited ${citedUrls.length} page(s):\n  ${citedUrls.join('\n  ')}`);
-if (dry) { console.log('dry run: content/articles.json not modified (images, if any, were written to content/images/)'); process.exit(0); }
-const orig = read('content/articles.json');
+if (dry) { console.log('dry run: article not modified (images, if any, were written to content/images/)'); process.exit(0); }
+const orig = read(articlePath(slug));
 const origSources = read('content/sources.json');
 if (newSources.length) {
   const reg = JSON.parse(origSources);
   reg.sources.push(...newSources);
   fs.writeFileSync(new URL('content/sources.json', ROOT), JSON.stringify(reg, null, 1) + '\n');
 }
-fs.writeFileSync(new URL('content/articles.json', ROOT), JSON.stringify(next, null, 1) + '\n');
+saveArticle(edited);
 try {
   execFileSync('node', ['tools/validate.mjs'], { cwd: ROOT, stdio: 'inherit' });
 } catch {
-  fs.writeFileSync(new URL('content/articles.json', ROOT), orig);
+  fs.writeFileSync(new URL(articlePath(slug), ROOT), orig);
   fs.writeFileSync(new URL('content/sources.json', ROOT), origSources);
-  console.error('validator failed: articles.json and sources.json restored');
+  console.error('validator failed: article and sources.json restored');
   process.exit(1);
 }
 console.log('done');

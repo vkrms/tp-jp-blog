@@ -32,7 +32,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$branch"
-          git add content/articles.json
+          git add content/articles
           git commit -q -m "content(audit): unpublish $SLUG"
           git push -q origin "$branch"
           url=$(gh pr create --base main --head "$branch" --title "audit: unpublish $SLUG" --body-file agent-out/audit.md)

@@ -1,0 +1,420 @@
+{
+ "slug": "inbound-vs-outbound-strategy",
+ "category": "strategy",
+ "level": 1,
+ "read_minutes": 8,
+ "keyword": "訪日外客 日本人 海外旅行 ブログ 戦略",
+ "title": {
+  "ja": "訪日向けvs海外旅行向け：ブロガーが選ぶターゲット戦略",
+  "en": "Inbound vs Outbound: Target Strategy for Bloggers"
+ },
+ "eyebrow": {
+  "ja": "ターゲット戦略",
+  "en": "Target strategy"
+ },
+ "answer_first": {
+  "ja": "旅行ブログで収益を得る方法には、訪日外客向けに日本の旅行を紹介する方法と、日本人向けに海外旅行を紹介する方法があります。**どちらを選ぶかは、言語能力、自分の経験、市場の成長率で決めます。**",
+  "en": "There are two ways to earn with a travel blog: writing for inbound visitors about Japan, or writing for Japanese travellers about overseas trips. **The choice depends on your language skills, your own experience and market growth rates.**"
+ },
+ "sections": [
+  {
+   "h": [
+    "2つの市場：訪日と出国",
+    "Two markets: inbound and outbound"
+   ],
+   "b": [
+    {
+     "p": [
+      "旅行ブログの場合、読者は「日本へ来る人」か「日本から出る人」のどちらかです。同じ「旅行」でも、ターゲットの需要と使える商品が大きく異なります。",
+      "For travel blogs, readers are either \"people coming to Japan\" or \"people leaving from Japan\". Though both are \"travel\", target demand and available products differ a lot."
+     ]
+    },
+    {
+     "p": [
+      "まず、2026年10月のデータを見てみましょう。[日本政府観光局（JNTO）が2026年11月18日に公表したデータ](https://www.travelvoice.jp/20261118-160889)によると、訪日外客数は**391万2500人**（前年同月比+0.4%）でした。これは単月として過去最高の記録です。",
+      "Let's look at October 2026 data first. According to [data published by JNTO on November 18, 2026](https://www.travelvoice.jp/20261118-160889), inbound visitors numbered **3,912,500** (up 0.4% year-over-year), a single-month record."
+     ]
+    },
+    {
+     "p": [
+      "一方、[同じJNTOのデータ](https://www.travelvoice.jp/20261118-160890)によると、日本人の海外旅行者数（出国者数）は**127万1800人**（前年同月比+2.3%）でした。訪日よりも規模は小さいものの、安定した伸びを見せています。",
+      "Meanwhile, [the same JNTO data](https://www.travelvoice.jp/20261118-160890) shows Japanese outbound travellers at **1,271,800** (up 2.3% year-over-year). Though smaller in scale than inbound, it shows steady growth."
+     ]
+    },
+    {
+     "table": {
+      "head": [
+       [
+        "",
+        ""
+       ],
+       [
+        "訪日外客（インバウンド）",
+        "Inbound to Japan"
+       ],
+       [
+        "日本人出国（アウトバウンド）",
+        "Japanese outbound"
+       ]
+      ],
+      "rows": [
+       [
+        [
+         "2026年10月の人数",
+         "October 2026"
+        ],
+        [
+         "391万2500人",
+         "3,912,500"
+        ],
+        [
+         "127万1800人",
+         "1,271,800"
+        ]
+       ],
+       [
+        [
+         "前年同月比",
+         "YoY change"
+        ],
+        [
+         "+0.4%",
+         "+0.4%"
+        ],
+        [
+         "+2.3%",
+         "+2.3%"
+        ]
+       ],
+       [
+        [
+         "市場規模",
+         "Market size"
+        ],
+        [
+         "大きい",
+         "Larger"
+        ],
+        [
+         "小さい",
+         "Smaller"
+        ]
+       ],
+       [
+        [
+         "読者の言語",
+         "Reader language"
+        ],
+        [
+         "韓国語、中国語、英語など多言語",
+         "Korean, Chinese, English, etc"
+        ],
+        [
+         "日本語",
+         "Japanese"
+        ]
+       ]
+      ],
+      "facts": [
+       "jnto.inbound.oct2026.total",
+       "jnto.outbound.trend2026"
+      ]
+     }
+    },
+    {
+     "p": [
+      "市場規模は訪日の方が大きいですが、言語面では日本人向けの方が参入しやすい場合もあります。",
+      "The inbound market is larger, but the language barrier may make the Japanese outbound market easier to enter."
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "それぞれで紹介できる商品",
+    "Products you can promote in each market"
+   ],
+   "b": [
+    {
+     "p": [
+      "ターゲットが違えば、成果につながる商品も変わります。",
+      "Different targets mean different products leading to results."
+     ]
+    },
+    {
+     "table": {
+      "head": [
+       [
+        "",
+        ""
+       ],
+       [
+        "訪日外客向け",
+        "For inbound visitors"
+       ],
+       [
+        "日本人の海外旅行向け",
+        "For Japanese outbound"
+       ]
+      ],
+      "rows": [
+       [
+        [
+         "主な商品",
+         "Main products"
+        ],
+        [
+         "日本国内のホテル、旅館、体験ツアー、鉄道パス",
+         "Japan hotels, ryokan, tours, rail passes"
+        ],
+        [
+         "航空券、海外ホテル、旅行保険、Wi-Fiレンタル",
+         "Flights, overseas hotels, travel insurance, Wi-Fi rental"
+        ]
+       ],
+       [
+        [
+         "読者の関心",
+         "Reader interest"
+        ],
+        [
+         "日本の観光地、食事、文化体験",
+         "Sightseeing, food, cultural experiences in Japan"
+        ],
+        [
+         "目的地の気候、持ち物、現地情報",
+         "Climate, what to pack, local information"
+        ]
+       ],
+       [
+        [
+         "記事で書くこと",
+         "What to write about"
+        ],
+        [
+         "「どこへ行くか」「何を食べるか」「どう移動するか」",
+         "Where to go, what to eat, how to move around"
+        ],
+        [
+         "「どこが安全か」「いつが安いか」「何が必要か」",
+         "Where is safe, when is cheap, what is required"
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "p": [
+      "たとえば、訪日外客向けのブログで「東京のホテル10選」を書くとき、紹介するのは日本国内のホテル予約サイトです。日本人向けの海外旅行ブログで「タイのおすすめホテル」を書くときは、海外ホテル予約サイトや航空券サイトを紹介します。",
+      "For example, an inbound blog about \"10 hotels in Tokyo\" promotes Japanese hotel booking sites. A Japanese outbound blog about \"recommended hotels in Thailand\" promotes overseas hotel sites and flight booking sites."
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "選ぶ基準：3つの軸で考える",
+    "Selection criteria: three axes"
+   ],
+   "b": [
+    {
+     "p": [
+      "どちらのターゲットを選ぶかは、次の3つの軸で考えます。これは[商品選びの記事](product-selection)で説明した原則と同じです。",
+      "Choose your target by considering three axes. This is the same principle explained in the [product selection article](product-selection)."
+     ]
+    },
+    {
+     "list": [
+      [
+       "**言語能力**：訪日向けは韓国語、中国語、英語などの記事を書く必要がある。日本語のみで始めるなら、日本人向けの海外旅行が自然。",
+       "**Language ability**: Inbound requires writing in Korean, Chinese, English, etc. If starting with Japanese only, outbound for Japanese is natural."
+      ],
+      [
+       "**自分の経験**：訪日向けは日本国内の観光地や文化の知識が活きる。海外旅行向けは、自分が訪れた国の体験が記事になる。",
+       "**Your own experience**: Inbound uses your knowledge of Japanese sights and culture. Outbound uses your trips abroad."
+      ],
+      [
+       "**読者の需要**：訪日は市場規模が大きく、韓国や台湾からの訪問が増えている。日本人の出国は規模が小さいが、競合が少ない可能性もある。",
+       "**Reader demand**: Inbound has a larger market with growth from Korea and Taiwan. Japanese outbound is smaller but may have less competition."
+      ]
+     ]
+    },
+    {
+     "p": [
+      "たとえば、日本語で書くことに慣れていて、自分が海外旅行をよくするなら、日本人向けの海外旅行ブログの方が始めやすいです。逆に、韓国語や英語で書けるなら、訪日向けの方が市場規模を活かせます。",
+      "For example, if you are comfortable writing in Japanese and often travel abroad, a Japanese outbound blog is easier to start. Conversely, if you can write in Korean or English, inbound lets you leverage the larger market."
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "言語の壁と成長性",
+    "Language barrier and growth potential"
+   ],
+   "b": [
+    {
+     "p": [
+      "訪日向けと日本人向けの最大の違いは、言語です。訪日外客の主な出身地は、2026年10月のデータでは韓国（103万人、+19.4%）と台湾（63万人、+6.5%）が上位です。これらの読者に届けるには、韓国語や中国語（繁体字）の記事が必要になります。",
+      "The biggest difference between inbound and Japanese outbound is language. The main inbound sources in October 2026 were Korea (1.03 million, +19.4%) and Taiwan (634,000, +6.5%). Reaching these readers requires articles in Korean or Chinese (traditional)."
+     ]
+    },
+    {
+     "p": [
+      "英語圏（米国 35万人、+4.7%）も一定の規模がありますが、競合は世界中から集まります。日本人向けの海外旅行ブログは、日本語のみで始められるため、最初のハードルは低くなります。",
+      "English-speaking markets (US 351,500, +4.7%) are significant, but competition comes from worldwide. Japanese outbound blogs can start with Japanese only, lowering the initial barrier."
+     ]
+    },
+    {
+     "p": [
+      "成長性では、韓国市場が前年比+19.4%と大きく伸びており、訪日向けの機会が広がっています。日本人出国は+2.3%と安定した成長を続けています。",
+      "In terms of growth, the Korean market grew sharply at +19.4% year-over-year, expanding inbound opportunities. Japanese outbound continues steady growth at +2.3%."
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "収入の見通し：JAO調査から",
+    "Income outlook: from the JAO survey"
+   ],
+   "b": [
+    {
+     "p": [
+      "[日本アフィリエイト協議会（JAO）が2025年に実施した調査](https://www.japan-affiliate.org/news/survey2025/)では、アフィリエイターの**12.4%が月3万円以上**を稼いでいます（2023年は9.4%）。一方で、**52.5%は月1,000円未満**という結果も出ています。",
+      "[The JAO survey conducted in 2025](https://www.japan-affiliate.org/news/survey2025/) found that **12.4% of affiliates earn ¥30,000 or more per month** (up from 9.4% in 2023). Meanwhile, **52.5% earn less than ¥1,000 per month**."
+     ]
+    },
+    {
+     "p": [
+      "この調査は、訪日向けと日本人向けを区別していません。しかし、収入が発生するかどうかは、**ターゲットの選び方ではなく、読者の需要に応えられるかどうか**で決まることが分かります。",
+      "This survey does not distinguish between inbound and Japanese outbound. But it shows that whether income occurs depends **not on the choice of target, but on whether you can meet reader demand**."
+     ]
+    },
+    {
+     "p": [
+      "どちらのターゲットを選んでも、「誰に、何を、どう伝えるか」を明確にすることが、収益につながる第一歩です。",
+      "Whichever target you choose, clarifying \"who, what and how to convey\" is the first step to earnings."
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "初心者が始めるステップ",
+    "Steps for beginners"
+   ],
+   "b": [
+    {
+     "steps": [
+      [
+       "自分が書ける言語で、どちらのターゲットに届くか確認する",
+       "Check which target you can reach with the languages you can write"
+      ],
+      [
+       "自分が詳しい観光地や旅行先を3つ選ぶ",
+       "Pick three destinations or travel experiences you know well"
+      ],
+      [
+       "そのターゲットがよく検索するキーワード（「東京 ホテル おすすめ」「タイ 航空券 安い」など）を調べる",
+       "Research keywords your target often searches (\"Tokyo hotel recommendations\", \"cheap flights to Thailand\", etc.)"
+      ],
+      [
+       "1つ目の記事を書き、紹介する商品を選ぶ",
+       "Write your first article and choose a product to promote"
+      ],
+      [
+       "3ヶ月後に結果を見て、どちらのターゲットで続けるか判断する",
+       "Review results after three months and decide which target to continue with"
+      ]
+     ]
+    },
+    {
+     "p": [
+      "最初から1つに絞る必要はありません。両方試してから、自分に合う方を選ぶのも有効です。",
+      "You don't need to commit to one from the start. Trying both and then choosing the better fit is also effective."
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  [
+   [
+    "訪日向けと日本人向け、どちらが稼ぎやすいですか？",
+    "Which is easier to earn from, inbound or Japanese outbound?"
+   ],
+   [
+    "言語能力と経験次第です。韓国語や中国語で書ける場合は訪日向けの市場規模が活かせます。日本語のみの場合は、日本人向けの方が始めやすいです。",
+    "It depends on your language ability and experience. If you can write in Korean or Chinese, inbound lets you leverage the larger market. With Japanese only, outbound is easier to start."
+   ]
+  ],
+  [
+   [
+    "両方のターゲットに書くことはできますか？",
+    "Can I write for both targets?"
+   ],
+   [
+    "できますが、最初は1つに集中した方が、読者の需要を理解しやすくなります。",
+    "Yes, but focusing on one at first makes it easier to understand reader demand."
+   ]
+  ],
+  [
+   [
+    "訪日向けの記事は、機械翻訳で作れますか？",
+    "Can I create inbound articles with machine translation?"
+   ],
+   [
+    "機械翻訳だけでは、読者の信頼を得ることが難しくなります。ネイティブの確認を入れるか、最初から母語で書ける言語を選ぶことをおすすめします。",
+    "Machine translation alone makes it hard to earn reader trust. Use native review or choose a language you can write in from the start."
+   ]
+  ]
+ ],
+ "matome": [
+  [
+   "訪日向けは市場規模が大きいが、韓国語・中国語・英語が必要。",
+   "Inbound has a larger market but requires Korean, Chinese or English."
+  ],
+  [
+   "日本人向けは日本語で始められ、競合が少ない可能性がある。",
+   "Japanese outbound can start with Japanese and may have less competition."
+  ],
+  [
+   "どちらを選ぶかは、言語能力、自分の経験、読者の需要で決める。",
+   "The choice depends on language ability, your own experience and reader demand."
+  ]
+ ],
+ "sources": [
+  "tvin_oct",
+  "tvout_oct",
+  "jao25"
+ ],
+ "related": [
+  "product-selection",
+  "inbound-market-strategy",
+  "pick-niche",
+  "start-guide"
+ ],
+ "image_brief": {
+  "biome": "city",
+  "gender": "woman",
+  "device": "laptop",
+  "action": "comparing two maps on laptop screen, one showing Japan landmarks and another showing overseas destinations"
+ },
+ "updated_at": "2026-12-16",
+ "update_log": [
+  {
+   "date": "2026-12-16",
+   "public": {
+    "ja": "初版を公開",
+    "en": "First published"
+   },
+   "internal_note": {
+    "ja": "JNTO Oct 2026データ（tvin_oct: 391万訪日客 +0.4%, tvout_oct: 127万出国者 +2.3%）とJAO 2025調査（12.4% >= 30k）を使用。訪日向けvs日本人海外旅行向けの選択を、3つの軸（言語、経験、需要）で整理。商品単価やCVRの具体的データはtier 1源にないため記載せず、product-selectionの原則を参照。",
+    "en": "Used JNTO Oct 2026 data (tvin_oct: 3.91M inbound +0.4%, tvout_oct: 1.27M outbound +2.3%) and JAO 2025 survey (12.4% >= 30k). Organized the choice between inbound and Japanese outbound by three axes (language, experience, demand). Did not include specific product price or CVR data as not available in tier 1 sources; referred to product-selection principles instead."
+   }
+  }
+ ],
+ "review_status": "draft",
+ "icon": "compass"
+}

@@ -1,0 +1,282 @@
+{
+ "slug": "travel-blog-income",
+ "category": "travel",
+ "level": 0,
+ "read_minutes": 7,
+ "keyword": "旅しながら稼ぐ / 旅行ブログ",
+ "title": {
+  "ja": "旅行ブログの収益化、最初の一歩：体験記と比較記事で始める",
+  "en": "Monetising a travel blog: start with trip reports and comparison posts"
+ },
+ "eyebrow": {
+  "ja": "旅行ブログで収益化",
+  "en": "Travel blog income"
+ },
+ "answer_first": {
+  "ja": "旅行ブログは、宿泊や航空券、現地アクティビティの紹介と相性がよく、**実体験の記事がそのまま収益につながります**。まず「体験記」と「比較記事」の2種類から始めます。",
+  "en": "A travel blog pairs well with hotels, flights and local activities, and **first-hand posts can lead directly to income**. Start with two kinds of post: trip reports and comparisons."
+ },
+ "sections": [
+  {
+   "h": [
+    "旅行ブログと収益化の相性",
+    "Why travel blogs and monetisation fit"
+   ],
+   "b": [
+    {
+     "p": [
+      "旅行は「どこへ行くか」「どこに泊まるか」「どう行くか」と、予約が必要な場面が多く、記事の中に自然にリンクを置きやすいジャンルです。",
+      "Travel involves many booking moments: where to go, where to stay, how to get there. Links fit naturally into the articles."
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "まず書く2種類の記事",
+    "The first two kinds of post"
+   ],
+   "b": [
+    {
+     "table": {
+      "head": [
+       [
+        "記事のタイプ",
+        "Type"
+       ],
+       [
+        "役割",
+        "Role"
+       ],
+       [
+        "読まれる場面",
+        "When it is read"
+       ],
+       [
+        "例",
+        "Example"
+       ]
+      ],
+      "rows": [
+       [
+        [
+         "体験記",
+         "Trip report"
+        ],
+        [
+         "信頼をつくる",
+         "Builds trust"
+        ],
+        [
+         "行き先を探している途中",
+         "While choosing a destination"
+        ],
+        [
+         "「京都2泊3日で歩いたルート」",
+         "“Our 3-day walking route in Kyoto”"
+        ]
+       ],
+       [
+        [
+         "比較記事",
+         "Comparison"
+        ],
+        [
+         "予約の背中を押す",
+         "Pushes toward booking"
+        ],
+        [
+         "予約する直前",
+         "Just before booking"
+        ],
+        [
+         "「京都駅周辺の宿を比べてみた」",
+         "“Comparing stays near Kyoto Station”"
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "p": [
+      "体験記で「この人の話は信用できる」と思ってもらい、比較記事で「ここで予約しよう」と決めてもらう。**2つが同じサイトにあると、読者が迷わずに進めます。**",
+      "A trip report makes readers think “this person is credible”, and a comparison helps them decide “I’ll book here”. **With both on one site, readers move on without getting lost.**"
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "紹介できる旅行商品",
+    "Travel products you can recommend"
+   ],
+   "b": [
+    {
+     "list": [
+      [
+       "宿泊（ホテル、旅館、民泊など）",
+       "Accommodation (hotels, ryokan, rentals)"
+      ],
+      [
+       "航空券、鉄道、バスなどの移動",
+       "Flights, trains, buses"
+      ],
+      [
+       "現地ツアーやアクティビティ",
+       "Local tours and activities"
+      ],
+      [
+       "レンタカー、空港送迎",
+       "Car rental, airport transfers"
+      ],
+      [
+       "旅行保険、eSIMなど、旅の準備に使うもの",
+       "Travel insurance, eSIM and other trip preparation"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "リンクを置く場所の考え方",
+    "Where to place links"
+   ],
+   "b": [
+    {
+     "steps": [
+      [
+       "読者が「ここで予約したい」と思う場面を探す",
+       "Find the moment where a reader would want to book"
+      ],
+      [
+       "その直前に、理由を一文で説明する",
+       "Explain the reason in one sentence just before"
+      ],
+      [
+       "リンクは、文章の中と、記事の最後に置く",
+       "Place the link in the text and at the end of the article"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "最初の10記事の作り方",
+    "Your first ten posts"
+   ],
+   "b": [
+    {
+     "list": [
+      [
+       "体験記：行ってきた場所を3本",
+       "Three trip reports about places you visited"
+      ],
+      [
+       "比較記事：宿、移動手段、プランを3本",
+       "Three comparisons of stays, transport or plans"
+      ],
+      [
+       "準備記事：持ち物、予約の手順、注意点を2本",
+       "Two preparation posts: packing, booking steps, cautions"
+      ],
+      [
+       "まとめ記事：目的地ごとの記事をまとめる1本",
+       "One hub post linking your destination articles"
+      ],
+      [
+       "自己紹介記事：どんな旅をしている人かを1本",
+       "One about-me post on what kind of traveller you are"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "Travelpayouts でできること",
+    "What Travelpayouts offers"
+   ],
+   "b": [
+    {
+     "p": [
+      "Travelpayouts は、複数の旅行ブランドのアフィリエイトプログラムを、ひとつのプラットフォームで利用できるサービスです。登録は無料です。当サイトは Travelpayouts が運営しています。",
+      "Travelpayouts lets you use the affiliate programs of several travel brands on one platform. Registration is free. This site is published by Travelpayouts."
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  [
+   [
+    "写真や体験談は必要ですか？",
+    "Do I need photos and personal stories?"
+   ],
+   [
+    "必須ではありませんが、自分で行って書いた記事は信頼されやすく、ほかのサイトとの違いにもなります。",
+    "Not required, but posts based on your own trips are trusted more and set you apart."
+   ]
+  ],
+  [
+   [
+    "旅行に行かなくても書けますか？",
+    "Can I write without travelling?"
+   ],
+   [
+    "書けますが、調べた情報のまとめだけでは、似た記事が多くなりがちです。自分の経験や視点を足すことをおすすめします。",
+    "You can, but summaries of researched information tend to look like many others. Adding your own experience or viewpoint helps."
+   ]
+  ],
+  [
+   [
+    "ブログとSNS、どちらから始めればよいですか？",
+    "Blog or social media first?"
+   ],
+   [
+    "どちらでも構いません。続けやすいほうを選び、慣れたらもう一方を足していきます。",
+    "Either. Pick the one you can maintain and add the other once you are comfortable."
+   ]
+  ]
+ ],
+ "matome": [
+  [
+   "旅行ブログは、収益化と相性がよい。",
+   "Travel blogs are a good fit for monetisation."
+  ],
+  [
+   "まず、体験記と比較記事の2種類を書く。",
+   "Start with two kinds of article: trip reports and comparisons."
+  ],
+  [
+   "最初の10記事を、順番に作っていく。",
+   "Build the first ten articles one by one."
+  ]
+ ],
+ "sources": [],
+ "related": [
+  "sales-calendar",
+  "travel-demand",
+  "ai-travel-planning",
+  "travel-blog-photography",
+  "winter-domestic-travel",
+  "seasonal-content-calendar"
+ ],
+ "updated_at": "2026-11-09",
+ "update_log": [
+  {
+   "date": "2026-11-09",
+   "public": {
+    "ja": "初版を公開",
+    "en": "First published"
+   },
+   "internal_note": {
+    "ja": "初版を作成。",
+    "en": "First version."
+   }
+  }
+ ],
+ "review_status": "draft",
+ "icon": "plane"
+}
