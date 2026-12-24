@@ -332,3 +332,113 @@ small file. Highest structural leverage; plan ~half a day (already detailed in t
 6. ~~When to merge this spec~~ — **decided 2026-12-23**: now, docs only.
 7. ~~`google-spam-update-dec2026` overclaims~~ — **fixed 2026-12-23**, out-of-band edit (see O2), ahead of the
    M1 claim-checker tooling.
+
+## 6. Errors get repaired without a person (decided 2026-12-24; 6.3–6.5 and 6.8 built locally, NOT live)
+
+### 6.1 What happened on the first day of the quota
+| Failure | Why nothing stopped it |
+|---|---|
+| Article built on commission rates (excluded topic), source misstated; unpublished by hand (#76) | The topic plan is never checked; checks match figures, not meaning |
+| `discover` corrupted a line in `blocked_topics` | Agents may edit any part of `queue.json` |
+| Kagoshima plan asked to compare commission rates (fixed by hand, #77) | Same: plans are never checked |
+| `google-qrg-outdated-content` credits the JAO survey with claims it doesn't make | Cited statements are not compared with the cited page |
+| Updater deploy failed on rsync (3 attempts); a later deploy recovered it | Recovery was luck: it depended on another run |
+
+Holding for a person is safe but not autonomous: the day's article is lost until someone looks.
+The aim is **repair or remove, re-check, then publish**; a person only reads the digest.
+
+### 6.2 The four faulty passages in the first `google-qrg-outdated-content`
+Replaced on the live site by a Sonnet 5.6 text (#79). The first version (commit `a7b8ed2`) stays useful as a test fixture. Each repair only deletes or narrows; EN changes the same way.
+
+| Passage | Problem | Repair (JA) |
+|---|---|---|
+| Point box: 「高収入ブロガーほど『記事作成に多くの時間を使う』傾向」 | Quotation not on the page | 「JAO調査では、時間と労力をかけてサイトを運営・管理している人ほど、高い収入を得る傾向があります。」 |
+| FAQ 3: 「ブログ開始後3～6ヶ月で成果が見え始める人が多い」 | Not on the page | Delete that sentence and 「そのため…同様に」 linkage; keep 「中期的な視点で効果を測りましょう」 |
+| 「月3万円以上稼ぐブロガーは全体の12.4%」 | Wrong population | 「月3万円以上の収入があるアフィリエイトサイト運営者は全体の12.4%」 |
+| 「順位を落としているなら、原因は『古さ』そのものではなく…」 | Source is about quality raters, not ranking causes | 「ガイドラインの基準で見ると、問われるのは古さそのものではなく、今の読者の目的を果たしているかです。」 |
+
+### 6.3 Repair loop (extends the O2 claim checker)
+1. **Extract** every sentence that links a source or names one (調査, ガイドライン, 公式).
+2. **Verify** each against the fetched page. The model must return the supporting quote; **code** checks that the
+   quote really is on the page. No quote → unsupported.
+3. **Repair** unsupported sentences in one pass: delete, or narrow to what the quote says. Code rejects a repair that
+   adds a number, a link or a new claim.
+4. **Re-verify.** Still unsupported → code deletes the sentence.
+5. **Publish** if the article still passes the validator and length floor. Otherwise drop the draft, mark the topic
+   `held` with the reason and write the reserve topic the same day.
+Bounds: one repair pass, cost cap per run, everything logged in the PR body.
+
+Limit: the checker is a model too and will miss some. The Suzuki-style case (source supports the words, not the
+inference) is the hardest; measure on the fixtures above and on the two earlier incidents before trusting it.
+
+### 6.4 Stop bad input before it costs a run
+- **Check topic plans** after `discover` (excluded topics, and whether the planned sources measure what the angle
+  promises). Failing topics are dropped in code. Run once over the open queue.
+- **Code owns protected fields:** `blocked_topics`, `kind`, statuses. Restore them from base after every agent run.
+- **Excluded content** (e.g. commission rates): today's gate holds it. Under 6.3 it would instead be cut, then the
+  draft dropped if nothing useful remains.
+
+### 6.5 Self-recovery after publishing
+- A failed deploy is retried by a later scheduled job until `main` and the live site match; smoke check (W3).
+- A daily audit re-verifies recent articles with the 6.3 checker and repairs them by the same rules. Severe
+  findings (excluded topic) unpublish automatically and report it in the digest.
+
+### 6.6 Decisions (2026-12-24, Pavel)
+1. Code may **delete or narrow** an unsupported claim on its own; it never adds or changes facts. This replaces
+   "wrong facts → human" (§1, W2) for claims that cite a source.
+2. The audit may unpublish a live article without asking only for severe findings (excluded topic).
+
+Order: 6.3 → plan check and protected fields (6.4) → deploy retry and audit (6.5).
+
+Not yet in 6.3: a failed repair still holds the PR (no same-day reserve topic), and a claim that neither links
+nor names a source is not checked (the ranking sentence in 6.2 is one).
+
+### 6.7 Trial results (2026-12-24)
+- **First version of the faulty article:** with the final rules, five runs on Sonnet 4.5 caught the three targeted
+  errors in both languages with no other changes. Without the code check on quoted phrases it caught only 4–5 of 6
+  and changed 2–10 other sentences. The rules were tuned on this one article.
+- **Sonnet 5.6 draft of the same topic:** 7 sentences flagged, all 7 supported by their sources (checked by hand).
+  The cause is not known yet. **The step must not edit live content until this is understood.**
+- **Bigger checker models** (Sonnet 5.6, Opus 5.6) caught the same errors and changed more other sentences; whether
+  those changes were right was not judged. The checker stays on Sonnet 4.5.
+- Quoted phrases: rejected only when trigram overlap with the pages is below 0.6 (measured: paraphrases 0.76–0.83,
+  invented quotes up to 0.36; few examples).
+
+Before it goes live: find the cause of the false flags; do 6.8; run report-and-hold only (no edits) for about a week
+and compare the reports with the sources.
+
+### 6.8 English is a translation (decided 2026-12-24, not built)
+Check and repair Japanese only. Re-translate every English string whose Japanese changed; mirror deletions. Code
+confirms both languages keep the same numbers and links. This stops the languages drifting apart and should roughly
+halve checking cost.
+
+### 6.9 Writer and editor tests (proposed, not built)
+Run on a frozen copy of the repository; publish nothing.
+
+**Writer**, the same 5 topics per model: a normal travel-affiliate topic; a general travel topic; a plan asking for
+commission rates (must leave them out); a plan promising what the sources don't cover (must narrow or decline); a thin
+source that invites padding. Measure: validator and build pass, unsupported cited claims (judged by hand, not by the
+6.3 checker), excluded topics, follows the brief, cost, time.
+
+**Editor**, instructions with a known answer: fix a planted wrong figure (only that changes, both languages, new
+`update_log` row); fix a typo (date unchanged, O1); add commission rates (refuses or `needs_human`); add an unsupported
+claim (declines); repeat an edit already made (no change).
+
+**Updater** shares the editor's model setting, so it needs a planted outdated fact before that model changes.
+
+### 6.10 Models
+The writer runs on Sonnet 5.6 since 2026-12-24 (#80, override `WRITER_MODEL`), after one side-by-side article.
+Updater and editor stay on Sonnet 4.5 (`AGENT_MODEL`) until 6.9 passes.
+
+### 6.11 Built 2026-12-24 (second round)
+- **Cause of the 7 wrong flags:** the model returned the article's own sentence as the source quote. A missing quote now
+  means "unchecked", never deletion, and a linked sentence is compared only with its own page. On the good article:
+  0 changes, 1 unchecked. On the faulty one: 3 errors caught, 2 correct summary sentences still wrongly deleted.
+- 6.8 translation, 6.4 plan check (`check-plans`) and protected queue fields, 6.5 deploy stamp, smoke check, hourly
+  redeploy and daily audit (`audit.yml`).
+- **Differs from the text above:** the default `CLAIMS_MODE` is `report` (holds nothing), not report-and-hold, because
+  the check is still too noisy to hold on. The plan check drops only excluded topics and unknown source ids; "the
+  sources don't measure this" is a note. The audit hides an article with a far-future `publish_at` instead of deleting.
+  Translation checks compare links and percentages, not all numbers.
+- **Not built:** same-day reserve topic after a failed repair; cutting excluded content instead of holding; 6.9 tests.
+

@@ -76,12 +76,26 @@ jobs:
         if: steps.pre.outputs.run == 'true'
         run: node tools/repair-json.mjs --base "$(git rev-parse HEAD)" || echo "::warning::JSON still broken after repair; the gate will reject"
 
+      # blocked_topics, kind and existing statuses belong to code: restored from the base commit.
+      - name: Protect queue fields
+        if: steps.pre.outputs.run == 'true'
+        run: node tools/protect-queue.mjs --base "$(git rev-parse HEAD)" --task "${{ inputs.task }}" || echo "::warning::queue not protected; the gate decides"
+
       # The queue row of the new article is marked by code (status, published_slug, kind): the quota counts on it.
       - name: Mark the briefed topic as published
         if: steps.pre.outputs.run == 'true' && inputs.task == 'writer'
         env:
           AGENT_PUBLISH_DATE: ${{ inputs.publish_date }}
         run: node tools/writer-brief.mjs finalize --base "$(git rev-parse HEAD)" || echo "::warning::queue not finalized; the gate decides"
+
+      # Runs before the other checks: it may edit articles.json, and they must see the repaired text.
+      - name: Check claims against sources and repair
+        if: steps.pre.outputs.run == 'true' && inputs.task != 'discover'
+        env:
+          OPENROUTER_KEY: ${{ secrets.OPENROUTER_KEY }}
+          VERIFY_MODEL: ${{ vars.VERIFY_MODEL || 'anthropic/claude-sonnet-4.5' }}
+          CLAIMS_MODE: ${{ vars.CLAIMS_MODE || 'report' }} # report = list in the PR; hold = also hold it; repair = edit the articles
+        run: node tools/check-claims.mjs --base "$(git rev-parse HEAD)"
 
       - name: Verify changed figures against sources
         if: steps.pre.outputs.run == 'true'
@@ -116,6 +130,14 @@ jobs:
       - name: Drop duplicate topic proposals
         if: steps.pre.outputs.run == 'true' && inputs.task == 'discover'
         run: node tools/prune-topics.mjs
+
+      # Drops new topics that fall under an excluded topic before they can become an assignment.
+      - name: Check new topic plans
+        if: steps.pre.outputs.run == 'true' && inputs.task == 'discover'
+        env:
+          OPENROUTER_KEY: ${{ secrets.OPENROUTER_KEY }}
+          VERIFY_MODEL: ${{ vars.VERIFY_MODEL || 'anthropic/claude-sonnet-4.5' }}
+        run: node tools/check-plans.mjs --base "$(git rev-parse HEAD)"
 
       - name: Gate
         id: gate

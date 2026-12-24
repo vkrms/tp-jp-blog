@@ -27,6 +27,8 @@ jobs:
         env:
           GTM_ID: ${{ vars.GTM_ID }}
         run: npm run build:prod
+      - name: Stamp version
+        run: git rev-parse HEAD > astro/dist/version.txt
       - name: Deploy
         env:
           DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
@@ -43,3 +45,5 @@ jobs:
             echo "DEPLOY_PATH=$DEPLOY_PATH"; echo "DEPLOY_SSH_KEY=$RUNNER_TEMP/deploy_key"
           } > .env
           sh tools/deploy.sh --yes --skip-build
+      - name: Smoke check
+        run: node tools/deploy-check.mjs smoke --sha "$(git rev-parse HEAD)"
