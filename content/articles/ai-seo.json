@@ -1,0 +1,240 @@
+{
+ "slug": "ai-seo",
+ "category": "seo",
+ "level": 1,
+ "read_minutes": 7,
+ "keyword": "AI検索 SEO / AIコンテンツ（提案キーワード）",
+ "title": {
+  "ja": "AI検索・SEO：Googleが求める人の確認と独自性",
+  "en": "AI search & SEO: human review and originality required"
+ },
+ "eyebrow": {
+  "ja": "AI検索とSEO",
+  "en": "AI search & SEO"
+ },
+ "answer_first": {
+  "ja": "Googleは、AIで作った記事も**公開前に人が確認する**ことと、偽の専門家プロフィールを使わないことを求めています。リスト記事や比較記事は、価値を加えていれば問題になりません。人の確認と独自の体験が、AI時代の記事の土台です。",
+  "en": "Google asks that AI-made articles be **reviewed by a person before publishing** and that fake expert profiles are not used. Listicles and comparisons are fine if they add value. Human review and original experience are the foundation of articles in the AI era."
+ },
+ "sections": [
+  {
+   "h": [
+    "AI検索で何が起きているか",
+    "What is happening in AI search"
+   ],
+   "b": [
+    {
+     "p": [
+      "GoogleのAI概要（AI Overviews）やAIモードなどのAI機能が、検索結果に出るようになりました。2026年8月には、サイトがこれらの機能への掲載から外れる設定も使えるようになりました。",
+      "Google’s AI features such as AI Overviews and AI Mode now appear in search results. In August 2026 a setting also became available that lets a site opt out of these features."
+     ]
+    },
+    {
+     "p": [
+      "[サイラス・シェパード氏の実験](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/)では、あるサイトで28日間オプトアウトして比べた結果、AI機能での表示は全体のおよそ10%、クリック率は約0.9%（サイト全体は約0.4%）と推定されました。",
+      "In [an experiment by Cyrus Shepard](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/), a site opted out for 28 days and was then switched back. AI features accounted for about 10% of impressions, with a click-through rate of about 0.9% against about 0.4% site-wide."
+     ]
+    },
+    {
+     "warn": [
+      [
+       "注意",
+       "Caution"
+      ],
+      [
+       "これは1つのサイトの実験で、すでにAI向けに最適化していたサイトです。他のサイトに当てはまるとは限りません。",
+       "This is one site that had already optimised for AI. It does not necessarily apply elsewhere."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "Googleが求めていること（2026年10月）",
+    "What Google asks for (October 2026)"
+   ],
+   "b": [
+    {
+     "table": {
+      "head": [
+       [
+        "テーマ",
+        "Topic"
+       ],
+       [
+        "内容",
+        "What changed"
+       ]
+      ],
+      "rows": [
+       [
+        [
+         "AI生成コンテンツ",
+         "AI-generated content"
+        ],
+        [
+         "公開前に人が確認する。タイトル、メタディスクリプション、altテキストも含む",
+         "Have a person review it before publishing, including title, meta description and alt text"
+        ]
+       ],
+       [
+        [
+         "偽の専門家",
+         "Fake experts"
+        ],
+        [
+         "AIで作った顔写真、架空の名前、偽の資格のプロフィールは、欺瞞であり、品質の低いサインとされる",
+         "Profiles with AI photos, invented names or fake credentials count as deception and a low-quality signal"
+        ]
+       ],
+       [
+        [
+         "主要コンテンツの評価",
+         "Main content"
+        ],
+        [
+         "努力、独創性、技能、正確さの4つの観点で評価される",
+         "Judged on effort, originality, skill and accuracy"
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "p": [
+      "[鈴木謙一さんのブログ](https://www.suzukikenichi.com/blog/human-review-for-ai-articles-no-fake-experts-google-reinforces-content-trustworthiness/)によると、日本語版のドキュメントは、この時点ではまだ更新されていません（記事は鈴木さんによる翻訳です）。",
+      "According to [Kenichi Suzuki’s blog](https://www.suzukikenichi.com/blog/human-review-for-ai-articles-no-fake-experts-google-reinforces-content-trustworthiness/), the Japanese version of the documents had not been updated yet; the post relies on his own translation."
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "リスト記事・比較記事は大丈夫？",
+    "Are listicles and comparisons safe?"
+   ],
+   "b": [
+    {
+     "p": [
+      "2026年のSearch Central Live（バルセロナ）で、[ジョン・ミューラー氏は、リスト記事や大量のAIコンテンツは長続きしない](https://www.suzukikenichi.com/blog/john-mueller-interview-seo-shortcuts-like-listicles-and-mass-ai-content-dont-last/)と述べました。リスト記事（比較や「おすすめ」）はそれ自体がスパムではないが、**価値を加える必要がある**と話しています。",
+      "At Search Central Live in Barcelona in 2026, [John Mueller said listicles and mass AI content don't last](https://www.suzukikenichi.com/blog/john-mueller-interview-seo-shortcuts-like-listicles-and-mass-ai-content-dont-last/). He said listicles (comparisons and “best of” lists) are not spam in themselves, but **they need to add value**."
+     ]
+    },
+    {
+     "p": [
+      "リスト記事だけに頼る方法は、ある日急に通用しなくなることがある、とも言われています。**自分で行った体験や、確認した数字を足す**のがいちばん確実です。",
+      "He also said that a strategy built only on such lists can suddenly stop working. **Adding your own experience and numbers you have checked** is the safest route."
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "当サイトの運用ルール",
+    "How this site works"
+   ],
+   "b": [
+    {
+     "list": [
+      [
+       "記事は、公開前に編集担当者が確認する",
+       "An editor reviews each article before publishing"
+      ],
+      [
+       "架空の執筆者は使わない。運営は「ラボ編集部」と明記する",
+       "No invented authors; the operator is stated as the Lab editors"
+      ],
+      [
+       "数字や主張には、記事の最後に出典と確認日を載せる",
+       "Numbers and claims get a source and a checked date at the end of the article"
+      ],
+      [
+       "更新したら、更新履歴を残す",
+       "Keep an update log whenever an article changes"
+      ],
+      [
+       "リスト・比較記事には、独自の観点や実際の確認を加える",
+       "Add original viewpoints or actual checks to lists and comparisons"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  [
+   [
+    "AIで書いた記事は評価されませんか？",
+    "Are AI-written articles marked down?"
+   ],
+   [
+    "[鈴木さんの解説](https://www.suzukikenichi.com/blog/human-review-for-ai-articles-no-fake-experts-google-reinforces-content-trustworthiness/)によると、Googleは、AIコンテンツを公開前に人が確認することを求めています。AIで作ったこと自体を禁じているわけではありません。",
+    "In [Suzuki’s summary](https://www.suzukikenichi.com/blog/human-review-for-ai-articles-no-fake-experts-google-reinforces-content-trustworthiness/), Google asks for human review before publishing. It does not forbid using AI as such."
+   ]
+  ],
+  [
+   [
+    "AI概要に載ればアクセスは増えますか？",
+    "Will appearing in AI Overviews bring more traffic?"
+   ],
+   [
+    "1つの実験では、AI機能でのクリック率はサイト全体の2倍以上と推定されましたが、サイトによって違う可能性があります。",
+    "In one experiment the click-through rate in AI features was estimated at more than double the site average, but it may differ by site."
+   ]
+  ]
+ ],
+ "matome": [
+  [
+   "AIで作った記事も、公開前に人が確認する。",
+   "Have a person review AI-made articles before publishing."
+  ],
+  [
+   "偽の専門家や架空の執筆者は使わない。",
+   "Don’t use fake experts or invented authors."
+  ],
+  [
+   "リスト・比較記事は、価値を加える。",
+   "Make lists and comparisons add value."
+  ]
+ ],
+ "sources": [
+  "suzctr",
+  "suzmu",
+  "suzhr"
+ ],
+ "related": [
+  "earn-or-not",
+  "travel-blog-income",
+  "ai-travel-planning",
+  "google-spam-update-dec2026",
+  "google-qrg-outdated-content"
+ ],
+ "updated_at": "2026-12-08",
+ "update_log": [
+  {
+   "date": "2026-11-09",
+   "public": {
+    "ja": "初版を公開",
+    "en": "First published"
+   },
+   "internal_note": {
+    "ja": "初版を作成。鈴木謙一さんのブログ（2026年10月〜11月の記事）にもとづく。Googleの一次ドキュメントは未確認。",
+    "en": "First version based on Kenichi Suzuki’s posts (Oct–Nov 2026). Google’s primary documents are not yet checked."
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "public": {
+    "ja": "出典リンクを追加",
+    "en": "Added source links"
+   },
+   "internal_note": {
+    "ja": "鈴木謙一さんのブログへのリンクを追加：suzctr (Cyrus Shepard実験、CTRデータ)、suzhr (Google人間確認要求)、suzmu (John Muellerインタビュー、リスト記事)",
+    "en": "Added links to Kenichi Suzuki’s blog: suzctr (Cyrus Shepard experiment, CTR data), suzhr (Google human review requirement), suzmu (John Mueller interview, listicles)"
+   }
+  }
+ ],
+ "review_status": "draft",
+ "icon": "search"
+}

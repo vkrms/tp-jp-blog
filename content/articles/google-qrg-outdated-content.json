@@ -1,0 +1,503 @@
+{
+ "slug": "google-qrg-outdated-content",
+ "category": "seo",
+ "level": 1,
+ "read_minutes": 7,
+ "keyword": "Google品質評価ガイドライン 古いコンテンツ リライト",
+ "title": {
+  "ja": "旅行ブログの古い記事：Google品質評価とリライト優先順位",
+  "en": "Old travel blog posts: Google's rater guidelines and rewrite priorities"
+ },
+ "eyebrow": {
+  "ja": "古い記事の見直し",
+  "en": "Reviewing old posts"
+ },
+ "answer_first": {
+  "ja": "古いというだけで、記事が低評価になるわけではありません。2026年12月改訂のGoogle検索品質評価ガイドラインは、**ページの目的**に応じて更新の要否を判断します。旅行ブログなら、営業状況や日程など「今」を伝える記事から確認しましょう。順位の下落は、12月のアップデートの影響も切り分けて調べます。",
+  "en": "Age alone doesn't make a post low quality.Google's Search Quality Rater Guidelines, revised in December 2026, state that whether a page needs updating depends on **the purpose of the page**. On a travel blog, check posts that tell readers about the present first, such as opening status and dates. If rankings fell, also separate out the effect of the December updates."
+ },
+ "sections": [
+  {
+   "h": [
+    "古い記事は、それだけで低評価になる？",
+    "Is an old post rated low just for being old?"
+   ],
+   "b": [
+    {
+     "p": [
+      "[鈴木謙一氏の改訂解説](https://www.suzukikenichi.com/blog/googles-updated-search-quality-rater-guidelines-clarify-how-to-rate-outdated-and-mildly-misleading-content/)によると、Google検索品質評価ガイドラインは2026年12月10日に改訂され、情報が古くなったコンテンツを扱う節（9.4）が新しく設けられました。更新が必要かどうかは、そのページの目的で判断します。",
+      "According to [Kenichi Suzuki's write-up of the revision](https://www.suzukikenichi.com/blog/googles-updated-search-quality-rater-guidelines-clarify-how-to-rate-outdated-and-mildly-misleading-content/), the Google Search Quality Rater Guidelines were revised on 10 December 2026 and gained a new section (9.4) on pages with outdated content. Whether a page needs updating depends on its purpose."
+     ]
+    },
+    {
+     "table": {
+      "head": [
+       [
+        "扱い",
+        "Treatment"
+       ],
+       [
+        "解説で挙げられた例",
+        "Examples given in the write-up"
+       ]
+      ],
+      "rows": [
+       [
+        [
+         "目的を果たすには更新が必要",
+         "Needs updates to serve its purpose"
+        ],
+        [
+         "ニュースサイトのトップページ、企業の連絡先ページ、医療ガイダンス、Wikipediaの記事",
+         "News site home pages, company contact pages, medical guidance, Wikipedia articles"
+        ]
+       ],
+       [
+        [
+         "更新しなくても目的を果たせる",
+         "Serves its purpose without updates"
+        ],
+        [
+         "創作物、動画、SNSの投稿、特定の日付に公開されたニュース記事や論文",
+         "Creative works, videos, social media posts, dated news articles and papers"
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "p": [
+      "更新したページが高評価になるとは限らず、一度も更新していないページが自動的に低評価になるわけでもありません。古いページでも、更新していないことが読者にはっきり伝わり、作成当時の基準で質が高ければ、高い評価（High・Highest）になり得ます。反対に、古い医療アドバイスを現在の通説のように見せるページや、偽の日付で新しく見せかけるページは、低い評価（Low・Lowest）の対象です。",
+      "Updating a page doesn't guarantee a High rating, and a page that was never updated isn't automatically Low. An old page can still be rated High or Highest if it is clear to readers that it hasn't been updated and it was high quality by the standards of its time. By contrast, pages that present old medical advice as current consensus, or use fake dates to look new, are rated Low or Lowest."
+     ]
+    },
+    {
+     "warn": [
+      [
+       "評価ガイドラインは順位を直接決めません",
+       "The guidelines don't set rankings directly"
+      ],
+      [
+       "[Google検索セントラルの解説](https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=ja)は、品質評価者のデータをランキングのアルゴリズムに直接は使わないと説明しています。このガイドラインは、記事を見直すときの物差しとして使いましょう。",
+       "[Google Search Central](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) explains that rater data is not used directly in its ranking algorithms. Treat the guidelines as a yardstick for reviewing your posts."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "順位が落ちたのは古さのせい？先に切り分ける",
+    "Did rankings drop because of age? Rule out other causes first"
+   ],
+   "b": [
+    {
+     "p": [
+      "2026年12月は、大きな更新が重なりました。[12月コアアップデートは12月2日に始まり、12月18日（米国太平洋時間）に完了](https://www.suzukikenichi.com/blog/announced-in-advance-but-confirmed-after-the-fact-googles-december-2026-core-update-is-already-underway/)しています。この時期の下落を、記事の古さだけが原因と決めつけないようにしましょう。",
+      "December 2026 saw overlapping updates. [The December core update started on 2 December and finished on 18 December (US Pacific time)](https://www.suzukikenichi.com/blog/announced-in-advance-but-confirmed-after-the-fact-googles-december-2026-core-update-is-already-underway/). [A spam update also ran on 8–9 December (US Pacific time)](https://www.suzukikenichi.com/blog/december-2026-spam-update-google-rolls-out-its-fifth-spam-update-of-the-year/). Don't assume a drop in this period is caused by old content alone."
+     ]
+    },
+    {
+     "steps": [
+      [
+       "**完了から1週間以上待つ**：[コアアップデートの公式案内](https://developers.google.com/search/docs/appearance/core-updates?hl=ja)は、完了後少なくとも丸1週間待ってから、Search Consoleで分析するよう勧めています。今回は12月26日ごろ以降が目安です。",
+       "**Wait at least a week after completion**: [Google's core update guidance](https://developers.google.com/search/docs/appearance/core-updates) advises waiting at least a full week after rollout ends before analysing Search Console. This time, that means around 26 December or later."
+      ],
+      [
+       "**展開前の週と比べる**：完了後の1週間と、展開が始まる前の1週間（11月25日〜12月1日ごろ）を比べます。",
+       "**Compare with the week before rollout**: Compare a week after completion with the week before it started (about 25 November to 1 December)."
+      ],
+      [
+       "**季節の影響を確かめる**：[検索トラフィック減少の調べ方](https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops?hl=ja)にある前年同期との比較と、Googleトレンドを使います。年末年始をまたぐ比較では、旅行需要の変化が混ざる可能性があります。",
+       "**Check for seasonality**: Use the year-over-year comparison and Google Trends described in [Google's guide to traffic drops](https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops). A comparison that spans the New Year holidays may include shifts in travel demand."
+      ],
+      [
+       "**下がり幅を見る**：公式案内では、2位から4位のような小さな下落なら大きな対応は不要とされます。4位から29位のような大きな下落は、サイト全体を詳しく見直す対象です。",
+       "**Look at the size of the drop**: In Google's guidance, a small drop such as position 2 to 4 needs no major action. A large one such as 4 to 29 calls for a deeper assessment of the whole site."
+      ]
+     ]
+    },
+    {
+     "p": [
+      "スパムアップデートはコアアップデートの期間中に行われたため、前後の数字だけでは2つの影響を分けられません。心当たりがある場合は、[2026年12月スパムアップデートの対策記事](/articles/google-spam-update-dec2026/)のチェック項目も確認してください。AI検索の表示やクリックの見方は、[Search ConsoleのAI検索指標](/articles/gsc-ai-search-metrics/)で解説しています。",
+      "Because the spam update ran during the core update, before-and-after figures can't separate the two. If something might apply to you, go through the checks in our [December 2026 spam update guide](/articles/google-spam-update-dec2026/). For AI search impressions and clicks, see [AI search metrics in Search Console](/articles/gsc-ai-search-metrics/)."
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "古さで困りやすい旅行記事はどれ？4タイプで分ける",
+    "Which travel posts suffer from age? Sort them into four types"
+   ],
+   "b": [
+    {
+     "p": [
+      "ガイドラインの解説に、旅行ブログ向けの分類はありません。次の表は、「読者が古い情報を信じると困るか」という視点で、ラボ編集部が旅行ブログに当てはめた整理です。",
+      "The write-up of the guidelines has no categories for travel blogs. The table below is our own application to travel blogs, asking one question: would a reader be harmed by trusting old information?"
+     ]
+    },
+    {
+     "table": {
+      "head": [
+       [
+        "記事タイプ",
+        "Post type"
+       ],
+       [
+        "古いと起きること",
+        "What goes wrong if outdated"
+       ],
+       [
+        "見直しの目安",
+        "When to check"
+       ]
+      ],
+      "rows": [
+       [
+        [
+         "A：営業状況・料金・交通（宿、施設、バスの時刻など）",
+         "A: Opening status, prices, transport (stays, facilities, bus times)"
+        ],
+        [
+         "行ってみたら休業していた、料金や時刻が違った",
+         "The place is closed, or prices and times have changed"
+        ],
+        [
+         "すぐに確認",
+         "Check now"
+        ]
+       ],
+       [
+        [
+         "B：季節イベント・開催日程",
+         "B: Seasonal events and dates"
+        ],
+        [
+         "前の年の日程で予定を組んでしまう",
+         "Readers plan around last year's dates"
+        ],
+        [
+         "開催時期の前に確認",
+         "Check before the season"
+        ]
+       ],
+       [
+        [
+         "C：おすすめ○選・観光地まとめ",
+         "C: Top-picks lists and area round-ups"
+        ],
+        [
+         "閉店・閉館した場所が残る",
+         "Closed places stay on the list"
+        ],
+        [
+         "定期的に一覧を点検",
+         "Review the list regularly"
+        ]
+       ],
+       [
+        [
+         "D：日付の分かる旅行記・体験記",
+         "D: Dated trip reports and personal accounts"
+        ],
+        [
+         "当時の体験としては役立つが、料金などは変わる可能性がある",
+         "Still useful as an account of that time, though prices and the like may change"
+        ],
+        [
+         "急がず、訪問時期を明記",
+         "No rush; state when you visited"
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "p": [
+      "旅行記の中に料金や時刻が書いてある場合、その部分はAとして扱います。全体を書き直さず、冒頭に訪問時期を添える方法もあります。",
+      "If a trip report includes prices or timetables, treat those parts as type A. Instead of rewriting the whole post, you can also add the time of your visit at the top."
+     ]
+    },
+    {
+     "point": [
+      [
+       "追記の例",
+       "Sample note"
+      ],
+      [
+       "「この記事は2024年3月に訪れたときの記録です。料金や営業時間は変わる可能性があるため、公式サイトで確認してください。」年月はご自身の訪問に合わせて書き換えます。この一文で評価が上がると保証されるわけではありません。",
+       "“This post records my visit in March 2024. Prices and opening hours may change, so please check the official website.” Replace the month and year with your own. Adding this line doesn't guarantee a better rating."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "リライトの優先順位はどう決める？",
+    "How do you set rewrite priorities?"
+   ],
+   "b": [
+    {
+     "p": [
+      "順番は、「古い情報で読者が困るか」と「検索から読まれているか（または大きく下がったか）」の2つで決めると迷いにくくなります。以下の手順と優先度も、ラボ編集部の提案です。",
+      "Two questions make the order easier to decide: would old information harm the reader, and is the post getting search traffic (or has it dropped sharply)? The steps and priority levels below are also our suggestion."
+     ]
+    },
+    {
+     "figure": {
+      "kind": "schematic",
+      "template": "steps-arrow",
+      "caption": [
+       "先に分類してから、直す順番を決める",
+       "Classify first, then decide the order"
+      ],
+      "data": {
+       "items": [
+        {
+         "title": [
+          "記事を書き出す",
+          "List your posts"
+         ]
+        },
+        {
+         "title": [
+          "タイプを付ける",
+          "Tag each type"
+         ]
+        },
+        {
+         "title": [
+          "優先度を決める",
+          "Set priority"
+         ]
+        },
+        {
+         "title": [
+          "公式情報で直す",
+          "Fix from official info"
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "steps": [
+      [
+       "**記事を書き出す**：Search Consoleの検索パフォーマンスで「ページ」を開き、期間を比較して、クリック数とその差を一覧にします。",
+       "**List your posts**: In the Search Console performance report, open Pages, compare periods, and list clicks and the change for each."
+      ],
+      [
+       "**タイプを付ける**：各記事にA〜Dを付けます。複数に当てはまる場合は、Aに近いほうを選びます。",
+       "**Tag each type**: Mark each post A to D. If more than one fits, pick the one closer to A."
+      ],
+      [
+       "**優先度を決める**：AかBで読まれている（または大きく下がった）記事が優先度1、Cで同じ状態の記事が2、A〜Cでほとんど読まれていない記事が3、Dは4です。",
+       "**Set priority**: A or B posts with traffic (or a sharp drop) are priority 1, C posts in the same situation are 2, A to C posts with little traffic are 3, and D is 4."
+      ],
+      [
+       "**公式情報で直す**：施設や主催者の公式サイトで確認し、確認した年月を本文に書きます。",
+       "**Fix from official information**: Check the venue's or organiser's official site and state in the post when you checked."
+      ]
+     ]
+    },
+    {
+     "h3": [
+      "架空の4記事で順番を付ける例",
+      "An example with four made-up posts"
+     ]
+    },
+    {
+     "table": {
+      "head": [
+       [
+        "記事（架空の例）",
+        "Post (made-up example)"
+       ],
+       [
+        "タイプと状態",
+        "Type and status"
+       ],
+       [
+        "直す順番と作業",
+        "Order and task"
+       ]
+      ],
+      "rows": [
+       [
+        [
+         "札幌の冬イベント日程まとめ（2025年版）",
+         "Sapporo winter event dates (2025 edition)"
+        ],
+        [
+         "B、読まれていて開催期が近い",
+         "B, has traffic, season is near"
+        ],
+        [
+         "1番目：主催者の発表で日程を差し替える",
+         "1st: replace the dates using the organiser's announcement"
+        ]
+       ],
+       [
+        [
+         "温泉宿の料金比較",
+         "Hot spring inn price comparison"
+        ],
+        [
+         "A、読まれている",
+         "A, has traffic"
+        ],
+        [
+         "2番目：各宿の公式サイトで料金を確認する",
+         "2nd: check prices on each inn's official site"
+        ]
+       ],
+       [
+        [
+         "台北のおすすめカフェ10選",
+         "10 recommended cafés in Taipei"
+        ],
+        [
+         "C、読まれている",
+         "C, has traffic"
+        ],
+        [
+         "3番目：閉店した店がないか点検する",
+         "3rd: check for closed cafés"
+        ]
+       ],
+       [
+        [
+         "2024年春の金沢ひとり旅記",
+         "Solo trip to Kanazawa, spring 2024"
+        ],
+        [
+         "D、読まれている",
+         "D, has traffic"
+        ],
+        [
+         "4番目：訪問時期の一文を足す",
+         "4th: add a line stating when you visited"
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "p": [
+      "運営にかける時間も大切です。2025年12月にアフィリエイトサイト運営者1,000人が回答した[日本アフィリエイト協議会（JAO）の調査](https://www.japan-affiliate.org/news/survey2025/)では、時間と労力をかけてサイトを運営・管理している人ほど、収入が高い傾向が示されました。ただし、これはリライトの効果を測った結果ではありません。まずは、読者が困る記事に時間を使いましょう。記事づくりの基本は、[旅行ブログのSEO最適化](/articles/travel-blog-seo/)もあわせてご覧ください。",
+      "Time spent on your site matters too. In the [Japan Affiliate Council (JAO) survey](https://www.japan-affiliate.org/news/survey2025/), answered by 1,000 affiliate site operators in December 2025, those who put more time and effort into running their sites tended to earn more. It did not measure the effect of rewriting, though. Spend your time first on the posts where readers could be harmed. For writing basics, see also [Travel blog SEO](/articles/travel-blog-seo/)."
+     ]
+    },
+    {
+     "warn": [
+      [
+       "古いだけで削除しない",
+       "Don't delete a post just because it's old"
+      ],
+      [
+       "[コアアップデートの公式案内](https://developers.google.com/search/docs/appearance/core-updates?hl=ja)は、コンテンツの削除を最後の手段とし、改善できないと考える場合に検討するものとしています。まず直せるかどうかを確かめましょう。",
+       "[Google's core update guidance](https://developers.google.com/search/docs/appearance/core-updates) calls deleting content a last resort, to be considered only if you think it can't be salvaged. First check whether the post can be fixed."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  [
+   [
+    "更新日を新しくするだけでも効果はありますか？",
+    "Does simply changing the update date help?"
+   ],
+   [
+    "おすすめできません。[ガイドラインの改訂解説](https://www.suzukikenichi.com/blog/googles-updated-search-quality-rater-guidelines-clarify-how-to-rate-outdated-and-mildly-misleading-content/)では、偽の日付で古い記事を新しく見せるページは低い評価の対象です。Googleも、中身が大きく変わっていないのに、新しく見せる目的で日付を変えていないかを[確認項目に挙げています](https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=ja)。日付は、料金や日程などの中身を直したときに更新しましょう。",
+    "We don't recommend it. According to the [write-up of the guideline revision](https://www.suzukikenichi.com/blog/googles-updated-search-quality-rater-guidelines-clarify-how-to-rate-outdated-and-mildly-misleading-content/), pages that use fake dates to make old content look new are rated low. Google also [asks site owners to check](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) whether they change dates to seem fresh when the content hasn't substantially changed. Update the date when you fix the content, such as prices or dates."
+   ]
+  ],
+  [
+   [
+    "2024年に書いた旅行記は削除したほうがいいですか？",
+    "Should I delete trip reports written in 2024?"
+   ],
+   [
+    "古いという理由だけで削除する必要はないと考えられます。訪問時期が読者に分かるようにして、料金や営業時間など変わりやすい部分を確認しましょう。",
+    "Age alone is unlikely to be a reason to delete them. Make the time of your visit clear to readers, and check the parts that change easily, such as prices and opening hours."
+   ]
+  ],
+  [
+   [
+    "記事を直したら、順位はいつ戻りますか？",
+    "After rewriting, when will rankings recover?"
+   ],
+   [
+    "決まった期間はなく、回復も保証されていません。[コアアップデートの公式案内](https://developers.google.com/search/docs/appearance/core-updates?hl=ja)では、改善の一部は数日で反映される一方、サイト全体の評価には数か月かかる場合があると説明されています。",
+    "There is no fixed period, and recovery isn't guaranteed. [Google's core update guidance](https://developers.google.com/search/docs/appearance/core-updates) says some improvements can take effect within a few days, while it can take several months for the assessment of the site as a whole."
+   ]
+  ]
+ ],
+ "matome": [
+  [
+   "古さだけで低評価とは限らない。更新が必要かはページの目的で変わる",
+   "Age alone doesn't mean a low rating; the need to update depends on the page's purpose"
+  ],
+  [
+   "順位の下落は、12月のアップデートと季節の影響を先に切り分ける",
+   "For ranking drops, first separate out the December updates and seasonality"
+  ],
+  [
+   "営業状況や日程の記事から直し、旅行記は訪問時期を明記する",
+   "Fix posts on opening status and dates first; mark trip reports with the time of your visit"
+  ]
+ ],
+ "sources": [
+  "suzqrg",
+  "jao25",
+  "gshelpful",
+  "gscore",
+  "gsdrop",
+  "suzdec26",
+  "suzspam"
+ ],
+ "related": [
+  "travel-blog-seo",
+  "google-spam-update-dec2026",
+  "gsc-ai-search-metrics",
+  "ai-overviews-traffic-strategy"
+ ],
+ "updated_at": "2026-12-24",
+ "update_log": [
+  {
+   "date": "2026-12-24",
+   "public": {
+    "ja": "初版を公開",
+    "en": "First published"
+   },
+   "internal_note": {
+    "ja": "Google QRG 2026年12月更新（suzqrg 2026-12-11）とJAO 2025調査（2026-06-12公表）に基づく。travel blog固有の例（営業時間、安全情報など）はガイドラインの原則（企業連絡先、医療ガイダンスが最新性を要求）を類推適用。suzqrgはtravel contentを明示的に言及していないため、原則のみを提示し、適用は読者の判断に委ねる構成とした",
+    "en": "Based on Google QRG December 2026 update (suzqrg 2026-12-11) and JAO 2025 survey (published 2026-06-12). Travel blog specific examples (business hours, safety info) analogize principles from guidelines (business contacts, medical guidance require freshness). Since suzqrg doesn't explicitly mention travel content, presented principles only and left application to reader judgment"
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "public": {
+    "ja": "本文を改訂し、出典で確認できない記述を修正",
+    "en": "Rewrote the article and corrected statements the sources did not support"
+   },
+   "internal_note": {
+    "ja": "Sonnet 5.6 の試行稿に差し替え。新規性：改訂ガイドラインの目的別の考え方、12月のコア／スパムアップデートの切り分け手順、旅行記事の4タイプと優先度の例を1本にまとめた。4タイプと優先度は編集部の当てはめで、本文にもそう明記。ガイドラインの説明は鈴木謙一氏の解説（二次情報）にもとづき、原文PDFは未確認（ドメインが登録外）。キューの角度にあった「旅行者の注意喚起」は解説で確認できず削除。JAO 2025は記事の古さやリライトを扱う数字が確認できないため、運営時間と収入の傾向のみ参照。",
+    "en": "Replaced with the Sonnet 5.6 trial draft. What's new: combines the purpose-based approach of the revised guidelines, a procedure for separating out the December core and spam updates, and a four-type classification with a priority example for travel posts. The types and priorities are our own application and labelled as such in the text. Guideline details rely on Kenichi Suzuki's write-up (secondary source); the original PDF was not checked (domain not in the registry). The queue angle's 'traveller advisories' example could not be confirmed and was dropped. JAO 2025 has no confirmed figures on content age or rewriting, so only the time-and-income tendency is cited."
+   }
+  }
+ ],
+ "review_status": "draft",
+ "icon": "search",
+ "image_brief": {
+  "biome": "city",
+  "gender": "woman",
+  "device": "laptop",
+  "action": "reviewing blog analytics dashboard with concern about old article rankings"
+ }
+}

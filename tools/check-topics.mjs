@@ -3,6 +3,7 @@
 // Пишет agent-out/topics.json (читает гейт) и agent-out/topics.md (идёт в PR). Код выхода 0 всегда: ошибка — в отчёт.
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
+import { loadArticles, loadArticlesAt } from './lib/articles.mjs';
 import { chat } from './lib/openrouter.mjs';
 import { changedText, buildMessages, parseFindings } from './lib/check-topics.mjs';
 
@@ -14,8 +15,8 @@ const MODEL = process.env.VERIFY_MODEL || 'anthropic/claude-sonnet-4.5';
 const base = arg('base') || execFileSync('git', ['rev-parse', 'HEAD'], { cwd: ROOT, encoding: 'utf8' }).trim();
 let check = { items: 0 };
 try {
-  const baseArticles = JSON.parse(execFileSync('git', ['show', `${base}:content/articles.json`], { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 << 20 }));
-  const newArticles = JSON.parse(read('content/articles.json'));
+  const baseArticles = loadArticlesAt(base);
+  const newArticles = loadArticles();
   const excluded = JSON.parse(read('content/rules.json')).excluded_topics;
   const items = changedText(baseArticles, newArticles);
   check = { items: items.length, model: MODEL };

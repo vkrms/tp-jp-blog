@@ -2,10 +2,11 @@
 // Метрики статьи: объём текста и состав блоков. Запуск: node tools/article-stats.mjs [slug ...]  (без аргументов — все статьи)
 // Сравнивается с профилем из content/article-profile.json (эталон + цели).
 import fs from 'node:fs';
+import { loadArticles } from './lib/articles.mjs';
 
 const ROOT = new URL('../', import.meta.url);
 const read = (p) => JSON.parse(fs.readFileSync(new URL(p, ROOT), 'utf8'));
-const articles = read('content/articles.json');
+const articles = loadArticles();
 const profile = read('content/article-profile.json');
 
 const strip = (s) => (s || '').replace(/\*\*/g, '');

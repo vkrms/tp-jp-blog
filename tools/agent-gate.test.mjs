@@ -2,16 +2,17 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import { loadArticles } from './lib/articles.mjs';
 import { parsePolicy, preCheck, postCheck, writableTopics, firstPublished, publishedLastWeek } from './lib/agent-gate.mjs';
 
-const real = JSON.parse(fs.readFileSync(new URL('../content/articles.json', import.meta.url), 'utf8'));
+const real = loadArticles();
 const policy = parsePolicy(fs.readFileSync(new URL('../content/policy.yaml', import.meta.url), 'utf8'));
 const NOW = new Date('2026-11-26T12:00:00Z');
 const clone = (x) => structuredClone(x);
 const okReport = { title: 't', needs_human: false, injection_suspected: false };
-const run = (over) => postCheck({ task: 'updater', policy, baseArticles: real, newArticles: real, changedFiles: ['content/articles.json'],
+const run = (over) => postCheck({ task: 'updater', policy, baseArticles: real, newArticles: real, changedFiles: ['content/articles/ai-seo.json'],
   validatorOk: true, report: okReport, now: NOW, ...over });
-const article = (slug, date) => ({ ...clone(real[0]), slug, updated_at: date, update_log: [{ date, public: { ja: '初版を公開', en: 'First published' } }] });
+const article = (slug, date) => ({ ...clone(real.find((a) => a.slug === 'what-is-affiliate')), slug, updated_at: date, update_log: [{ date, public: { ja: '初版を公開', en: 'First published' } }] });
 // Weekly-cap tests need a baseline with a KNOWN number of articles published in the 7 days before NOW — the real
 // corpus keeps growing (every merge adds another dated article) and would otherwise silently eat into the cap.
 // Real articles published well before that window make a safe, stable base for those specific assertions.
@@ -64,7 +65,7 @@ test('no changes → empty', () => {
 });
 
 test('forbidden files, validator errors and deleted articles are rejected', () => {
-  assert.equal(run({ changedFiles: ['content/articles.json', '.github/workflows/deploy.yml'] }).decision, 'reject');
+  assert.equal(run({ changedFiles: ['content/articles/ai-seo.json', '.github/workflows/deploy.yml'] }).decision, 'reject');
   assert.equal(run({ validatorOk: false }).decision, 'reject');
   assert.equal(run({ newArticles: real.slice(1) }).decision, 'reject');
   const renamed = clone(real); renamed[0].slug = 'renamed';
@@ -110,12 +111,12 @@ test('writer: one new article per run, weekly cap holds', () => {
 
 test('writer run that added no article is rejected, not merged', () => {
   // 2026-12-14: the writer marked the topic published and added facts, but the article never reached
-  // articles.json (it wrote a python script it could not run). The gate merged it as if it were fine.
+  // the articles (it wrote a python script it could not run). The gate merged it as if it were fine.
   const r = run({ task: 'writer', baseArticles: stable, newArticles: stable, changedFiles: ['content/facts.yaml', 'content/queue.json'] });
   assert.equal(r.decision, 'reject');
   assert.match(r.reasons.join(' '), /не создал новую статью/);
   // a writer run that adds an article and touches queue/facts is still fine
-  const good = run({ task: 'writer', baseArticles: stable, newArticles: [...stable, article('ok-one', '2026-11-26')], changedFiles: ['content/articles.json', 'content/facts.yaml', 'content/queue.json'] });
+  const good = run({ task: 'writer', baseArticles: stable, newArticles: [...stable, article('ok-one', '2026-11-26')], changedFiles: ['content/articles/ai-seo.json', 'content/facts.yaml', 'content/queue.json'] });
   assert.equal(good.decision, 'merge');
 });
 
@@ -179,10 +180,10 @@ test('excluded topics found by the meaning check hold', () => {
 
 test('agent scratch files are ignored, modified tracked code still rejects', () => {
   const next = clone(real); next[0].read_minutes += 1;
-  const r = run({ newArticles: next, changedFiles: ['content/articles.json', 'fix-quotes.py'], untrackedFiles: ['fix-quotes.py'] });
+  const r = run({ newArticles: next, changedFiles: ['content/articles/ai-seo.json', 'fix-quotes.py'], untrackedFiles: ['fix-quotes.py'] });
   assert.equal(r.decision, 'merge');
   assert.match(r.reasons.join(' '), /fix-quotes\.py/);
-  assert.equal(run({ newArticles: next, changedFiles: ['content/articles.json', 'tools/validate.mjs'] }).decision, 'reject');
+  assert.equal(run({ newArticles: next, changedFiles: ['content/articles/ai-seo.json', 'tools/validate.mjs'] }).decision, 'reject');
 });
 
 test('a new article without sources holds', () => {
@@ -239,7 +240,7 @@ test('discover: pre-check gated by topic_discovery flag and backlog cap', () => 
 test('discover: may only touch content/queue.json, and overlap findings hold', () => {
   const queueOnly = run({ task: 'discover', changedFiles: ['content/queue.json'] });
   assert.equal(queueOnly.decision, 'merge');
-  const touchedArticles = run({ task: 'discover', changedFiles: ['content/queue.json', 'content/articles.json'] });
+  const touchedArticles = run({ task: 'discover', changedFiles: ['content/queue.json', 'content/articles/ai-seo.json'] });
   assert.equal(touchedArticles.decision, 'reject');
   const overlapFree = run({ task: 'discover', changedFiles: ['content/queue.json'], overlapCheck: { items: 1, findings: [] } });
   assert.equal(overlapFree.decision, 'merge');
@@ -266,3 +267,14 @@ test('a changed list of blocked topics holds', () => {
   assert.match(res.reasons.join(), /blocked_topics/);
 });
 
+
+test('article files: a new untracked article is allowed, anything else in the folder is rejected', () => {
+  const next = [...real, article('ok-one', '2026-11-26')];
+  const files = (f) => run({ task: 'writer', baseArticles: real, newArticles: next, changedFiles: [f], untrackedFiles: [f] });
+  assert.doesNotMatch(files('content/articles/ok-one.json').reasons.join(' '), /запрещённый|временные/);
+  for (const f of ['content/articles/draft.txt', 'content/articles/tmp/x.json']) {
+    assert.equal(files(f).decision, 'reject');
+    assert.match(files(f).reasons.join(' '), /запрещённый файл/);
+  }
+  assert.equal(run({ task: 'discover', changedFiles: ['content/articles/ai-seo.json'] }).decision, 'reject');
+});

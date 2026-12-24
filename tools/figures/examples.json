@@ -1,5 +1,5 @@
 {
-  "_comment": "Synthetic examples for figure templates (docs/figures.md). NOT article content: never copy these into content/articles.json — a real figure only carries values that already exist in the article. Every example is validated by tools/figures.test.mjs, so a template change cannot silently break them.",
+  "_comment": "Synthetic examples for figure templates (docs/figures.md). NOT article content: never copy these into content/articles/ — a real figure only carries values that already exist in the article. Every example is validated by tools/figures.test.mjs, so a template change cannot silently break them.",
   "examples": [
     {
       "name": "year-end calendar: multi-year axis, one open-ended row",

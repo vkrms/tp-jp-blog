@@ -3,6 +3,7 @@
 namespace Tests\Feature;
 
 use App\Models\Article;
+use App\Support\ContentFiles;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
 
@@ -39,7 +40,7 @@ class ExportApiTest extends TestCase
 
     public function test_articles_match_the_stage1_files_minus_private_fields(): void
     {
-        $files = json_decode(file_get_contents(config('content.path').'/articles.json'), true);
+        $files = (new ContentFiles(config('content.path')))->jsonDir('articles');
         $exported = $this->export('articles')->assertOk()->json();
 
         $this->assertCount(count($files), $exported);

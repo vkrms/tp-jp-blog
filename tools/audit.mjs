@@ -2,6 +2,7 @@
 // не больше одной статьи за запуск. Расхождения с источниками только перечисляет (пока CLAIMS_MODE не repair).
 //   node tools/audit.mjs
 import fs from 'node:fs';
+import { loadArticles, saveChanged } from './lib/articles.mjs';
 import { recentArticles, confirmMessages, parseConfirm, hideArticle } from './lib/audit.mjs';
 import { changedText, buildMessages, parseFindings } from './lib/check-topics.mjs';
 import { claimItems } from './lib/check-claims.mjs';
@@ -10,7 +11,7 @@ import { jstToday } from './lib/writer-brief.mjs';
 
 const ROOT = new URL('../', import.meta.url);
 const read = (p) => fs.readFileSync(new URL(p, ROOT), 'utf8');
-const articles = JSON.parse(read('content/articles.json'));
+const articles = loadArticles();
 const { sources } = JSON.parse(read('content/sources.json'));
 const excluded = JSON.parse(read('content/rules.json')).excluded_topics;
 const recent = recentArticles(articles, jstToday());
@@ -36,7 +37,7 @@ for (const a of recent) {
   } catch (e) { failed = true; lines.push(`- ${a.slug}: проверка утверждений не выполнена (${e.message.slice(0, 120)})`); }
 }
 
-if (hidden) fs.writeFileSync(new URL('content/articles.json', ROOT), JSON.stringify(hideArticle(articles, hidden), null, 1) + '\n');
+if (hidden) saveChanged(articles, hideArticle(articles, hidden));
 const md = [`### Аудит: проверено статей ${recent.length}`, ...(lines.length ? lines : ['- замечаний нет'])].join('\n');
 fs.mkdirSync(new URL('agent-out/', ROOT), { recursive: true });
 fs.writeFileSync(new URL('agent-out/audit.md', ROOT), md + '\n');

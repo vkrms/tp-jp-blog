@@ -4,6 +4,7 @@
 // ошибка — в отчёт, гейт сам решит держать PR или нет.
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
+import { loadArticles, loadArticlesAt } from './lib/articles.mjs';
 import { chat } from './lib/openrouter.mjs';
 import { changedTpSentences, buildMessages, parseFindings } from './lib/check-travelpayouts.mjs';
 
@@ -23,8 +24,8 @@ function approvedRulesText() {
 const base = arg('base') || execFileSync('git', ['rev-parse', 'HEAD'], { cwd: ROOT, encoding: 'utf8' }).trim();
 let check = { items: 0 };
 try {
-  const baseArticles = JSON.parse(execFileSync('git', ['show', `${base}:content/articles.json`], { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 << 20 }));
-  const newArticles = JSON.parse(read('content/articles.json'));
+  const baseArticles = loadArticlesAt(base);
+  const newArticles = loadArticles();
   const rules = JSON.parse(read('content/rules.json'));
   const approved = {
     rulesText: approvedRulesText(),

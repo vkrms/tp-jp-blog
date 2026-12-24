@@ -7,6 +7,7 @@ use App\Models\Article;
 use App\Models\Fact;
 use App\Models\Setting;
 use App\Models\Source;
+use App\Support\ContentFiles;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
 
@@ -24,7 +25,7 @@ class ContentImportTest extends TestCase
     {
         $this->artisan('content:import')->assertSuccessful();
 
-        $source = $this->files('articles.json');
+        $source = (new ContentFiles(config('content.path')))->jsonDir('articles');
         $this->assertSame(count($source), Article::published()->count());
 
         foreach ($source as $a) {
@@ -71,6 +72,6 @@ class ContentImportTest extends TestCase
         $this->artisan('content:import')->assertFailed();
         $this->artisan('content:import --fresh')->assertSuccessful();
 
-        $this->assertSame(count($this->files('articles.json')), Article::count());
+        $this->assertSame(count((new ContentFiles(config('content.path')))->jsonDir('articles')), Article::count());
     }
 }

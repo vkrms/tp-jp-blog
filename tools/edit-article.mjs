@@ -1,9 +1,10 @@
 #!/usr/bin/env node
-// Правка статьи через OpenRouter: модель возвращает ТОЛЬКО вставки абзацев (JSON), код применяет их, проверяет и пишет в articles.json.
+// Правка статьи через OpenRouter: модель возвращает ТОЛЬКО вставки абзацев (JSON), код применяет их, проверяет и пишет файл статьи.
 // Использование: node tools/edit-article.mjs <slug> [--model=id] [--dry]
 // Ключ: OPENROUTER_KEY в .env. Модель не имеет доступа к файлам/сети: всё, что она видит, — в промпте.
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
+import { loadArticles, saveArticle, articlePath } from './lib/articles.mjs';
 import { chat, normUrl, registryDomains, registerCitations } from './lib/openrouter.mjs';
 
 const ROOT = new URL('../', import.meta.url);
@@ -16,7 +17,7 @@ const dry = process.argv.includes('--dry');
 const web = process.argv.includes('--web'); // веб-поиск OpenRouter, только по доменам из реестра источников
 const citations = new Map(); // normUrl -> { url, title, content }
 
-const articles = JSON.parse(read('content/articles.json'));
+const articles = loadArticles();
 const article = articles.find((a) => a.slug === slug);
 if (!article) throw new Error(`no article ${slug}`);
 const registry = JSON.parse(read('content/sources.json')).sources.filter((s) => (article.sources || []).includes(s.id));
@@ -126,28 +127,27 @@ edited.update_log = [...edited.update_log, {
     en: `Added ${result.insertions.length} paragraphs (model: ${model}${web ? ', web search on' : ''}). ${citedUrls.length ? `New facts cited from: ${citedUrls.join(' ')}.` : 'Tables, steps and figures unchanged.'}`,
   },
 }];
-const next = articles.map((a) => (a.slug === slug ? edited : a));
 
 fs.mkdirSync(new URL('out/edits/', ROOT), { recursive: true });
 fs.writeFileSync(new URL(`out/edits/${slug}.before.json`, ROOT), JSON.stringify(article, null, 2));
 fs.writeFileSync(new URL(`out/edits/${slug}.after.json`, ROOT), JSON.stringify(edited, null, 2));
 fs.writeFileSync(new URL(`out/edits/${slug}.report.json`, ROOT), JSON.stringify({ slug, model, usage, insertions: result.insertions, notes: result.notes, review_fixes: result.review_fixes, web, searches, cited: citedUrls, newSources }, null, 2));
 if (web) console.log(`web search: ${searches} search(es), cited ${citedUrls.length} page(s)${citedUrls.length ? ':\n  ' + citedUrls.join('\n  ') : ''}`);
-if (dry) { console.log('dry run: nothing written to content/articles.json'); process.exit(0); }
-const orig = read('content/articles.json');
+if (dry) { console.log('dry run: article not modified'); process.exit(0); }
+const orig = read(articlePath(slug));
 const origSources = read('content/sources.json');
 if (newSources.length) {
   const reg = JSON.parse(origSources);
   reg.sources.push(...newSources);
   fs.writeFileSync(new URL('content/sources.json', ROOT), JSON.stringify(reg, null, 1) + '\n');
 }
-fs.writeFileSync(new URL('content/articles.json', ROOT), JSON.stringify(next, null, 1) + '\n');
+saveArticle(edited);
 try {
   execFileSync('node', ['tools/validate.mjs'], { cwd: ROOT, stdio: 'inherit' });
 } catch {
-  fs.writeFileSync(new URL('content/articles.json', ROOT), orig);
+  fs.writeFileSync(new URL(articlePath(slug), ROOT), orig);
   fs.writeFileSync(new URL('content/sources.json', ROOT), origSources);
-  console.error('validator failed: articles.json and sources.json restored');
+  console.error('validator failed: article and sources.json restored');
   process.exit(1);
 }
 console.log(`done: ${result.insertions.length} paragraphs added, cost $${usage.cost.toFixed(4)}`);

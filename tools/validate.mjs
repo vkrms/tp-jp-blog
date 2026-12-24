@@ -1,9 +1,10 @@
 // Валидатор контента. Запуск: node tools/validate.mjs   (exit code 1, если есть ошибки)
 import fs from 'node:fs';
+import { ARTICLES_DIR, articlePath, listArticleFiles, loadArticles } from './lib/articles.mjs';
 import { validateFigure } from './lib/figures.mjs';
 import { articleShapeErrors } from './lib/article-schema.mjs';
 const read = p => JSON.parse(fs.readFileSync(new URL('../content/' + p, import.meta.url), 'utf8'));
-const articles = read('articles.json');
+const articles = loadArticles();
 const categories = read('categories.json');
 const catIds = new Set(categories.map(c => c.id));
 const { sources } = read('sources.json');
@@ -18,6 +19,9 @@ const isText = v => (Array.isArray(v) && v.length === 2) || (v && typeof v === '
 const isTextArray = v => Array.isArray(v) && v.every(isText);
 const isTextPair = v => Array.isArray(v) && v.length === 2 && isText(v[0]) && isText(v[1]);
 const errors = [], warns = [];
+// Имя файла = slug (по нему статью находят агенты и гейт); посторонних файлов в папке нет.
+listArticleFiles().forEach((f, i) => { if (f !== articlePath(articles[i]?.slug)) errors.push(`${f}: имя файла не совпадает со slug «${articles[i]?.slug}»`); });
+for (const f of fs.readdirSync(new URL(`../${ARTICLES_DIR}/`, import.meta.url))) if (!f.endsWith('.json') && !f.startsWith('.')) errors.push(`${ARTICLES_DIR}/${f}: посторонний файл`);
 const text = a => JSON.stringify([a.title, a.answer_first, a.sections, a.faq, a.matome]);
 for (const a of articles) {
   const e = m => errors.push(`${a.slug}: ${m}`), w = m => warns.push(`${a.slug}: ${m}`);

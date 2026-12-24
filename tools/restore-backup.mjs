@@ -3,6 +3,7 @@
 // Использование: node tools/restore-backup.mjs <slug> [--from=path] [--dry]
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
+import { saveArticle, articlePath } from './lib/articles.mjs';
 
 const ROOT = new URL('../', import.meta.url);
 const read = (p) => fs.readFileSync(new URL(p, ROOT), 'utf8');
@@ -16,20 +17,19 @@ const backup = JSON.parse(read(backupPath));
 const restored = backup.article;
 if (!restored || restored.slug !== slug) throw new Error(`backup at ${backupPath} does not hold an article for "${slug}"`);
 
-const articles = JSON.parse(read('content/articles.json'));
-if (!articles.some((a) => a.slug === slug)) throw new Error(`no article "${slug}" in content/articles.json`);
-const next = articles.map((a) => (a.slug === slug ? restored : a));
+const path = articlePath(slug);
+if (!fs.existsSync(new URL(path, ROOT))) throw new Error(`no article "${slug}" (${path})`);
 
 console.log(`restoring ${slug} from ${backupPath} (backed up ${backup.backed_up_at}, source commit ${backup.source_commit})`);
-if (dry) { console.log('dry run: content/articles.json not modified'); process.exit(0); }
+if (dry) { console.log('dry run: article not modified'); process.exit(0); }
 
-const orig = read('content/articles.json');
-fs.writeFileSync(new URL('content/articles.json', ROOT), JSON.stringify(next, null, 1) + '\n');
+const orig = read(path);
+saveArticle(restored);
 try {
   execFileSync('node', ['tools/validate.mjs'], { cwd: ROOT, stdio: 'inherit' });
 } catch {
-  fs.writeFileSync(new URL('content/articles.json', ROOT), orig);
-  console.error('validator failed: articles.json restored to its pre-restore state');
+  fs.writeFileSync(new URL(path, ROOT), orig);
+  console.error('validator failed: article restored to its pre-restore state');
   process.exit(1);
 }
 console.log('done: article restored to the backed-up version');

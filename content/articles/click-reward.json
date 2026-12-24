@@ -1,0 +1,195 @@
+{
+ "slug": "click-reward",
+ "category": "basics",
+ "level": 1,
+ "read_minutes": 5,
+ "keyword": "クリック報酬型 アフィリエイト",
+ "title": {
+  "ja": "クリック報酬型アフィリエイトとは？成果報酬型との違い",
+  "en": "Click-based affiliate rewards: how they differ from performance-based rewards"
+ },
+ "eyebrow": {
+  "ja": "報酬の種類",
+  "en": "Reward types"
+ },
+ "answer_first": {
+  "ja": "**クリック報酬型**は、リンクがクリックされると報酬が発生する形式です。**成果報酬型**は、購入や申込みなどの成果が出たときに報酬が発生します。どちらがあるかは、ASPや案件によって違います。",
+  "en": "With **click-based** rewards you earn when a link is clicked; with **performance-based** rewards you earn when a purchase or sign-up happens. Which are available differs by ASP and programme."
+ },
+ "sections": [
+  {
+   "h": [
+    "報酬の発生のしかたの違い",
+    "How the reward is triggered"
+   ],
+   "b": [
+    {
+     "table": {
+      "head": [
+       [
+        "種類",
+        "Type"
+       ],
+       [
+        "報酬が発生するとき",
+        "When you earn"
+       ],
+       [
+        "特徴",
+        "Characteristics"
+       ]
+      ],
+      "rows": [
+       [
+        [
+         "成果報酬型",
+         "Performance-based"
+        ],
+        [
+         "購入・申込みなどの成果",
+         "A purchase or sign-up"
+        ],
+        [
+         "1件あたりの報酬が大きい傾向。成果が出ないと0円。",
+         "Tends to pay more per result; nothing if no result."
+        ]
+       ],
+       [
+        [
+         "クリック報酬型",
+         "Click-based"
+        ],
+        [
+         "リンクがクリックされたとき",
+         "A link click"
+        ],
+        [
+         "1クリックあたりの報酬は小さい傾向。数が必要。",
+         "Tends to pay little per click; volume is needed."
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "warn": [
+      [
+       "注意",
+       "Caution"
+      ],
+      [
+       "上の「傾向」は一般的な説明で、実際の金額や条件は案件ごとに異なります。",
+       "The tendencies above are general; actual amounts and terms vary by programme."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "「PPCアフィリエイト」と混同しない",
+    "Do not confuse it with “PPC affiliate”"
+   ],
+   "b": [
+    {
+     "p": [
+      "日本では「PPCアフィリエイト」というと、検索連動型広告を出して商品を紹介する手法を指すことが多く、報酬の形式であるクリック報酬型とは意味が異なります。当サイトでは、報酬の形式は「クリック報酬型」と書きます。",
+      "In Japan “PPC affiliate” usually means promoting products through paid search ads, which is different from click-based rewards as a pay model. This site uses 「クリック報酬型」 for the reward type."
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "どちらを選ぶか",
+    "Which to choose"
+   ],
+   "b": [
+    {
+     "list": [
+      [
+       "読者の数が多く、購入までの距離が遠いテーマは、クリック報酬型が合うことがある",
+       "High-readership topics far from purchase may suit click-based rewards"
+      ],
+      [
+       "購入や予約につながりやすい記事は、成果報酬型が合うことが多い",
+       "Articles that lead naturally to purchase or booking often suit performance-based rewards"
+      ],
+      [
+       "提供の有無と条件は、各ASPで確認する",
+       "Check availability and terms with each ASP"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  [
+   [
+    "クリック報酬型は、初心者向きですか？",
+    "Is click-based good for beginners?"
+   ],
+   [
+    "向き不向きはテーマで変わります。条件と単価を確認してから選んでください。",
+    "It depends on your topic; check terms and rates before choosing."
+   ]
+  ],
+  [
+   [
+    "どのASPにありますか？",
+    "Which ASPs offer it?"
+   ],
+   [
+    "各ASPの案件一覧で確認してください。変わることがあります。",
+    "Check each ASP’s programme list; this changes."
+   ]
+  ]
+ ],
+ "matome": [
+  [
+   "成果報酬型は成果で、クリック報酬型はクリックで報酬が発生する。",
+   "Performance-based pays on results; click-based pays on clicks."
+  ],
+  [
+   "PPCアフィリエイトとは意味が違う。",
+   "It is not the same as “PPC affiliate”."
+  ],
+  [
+   "提供の有無と条件は、ASPごとに違う。",
+   "Availability and terms differ by ASP."
+  ]
+ ],
+ "sources": [],
+ "related": [
+  "what-is-affiliate",
+  "ad-affiliate"
+ ],
+ "updated_at": "2026-12-05",
+ "update_log": [
+  {
+   "date": "2026-11-09",
+   "public": {
+    "ja": "初版を公開",
+    "en": "First published"
+   },
+   "internal_note": {
+    "ja": "初版を作成。説明は一般的な内容。各ASPの現行の案件と条件は未確認。",
+    "en": "First version with general explanations. Each ASP’s current programmes and terms are not yet checked."
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "public": {
+    "ja": "出典リンクの整理",
+    "en": "Cleaned up source list"
+   },
+   "internal_note": {
+    "ja": "a8camp/moshimoを削除（本文で未使用）。",
+    "en": "Removed a8camp/moshimo (not used in text)."
+   }
+  }
+ ],
+ "review_status": "draft",
+ "icon": "link"
+}

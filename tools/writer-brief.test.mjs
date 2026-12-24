@@ -120,7 +120,7 @@ test('check: off-brief articles hold; Friday quota holds only in hard mode', () 
 test('gate: brief findings hold, notes do not', () => {
   const base = [article('x', '2026-11-01')];
   const run = (briefCheck) => postCheck({ task: 'writer', policy, baseArticles: base, newArticles: [...base, article('s', MON, { sources: ['jao25'] })],
-    changedFiles: ['content/articles.json'], validatorOk: true, report: {}, briefCheck, now: new Date(`${MON}T03:00:00Z`) });
+    changedFiles: ['content/articles/new.json'], validatorOk: true, report: {}, briefCheck, now: new Date(`${MON}T03:00:00Z`) });
   assert.equal(run({ holds: [], notes: ['n'] }).decision, 'merge');
   assert.equal(run({ holds: ['h'], notes: [] }).decision, 'hold');
 });

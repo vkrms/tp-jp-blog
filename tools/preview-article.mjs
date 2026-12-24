@@ -1,12 +1,13 @@
 #!/usr/bin/env node
-// Статический предпросмотр статьи из content/articles.json (не прототип): node tools/preview-article.mjs <slug> [--before=path.json]
+// Статический предпросмотр статьи из content/articles/ (не прототип): node tools/preview-article.mjs <slug> [--before=path.json]
 // Если есть out/edits/<slug>.before.json, абзацы, которых там не было, подсвечиваются. Результат: out/preview/<slug>.html
 import fs from 'node:fs';
+import { loadArticles } from './lib/articles.mjs';
 
 const ROOT = new URL('../', import.meta.url);
 const read = (p) => fs.readFileSync(new URL(p, ROOT), 'utf8');
 const slug = process.argv[2];
-const articles = JSON.parse(read('content/articles.json'));
+const articles = loadArticles();
 const a = articles.find((x) => x.slug === slug);
 if (!a) throw new Error(`no article ${slug}`);
 const beforePath = `out/edits/${slug}.before.json`;

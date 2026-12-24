@@ -1,0 +1,172 @@
+{
+ "slug": "instagram",
+ "category": "traffic",
+ "level": 1,
+ "read_minutes": 6,
+ "keyword": "インスタ アフィリエイト",
+ "title": {
+  "ja": "Instagramで旅行の発信を続けるコツ：リンクの置き方と投稿の組み立て",
+  "en": "Keeping up travel posts on Instagram: where to put links and how to build a post"
+ },
+ "eyebrow": {
+  "ja": "SNSでの発信",
+  "en": "Social media"
+ },
+ "answer_first": {
+  "ja": "Instagramでは、投稿のキャプションにあるURLを押せません。そのため、**プロフィールのリンク**から、ブログなどのまとめページへ案内する形が基本です。1投稿に1テーマ、場所と時期を書くと、見た人が行き先を思い浮かべやすくなります。",
+  "en": "On Instagram, URLs in captions cannot be tapped, so the usual approach is to guide readers from the **profile link** to a hub page such as your blog. One theme per post, with the place and the season, helps viewers picture the trip."
+ },
+ "sections": [
+  {
+   "h": [
+    "リンクをどこに置くか",
+    "Where to put the link"
+   ],
+   "b": [
+    {
+     "p": [
+      "キャプションのURLは押せないため、プロフィールのリンク欄や、ストーリーズのリンク機能などを使うのが一般的です。使える機能は、アカウントの種類や時期で変わるため、Instagramのヘルプで確認してください。",
+      "Because caption URLs are not tappable, the profile link field or the Stories link feature is typically used. Available features change by account type and time, so check Instagram’s help."
+     ]
+    },
+    {
+     "steps": [
+      [
+       "プロフィールに、まとめページ（自分のブログなど）のリンクを置く",
+       "Put a hub page, such as your blog, in the profile link"
+      ],
+      [
+       "投稿で「詳しくはプロフィールのリンクから」と案内する",
+       "Tell readers in the post to use the profile link"
+      ],
+      [
+       "リンク先で、読者が迷わず目的の情報に進めるようにする",
+       "Make the landing page easy to follow to what they came for"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "旅行の投稿の組み立て方",
+    "How to build a travel post"
+   ],
+   "b": [
+    {
+     "list": [
+      [
+       "1枚目の写真で、場所が分かるようにする",
+       "Make the place recognisable in the first photo"
+      ],
+      [
+       "キャプションの最初に、場所名と時期を書く",
+       "Start the caption with the place and the season"
+      ],
+      [
+       "1投稿で、1つのテーマだけ伝える",
+       "Cover one theme per post"
+      ],
+      [
+       "詳しい行き方や費用は、ブログ記事に任せる",
+       "Leave directions and costs to the blog article"
+      ]
+     ]
+    },
+    {
+     "point": [
+      [
+       "ポイント",
+       "Key point"
+      ],
+      [
+       "SNSは「見つけてもらう入口」、ブログは「詳しく読んでもらう場所」と役割を分けると続けやすくなります。",
+       "Treat social media as the entrance where people find you and the blog as where they read in depth; the split makes it easier to keep going."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "続けやすい発信のコツ",
+    "Tips to keep posting"
+   ],
+   "b": [
+    {
+     "list": [
+      [
+       "ジャンルを絞り、プロフィールで何の情報かを伝える",
+       "Keep to one topic and say in the profile what it covers"
+      ],
+      [
+       "反応のあった投稿を、ブログ記事に広げる",
+       "Expand posts that resonate into blog articles"
+      ],
+      [
+       "投稿する曜日や時間を決めて、無理のない回数で続ける",
+       "Fix a posting day and time and keep a pace you can sustain"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  [
+   [
+    "ストーリーズのリンクは使えますか？",
+    "Can I use Stories links?"
+   ],
+   [
+    "機能の提供はアカウントや時期で変わります。Instagramのヘルプで確認してください。",
+    "Availability varies; check Instagram’s help."
+   ]
+  ],
+  [
+   [
+    "ブログがなくても始められますか？",
+    "Can I start without a blog?"
+   ],
+   [
+    "始められます。ただし、詳しい情報を届ける場所があると、リンクの行き先に困りません。",
+    "Yes, though having a place for detailed information gives the profile link somewhere to lead."
+   ]
+  ]
+ ],
+ "matome": [
+  [
+   "キャプションのURLは押せない。プロフィールのリンクに誘導する。",
+   "Caption URLs are not tappable; guide readers to the profile link."
+  ],
+  [
+   "1投稿に1テーマ。場所と時期を書く。",
+   "One theme per post, with place and season."
+  ],
+  [
+   "SNSは入口、ブログは詳しく読む場所。",
+   "Social media is the entrance, the blog is where people read in depth."
+  ]
+ ],
+ "sources": [],
+ "related": [
+  "start-guide",
+  "travel-blog-income"
+ ],
+ "updated_at": "2026-11-09",
+ "update_log": [
+  {
+   "date": "2026-11-09",
+   "public": {
+    "ja": "初版を公開",
+    "en": "First published"
+   },
+   "internal_note": {
+    "ja": "初版を作成。一般的な内容。Instagramの現行機能は未確認。",
+    "en": "First version with general advice. Instagram’s current features are not yet checked."
+   }
+  }
+ ],
+ "review_status": "draft",
+ "icon": "megaphone"
+}

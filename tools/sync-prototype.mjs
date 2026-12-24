@@ -1,10 +1,11 @@
 #!/usr/bin/env node
-// Переносит одну статью из content/articles.json в прототип (prototype/src/data*.js) и пересобирает
+// Переносит одну статью из content/articles/ в прототип (prototype/src/data*.js) и пересобирает
 // prototype/index.html. Прототип хранит контент в упрощённом JS-формате (короткие ключи), отдельном от
-// схемы БД в articles.json — это не автосинхронизируемые копии, перенос делает этот скрипт по запросу.
+// схемы content/articles/ — это не автосинхронизируемые копии, перенос делает этот скрипт по запросу.
 // Использование: node tools/sync-prototype.mjs <slug> [--dry]
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
+import { loadArticles } from './lib/articles.mjs';
 
 const ROOT = new URL('../', import.meta.url);
 const read = (p) => fs.readFileSync(new URL(p, ROOT), 'utf8');
@@ -12,8 +13,8 @@ const slug = process.argv[2];
 if (!slug) throw new Error('usage: node tools/sync-prototype.mjs <slug> [--dry]');
 const dry = process.argv.includes('--dry');
 
-const article = JSON.parse(read('content/articles.json')).find((a) => a.slug === slug);
-if (!article) throw new Error(`no article "${slug}" in content/articles.json`);
+const article = loadArticles().find((a) => a.slug === slug);
+if (!article) throw new Error(`no article "${slug}" in content/articles/`);
 
 // Сериализация в JS-литерал (одинарные кавычки, как в data*.js). Безопасно, пока в тексте статей нет
 // фигурных скобок (проверено для всех текущих статей) — поиск границы объекта ниже считает именно { }.

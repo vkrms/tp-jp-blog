@@ -4,6 +4,7 @@
 // posts it as a comment on the single "Pipeline digest" issue (created on first run, so the repo owner gets notified).
 //   node tools/digest.mjs [--dry]
 import fs from 'node:fs';
+import { loadArticles } from './lib/articles.mjs';
 import { execFileSync } from 'node:child_process';
 import { parsePolicy, openTopics, writableTopics } from './lib/agent-gate.mjs';
 import { quotaState, affiliateShortage, jstToday } from './lib/writer-brief.mjs';
@@ -46,7 +47,7 @@ for (const r of failed) {
   failedDetails.push({ ...r, jobs });
 }
 
-const articles = JSON.parse(read('content/articles.json'));
+const articles = loadArticles();
 const policy = parsePolicy(read('content/policy.yaml'));
 const queue = JSON.parse(read('content/queue.json')).queue;
 const firstPublished = (a) => (a.update_log ?? []).map((e) => e.date).filter(Boolean).sort()[0] ?? a.updated_at;

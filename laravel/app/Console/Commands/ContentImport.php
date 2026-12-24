@@ -56,7 +56,7 @@ class ContentImport extends Command
             $this->importCategories($files->json('categories.json'));
             $this->importSources($files->json('sources.json'));
             $this->importGlossary($files->json('glossary.json'));
-            $articles = $this->importArticles($files->json('articles.json'));
+            $articles = $this->importArticles($files->jsonDir('articles'));
             $this->importFacts($files->yaml('facts.yaml'), $articles);
             $this->importQueue($files->json('queue.json'));
             $this->importSettings($files->yaml('policy.yaml'));
@@ -141,7 +141,7 @@ class ContentImport extends Command
                 'content' => array_intersect_key($a, array_flip(self::CONTENT_FIELDS)),
                 'source_ids' => $a['sources'] ?? [],
                 'author' => 'seed',
-                'change_summary' => 'Imported from content/articles.json',
+                'change_summary' => 'Imported from content/articles/',
             ]);
             $article->update(['current_version_id' => $version->id]);
             foreach ($log as $i => $l) {

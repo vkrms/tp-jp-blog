@@ -1,6 +1,6 @@
 ---
 // Dev-only "what was created or edited lately" report page. Aggregates the three local records we have:
-//   • article update_log — the note written for every change (content/articles.json)
+//   • article update_log — the note written for every change (content/articles/)
 //   • published topic entries (content/queue.json)
 //   • git history — one commit ≈ one agent run, with the files and line counts it touched
 // Like dev/schedule, getStaticPaths returns no paths outside `astro dev`, so `astro build` never emits
@@ -182,7 +182,7 @@ const generated = new Date().toLocaleString('sv-SE');
     <h1>content reports — dev only</h1>
     <p class="note">
       What was created or edited lately. Built only under <code>astro dev</code> (never in <code>astro build</code>/dist).
-      Sources: <code>content/articles.json</code> update_log · <code>content/queue.json</code> · git history.
+      Sources: <code>content/articles/</code> update_log · <code>content/queue.json</code> · git history.
       Generated {generated}.
     </p>
 

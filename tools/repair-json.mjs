@@ -1,10 +1,11 @@
 // node tools/repair-json.mjs [--base <sha>] [files...]  — чинит типографские кавычки на месте JSON-разделителей
-// (tools/lib/repair-json.mjs). Без файлов: content/articles.json, content/queue.json, content/sources.json,
+// (tools/lib/repair-json.mjs). Без файлов: все content/articles/*.json, content/queue.json, content/sources.json,
 // content/glossary.json, agent-out/report.json. `--base` — коммит, с которым сравнивать (строки, бывшие в нём
 // дословно, не трогаем); без него правятся все строки (годится для agent-out/report.json — его в git нет).
 // Пишет итог в stdout и в agent-out/repairs.md; код выхода 1, если какой-то файл так и не разбирается.
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
+import { listArticleFiles } from './lib/articles.mjs';
 import { repairJsonText } from './lib/repair-json.mjs';
 
 const ROOT = new URL('../', import.meta.url);
@@ -13,7 +14,7 @@ const baseIdx = argv.indexOf('--base');
 const base = baseIdx >= 0 ? argv[baseIdx + 1] : null;
 const files = (baseIdx >= 0 ? [...argv.slice(0, baseIdx), ...argv.slice(baseIdx + 2)] : argv).filter(Boolean);
 const targets = files.length ? files
-  : ['content/articles.json', 'content/queue.json', 'content/sources.json', 'content/glossary.json', 'agent-out/report.json'];
+  : [...listArticleFiles(), 'content/queue.json', 'content/sources.json', 'content/glossary.json', 'agent-out/report.json'];
 
 function baseContentOf(file) {
   if (!base) return null;

@@ -4,13 +4,13 @@ import { holdReasons as tpHoldReasons } from './check-travelpayouts.mjs';
 import { holdReasons as overlapHoldReasons } from './check-topic-overlap.mjs';
 import { holdReasons as claimHoldReasons } from './check-claims.mjs';
 import { holdReasons as planHoldReasons } from './check-plans.mjs';
+import { ARTICLES_DIR, isArticleFile } from './articles.mjs';
 
 // Решение о публикации результата агента — код, а не модель (docs/launch-plan.md, «Guardrails»).
 // Чистые функции без git и файлов: их проверяют тесты (tools/agent-gate.test.mjs), CLI — tools/agent-gate.mjs.
 
-/** Файлы, которые агенту разрешено менять. Всё остальное — отказ. */
+/** Файлы, которые агенту разрешено менять, кроме самих статей (content/articles/<slug>.json). Всё остальное — отказ. */
 export const ALLOWED_FILES = [
-  'content/articles.json',
   'content/facts.yaml',
   'content/sources.json',
   'content/queue.json',
@@ -22,7 +22,7 @@ export const ALLOWED_FILES = [
  * (это работа writer/updater, с их собственными дорогими проверками). Остальные задачи — как раньше, весь список.
  */
 const TASK_ALLOWED_FILES = { discover: ['content/queue.json'] };
-const allowedFilesFor = (task) => TASK_ALLOWED_FILES[task] ?? ALLOWED_FILES;
+const isAllowed = (task, f) => TASK_ALLOWED_FILES[task]?.includes(f) ?? (ALLOWED_FILES.includes(f) || isArticleFile(f));
 
 /** Минимальный разбор content/policy.yaml: только нужные ключи (без YAML-зависимостей). */
 export function parsePolicy(yaml) {
@@ -125,14 +125,14 @@ export function commissionBlocks(article) {
  */
 export function postCheck({ task, slug, policy, baseArticles, newArticles, changedFiles, untrackedFiles = [], validatorOk, report, numberCheck = null, topicCheck = null, tpCheck = null, overlapCheck = null, claimCheck = null, planCheck = null, blockedTopics = null, briefCheck = null, publishDate = '', now = new Date() }) {
   const reject = [], hold = [], notes = [];
-  const allowedFiles = allowedFilesFor(task);
-  // Новые неотслеживаемые файлы вне content/ — черновики агента (скрипты и т. п.): не коммитятся, только отмечаем.
-  const scratch = untrackedFiles.filter((f) => !allowedFiles.includes(f) && !f.startsWith('agent-out/'));
+  // Новые неотслеживаемые файлы — черновики агента (скрипты и т. п.): не коммитятся, только отмечаем.
+  // Кроме папки статей: workflow добавляет её в коммит целиком, поэтому чужой файл в ней — отказ.
+  const scratch = untrackedFiles.filter((f) => !isAllowed(task, f) && !f.startsWith('agent-out/') && !f.startsWith(`${ARTICLES_DIR}/`));
   if (scratch.length) notes.push(`временные файлы агента не публикуются: ${scratch.join(', ')}`);
   const files = changedFiles.filter((f) => !f.startsWith('agent-out/') && !scratch.includes(f));
   if (!files.length) return { decision: 'empty', reasons: ['агент ничего не изменил', ...notes], summary: {} };
 
-  for (const f of files) if (!allowedFiles.includes(f)) reject.push(`изменён запрещённый файл: ${f}`);
+  for (const f of files) if (!isAllowed(task, f)) reject.push(`изменён запрещённый файл: ${f}`);
   if (!validatorOk) reject.push('node tools/validate.mjs: есть ошибки');
 
   const base = new Map(baseArticles.map((a) => [a.slug, a]));
@@ -155,10 +155,10 @@ export function postCheck({ task, slug, policy, baseArticles, newArticles, chang
       }
     }
     if (added.length > 1) reject.push(`за запуск больше одной новой статьи: ${added.join(', ')}`);
-    // 2026-12-14: writer отметил тему published и добавил факты, а саму статью в articles.json не добавил
+    // 2026-12-14: writer отметил тему published и добавил факты, а саму статью не добавил
     // (писал её во временный файл и скрипт, который не мог запустить) — гейт влил это как merge.
     // Пустой прогон writer'а не вливаем: изменения отбрасываются целиком, тема остаётся в очереди.
-    if (!added.length) reject.push('writer не создал новую статью: в content/articles.json не появилось ни одной новой статьи');
+    if (!added.length) reject.push('writer не создал новую статью: в content/articles/ не появилось ни одной новой статьи');
     const week = publishedLastWeek(baseArticles, now).length + added.length;
     if (week > policy.max_new_articles_per_week) hold.push(`лимит новых статей за 7 дней: ${week} > ${policy.max_new_articles_per_week}`);
   } else if (added.length) {

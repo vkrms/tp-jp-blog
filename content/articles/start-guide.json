@@ -1,0 +1,152 @@
+{
+ "slug": "start-guide",
+ "category": "basics",
+ "level": 0,
+ "read_minutes": 7,
+ "keyword": "アフィリエイト 初心者 始め方",
+ "title": {
+  "ja": "アフィリエイト初心者の始め方：6つのステップ",
+  "en": "Getting started with affiliate marketing: six steps"
+ },
+ "eyebrow": {
+  "ja": "初心者向けガイド",
+  "en": "Beginner guide"
+ },
+ "answer_first": {
+  "ja": "アフィリエイトは、**テーマを決める → 発信の場所を作る → 登録する → 案件を選ぶ → 記事を書く → 数字を見る**の順で始められます。登録は無料のものが多く、最初から大きな費用は必要ありません。",
+  "en": "You can start in this order: **choose a topic → set up a place to publish → sign up → pick programmes → write → check the numbers**. Many sign-ups are free, so no large upfront cost is needed."
+ },
+ "sections": [
+  {
+   "h": [
+    "6つのステップ",
+    "Six steps"
+   ],
+   "b": [
+    {
+     "steps": [
+      [
+       "**テーマを決める**：自分が詳しい、または続けられるジャンルを選ぶ。",
+       "**Choose a topic** you know well or can keep writing about."
+      ],
+      [
+       "**発信の場所を作る**：ブログやSNSなど。",
+       "**Set up where you publish**: a blog or social media."
+      ],
+      [
+       "**登録する**：ASP（アフィリエイトサービスプロバイダ）などに登録する。",
+       "**Sign up** with an ASP (affiliate service provider) or similar."
+      ],
+      [
+       "**案件を選ぶ**：読者のジャンルに合う商品やサービスを選ぶ。",
+       "**Pick programmes** that fit your readers’ topic."
+      ],
+      [
+       "**記事を書く**：読者の疑問に答える形で書く。",
+       "**Write**, answering the reader’s question."
+      ],
+      [
+       "**数字を見る**：訪問数・クリック数・成果を確認して、改善する。",
+       "**Check the numbers**: visits, clicks and results, then improve."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "ASPとは何か",
+    "What an ASP is"
+   ],
+   "b": [
+    {
+     "p": [
+      "ASPは、広告を出したい企業と、紹介したい人をつなぐ仕組みです。日本には複数のASPがあり、取り扱う案件や条件は異なります。",
+      "An ASP connects advertisers with people who want to recommend their products. Japan has several, with different programmes and terms. "
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "最初の3か月の目標の立て方",
+    "Setting goals for the first three months"
+   ],
+   "b": [
+    {
+     "p": [
+      "最初は収益より、**記事の本数と、読まれ方**を目標にするのがおすすめです。[JAOの調査](https://www.japan-affiliate.org/news/survey2025/)でも、月1,000円未満の人が半数を超えています（2025年）。焦らず続けることが大切です。",
+      "At first, aim for **the number of articles and how they are read** rather than earnings. In [JAO’s survey](https://www.japan-affiliate.org/news/survey2025/), over half earned under ¥1,000 a month (2025). Keep going without rushing."
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  [
+   [
+    "費用はかかりますか？",
+    "Does it cost anything?"
+   ],
+   [
+    "ASPの登録は無料のものが多いです。ブログのドメインやサーバーには費用がかかる場合があります。",
+    "Many ASP sign-ups are free. A blog domain or server may cost money."
+   ]
+  ],
+  [
+   [
+    "ブログとSNS、どちらから始めますか？",
+    "Blog or social media first?"
+   ],
+   [
+    "どちらでも始められます。リンクを置きやすいのは、ブログです。",
+    "Either works. Blogs make it easier to place links."
+   ]
+  ]
+ ],
+ "matome": [
+  [
+   "テーマ→場所→登録→案件→記事→数字の6ステップ。",
+   "Topic → place → sign-up → programmes → articles → numbers."
+  ],
+  [
+   "最初は、記事の本数と読まれ方を目標にする。",
+   "Start by aiming at article count and readership."
+  ]
+ ],
+ "sources": [
+  "jao25"
+ ],
+ "related": [
+  "what-is-affiliate",
+  "income-guide",
+  "inbound-vs-outbound-strategy"
+ ],
+ "updated_at": "2026-12-05",
+ "update_log": [
+  {
+   "date": "2026-11-09",
+   "public": {
+    "ja": "初版を公開",
+    "en": "First published"
+   },
+   "internal_note": {
+    "ja": "初版を作成。JAO 2025年調査とA8.netの案内（競合の自社情報）にもとづく。",
+    "en": "First version based on the JAO 2025 survey and A8.net’s own guidance (a competitor’s self-description)."
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "public": {
+    "ja": "出典リンクを追加",
+    "en": "Added source links"
+   },
+   "internal_note": {
+    "ja": "JAO調査へのリンクを追加。a8campを削除（本文で未使用）。",
+    "en": "Added link to JAO survey. Removed a8camp (not used in text)."
+   }
+  }
+ ],
+ "review_status": "draft",
+ "icon": "book"
+}

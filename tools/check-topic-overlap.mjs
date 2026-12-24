@@ -4,6 +4,7 @@
 // ошибка — в отчёт, гейт сам решит держать PR или нет.
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
+import { loadArticles } from './lib/articles.mjs';
 import { chat } from './lib/openrouter.mjs';
 import { articleContext, newProposals, queuedContext, buildMessages, parseFindings } from './lib/check-topic-overlap.mjs';
 
@@ -17,7 +18,7 @@ let check = { items: 0 };
 try {
   const baseQueue = JSON.parse(execFileSync('git', ['show', `${base}:content/queue.json`], { cwd: ROOT, encoding: 'utf8' })).queue;
   const newQueue = JSON.parse(read('content/queue.json')).queue;
-  const articles = JSON.parse(read('content/articles.json')).map(articleContext);
+  const articles = loadArticles().map(articleContext);
   const proposals = newProposals(baseQueue, newQueue);
   const queued = queuedContext(baseQueue);
   check = { items: proposals.length, model: MODEL, newKeywords: proposals.map((p) => p.keyword) };

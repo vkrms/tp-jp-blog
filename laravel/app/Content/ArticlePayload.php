@@ -4,7 +4,7 @@ namespace App\Content;
 
 use App\Models\Article;
 
-/** An article in the stage-1 `content/articles.json` shape, built from its current version. */
+/** An article in the stage-1 `content/articles/<slug>.json` shape, built from its current version. */
 class ArticlePayload
 {
     /** Full record, including fields the site never shows (for the validator and agents). */

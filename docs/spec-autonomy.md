@@ -252,7 +252,7 @@ week of the 2/week quota that can't be met at all, not just a smaller shortfall.
 
 ## 3. Engineering workstreams (rest of the autonomy backlog)
 
-### W1. Per-article JSON split (see `docs/plan-2026-12-21.md`)
+### W1. Per-article JSON split (see `docs/plan-2026-12-21.md`): built 2026-12-24
 `content/articles/<slug>.json` + shared loader in `tools/lib/articles.mjs` + Astro glob; gate diffs directories;
 validator checks filename === slug; remove append helper. Root cause of most stalls/corruption; writer writes one
 small file. Highest structural leverage; plan ~half a day (already detailed in the 12-21 plan).
@@ -267,8 +267,8 @@ small file. Highest structural leverage; plan ~half a day (already detailed in t
   human. Logged to `agent-out/repair.md` with its cost; still failing → human. **Naming:** `tools/repair-json.mjs` already exists and fixes a
   different thing (typographic-quote JSON syntax breaks) — give the new schema-drift normalizer a distinct name
   (e.g. `tools/repair-schema.mjs`) so the two aren't confused or merged by accident.
-- **Draft-only writer:** model writes `agent-out/draft-article.json` (+ facts/queue patches); code appends to
-  `articles.json` (existing fallback becomes the primary path). Template via `tools/new-draft.mjs`.
+- **Draft-only writer:** model writes `agent-out/draft-article.json` (+ facts/queue patches); code writes
+  `content/articles/<slug>.json` (existing fallback becomes the primary path). Template via `tools/new-draft.mjs`.
 - **Same-day rescue slot:** `tools/lib/agent-plan.mjs` adds a second writer slot when no article was published
   today (JST) and a writable topic exists (reuse existing rescue pattern); respects weekly cap.
 - **Model/prompt tuning:** test cheaper repair model / stronger writer model, include a fixture article in the
@@ -301,7 +301,7 @@ small file. Highest structural leverage; plan ~half a day (already detailed in t
 
 ### W6. Longer term
 - Schema-first structured output: model emits constrained draft (JSON schema/tool call); code builds blocks,
-  facts, queue, backlinks. Model never edits `articles.json`.
+  facts, queue, backlinks. Model never edits `content/articles/`.
 - Stage 2 Laravel admin/orchestrator (`docs/spec.md`), git remains source of truth.
 - Health dashboard.
 

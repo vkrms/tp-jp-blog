@@ -7,6 +7,7 @@
 // Голодная очередь: если доступных тем нет, writer всё равно пропустил бы себя на pre-check, поэтому вместо
 // него запускается discover (и в первый час окна — чтобы тема успела появиться к слоту writer'а в этом же дне).
 import fs from 'node:fs';
+import { loadArticles } from './lib/articles.mjs';
 import { jstInfo, dayPlan, tasksFor, planDays, rescueTasks } from './lib/agent-plan.mjs';
 import { parsePolicy } from './lib/agent-gate.mjs';
 import { availableTopics, quotaStarved, jstToday } from './lib/writer-brief.mjs';
@@ -19,7 +20,7 @@ const read = (p) => fs.readFileSync(new URL(p, import.meta.url), 'utf8');
 
 const policy = parsePolicy(read('../content/policy.yaml'));
 const queue = JSON.parse(read('../content/queue.json')).queue ?? [];
-const articles = JSON.parse(read('../content/articles.json'));
+const articles = loadArticles();
 const ctx = { policy, queue, articles, date: jstToday() };
 const writable = availableTopics(ctx).length;
 const starved = quotaStarved(ctx);
