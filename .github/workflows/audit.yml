@@ -1,0 +1,50 @@
+# Daily audit of recently published or updated articles (docs/spec-autonomy.md §6.5). Unpublishes (hides) an article
+# only for a confirmed excluded topic; other findings are posted on the "Pipeline digest" issue.
+name: "agent: audit"
+on:
+  schedule: [{cron: "0 10 * * *"}] # 19:00 JST, after the day's agent slots
+  workflow_dispatch: {}
+permissions: {}
+jobs:
+  audit:
+    if: vars.AGENTS_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions: {contents: write, pull-requests: write, actions: write, issues: write}
+    concurrency: {group: agent-content, cancel-in-progress: false}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: {node-version: 24}
+      - id: audit
+        env:
+          OPENROUTER_KEY: ${{ secrets.OPENROUTER_KEY }}
+          VERIFY_MODEL: ${{ vars.VERIFY_MODEL || 'anthropic/claude-sonnet-4.5' }}
+        run: node tools/audit.mjs && cat agent-out/audit.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Unpublish
+        if: steps.audit.outputs.hidden != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SLUG: ${{ steps.audit.outputs.hidden }}
+        run: |
+          node tools/validate.mjs
+          branch="bot/audit-${{ github.run_id }}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add content/articles.json
+          git commit -q -m "content(audit): unpublish $SLUG"
+          git push -q origin "$branch"
+          url=$(gh pr create --base main --head "$branch" --title "audit: unpublish $SLUG" --body-file agent-out/audit.md)
+          gh pr merge "$url" --squash --delete-branch
+          gh workflow run deploy.yml --ref main
+      - name: Report findings
+        if: steps.audit.outputs.findings != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(gh issue list --state open --limit 100 --json number,title --jq '[.[]|select(.title=="Pipeline digest")][0].number // empty')
+          if [ -n "$n" ]; then gh issue comment "$n" --body-file agent-out/audit.md; else gh issue create --title "Pipeline digest" --body-file agent-out/audit.md; fi
+      - name: A check could not run
+        if: steps.audit.outputs.failed == 'true'
+        run: exit 1

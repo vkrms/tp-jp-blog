@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { claimItems, quoteOnPage, safeReplacement, inventedQuote, judge, applyRepairs, tooMuchCut, holdReasons, splitSentences } from './lib/check-claims.mjs';
+import { claimItems, quoteOnPage, safeReplacement, inventedQuote, judge, replaceSentences, pruneEmpty, pairsOf, sameFacts, verifyClaims, tooMuchCut, holdReasons, splitSentences } from './lib/check-claims.mjs';
 
 const URL1 = 'https://www.japan-affiliate.org/news/survey2025/';
 const pages = [{ url: URL1, text: '月3万円以上のアフィリエイト収入があるアフィリエイトサイト運営者は全体の12.4％' }];
@@ -31,28 +31,49 @@ test('a quote counts only if it is on the page; a replacement may not add number
   assert.ok(!safeReplacement('成果が出ます。', '[出典](https://example.com/)です。'));
 });
 
-test('unsupported sentences are narrowed or removed with their block; unreadable sources are not', () => {
+const repair = (articles, fixes) => pruneEmpty(replaceSentences(articles, fixes).articles, fixes);
+
+test('only Japanese is checked; unsupported sentences are narrowed or removed with their English twin', () => {
   const items = claimItems([], [art()]);
-  const results = items.map((x) => (x.sentence.includes('12.4%')
-    ? { id: x.id, verdict: 'unsupported', replacement: `[JAO調査](${URL1})によると、運営者の12.4%です。` }
-    : { id: x.id, verdict: 'supported', quote: 'このページにない引用文です', replacement: '' }));
+  assert.ok(items.every((x) => !/survey says|Official value/.test(x.sentence)));
+  assert.equal(pairsOf(art()).length, 11);
+  const results = items.map((x) => ({ id: x.id, verdict: 'unsupported', replacement: x.sentence.includes('12.4%') ? `[JAO調査](${URL1})によると、運営者の12.4%です。` : '' }));
   const { fixes, unchecked } = judge(items, results, pages);
   assert.equal(unchecked.length, 0);
-  const { articles, failed } = applyRepairs([art()], fixes);
+  const { jobs } = replaceSentences([art()], fixes);
+  assert.equal(jobs.length, 1);
+  assert.deepEqual(jobs[0].path, ['sections', 0, 'b', 0, 'p', 1]);
+  const { articles, failed } = repair([art()], fixes);
   assert.deepEqual(failed, []);
   const [a] = articles;
-  assert.ok(a.sections[0].b[0].p[0].startsWith(`[JAO調査](${URL1})によると、運営者の12.4%です。`));
-  assert.equal(a.sections[0].b.length, 1); // point и строка таблицы опустели
+  assert.equal(a.sections[0].b.length, 1); // point и таблица опустели
   assert.equal(a.faq.length, 0);
   assert.equal(tooMuchCut([art()], articles).length, 1);
-  assert.equal(judge(items, results, []).fixes.length, items.filter((x) => !x.links.length).length);
 });
 
-test('a field that cannot be removed fails, and only unrepaired problems hold', () => {
-  const a = art();
-  const { failed } = applyRepairs([a], [{ slug: 'a', path: ['answer_first', 'ja'], sentence: '答え。', replacement: '' }]);
-  assert.equal(failed.length, 1);
-  assert.deepEqual(holdReasons({ items: 3, fixes: [{}], unchecked: [], failed: [] }), []);
+test('a missing quote is unchecked, never deleted; a linked sentence sees only its own page', async () => {
+  const items = claimItems([], [art()]).filter((x) => x.links.length);
+  const calls = [];
+  const res = await verifyClaims(items, [...pages, { url: 'https://other.example/', text: 'x' }], async (list, own, opts) => {
+    calls.push([own.length, !!opts.quoteAgain]);
+    return list.map((x) => ({ id: x.id, verdict: 'supported', quote: x.sentence }));
+  });
+  assert.deepEqual(res.fixes, []);
+  assert.equal(res.unchecked.length, items.length);
+  assert.deepEqual(calls, [[1, false], [1, true]]);
+});
+
+test('a translation must keep links and percentages; in hold mode every finding holds', () => {
+  assert.ok(sameFacts(`[出典](${URL1})は12.4％です。`, `The [source](${URL1}) says 12.4%.`));
+  assert.ok(!sameFacts('12.4%です。', 'It is 12%.'));
+  assert.ok(!sameFacts(`[出典](${URL1})`, 'source'));
+  assert.equal(holdReasons({ items: 1, mode: 'hold', fixes: [{ slug: 'a', sentence: 's' }] }).length, 1);
+});
+
+test('a field that cannot be removed fails, and in repair mode only unrepaired problems hold', () => {
+  const { failed } = repair([art()], [{ slug: 'a', path: ['answer_first', 'ja'], sentence: '答え。', replacement: '' }]);
+  assert.ok(failed.length >= 1);
+  assert.deepEqual(holdReasons({ items: 3, mode: 'repair', fixes: [{}], unchecked: [], failed: [] }), []);
   assert.equal(holdReasons({ items: 3, error: 'x' }).length, 1);
 });
 
@@ -64,4 +85,10 @@ test('an invented quotation is rejected, a paraphrase is not; a list lead-in is 
   const res = judge(lead, [{ id: 0, verdict: 'unsupported', replacement: '' }], pages);
   assert.equal(res.fixes.length, 0);
   assert.equal(res.failed.length, 1);
+});
+
+test('a bare link is not a claim; report mode never holds', () => {
+  const list = { ...art(), sections: [], faq: [], matome: [[`[スターラックス航空「SALE」](${URL1})（終了12/22）`, 'x']] };
+  assert.equal(claimItems([], [list]).length, 0);
+  assert.deepEqual(holdReasons({ items: 1, mode: 'report', fixes: [{}], error: 'x' }), []);
 });

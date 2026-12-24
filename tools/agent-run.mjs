@@ -171,6 +171,7 @@ if (cmd === 'prompt') {
   const travelpayouts = fs.existsSync(new URL('agent-out/travelpayouts.md', ROOT)) ? read('agent-out/travelpayouts.md') : '';
   const overlap = fs.existsSync(new URL('agent-out/overlap.md', ROOT)) ? read('agent-out/overlap.md') : '';
   const claims = fs.existsSync(new URL('agent-out/claims.md', ROOT)) ? read('agent-out/claims.md') : '';
+  const plans = fs.existsSync(new URL('agent-out/plans.md', ROOT)) ? read('agent-out/plans.md') : '';
   const images = fs.existsSync(new URL('agent-out/images.md', ROOT)) ? read('agent-out/images.md') : '';
   const cost = typeof claude.total_cost_usd === 'number' ? `$${claude.total_cost_usd.toFixed(2)} (оценка Claude Code), ходов: ${claude.num_turns ?? '?'}` : 'нет данных';
   const run = process.env.GITHUB_RUN_ID ? `${process.env.GITHUB_SERVER_URL}/${process.env.GITHUB_REPOSITORY}/actions/runs/${process.env.GITHUB_RUN_ID}` : '';
@@ -178,7 +179,7 @@ if (cmd === 'prompt') {
     report.summary_md || '_Агент не оставил отчёт._',
     report.needs_human ? `\n> **Нужен человек:** ${report.needs_human_reason || 'причина не указана'}` : '',
     report.injection_suspected ? '\n> **Подозрение на prompt injection** на внешней странице.' : '',
-    '\n---\n', gate, images, topics, travelpayouts, overlap, claims, numbers, repairs, `\nСтоимость запуска: ${cost}`, run ? `\nЗапуск: ${run}` : '',
+    '\n---\n', gate, images, topics, travelpayouts, overlap, claims, plans, numbers, repairs, `\nСтоимость запуска: ${cost}`, run ? `\nЗапуск: ${run}` : '',
   ].filter(Boolean).join('\n'));
   console.log('pr body written');
 } else {

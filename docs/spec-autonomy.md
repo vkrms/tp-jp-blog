@@ -333,7 +333,7 @@ small file. Highest structural leverage; plan ~half a day (already detailed in t
 7. ~~`google-spam-update-dec2026` overclaims~~ — **fixed 2026-12-23**, out-of-band edit (see O2), ahead of the
    M1 claim-checker tooling.
 
-## 6. Errors get repaired without a person (decided 2026-12-24; 6.3 built locally, NOT live; the rest planned)
+## 6. Errors get repaired without a person (decided 2026-12-24; 6.3–6.5 and 6.8 built locally, NOT live)
 
 ### 6.1 What happened on the first day of the quota
 | Failure | Why nothing stopped it |
@@ -429,3 +429,16 @@ claim (declines); repeat an edit already made (no change).
 ### 6.10 Models
 The writer runs on Sonnet 5.6 since 2026-12-24 (#80, override `WRITER_MODEL`), after one side-by-side article.
 Updater and editor stay on Sonnet 4.5 (`AGENT_MODEL`) until 6.9 passes.
+
+### 6.11 Built 2026-12-24 (second round)
+- **Cause of the 7 wrong flags:** the model returned the article's own sentence as the source quote. A missing quote now
+  means "unchecked", never deletion, and a linked sentence is compared only with its own page. On the good article:
+  0 changes, 1 unchecked. On the faulty one: 3 errors caught, 2 correct summary sentences still wrongly deleted.
+- 6.8 translation, 6.4 plan check (`check-plans`) and protected queue fields, 6.5 deploy stamp, smoke check, hourly
+  redeploy and daily audit (`audit.yml`).
+- **Differs from the text above:** the default `CLAIMS_MODE` is `report` (holds nothing), not report-and-hold, because
+  the check is still too noisy to hold on. The plan check drops only excluded topics and unknown source ids; "the
+  sources don't measure this" is a note. The audit hides an article with a far-future `publish_at` instead of deleting.
+  Translation checks compare links and percentages, not all numbers.
+- **Not built:** same-day reserve topic after a failed repair; cutting excluded content instead of holding; 6.9 tests.
+

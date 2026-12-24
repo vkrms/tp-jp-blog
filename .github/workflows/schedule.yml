@@ -34,6 +34,18 @@ jobs:
           AGENT_PLAN_SALT: ${{ vars.AGENT_PLAN_SALT }}
         # manual runs ignore the hour and take everything today's plan has
         run: node tools/agent-plan.mjs --today ${{ github.event_name == 'workflow_dispatch' && '--any-hour' || '' }}
+  # A failed deploy is retried by the next hourly run until the live site has the last site commit.
+  redeploy:
+    runs-on: ubuntu-latest
+    permissions: {contents: read, actions: write}
+    steps:
+      - uses: actions/checkout@v7
+        with: {fetch-depth: 0}
+      - uses: actions/setup-node@v7
+        with: {node-version: 24}
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: node tools/deploy-check.mjs retry
   run-writer:
     needs: plan
     # agents run only once switched on (repo variable AGENTS_ENABLED=true)
