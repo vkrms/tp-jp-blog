@@ -1140,7 +1140,7 @@
    "keyword": "Google品質評価ガイドライン 古いコンテンツ リライト",
    "topic": "Google品質評価ガイドライン2026年12月更新：古い旅行ブログ記事をGoogleが許す条件とリライト優先順位",
    "intent": "2024年・2025年に書いた旅行ブログ記事が『古い』と評価されないか不安。Google Search Consoleで順位が落ちているのは古さのせいなのか？どの記事をリライトすべきか優先順位を知りたい。",
-   "status": "ready",
+   "status": "published",
    "origin": "agent",
    "demand_estimate": "Google提案で「Google品質評価ガイドライン」「2026年12月」「古いコンテンツ」。検索結果：9以上のサイト（SEOブログ、マーケティングエージェンシー）。12月10-11日の更新直後で検索ボリュームが高い。",
    "serp_gap": "結果はGoogleの公式説明か、マーケティング企業のツール説明。旅行ブログに特化して『どの種類の旅行記事は古くなりやすいか』『どんなシグナルが古さを示すか』『優先度をつけるには』という実装レベルの指南がない。",
@@ -1160,8 +1160,15 @@
     "suzqrg",
     "jao25"
    ],
+   "sources_used": [
+    "suzqrg",
+    "jao25"
+   ],
+   "published_slug": "google-qrg-outdated-content",
+   "published_at": "2026-12-24",
    "score": 7,
-   "kind": "travel_affiliate"
+   "kind": "travel_affiliate",
+   "reason": "Опубликовано 2026-12-24 (slug: google-qrg-outdated-content). Угол скорректирован: suzqrg не упоминает旅行者の注意喚起 или конкретные типы travel blog content — источник даёт только принцип page purpose и примеры (medical guidance, business contacts, Wikipedia). Статья представляет этот принцип, показывает примеры из guidelines и предлагает логическую analogy для travel blog (営業時間 аналогична business contacts, 安全情報 аналогична medical guidance), но не утверждает, что Google конкретно сказал про travel content. Читатель применяет принцип сам. JAO 2025 даёт контекст о blogger earnings (12.4% >= 30k yen) для раздела о приоритизации."
   },
   {
    "keyword": "韓国訪日 1000万人 ブログ 市場",

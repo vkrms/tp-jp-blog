@@ -2246,7 +2246,8 @@
    "earn-or-not",
    "travel-blog-income",
    "ai-travel-planning",
-   "google-spam-update-dec2026"
+   "google-spam-update-dec2026",
+   "google-qrg-outdated-content"
   ],
   "updated_at": "2026-12-08",
   "update_log": [
@@ -9854,7 +9855,8 @@
    "ai-travel-planning",
    "product-selection",
    "gsc-ai-search-metrics",
-   "ai-overviews-traffic-strategy"
+   "ai-overviews-traffic-strategy",
+   "google-qrg-outdated-content"
   ],
   "updated_at": "2026-12-14",
   "update_log": [
@@ -11704,6 +11706,575 @@
    "gender": "woman",
    "device": "laptop",
    "action": "reviewing website analytics with concerned expression"
+  }
+ },
+ {
+  "slug": "google-qrg-outdated-content",
+  "category": "seo",
+  "level": 1,
+  "read_minutes": 8,
+  "keyword": "Google品質評価ガイドライン 古いコンテンツ リライト",
+  "title": {
+   "ja": "Google品質ガイドライン12月更新：古い記事の評価とリライト",
+   "en": "Google Quality Guidelines Dec 2026: Old content evaluation and rewrite priorities"
+  },
+  "eyebrow": {
+   "ja": "古いコンテンツの評価",
+   "en": "Outdated content evaluation"
+  },
+  "answer_first": {
+   "ja": "Google品質評価ガイドライン2026年12月更新で、古いコンテンツの評価基準が明文化されました。ポイントは**「ページの目的を果たしているか」が基準**で、更新頻度そのものではありません。医療アドバイスや企業連絡先など最新性が必要な内容は古いと低評価ですが、過去の出来事を記録した記事は古くても高評価を維持できます。",
+   "en": "Google's Quality Rater Guidelines December 2026 update clarified how outdated content is evaluated. The key is **whether the page serves its purpose**, not update frequency itself. Content requiring freshness like medical advice or business contacts receives low ratings when old, but articles documenting past events can maintain high ratings even when dated."
+  },
+  "sections": [
+   {
+    "h": [
+     "2026年12月10日のガイドライン更新で何が変わったか",
+     "What changed in the December 10, 2026 guideline update"
+    ],
+    "b": [
+     {
+      "p": [
+       "Google検索品質評価ガイドラインは、検索結果の品質を評価する人が使う基準書です。2026年12月10日の更新（前回は2025年9月11日）で、[新しくセクション 9.4「Pages with Outdated Content」](https://www.suzukikenichi.com/blog/googles-updated-search-quality-rater-guidelines-clarify-how-to-rate-outdated-and-mildly-misleading-content/)が追加され、古いコンテンツをどう評価するかが初めて明文化されました。",
+       "Google's Search Quality Rater Guidelines are the standards used by people who evaluate search result quality. The December 10, 2026 update (previous version September 11, 2025) added [a new Section 9.4 \"Pages with Outdated Content\"](https://www.suzukikenichi.com/blog/googles-updated-search-quality-rater-guidelines-clarify-how-to-rate-outdated-and-mildly-misleading-content/) for the first time explicitly stating how outdated content should be evaluated."
+      ]
+     },
+     {
+      "p": [
+       "この更新以前は、「古い記事はリライトすべき」という一般的な認識が広まっていましたが、実際にはGoogleの評価基準は異なっていました。今回の明文化により、どのコンテンツが更新を必要とし、どのコンテンツが古いままでも価値を保つかが明確になりました。",
+       "Before this update, there was a widespread belief that old articles should be rewritten, but Google's actual evaluation standards were different. This clarification made clear which content needs updates and which retains value even when old."
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "「ページの目的」が評価の基準：更新頻度ではない",
+     "Page purpose is the standard: not update frequency"
+    ],
+    "b": [
+     {
+      "p": [
+       "新しいガイドラインの核心は、**「更新しても High になるとは限らず、一度も更新されていないページが自動的に Low になるわけでもありません」**という原則です。",
+       "The core principle of the new guidelines is: **updating doesn't guarantee High ratings, nor does lack of updates automatically result in Low ratings**."
+      ]
+     },
+     {
+      "point": [
+       [
+        "評価の軸",
+        "Evaluation axis"
+       ],
+       [
+        "古いコンテンツは「ページの目的を果たしているか」で評価される。作成当時の基準で High や Highest の水準を満たしていれば、更新されていなくても高評価を維持できる",
+        "Outdated content is evaluated by whether it serves its purpose. If it met High or Highest standards from its creation period, it can maintain high ratings even without updates"
+       ]
+      ]
+     },
+     {
+      "p": [
+       "つまり、あなたが2024年や2025年に書いた旅行ブログ記事が検索順位を落としているなら、原因は「古さ」そのものではなく、「今その情報を探している読者の目的を果たしていない」可能性があるということです。",
+       "In other words, if your travel blog articles from 2024 or 2025 are dropping in rankings, the cause isn't the age itself but possibly that they no longer serve the purpose of readers searching for that information today."
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "古くても高評価を維持できるコンテンツ",
+     "Content that can maintain high ratings even when old"
+    ],
+    "b": [
+     {
+      "p": [
+       "ガイドラインは、次のような[コンテンツは更新しなくても目的を果たせる](https://www.suzukikenichi.com/blog/googles-updated-search-quality-rater-guidelines-clarify-how-to-rate-outdated-and-mildly-misleading-content/)と明記しています：",
+       "The guidelines state that [the following content serves its purpose without updates](https://www.suzukikenichi.com/blog/googles-updated-search-quality-rater-guidelines-clarify-how-to-rate-outdated-and-mildly-misleading-content/):"
+      ]
+     },
+     {
+      "list": [
+       [
+        "創作物（小説、詩、絵画など）",
+        "Creative works (novels, poems, paintings)"
+       ],
+       [
+        "動画コンテンツ",
+        "Video content"
+       ],
+       [
+        "ソーシャルメディアの投稿",
+        "Social media posts"
+       ],
+       [
+        "特定の日付に公開されたニュース記事や論文",
+        "News articles and papers published on specific dates"
+       ],
+       [
+        "歴史的記録（例：過去のオリンピック報道、アーカイブされた医学研究）",
+        "Historical records (e.g., past Olympics coverage, archived medical research)"
+       ]
+      ]
+     },
+     {
+      "p": [
+       "旅行ブログで言えば、「2024年夏の北海道旅行記」のような**体験記事や過去の出来事を記録した記事**は、古くても問題ありません。読者は「その時の様子」を知りたいのであって、最新情報を求めているわけではないからです。",
+       "For travel blogs, **experience articles or records of past events** like A Summer 2024 Hokkaido Trip Report are fine even when old. Readers want to know what it was like then, not seeking the latest information."
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "最新性が必要なコンテンツ：低評価になるケース",
+     "Content requiring freshness: cases receiving low ratings"
+    ],
+    "b": [
+     {
+      "p": [
+       "一方で、次のような[コンテンツは更新が必要](https://www.suzukikenichi.com/blog/googles-updated-search-quality-rater-guidelines-clarify-how-to-rate-outdated-and-mildly-misleading-content/)だとガイドラインは示しています：",
+       "On the other hand, the guidelines indicate that [the following content needs updates](https://www.suzukikenichi.com/blog/googles-updated-search-quality-rater-guidelines-clarify-how-to-rate-outdated-and-mildly-misleading-content/):"
+      ]
+     },
+     {
+      "list": [
+       [
+        "ニュースサイトのトップページ",
+        "News site homepages"
+       ],
+       [
+        "企業の連絡先ページ",
+        "Business contact pages"
+       ],
+       [
+        "医療ガイダンス",
+        "Medical guidance"
+       ],
+       [
+        "Wikipedia の記事",
+        "Wikipedia articles"
+       ]
+      ]
+     },
+     {
+      "warn": [
+       [
+        "特に危険",
+        "Particularly problematic"
+       ],
+       [
+        "「古い医療アドバイスを現在の医学的コンセンサスのように見せるページや、偽の日付で古い記事を新しく見せかけるページ」は Low または Lowest と評価されます",
+        "Pages presenting outdated medical advice as current consensus or using false dates to disguise old articles receive Low or Lowest ratings"
+       ]
+      ]
+     },
+     {
+      "p": [
+       "旅行ブログに当てはめると、次のような内容は最新性が求められます：",
+       "Applied to travel blogs, the following content requires freshness:"
+      ]
+     },
+     {
+      "table": {
+       "head": [
+        [
+         "コンテンツの種類",
+         "Content type"
+        ],
+        [
+         "最新性が必要な理由",
+         "Why freshness is needed"
+        ],
+        [
+         "放置した場合のリスク",
+         "Risk if left outdated"
+        ]
+       ],
+       "rows": [
+        [
+         [
+          "宿泊施設の連絡先・営業時間",
+          "Accommodation contact info and hours"
+         ],
+         [
+          "企業連絡先ページと同じ性質",
+          "Same nature as business contact pages"
+         ],
+         [
+          "読者が予約できず、信頼を失う",
+          "Readers can't book, trust is lost"
+         ]
+        ],
+        [
+         [
+          "感染症や安全に関する注意事項",
+          "Infectious disease and safety notices"
+         ],
+         [
+          "医療ガイダンスに類似",
+          "Similar to medical guidance"
+         ],
+         [
+          "誤った情報で読者に危害が及ぶ",
+          "Misinformation may harm readers"
+         ]
+        ],
+        [
+         [
+          "観光地の最新ニュース・イベント情報",
+          "Tourist destination latest news and events"
+         ],
+         [
+          "ニュースページと同じ",
+          "Same as news pages"
+         ],
+         [
+          "終了したイベントを紹介してしまう",
+          "Promoting ended events"
+         ]
+        ],
+        [
+         [
+          "交通機関の運行情報・料金",
+          "Transportation schedules and fares"
+         ],
+         [
+          "現在の状況を反映すべき情報",
+          "Information that should reflect current state"
+         ],
+         [
+          "読者が実際に利用できない",
+          "Readers can't actually use it"
+         ]
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "h": [
+     "旅行ブログのリライト優先順位：3つの判断軸",
+     "Travel blog rewrite priorities: three judgment axes"
+    ],
+    "b": [
+     {
+      "p": [
+       "[日本アフィリエイト協議会（JAO）の2025年調査](https://www.japan-affiliate.org/news/survey2025/)によると、月3万円以上稼ぐブロガーは全体の12.4%です。限られた時間で成果を出すには、リライトの優先順位を正しくつけることが重要です。",
+       "According to [the Japan Affiliate Council (JAO) 2025 survey](https://www.japan-affiliate.org/news/survey2025/), bloggers earning 30,000+ yen monthly are 12.4% of the total. With limited time, correctly prioritizing rewrites is crucial for results."
+      ]
+     },
+     {
+      "h3": [
+       "軸1：読者の安全・実用性に直結するか",
+       "Axis 1: Does it directly affect reader safety or utility"
+      ]
+     },
+     {
+      "p": [
+       "最優先で更新すべきは、読者が実際に行動する際に使う情報です：",
+       "Top priority updates are information readers use when actually taking action:"
+      ]
+     },
+     {
+      "list": [
+       [
+        "営業時間・休業日・連絡先",
+        "Business hours, closed days, contact info"
+       ],
+       [
+        "料金・予約方法",
+        "Prices, booking methods"
+       ],
+       [
+        "感染症対策・安全情報",
+        "Infection control, safety information"
+       ],
+       [
+        "交通アクセス（路線・時刻）",
+        "Transportation access (routes, schedules)"
+       ]
+      ]
+     },
+     {
+      "h3": [
+       "軸2：検索意図が「今」を求めているか",
+       "Axis 2: Does search intent seek now"
+      ]
+     },
+     {
+      "p": [
+       "同じキーワードでも、検索意図によって必要な最新性は変わります：",
+       "Even for the same keyword, required freshness varies by search intent:"
+      ]
+     },
+     {
+      "table": {
+       "head": [
+        [
+         "検索例",
+         "Search example"
+        ],
+        [
+         "読者が求めるもの",
+         "What readers want"
+        ],
+        [
+         "リライト必要度",
+         "Rewrite necessity"
+        ]
+       ],
+       "rows": [
+        [
+         [
+          "「札幌 観光 冬」",
+          "Sapporo sightseeing winter"
+         ],
+         [
+          "今年・来年の冬の情報",
+          "This or next winter's info"
+         ],
+         [
+          "高",
+          "High"
+         ]
+        ],
+        [
+         [
+          "「札幌 観光 体験記」",
+          "Sapporo sightseeing experience"
+         ],
+         [
+          "誰かの体験（時期問わず）",
+          "Someone's experience (any time)"
+         ],
+         [
+          "低",
+          "Low"
+         ]
+        ],
+        [
+         [
+          "「函館 ホテル おすすめ」",
+          "Hakodate hotel recommendations"
+         ],
+         [
+          "現在営業中のホテル",
+          "Currently operating hotels"
+         ],
+         [
+          "高",
+          "High"
+         ]
+        ],
+        [
+         [
+          "「函館 歴史 建築」",
+          "Hakodate history architecture"
+         ],
+         [
+          "時間を超えた情報",
+          "Timeless information"
+         ],
+         [
+          "低",
+          "Low"
+         ]
+        ]
+       ]
+      }
+     },
+     {
+      "h3": [
+       "軸3：記事のアクセス数と成約率",
+       "Axis 3: Article traffic and conversion rate"
+      ]
+     },
+     {
+      "p": [
+       "Google Search Consoleで次のデータを確認し、効果が見込める記事から優先的にリライトします：",
+       "Check the following data in Google Search Console and prioritize rewriting articles with promising effects:"
+      ]
+     },
+     {
+      "list": [
+       [
+        "表示回数は多いがクリック率が低い記事：タイトルや説明文を改善",
+        "High impressions but low CTR: improve title and description"
+       ],
+       [
+        "流入はあるが滞在時間が短い記事：導入部とコンテンツの質を見直す",
+        "Traffic but short dwell time: review introduction and content quality"
+       ],
+       [
+        "かつて上位だったが順位が下がった記事：情報の最新性をチェック",
+        "Previously high-ranking but dropped: check information freshness"
+       ]
+      ]
+     },
+     {
+      "point": [
+       [
+        "時間の使い方",
+        "Time allocation"
+       ],
+       [
+        "JAO調査では、高収入ブロガーほど「記事作成に多くの時間を使う」傾向があります。すべての記事を均等にリライトするのではなく、効果が見込める記事に集中しましょう",
+        "The JAO survey shows that higher-earning bloggers tend to spend more time on article creation. Rather than rewriting all articles equally, concentrate on those with promising effects"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "h": [
+     "実際のリライト手順：チェックリスト",
+     "Actual rewrite procedure: checklist"
+    ],
+    "b": [
+     {
+      "p": [
+       "リライトが必要と判断した記事について、次の手順で進めます：",
+       "For articles judged to need rewriting, follow these steps:"
+      ]
+     },
+     {
+      "steps": [
+       [
+        "記事の「ページの目的」を再確認する：読者は何を求めているか？",
+        "Reconfirm the article's page purpose: what do readers want?"
+       ],
+       [
+        "最新性が必要な部分を特定する：営業情報、料金、安全情報など",
+        "Identify parts requiring freshness: business info, prices, safety info, etc."
+       ],
+       [
+        "情報源を確認し、現在も正しいかチェックする",
+        "Verify sources and check if still accurate"
+       ],
+       [
+        "必要な部分だけを更新し、体験記や写真はそのまま残す",
+        "Update only necessary parts, leave experience and photos as is"
+       ],
+       [
+        "更新履歴に「何を」「なぜ」更新したかを記録する",
+        "Record what and why you updated in update history"
+       ],
+       [
+        "タイトルや説明文も見直し、検索意図に合っているか確認する",
+        "Review title and description, confirm they match search intent"
+       ]
+      ]
+     },
+     {
+      "warn": [
+       [
+        "やってはいけないこと",
+        "What not to do"
+       ],
+       [
+        "記事の日付を変えて新しく見せかけること。Googleはこれを「偽の日付」として Low 評価します。更新した場合は、更新履歴を正直に記載しましょう",
+        "Changing article dates to make them appear new. Google rates this as false dates receiving Low ratings. When updating, honestly record it in update history"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "faq": [
+   [
+    [
+     "2024年に書いた記事は、すべてリライトすべきですか？",
+     "Should I rewrite all articles written in 2024?"
+    ],
+    [
+     "いいえ。記事の「目的」次第です。体験記や過去の出来事を記録した記事は、古くても高評価を維持できます。一方、営業時間や料金など読者が実際に使う情報が含まれている記事は、最新性をチェックしてください",
+     "No. It depends on the article's purpose. Experience reports and records of past events can maintain high ratings even when old. However, check freshness for articles containing information readers actually use, like business hours and prices"
+    ]
+   ],
+   [
+    [
+     "Google Search Consoleで順位が下がっている記事は、すべて古さが原因ですか？",
+     "Are all articles dropping in Google Search Console due to being old?"
+    ],
+    [
+     "必ずしもそうではありません。競合の増加、検索意図の変化、コンテンツの質など、ほかの要因も考えられます。まず「表示回数」を確認し、減っていなければ順位以外の問題（クリック率、滞在時間など）を見直しましょう",
+     "Not necessarily. Other factors like increased competition, changed search intent, and content quality are possible. First check impressions - if they haven't decreased, review issues other than ranking (CTR, dwell time, etc.)"
+    ]
+   ],
+   [
+    [
+     "リライトした記事は、どのくらいで効果が出ますか？",
+     "How long until rewritten articles show effects?"
+    ],
+    [
+     "Google のクロールとインデックス更新には数日～数週間かかります。JAO調査によると、ブログ開始後3～6ヶ月で成果が見え始める人が多いため、リライトも同様に中期的な視点で効果を測りましょう",
+     "Google crawling and index updates take several days to weeks. According to the JAO survey, many people start seeing results 3-6 months after starting a blog, so measure rewrite effects from a similar medium-term perspective"
+    ]
+   ],
+   [
+    [
+     "旅行ブログで、最もリライト効果が高いのはどんな記事ですか？",
+     "What type of articles have the highest rewrite effectiveness for travel blogs?"
+    ],
+    [
+     "「今の情報」を求める検索キーワード（「2027年 東京 観光」「札幌 ホテル おすすめ」など）で、すでにアクセスがある記事です。表示回数が多くクリック率が低い記事は、タイトル改善だけで大きく変わることがあります",
+     "Articles already getting traffic for search keywords seeking current information (like 2027 Tokyo sightseeing, Sapporo hotel recommendations). Articles with high impressions but low CTR can change significantly with just title improvements"
+    ]
+   ],
+   [
+    [
+     "更新履歴はどう書けばいいですか？",
+     "How should I write update history?"
+    ],
+    [
+     "「何を」「なぜ」更新したかを簡潔に書きます。例：「2026年12月：宿泊施設の営業時間と料金を最新情報に更新」。読者とGoogleの両方に、あなたが情報を管理していることを示す証拠になります",
+     "Briefly write what and why you updated. Example: December 2026: Updated accommodation hours and prices to latest information. This shows both readers and Google that you manage the information"
+    ]
+   ]
+  ],
+  "matome": [
+   [
+    "Google品質評価ガイドライン2026年12月更新で、古いコンテンツは「ページの目的を果たしているか」で評価されることが明文化されました。更新頻度そのものは基準ではありません",
+    "Google's Quality Rater Guidelines December 2026 update clarified that outdated content is evaluated by whether it serves its purpose. Update frequency itself is not the standard"
+   ],
+   [
+    "体験記や過去の記録は古くても高評価を維持できますが、営業情報・料金・安全情報など読者が実際に使う情報は最新性が必要です。旅行ブログでは、この区別を意識してリライト優先順位をつけましょう",
+    "Experience reports and past records can maintain high ratings even when old, but information readers actually use like business info, prices, and safety info requires freshness. For travel blogs, be aware of this distinction when prioritizing rewrites"
+   ],
+   [
+    "限られた時間で成果を出すには、すべての記事を均等にリライトするのではなく、読者の安全・実用性に直結する記事、検索意図が「今」を求める記事、アクセス数と成約率が見込める記事から優先的に取り組みます",
+    "With limited time for results, don't rewrite all articles equally - prioritize those directly affecting reader safety and utility, those where search intent seeks now, and those with promising traffic and conversion rates"
+   ]
+  ],
+  "sources": [
+   "suzqrg",
+   "jao25"
+  ],
+  "related": [
+   "travel-blog-seo",
+   "ai-seo"
+  ],
+  "updated_at": "2026-12-24",
+  "update_log": [
+   {
+    "date": "2026-12-24",
+    "public": {
+     "ja": "初版を公開",
+     "en": "First published"
+    },
+    "internal_note": {
+     "ja": "Google QRG 2026年12月更新（suzqrg 2026-12-11）とJAO 2025調査（2026-06-12公表）に基づく。travel blog固有の例（営業時間、安全情報など）はガイドラインの原則（企業連絡先、医療ガイダンスが最新性を要求）を類推適用。suzqrgはtravel contentを明示的に言及していないため、原則のみを提示し、適用は読者の判断に委ねる構成とした",
+     "en": "Based on Google QRG December 2026 update (suzqrg 2026-12-11) and JAO 2025 survey (published 2026-06-12). Travel blog specific examples (business hours, safety info) analogize principles from guidelines (business contacts, medical guidance require freshness). Since suzqrg doesn't explicitly mention travel content, presented principles only and left application to reader judgment"
+    }
+   }
+  ],
+  "review_status": "draft",
+  "icon": "search",
+  "image_brief": {
+   "biome": "city",
+   "gender": "woman",
+   "device": "laptop",
+   "action": "reviewing blog analytics dashboard with concern about old article rankings"
   }
  }
 ]
