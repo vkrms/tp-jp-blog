@@ -1379,9 +1379,16 @@
    "keyword": "Travelpayouts ドライブ 高単価プログラム",
    "topic": "Travelpayouts Drive で高単価プログラムを見つける：5つのフィルター活用ガイド",
    "intent": "旅行ブログで稼ぎたいけど、どのアフィリエイト商品を選べばいいか判断に困っている。高い報酬が期待できるプログラムを効率よく探したい。Travelpayouts に登録したが、ドライブ機能をどう使えばいいか知りたい。",
-   "status": "proposed",
+   "status": "published",
    "origin": "agent",
    "kind": "travel_affiliate",
+   "published_slug": "travelpayouts-high-commission-programs",
+   "published_at": "2026-12-24",
+   "sources_used": [
+    "tphelp",
+    "jao25",
+    "tvin_nov"
+   ],
    "demand_estimate": "Google提案で「旅行ブログ」「高単価」「プログラム見つけ方」「アフィリエイト」。検索結果：複数のブログ記事（caledonia01.com, sk-free-journal.com, 等）が「高単価案件を探す方法」について言及。検索結果の中で Travelpayouts の Drive 機能が『高単価プログラム発見ツール』として言及されている。ブロガーの実装レベルでの需要が高い。",
    "serp_gap": "結果は『高単価案件は〇〇がいい』という断定的なリスト、または『Travelpayouts という選択肢がある』という軽い言及のみ。Travelpayouts Drive の具体的な使い方（フィルター設定、カテゴリ選択、単価ソート）を段階的に説明したコンテンツがない。初心者ブロガーが『自分の旅行ブログに合う高単価プログラム』を Drive で実際に見つけるまでの手順がない。",
    "angle": "Travelpayouts の Drive ツール（tpblog のチュートリアル、tphelp の使い方）を参考に、旅行ブロガーが高単価プログラムを見つける5つのステップを解説。ステップ1〜2：カテゴリ（宿泊、航空券、体験）をフィルター。ステップ3：単価でソート。ステップ4：コミッション構造を確認。ステップ5：自分の読者層に合うかチェック。各ステップでの判断基準を具体例で示す。JAO 2025 データから『高単価プログラムで実際に稼いでいるブロガー』の割合（12.4% が月3万円以上）を提示し、目指すべき方向を明確にする。初心者ブロガーが『今月の高単価プログラム候補リスト』を作成するロードマップ。",
