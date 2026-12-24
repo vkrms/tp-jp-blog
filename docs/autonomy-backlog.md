@@ -54,8 +54,8 @@ writer prompt.
 
 ### Longer (architecture)
 - **Schema-first generation**: model emits a constrained draft (JSON schema / tool call); code assembles blocks,
-  facts, queue and backlinks and validates before anything touches `articles.json`. Removes prompt-obedience risk.
-- **Model never edits `articles.json`**: only `draft-article.json` + facts/queue patches; code merges.
+  facts, queue and backlinks and validates before anything touches `content/articles/`. Removes prompt-obedience risk.
+- **Model never edits `content/articles/`**: only `draft-article.json` + facts/queue patches; code merges.
 - **Shared content-check script** used by agent gate, PR validate and deploy (no drift between gate and deploy).
 - **Health dashboard**: extend `/dev/reports` or use the digest for run outcomes, failures, cost and queue health.
 - **Stage 2 (Laravel orchestrator/DB)** for admin UX, keeping git as source of truth for the static build.
@@ -63,3 +63,18 @@ writer prompt.
 
 Expectation: “autonomous” here does not mean zero human attention — with the above we aim for 5/5 writer days
 without rescue, with a human only pulled in for fact/policy doubts and the weekly digest review.
+
+## Intended: older breakages found during the article split (2026-12-24)
+
+Not caused by the split (#83). Fix both in one separate branch; not urgent, neither affects the live site or the agents.
+
+- **`tools/expand-article.mjs` does not start** (`SyntaxError`, line 176): unescaped backticks around `to` in the
+  `timeline-gantt` part of the prompt end the template string early. Escape them.
+- **Six Laravel tests fail** (`cd laravel && php artisan test`):
+  - `ContentImportTest::test_seeds_settings_from_policy` expects 2 new articles a week; `policy.yaml` says 6.
+  - `ExportApiTest::test_articles_match_the_stage1_files_minus_private_fields`: the export returns `icon: null` for
+    articles without `icon`, and does not return `published_at` for articles that have it. Decide whether the export
+    or the test is wrong.
+  - Cause not looked into yet: `ArticlePublisherTest::test_save_version_creates_next_version_and_triggers_one_rebuild`,
+    `ArticleValidatorTest::test_imported_content_is_clean_like_validate_mjs`, `::test_linking_a_source_clears_its_warning`,
+    `::test_enforced_source_links_become_errors`.
