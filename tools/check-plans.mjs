@@ -5,6 +5,8 @@ import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { newPlans, openPlans, buildMessages, parseFindings, toDrop } from './lib/check-plans.mjs';
 import { askJson } from './lib/claims-run.mjs';
+import { rememberDropped } from './lib/dropped-topics.mjs';
+import { jstToday } from './lib/writer-brief.mjs';
 
 const ROOT = new URL('../', import.meta.url);
 const read = (p) => fs.readFileSync(new URL(p, ROOT), 'utf8');
@@ -25,8 +27,8 @@ try {
     Object.assign(check, { findings, dropped });
     if (!all && dropped.length) {
       const gone = new Set(dropped.map((d) => d.keyword));
-      file.queue = file.queue.filter((q) => !gone.has(q.keyword));
-      fs.writeFileSync(new URL('content/queue.json', ROOT), JSON.stringify(file, null, 1) + '\n');
+      const next = rememberDropped({ ...file, queue: file.queue.filter((q) => !gone.has(q.keyword)) }, dropped, jstToday());
+      fs.writeFileSync(new URL('content/queue.json', ROOT), JSON.stringify(next, null, 1) + '\n');
     }
   }
   md = [

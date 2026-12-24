@@ -32,14 +32,14 @@ export function parseFindings(content) {
   return parsed.findings;
 }
 
-/** Что убрать из очереди: {keyword, reason}[]. Только среди проверенных планов. */
+/** Что убрать из очереди: {keyword, topic, reason}[]. Только среди проверенных планов. */
 export function toDrop(plans, findings, sources) {
   const ids = new Set(sources.map((s) => s.id));
   return plans.flatMap((p) => {
     const unknown = (p.sources_planned ?? []).filter((id) => !ids.has(id));
     const excluded = findings.find((f) => f.keyword === p.keyword && f.problem === 'excluded');
-    if (excluded) return [{ keyword: p.keyword, reason: `исключённая тема: «${String(excluded.evidence).slice(0, 80)}»` }];
-    return unknown.length ? [{ keyword: p.keyword, reason: `источников нет в реестре: ${unknown.join(', ')}` }] : [];
+    if (excluded) return [{ keyword: p.keyword, topic: p.topic, reason: `исключённая тема: «${String(excluded.evidence).slice(0, 80)}». ${excluded.reason ?? ''}`.trim() }];
+    return unknown.length ? [{ keyword: p.keyword, topic: p.topic, reason: `источников нет в реестре: ${unknown.join(', ')}` }] : [];
   });
 }
 

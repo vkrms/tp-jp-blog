@@ -5,6 +5,8 @@
 //   node tools/prune-topics.mjs
 import fs from 'node:fs';
 import { pruneDuplicates } from './lib/check-topic-overlap.mjs';
+import { rememberDropped } from './lib/dropped-topics.mjs';
+import { jstToday } from './lib/writer-brief.mjs';
 
 const ROOT = new URL('../', import.meta.url);
 const read = (p) => fs.readFileSync(new URL(p, ROOT), 'utf8');
@@ -29,8 +31,9 @@ if (!dropped.length) {
   process.exit(0);
 }
 
-file.queue = kept;
-write('content/queue.json', JSON.stringify(file, null, 1) + '\n');
+const why = new Map(check.findings.map((f) => [f.keyword, `повторяет ${f.existing_slug}: ${f.reason}`]));
+const next = rememberDropped({ ...file, queue: kept }, dropped.map((q) => ({ ...q, reason: why.get(q.keyword) })), jstToday());
+write('content/queue.json', JSON.stringify(next, null, 1) + '\n');
 
 // Гейт читает findings: снимаем только те, что реально удалены из очереди. Если тема почему-то не нашлась —
 // finding остаётся и PR держится, то есть страховка не ломается.
