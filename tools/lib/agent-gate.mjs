@@ -99,6 +99,20 @@ export function preCheck({ task, policy, articles, queue = null, affiliateShorta
   return { run: true };
 }
 
+// Ставки комиссий — условия ASP (исключённая тема), а автосверки пропускают их, если цифры совпадают с источником
+// (статья travelpayouts-high-commission-programs, 2026-12-24). Поэтому новый такой текст всегда смотрит человек.
+const RATE_WORDS = /報酬率|料率|コミッション|RevShare|commission|reward rate|revenue share/i;
+const PERCENT = /\d\s*[%％]/;
+
+/** Блоки статьи (абзац, таблица, шаг, вопрос FAQ), где рядом названы ставка комиссии и проценты. */
+export function commissionBlocks(article) {
+  const { answer_first, sections = [], faq = [], matome = [] } = article ?? {};
+  return [answer_first, ...sections.flatMap((s) => s.b ?? []), ...faq, ...matome]
+    .filter(Boolean)
+    .map((block) => JSON.stringify(block))
+    .filter((text) => RATE_WORDS.test(text) && PERCENT.test(text));
+}
+
 /**
  * Решение по результату запуска.
  * @returns {{decision: 'merge'|'hold'|'reject'|'empty', reasons: string[], summary: object}}
@@ -162,6 +176,12 @@ export function postCheck({ task, slug, policy, baseArticles, newArticles, chang
     if (b.updated_at !== n.updated_at && (n.update_log?.length ?? 0) <= (b.update_log?.length ?? 0)) {
       hold.push(`${s}: updated_at изменён без новой строки update_log (освежение даты запрещено)`);
     }
+  }
+
+  // Только новый или изменённый текст: уже опубликованные ставки не задерживают обычные обновления.
+  for (const s of [...added, ...changed]) {
+    const before = new Set(commissionBlocks(base.get(s)));
+    if (commissionBlocks(next.get(s)).some((b) => !before.has(b))) hold.push(`${s}: в новом тексте есть ставки комиссий — нужен человек`);
   }
 
   // О Travelpayouts — проверка по одобренным фактам (tools/check-travelpayouts.mjs), не по дословному совпадению.
