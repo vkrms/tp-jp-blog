@@ -62,6 +62,13 @@ try { claimCheck = JSON.parse(read('agent-out/claims.json')); } catch { /* пр�
 let planCheck = null;
 try { planCheck = JSON.parse(read('agent-out/plans.json')); } catch { /* проверка планов не запускалась */ }
 
+// Не разобрали очередь — значения разные, и PR ждёт человека.
+let blockedTopics = null;
+if (changedFiles.includes('content/queue.json')) {
+  const list = (text) => { try { return JSON.parse(text).blocked_topics ?? null; } catch { return 'очередь не разбирается'; } };
+  blockedTopics = { before: list(git('show', `${base}:content/queue.json`)), after: list(read('content/queue.json')) };
+}
+
 let briefCheck = null;
 const known = new Set(baseArticles.map((a) => a.slug));
 const addedSlugs = (articles ?? []).map((a) => a.slug).filter((s) => !known.has(s));
@@ -79,7 +86,7 @@ const brokenJson = ['content/articles.json', 'content/queue.json', 'content/sour
   .filter((f) => { try { JSON.parse(read(f)); return false; } catch { return true; } });
 const r = brokenJson.length
   ? { decision: 'reject', reasons: brokenJson.map((f) => `${f}: не разбирается как JSON (см. agent-out/repairs.md)`), summary: {} }
-  : postCheck({ task, slug: arg('slug'), policy, baseArticles, newArticles: articles, changedFiles, untrackedFiles, validatorOk: validator.status === 0, report, numberCheck, topicCheck, tpCheck, overlapCheck, claimCheck, planCheck, briefCheck, publishDate: process.env.AGENT_PUBLISH_DATE ?? '' });
+  : postCheck({ task, slug: arg('slug'), policy, baseArticles, newArticles: articles, changedFiles, untrackedFiles, validatorOk: validator.status === 0, report, numberCheck, topicCheck, tpCheck, overlapCheck, claimCheck, planCheck, blockedTopics, briefCheck, publishDate: process.env.AGENT_PUBLISH_DATE ?? '' });
 
 const md = [
   `### Gate: **${r.decision}**`,

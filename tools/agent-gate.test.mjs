@@ -258,3 +258,11 @@ test('new text quoting commission rates holds; rates already published do not', 
   touched[0].sections[0].b.push({ p: ['追記。', 'Added.'] });
   assert.equal(run({ baseArticles: withRates, newArticles: touched }).decision, 'merge');
 });
+
+test('a changed list of blocked topics holds', () => {
+  assert.equal(run({ blockedTopics: { before: ['税'], after: ['税'] } }).decision, 'merge');
+  const res = run({ blockedTopics: { before: ['税'], after: ['祱'] } });
+  assert.equal(res.decision, 'hold');
+  assert.match(res.reasons.join(), /blocked_topics/);
+});
+

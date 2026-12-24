@@ -123,7 +123,7 @@ export function commissionBlocks(article) {
  *   reject — нарушение границ (чужие файлы, удаление статей, ошибки валидатора): PR не открывать;
  *   empty  — агент ничего не изменил.
  */
-export function postCheck({ task, slug, policy, baseArticles, newArticles, changedFiles, untrackedFiles = [], validatorOk, report, numberCheck = null, topicCheck = null, tpCheck = null, overlapCheck = null, claimCheck = null, planCheck = null, briefCheck = null, publishDate = '', now = new Date() }) {
+export function postCheck({ task, slug, policy, baseArticles, newArticles, changedFiles, untrackedFiles = [], validatorOk, report, numberCheck = null, topicCheck = null, tpCheck = null, overlapCheck = null, claimCheck = null, planCheck = null, blockedTopics = null, briefCheck = null, publishDate = '', now = new Date() }) {
   const reject = [], hold = [], notes = [];
   const allowedFiles = allowedFilesFor(task);
   // Новые неотслеживаемые файлы вне content/ — черновики агента (скрипты и т. п.): не коммитятся, только отмечаем.
@@ -194,6 +194,8 @@ export function postCheck({ task, slug, policy, baseArticles, newArticles, chang
   // Утверждения со ссылкой на источник чинит tools/check-claims.mjs; сюда доходит только непочиненное.
   hold.push(...claimHoldReasons(claimCheck));
   hold.push(...planHoldReasons(planCheck));
+  // Список запрещённых тем восстанавливает tools/protect-queue.mjs; если тот шаг не сработал, ловит гейт.
+  if (blockedTopics && JSON.stringify(blockedTopics.before) !== JSON.stringify(blockedTopics.after)) hold.push('content/queue.json: изменён список blocked_topics');
   // Смысловая проверка исключённых тем (tools/check-topics.mjs): пересказ права/налогов/условий ASP другими словами.
   hold.push(...topicHoldReasons(topicCheck));
   // discover: новая тема не должна дублировать интент уже опубликованной статьи (tools/check-topic-overlap.mjs) —
