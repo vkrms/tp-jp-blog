@@ -247,3 +247,14 @@ test('discover: may only touch content/queue.json, and overlap findings hold', (
     overlapCheck: { items: 1, findings: [{ keyword: 'x', existing_slug: 'travel-blog-affiliate', reason: 'same intent as an existing article' }] } });
   assert.equal(overlapFound.decision, 'hold');
 });
+
+test('new text quoting commission rates holds; rates already published do not', () => {
+  const rates = { p: ['Agodaの報酬率は90%です。', 'The Agoda commission rate is 90%.'] };
+  const withRates = [{ ...clone(real[0]), sections: [...real[0].sections, { h: ['a', 'a'], b: [rates] }] }, ...real.slice(1)];
+  const res = run({ newArticles: withRates });
+  assert.equal(res.decision, 'hold');
+  assert.match(res.reasons.join(), /ставки комиссий/);
+  const touched = clone(withRates);
+  touched[0].sections[0].b.push({ p: ['追記。', 'Added.'] });
+  assert.equal(run({ baseArticles: withRates, newArticles: touched }).decision, 'merge');
+});
