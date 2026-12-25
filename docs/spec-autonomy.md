@@ -191,18 +191,11 @@ changing the overall article frequency; main info from the TP blog and Help Cent
 - **Classification:** add `kind` to queue entries (`travel_affiliate` | `travel_general`). Discover tags what it
   proposes; open queue rows need initial tagging; published articles map via queue `published_slug` (optionally
   mirror `kind` onto the article for history).
-- **Rule (decided 2026-12-23):** a topic is `travel_affiliate` only if all three hold:
-  1. *Reader* — someone who already runs a travel blog. Test: swapping travel for another niche would mean
-     rewriting most of the article.
-  2. *Purpose* — helps them grow the blog or earn from it: topic/programme choice within travel, content that
-     sells, SEO and traffic, sale tracking, tools, partner cases.
-  3. *Substance* — concrete steps, examples or data the reader can apply to their blog, not general tips.
-
-  Not counted: general affiliate/SEO advice with a few travel examples; articles that only persuade the reader to
-  choose the travel niche; travel news/statistics without steps for a blogger; guides for travellers. When in
-  doubt, `travel_general`.
-  Calibration examples: yes — `travel-blog-seo`, `sales-calendar`, `travel-blog-income`; no — `pick-niche`,
-  `start-guide`, `income-guide`; borderline, leaning no — `ai-travel-planning`.
+- **Rule (updated 2026-12-25, replaces the 2026-12-23 draft):** the article helps a travel blogger earn from travel
+  content through affiliate programmes. It needs all three: a travel-creator *reader*, a *travel product* (hotels,
+  flights, tours, eSIM, ...) and *affiliate mechanics* (programme choice, link/widget placement, path to booking,
+  click/booking analysis). SEO, traffic and tourism statistics for travel blogs no longer count. The full text with
+  examples lives in one place: `agents/rules.md` → «Про тревел-аффилиатку».
 - **Policy config:** `content/policy.yaml`:
   ```yaml
   owner_quotas:
@@ -322,9 +315,9 @@ small file. Highest structural leverage; plan ~half a day (already detailed in t
 2. ~~Travelpayouts claims check approach~~ — **decided 2026-12-23**: `tphelp` claims about the company are
    treated as equal to the pre-approved facts list (no page-fetch verifier needed); `tpblog` general-topic
    content never enters this gate at all; `tpblog` claims about the company itself stay strict (see O3).
-3. ~~Definition of `travel_affiliate`~~ — **decided 2026-12-23 (Pavel; the owner has not reviewed it yet)**: see the
-   rule in O4. SEO/traffic articles for travel blogs count. Existing published articles never count toward the
-   quota, only new ones from the enforcement start date. Still to do: tag the open queue rows.
+3. ~~Definition of `travel_affiliate`~~ — **updated 2026-12-25**: see the
+   rule in O4. SEO/traffic articles for travel blogs do not count. Existing published articles never count toward the
+   quota, only new ones from the enforcement start date. Open queue rows were re-tagged on 2026-12-25.
 4. ~~Quota enforcement: soft vs hard Friday gate hold~~ — **decided 2026-12-23: hard (option A), try it and
    watch** (see O4). Scheduled (`publish_at`) articles count in the week they go live.
 5. ~~Repair model/budget limits~~ — **decided 2026-12-23**: code first, then one cheap model attempt, max $0.50
