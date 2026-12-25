@@ -34,3 +34,15 @@ test('agents cannot edit or invent dropped_topics', () => {
   assert.deepEqual(protectQueue({ queue: [], dropped_topics: list }, { queue: [] }, 'discover').dropped_topics, list);
   assert.ok(!('dropped_topics' in protectQueue({ queue: [] }, { queue: [], dropped_topics: list }, 'discover')));
 });
+
+test('proposals that discover put into a code-owned list are moved to the queue', () => {
+  const base = { queue: [{ keyword: 'old', status: 'idea' }], blocked_topics: [{ topic: 'x' }], dropped_topics: [{ keyword: 'd', topic: 'D', reason: 'r', date: '2026-12-24' }] };
+  const row = { keyword: 'new', topic: 'N', status: 'proposed', sources_planned: ['tpblog'] };
+  for (const list of ['blocked_topics', 'dropped_topics']) {
+    const next = { ...base, [list]: [...base[list], row, { keyword: 'fake', topic: 'F', reason: 'made up' }] };
+    const out = protectQueue(base, next, 'discover');
+    assert.deepEqual(out.queue.map((q) => q.keyword), ['old', 'new']);
+    assert.deepEqual(out[list], base[list]);
+    assert.deepEqual(protectQueue(base, next, 'updater').queue, base.queue);
+  }
+});
