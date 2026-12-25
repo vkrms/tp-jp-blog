@@ -1447,6 +1447,34 @@
     "tpblog"
    ],
    "score": 9
+  },
+  {
+   "keyword": "旅行ブログ モデルコース アフィリエイト",
+   "topic": "モデルコース記事に予約リンクをどう組み込む？ホテル・ツアー・レンタカーの置き方を公開事例から",
+   "intent": "旅行ブログでモデルコースや旅程の記事を書いているが、どの場面にどのホテル・ツアー・レンタカーのリンクを何点置けば読者が予約に進みやすいのか知りたい。",
+   "status": "idea",
+   "origin": "agent",
+   "kind": "travel_affiliate",
+   "reader": "モデルコースや旅程の記事を書いている旅行ブロガー",
+   "outcome": "旅程の該当する日にツアー・レンタカーのリンクを置き、おすすめエリアと価格帯の違うホテルを示すようにモデルコース記事を組み直す",
+   "demand_estimate": "оценка: запросы про モデルコース記事 и ссылки дают разные страницы (ASP, личные блоги), но полного разбора именно формата旅程 в выдаче не видно",
+   "serp_gap": "Общие советы «ставьте ссылки в начале, середине и конце» и самореклама ASP; нет разбора, как устроить именно маршрутную статью под бронирование.",
+   "angle": "Разбор двух опубликованных кейсов Travelpayouts (公式サイト記載): автор My Perfect Itinerary советует 3-5 товаров под конкретный маршрут, район плюс три отеля разного бюджета и ссылки по ходу текста, а не только внизу (https://www.travelpayouts.com/blog/the-story-of-my-perfect-itinerary/); RosAroundTheWorld сначала пишет 5-10 отдельных статей по направлению и потом собирает из них маршрут (https://www.travelpayouts.com/blog/rosaroundtheworld/). Это советы авторов, а не измеренный эффект. Не повторять общий раздел о местах ссылок из travel-blog-income; суммы дохода авторов не приводить.",
+   "evidence": [
+    {
+     "query": "旅行ブログ モデルコース記事 アフィリエイトリンク 貼り方",
+     "urls": [
+      "https://af.moshimo.com/af/www/oshiete/detail?article=18",
+      "https://hazy-moon.com/travelblog/",
+      "https://ameblo.jp/dpoint99/entry-12939771513.html"
+     ],
+     "checked_at": "2026-12-25"
+    }
+   ],
+   "sources_planned": [
+    "tpblog"
+   ],
+   "score": 9
   }
  ],
  "blocked_topics": [
@@ -1477,6 +1505,30 @@
    "keyword": "Travelpayouts Drive 使い方",
    "topic": "",
    "reason": "исключённая тема: план включал регистрацию (登録→設定→…). Сам Drive подходит: можно предложить другой план — как тревел-блогеру работать со ссылками на тревел-продукты в статьях, без регистрации, ставок и условий программ.",
+   "date": "2026-12-25"
+  },
+  {
+   "keyword": "旅行ブログ 過去記事 収益化",
+   "topic": "昔の旅行記を予約につながる記事に：過去記事の選び方と、ホテル・ツアーのリンクを足す手順",
+   "reason": "повторяет google-qrg-outdated-content: Both address updating old travel blog articles, though one focuses on Google quality evaluation and the other on monetization through affiliate links.",
+   "date": "2026-12-25"
+  },
+  {
+   "keyword": "旅行アフィリエイト どの記事から予約 SubID",
+   "topic": "旅行ブログのリンク、どの記事から予約された？SubIDで記事別・設置場所別に確かめる方法",
+   "reason": "исключённая тема: «как в отчётах сгруппировать по SubID клики и брони». The angle instructs the article to explain how to group clicks and bookings by SubID in reports, which requires describing ASP reporting interface and conditions.",
+   "date": "2026-12-25"
+  },
+  {
+   "keyword": "eSIM アフィリエイト 旅行ブログ",
+   "topic": "旅行ブログでeSIMを紹介するなら、どの記事に入れる？行き先ガイド・準備記事・比較記事の使い分け",
+   "reason": "исключённая тема: «Без сравнения тарифов и покрытия конкретных eSIM... без ставок и условий програм». The angle forbids comparing eSIM rates and coverage, yet the outcome promises readers will choose where to place eSIM links for specific countries, which requires explaining product differences that",
+   "date": "2026-12-25"
+  },
+  {
+   "keyword": "旅行ブログ 航空券 ホテル 検索ウィジェット",
+   "topic": "旅行ブログの検索フォーム・料金カレンダー・商品ウィジェット：記事の種類で使い分ける",
+   "reason": "исключённая тема: «где взять, что у проекта должен быть сайт». The angle instructs explaining where to obtain widgets and that the project must have a website, which describes ASP registration and program conditions.",
    "date": "2026-12-25"
   }
  ]
