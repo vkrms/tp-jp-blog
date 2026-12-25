@@ -831,6 +831,26 @@
    "type": "news"
   },
   {
+   "id": "tr25",
+   "name": {
+    "ja": "TRAICY「ホテルグランセレッソ鹿児島天文館 開業」",
+    "en": "TRAICY: Hotel Grand Celesso Kagoshima Tenmonkan opening"
+   },
+   "url": "https://www.traicy.com/posts/20260315365210/",
+   "published": "2026-03-15",
+   "type": "news"
+  },
+  {
+   "id": "tr26",
+   "name": {
+    "ja": "TRAICY「アパホテル〈鹿児島天文館〉ANNEX 開業」",
+    "en": "TRAICY: APA Hotel Kagoshima Tenmonkan ANNEX opening"
+   },
+   "url": "https://www.traicy.com/posts/20260920379471/",
+   "published": "2026-09-20",
+   "type": "news"
+  },
+  {
    "id": "gshelpful",
    "name": {
     "ja": "Google検索セントラル「有用で信頼性の高い、ユーザー第一のコンテンツの作成」",
