@@ -115,8 +115,8 @@
     },
     {
      "p": [
-      "[2026年のSearch Central Liveで、ジョン・ミューラー氏は、リスト記事や大量のAIコンテンツは長続きしない](https://www.suzukikenichi.com/blog/john-mueller-interview-seo-shortcuts-like-listicles-and-mass-ai-content-dont-last/)と述べました。",
-      "At Search Central Live in 2026, John Mueller said listicles and mass AI content don't last."
+      "[2026年のSearch Central Liveでのインタビュー](https://www.suzukikenichi.com/blog/john-mueller-interview-seo-shortcuts-like-listicles-and-mass-ai-content-dont-last/)で、ジョン・ミューラー氏は、リスト記事そのものがスパムだとは言わないとしたうえで、戦略のすべてをリスト記事に頼ると突然通用しなくなるおそれがあると述べました。AIコンテンツの大量生成も、いずれ通用しなくなるとしています。",
+      "In [an interview at Search Central Live in 2026](https://www.suzukikenichi.com/blog/john-mueller-interview-seo-shortcuts-like-listicles-and-mass-ai-content-dont-last/), John Mueller said listicles are not spam in themselves, but a strategy that relies on them entirely may suddenly stop working. He said mass-produced AI content stops working sooner or later too."
      ]
     },
     {
@@ -382,14 +382,15 @@
  ],
  "sources": [
   "suzspam",
-  "jao25"
+  "jao25",
+  "suzmu"
  ],
  "related": [
   "ai-travel-planning",
   "travel-blog-seo",
   "google-qrg-outdated-content"
  ],
- "updated_at": "2026-12-23",
+ "updated_at": "2026-12-25",
  "update_log": [
   {
    "date": "2026-12-23",
@@ -411,6 +412,17 @@
    "internal_note": {
     "ja": "初版は①今回のアップデートが『AI生成スパムと大量発行サイトを対象』としていたが、suzspamが引用するGoogleの説明は『通常のスパムアップデート』（全言語・全地域）で、『特定のスパムをターゲットにしたわけではない』は著者（鈴木氏）の見解。出典と矛盾していたため修正。②『正しいSEO実践をしているサイトは影響を受けません』という断定（answer_first、本文、FAQ×3、matome）は、出典では著者個人の見解（保証ではない）だったため、『リスクは下がるが保証ではない』という表現に統一。該当箇所（answer_first、セクション1見出し/本文、セクション5見出し/本文、FAQ3問、matome 2点）を修正。数値・リンク・記事構成は変更なし。",
     "en": "The first version said this update 'targeted AI-generated spam and mass-produced sites,' but suzspam quotes Google calling it a regular spam update (all languages and regions), and its author (Suzuki) adds that it did not target any particular kind of spam — corrected. It also stated as flat fact that 'sites with proper SEO won't be affected' (answer_first, body, 3 FAQ answers, matome), but the source only offers that as the author's personal, unguaranteed opinion — reworded throughout to 'lowers risk, not a guarantee'. Numbers, links, and article structure unchanged."
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "public": {
+    "ja": "リスト記事に関するジョン・ミューラー氏の発言を出典に合わせて修正",
+    "en": "Corrected John Mueller's comment on listicles to match the source"
+   },
+   "internal_note": {
+    "ja": "「リスト記事は長続きしない」は言い過ぎ。出典(suzmu)では、リスト記事自体はスパムではなく、戦略のすべてを頼ることが危険という趣旨。監査2026-12-25の指摘を受けて修正し、英語版にもリンクを追加。",
+    "en": "\"Listicles don't last\" overstated the source (suzmu): listicles are not spam in themselves; relying on them entirely is the risk. Fixed after the 2026-12-25 audit; link added to the English text."
    }
   }
  ],
