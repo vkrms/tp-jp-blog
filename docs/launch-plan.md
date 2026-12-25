@@ -108,7 +108,8 @@ day rather than a cycle. Inputs from the content owner's keyword sheet are optio
    catch up: it takes the whole plan for today). If two tasks land on the same hour they run as two separate agent runs,
    queued by the `agent-content` concurrency group. Preview with `npm run agent:plan`, or open `/dev/schedule/` while
    `npm run dev` is running.
-   Optional variables: `AGENT_MODEL` (default `anthropic/claude-sonnet-4.5`), `AGENT_SMALL_MODEL`.
+   Optional variables: `AGENT_MODEL` (editor, default `anthropic/claude-sonnet-4.5`), `WRITER_MODEL`, `UPDATER_MODEL`,
+   `DISCOVER_MODEL` (defaults in `.github/workflows/agent.yml`), `AGENT_SMALL_MODEL`.
 8. Emergency stop at any time: `paused: true` in `content/policy.yaml` (or unset `AGENTS_ENABLED` for the schedule).
 
 ## Decisions needed before block 0 (original list; 1, 2 and 5 resolved above)
