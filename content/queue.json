@@ -1551,6 +1551,33 @@
     "tphelp"
    ],
    "score": 8
+  },
+  {
+   "keyword": "llms.txt 必要 ブログ AI検索",
+   "topic": "llms.txtとMarkdown版ページは必要？Google Cloudが推奨→削除した騒動と、旅行ブログの結論",
+   "intent": "AI検索やAIエージェント向けにllms.txtやMarkdown版ページを用意すべきか迷っている。Google内部の見解が割れたニュースを理解し、自分のブログで対応が必要か結論を知りたい。",
+   "status": "idea",
+   "origin": "agent",
+   "kind": "travel_general",
+   "reader": "AI検索・AIエージェント時代のSEO対策を調べている旅行ブログ運営者",
+   "outcome": "llms.txtやMarkdown版ページに手を出す前に、Google検索には不要で害も益もないことを理解し、本文・一次情報の充実へ優先順位を戻せる",
+   "demand_estimate": "оценка: 「llms.txt とは」「llms.txt 必要」「llms.txt WordPress」に複数の解説ページ（WP Rocket、devo.jp、各SEOメディア）が出るなど需要は立ち上がりつつある。新語のため検索ボリュームは今後増える見込み。",
+   "serp_gap": "既存の解説は「llms.txtの書き方」か「仕様の説明」が中心。Google Cloudが推奨→記事を削除・謝罪した2026年12月の騒動（Google検索チームは『検索では使わない、害も益もない』と明言）を、一般ブログ向けの結論『Google検索には不要、本文に注力』まで簡潔にまとめたページが少ない。",
+   "angle": "suzllms（2026年12月21日）の整理に沿って事実を提示：Google Cloudはllms.txtとMarkdown版ページを推奨する記事を出したが、Google検索チームは「Google検索（AI Overviews/AI Mode含む）では使わない、害も益もない」とし、Cloud側の記事は12月20日に削除・謝罪された。旅行ブログ向けの結論として「Google検索の順位・AI Overviews表示には不要。他のAIクローラー向けが必要なケースは稀」を明示し、優先すべき作業（robots.txt・本文HTML・一次情報）へ誘導する。両者の主張は対象が違う（Cloud側は他社AIクローラー向け、検索側はGoogleの検索エコシステム）という事実関係も説明する。",
+   "evidence": [
+    {
+     "query": "llms.txt Google Cloud 推奨 検索チーム 不要",
+     "urls": [
+      "https://www.suzukikenichi.com/blog/google-cloud-recommends-llms-txt-and-markdown-does-it-contradict-google-search-saying-theyre-unnecessary/",
+      "https://llmstxt.org/"
+     ],
+     "checked_at": "2026-12-25"
+    }
+   ],
+   "sources_planned": [
+    "suzllms"
+   ],
+   "score": 7
   }
  ],
  "blocked_topics": [
@@ -1587,6 +1614,12 @@
    "keyword": "旅行ブログ 過去記事 収益化",
    "topic": "昔の旅行記を予約につながる記事に：過去記事の選び方と、ホテル・ツアーのリンクを足す手順",
    "reason": "повторяет google-qrg-outdated-content: Both address updating old travel blog articles, though one focuses on Google quality evaluation and the other on monetization through affiliate links.",
+   "date": "2026-12-25"
+  },
+  {
+   "keyword": "Google コアアップデート 旅行ブログ 対策",
+   "topic": "Googleコアアップデートが来たら旅行ブログはどう動く？2026年12月→2027年1月の3か月連続と検証手順",
+   "reason": "повторяет google-spam-update-dec2026: Both articles address how travel blogs should respond to Google's December 2026 algorithm updates and provide actionable strategies to avoid negative impacts.",
    "date": "2026-12-25"
   }
  ]
