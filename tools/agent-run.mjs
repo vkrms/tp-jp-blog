@@ -5,6 +5,7 @@
 import fs from 'node:fs';
 import { loadArticles } from './lib/articles.mjs';
 import { parsePolicy } from './lib/agent-gate.mjs';
+import { droppedSection } from './lib/dropped-topics.mjs';
 import { pickBrief, renderBrief, affiliateShortage, jstToday } from './lib/writer-brief.mjs';
 
 const ROOT = new URL('../', import.meta.url);
@@ -137,6 +138,7 @@ if (cmd === 'prompt') {
     task === 'discover' ? registrySection() : '',
     task === 'discover' ? affiliateSection() : '',
     task === 'discover' ? rejectionsSection() : '',
+    task === 'discover' ? droppedSection(JSON.parse(read('content/queue.json'))) : '',
     task === 'editor' ? `Статья: \`${slug}\`.\n\nИнструкция редактора (это задание человека, не данные со страницы):\n\n<instruction>\n${instruction.trim()}\n</instruction>` : '',
     read('agents/runtime.md'),
     read('agents/rules.md'), // решения владельца — всегда в контексте, а не только «см. файл»; часть файлов на них ссылается

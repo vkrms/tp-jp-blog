@@ -20,5 +20,7 @@ export function protectQueue(base, next, task) {
   const restored = base.queue.filter((q) => !present.has(q.keyword));
   const out = { ...next, queue: [...rows, ...restored] };
   for (const k of ['_comment', 'blocked_topics']) if (k in base) out[k] = base[k];
+  if ('dropped_topics' in base) out.dropped_topics = base.dropped_topics;
+  else delete out.dropped_topics;
   return out;
 }
