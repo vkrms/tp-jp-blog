@@ -3,7 +3,7 @@
 //   node tools/check-plans.mjs --all          # разовый прогон по открытым темам: только отчёт, файл не меняется
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
-import { newPlans, openPlans, buildMessages, parseFindings, toDrop } from './lib/check-plans.mjs';
+import { newPlans, openPlans, affiliateRule, buildMessages, parseFindings, toDrop } from './lib/check-plans.mjs';
 import { askJson } from './lib/claims-run.mjs';
 import { rememberDropped } from './lib/dropped-topics.mjs';
 import { jstToday } from './lib/writer-brief.mjs';
@@ -22,11 +22,14 @@ try {
   const plans = all ? openPlans(file.queue) : newPlans(JSON.parse(execFileSync('git', ['show', `${base}:content/queue.json`], { cwd: ROOT, encoding: 'utf8' })).queue, file.queue);
   check = { items: plans.length };
   if (plans.length) {
-    const findings = await askJson(buildMessages(plans, JSON.parse(read('content/rules.json')).excluded_topics, sources), parseFindings, check, 'seo-blog-plans');
+    const excluded = JSON.parse(read('content/rules.json')).excluded_topics;
+    const rule = affiliateRule(read('agents/rules.md'));
+    const findings = (await Promise.all(plans.map((p) => askJson(buildMessages(p, excluded, sources, rule), (t) => parseFindings(t, p.keyword), check, 'seo-blog-plans')))).flat();
     const dropped = toDrop(plans, findings, sources);
     Object.assign(check, { findings, dropped });
     if (!all && dropped.length) {
       const gone = new Set(dropped.map((d) => d.keyword));
+      check.removed = file.queue.filter((q) => gone.has(q.keyword)); // полные записи — в артефакте запуска, чтобы тему можно было вернуть
       const next = rememberDropped({ ...file, queue: file.queue.filter((q) => !gone.has(q.keyword)) }, dropped, jstToday());
       fs.writeFileSync(new URL('content/queue.json', ROOT), JSON.stringify(next, null, 1) + '\n');
     }
@@ -34,7 +37,7 @@ try {
   md = [
     `Проверка планов тем: проверено ${check.items}.`,
     ...(check.dropped ?? []).map((d) => `- ${all ? 'следует убрать' : 'убрана'} «${d.keyword}»: ${d.reason}`),
-    ...(check.findings ?? []).filter((f) => f.problem === 'sources').map((f) => `- замечание по «${f.keyword}»: ${f.reason}`),
+    ...(check.findings ?? []).filter((f) => f.problem !== 'excluded').map((f) => `- замечание по «${f.keyword}»: ${f.reason}`),
   ].join('\n');
 } catch (e) {
   check.items ||= 1;
