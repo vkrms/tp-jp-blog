@@ -24,7 +24,7 @@ export const FORBIDDEN = {
   payout: 'how the blogger is paid: minimum payout, payment dates and methods',
   registration: 'signing up to or being approved by a programme or platform (登録, 審査), as a step or a comparison point',
   programme_rules: 'other programme or platform terms: cookie period, conversion conditions, placement rules, bans',
-  income: 'a promised or targeted income amount (月10万円)',
+  income: 'an amount the reader will, can or should earn, as a goal, result or milestone (月10万円到達, 毎月3万円を稼げる)',
 };
 
 /** Один план — один запрос: в общем списке соседние планы меняли вердикт друг друга (проверено 2026-12-25). */
@@ -36,7 +36,10 @@ export function buildMessages(plan, excluded, sources, rule) {
     ...Object.entries(FORBIDDEN).map(([k, v]) => `- ${k}: ${v}`),
     'They come from the owner\'s decision (Russian):',
     ...excluded.topics.map((t) => `- ${t}`),
+    'The quote itself must name the forbidden item (for example 登録 or 審査 for registration, 報酬率 for commission). If no code fits the quote exactly, leave it out.',
     'Nothing else is forbidden. In particular these are fine:',
+    '- introducing products on a blog (紹介したい);',
+    '- quoting published survey figures about other bloggers, attributed to the survey (an amount offered to the reader is still "income");',
     '- comparing travel products for travellers: hotel prices, insurance coverage, eSIM data plans;',
     '- choosing a programme by blog topic, audience and product; placing links and widgets; setting up a link or widget tool; reading clicks and bookings in reports (e.g. by SubID);',
     '- words saying what the article will NOT cover ("報酬率は扱わない", "без ставок и условий программ").',
