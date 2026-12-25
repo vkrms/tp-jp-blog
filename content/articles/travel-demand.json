@@ -58,8 +58,8 @@
          "−2.6%"
         ],
         [
-         "−21.1%（2019年11月は1,641,854人）",
-         "−21.1% (Nov 2019: 1,641,854)"
+         "−21.1%（2019年11月は1,642,332人）",
+         "−21.1% (Nov 2019: 1,642,332)"
         ]
        ],
        [
@@ -252,7 +252,7 @@
   "travel-blog-income",
   "earn-or-not"
  ],
- "updated_at": "2026-12-17",
+ "updated_at": "2026-12-25",
  "update_log": [
   {
    "date": "2026-11-09",
@@ -285,6 +285,17 @@
    "internal_note": {
     "ja": "更新前：2026年10月 1,271,800人（+2.3%）。更新後：2026年11月 1,295,800人（−2.6%、2019年比−21.1%）。累計1〜11月 13,774,000人（+2.6%）。訪日外客数も11月データに更新（3,623,300人、+3.0%、11月最多）。出典：TravelVoice 2026年12月16日公表。",
     "en": "Before: Oct 2026 1,271,800 (+2.3%). After: Nov 2026 1,295,800 (−2.6%, −21.1% vs 2019). Jan–Nov total 13,774,000 (+2.6%). Inbound also updated to Nov (3,623,300, +3.0%, November record). Source: TravelVoice 16 Dec 2026."
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "public": {
+    "ja": "出典に合わせて2019年11月の出国者数を修正（1,642,332人）",
+    "en": "Corrected the November 2019 outbound figure against the source (1,642,332)"
+   },
+   "internal_note": {
+    "ja": "更新前：2019年11月 1,641,854人。更新後：1,642,332人（TravelVoice 2026-12-16の記載）。2026年の数字と比率に変更なし。",
+    "en": "Before: Nov 2019 1,641,854. After: 1,642,332 (as stated by TravelVoice, 16 Dec 2026). 2026 figures and ratios unchanged."
    }
   }
  ],

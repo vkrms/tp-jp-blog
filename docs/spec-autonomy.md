@@ -421,7 +421,8 @@ claim (declines); repeat an edit already made (no change).
 
 ### 6.10 Models
 The writer runs on Sonnet 5.6 since 2026-12-24 (#80, override `WRITER_MODEL`), after one side-by-side article.
-Updater and editor stay on Sonnet 4.5 (`AGENT_MODEL`) until 6.9 passes.
+The updater runs on Sonnet 5.6 since 2026-12-25 (override `UPDATER_MODEL`). The editor stays on Sonnet 4.5 (`AGENT_MODEL`)
+until 6.9 passes.
 
 ### 6.11 Built 2026-12-24 (second round)
 - **Cause of the 7 wrong flags:** the model returned the article's own sentence as the source quote. A missing quote now

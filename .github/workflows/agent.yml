@@ -50,7 +50,7 @@ jobs:
           ANTHROPIC_AUTH_TOKEN: ${{ secrets.OPENROUTER_KEY }}
           ANTHROPIC_API_KEY: ''
           ANTHROPIC_DEFAULT_HAIKU_MODEL: ${{ vars.AGENT_SMALL_MODEL || 'anthropic/claude-haiku-4.5' }}
-          AGENT_MODEL: ${{ inputs.task == 'discover' && (vars.DISCOVER_MODEL || 'anthropic/claude-haiku-4.5') || inputs.task == 'writer' && (vars.WRITER_MODEL || 'anthropic/claude-sonnet-5.6') || (vars.AGENT_MODEL || 'anthropic/claude-sonnet-4.5') }}
+          AGENT_MODEL: ${{ inputs.task == 'discover' && (vars.DISCOVER_MODEL || 'anthropic/claude-haiku-4.5') || inputs.task == 'writer' && (vars.WRITER_MODEL || 'anthropic/claude-sonnet-5.6') || inputs.task == 'updater' && (vars.UPDATER_MODEL || 'anthropic/claude-sonnet-5.6') || (vars.AGENT_MODEL || 'anthropic/claude-sonnet-4.5') }}
           MAX_TURNS: ${{ inputs.task == 'discover' && '40' || '150' }}
           DISABLE_TELEMETRY: '1'
         run: |

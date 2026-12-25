@@ -13,8 +13,8 @@
   "en": "Travel blog SEO"
  },
  "answer_first": {
-  "ja": "2026年のSEOは、AI時代の変化に適応することが重要です。Googleは**人間が確認した質の高いコンテンツ**を評価し、AI Overviewsへの表示がクリック率を2倍以上に引き上げます。旅行ブログでは、実体験・正確なデータ・信頼性の3つが検索順位を左右します。",
-  "en": "In 2026, SEO success depends on adapting to the AI era. Google rewards **human-reviewed, high-quality content**, and appearing in AI Overviews more than doubles click-through rates. For travel blogs, three factors drive rankings: first-hand experience, accurate data, and trustworthiness."
+  "ja": "2026年のSEOは、AI時代の変化に適応することが重要です。Googleは**人間が確認した質の高いコンテンツ**を評価します。あるサイトの実験では、AI機能のクリック率がサイト全体の検索クリック率の2倍以上と推定されました。旅行ブログでは、実体験・正確なデータ・信頼性の3つを大切にします。",
+  "en": "In 2026, SEO success depends on adapting to the AI era. Google rewards **human-reviewed, high-quality content**. In an experiment on one site, the CTR of AI features was estimated at more than double the site-wide search CTR. For travel blogs, focus on first-hand experience, accurate data and trustworthiness."
  },
  "sections": [
   {
@@ -25,14 +25,14 @@
    "b": [
     {
      "p": [
-      "2026年、GoogleはAI Overviews（検索結果上部のAI要約）を本格展開しています。[検索行動調査](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/)によると、AI Overviewsに表示されたサイトのクリック率は**通常の検索結果の2倍以上**（約0.9%対0.4%）に達します。",
-      "In 2026, Google fully rolled out AI Overviews (AI summaries at the top of search results). [Search behaviour research](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/) shows that sites appearing in AI Overviews achieve **more than double the click-through rate** of regular results (around 0.9% vs 0.4%)."
+      "2026年、GoogleはAI Overviews（検索結果上部のAI要約）を本格展開しています。[検索行動調査](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/)（1つのサイトの28日間の実験、2026年11月の記事）では、AI機能のクリック率はサイト全体の検索クリック率の**2倍以上**（約0.9%対0.4%）と推定されました。",
+      "In 2026, Google fully rolled out AI Overviews (AI summaries at the top of search results). [Search behaviour research](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/) (a 28-day experiment on one site, reported November 2026) estimated the CTR of AI features at **more than double** the site-wide search CTR (around 0.9% vs 0.4%)."
      ]
     },
     {
      "p": [
-      "さらに、AI Overviewsに表示されると**通常のオーガニック検索結果のクリック率も約2.3%改善**する「ハロー効果」が確認されています（2026年11月）。つまり、AI時代のSEOは「AIに選ばれる情報源になること」が新たな目標です。",
-      "Moreover, a halo effect was confirmed: when your site appears in AI Overviews, **your regular organic CTR improves by approximately 2.3%** (November 2026). In other words, the new SEO goal in the AI era is to become a source AI chooses."
+      "同じ実験では、**通常の検索結果のクリック率が約2.3%改善**する「ハロー効果」も推定されています。1サイトの結果なので、ほかのサイトにも当てはまるとは限りません。自分のサイトではSearch Consoleの数字で確かめます。",
+      "The same experiment also estimated a halo effect of **about 2.3% higher CTR on regular results**. It is one site’s result and may not apply to others, so check your own figures in Search Console."
      ]
     },
     {
@@ -74,8 +74,8 @@
        "Accurate data (Accuracy)"
       ],
       [
-       "訪日客数や旅行需要の数字は、必ず[公的機関の一次情報](https://www.travelvoice.jp/)を引用します。「誰が・いつ・何を測ったか」を明記し、推測と事実を区別します。旅行ブログでデータを正しく引用する方法は、[旅行ブログで使える公的統計](/articles/travel-blog-data-sources/)で詳しく解説しています。",
-       "For visitor numbers and travel demand, always cite [primary sources from official bodies](https://www.travelvoice.jp/). State who measured what and when, and distinguish inference from fact. See [Public stats for travel blogs](/articles/travel-blog-data-sources/) for how to cite data correctly."
+       "訪日客数や旅行需要の数字は、必ず[日本政府観光局（JNTO）の報道発表](https://www.jnto.go.jp/news/press/)などの一次情報を引用します。「誰が・いつ・何を測ったか」を明記し、推測と事実を区別します。旅行ブログでデータを正しく引用する方法は、[旅行ブログで使える公的統計](/articles/travel-blog-data-sources/)で詳しく解説しています。",
+       "For visitor numbers and travel demand, always cite primary sources such as [JNTO press releases](https://www.jnto.go.jp/news/press/).State who measured what and when, and distinguish inference from fact. See [Public stats for travel blogs](/articles/travel-blog-data-sources/) for how to cite data correctly."
       ]
      ]
     },
@@ -93,8 +93,8 @@
     },
     {
      "p": [
-      "[日本アフィリエイト協議会の2025年調査](https://www.japan-affiliate.org/news/survey2025/)によると、月3万円以上稼ぐブロガーは全体の12.4%です。上位のブロガーは、単に記事数を増やすのではなく、**読者が他で得られない独自の情報**を提供しています。",
-      "According to the [Japan Affiliate Council 2025 survey](https://www.japan-affiliate.org/news/survey2025/), 12.4% of bloggers earn ¥30,000 or more per month. Top bloggers don't just increase article count—they provide **unique information readers can't find elsewhere**."
+      "[日本アフィリエイト協議会の2025年調査](https://www.japan-affiliate.org/news/survey2025/)では、月3万円以上を得ているサイト運営者は全体の12.4%でした。調査は、時間と労力をかけて運営している人ほど収入が高い傾向があると述べていますが、独自情報の効果は調べていません。それでも、**読者が他で得られない情報**を足すことは、記事の差を作る方法の一つです。",
+      "In the [Japan Affiliate Council 2025 survey](https://www.japan-affiliate.org/news/survey2025/), 12.4% of site owners earned ¥30,000 or more a month. It reports that those who put in more time and effort tend to earn more, but it did not study the effect of original information. Still, adding **information readers cannot find elsewhere** is one way to set an article apart."
      ]
     }
    ]
@@ -207,8 +207,8 @@
     "If I appear in AI Overviews, will income increase?"
    ],
    [
-    "直接的には「クリック数が増える」ことが確認されています。2026年11月の実験では、AI Overviewsからのクリック率は通常の検索結果の2倍以上でした。クリック数が増えれば、成約の機会も増えます。ただし、収入は記事の質と[商品選び](/articles/product-selection/)にも左右されます。",
-    "Directly, an 'increase in clicks' is confirmed. In a November 2026 experiment, AI Overview CTR was more than double regular results. More clicks mean more conversion opportunities. However, income also depends on article quality and [product selection](/articles/product-selection/)."
+    "収入が増えるかは分かりません。2026年11月に紹介された1サイトの実験は、AI機能のクリック率を推定したもので、収入は測っていません。収入は記事の内容と[商品選び](/articles/product-selection/)にも左右されます。",
+    "That is unknown. The one-site experiment reported in November 2026 estimated the CTR of AI features and did not measure income. Income also depends on the content and on [product selection](/articles/product-selection/)."
    ]
   ],
   [
@@ -282,7 +282,7 @@
   "ai-overviews-traffic-strategy",
   "google-qrg-outdated-content"
  ],
- "updated_at": "2026-12-14",
+ "updated_at": "2026-12-25",
  "update_log": [
   {
    "date": "2026-12-14",
@@ -292,6 +292,17 @@
    },
    "internal_note": {
     "en": "Sources confirmed: Kenichi Suzuki blog (suzmu 2026-11-04, suzhr 2026-10-05, suzctr 2026-11-06) for Google algorithm changes, AI content requirements, CTR data. JAO 2025 survey (jao25) for blogger income distribution. All numbers cited with dates and source URLs. CTR figures (0.9% AI vs 0.4% regular, +2.3% halo effect) from Cyrus Shepard's 28-day experiment as reported by Suzuki. John Mueller's interview quotes and Google's October 2026 guidance updates confirmed from primary coverage. No unverified claims about SEO techniques or ranking factors beyond what sources state."
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "public": {
+    "ja": "出典の範囲に合わせて説明と出典リンクを修正",
+    "en": "Narrowed statements to what the sources show and fixed a source link"
+   },
+   "internal_note": {
+    "ja": "更新前：AI Overviewsに表示されるとクリック率が2倍以上になる、と一般化。JAO調査にない「上位のブロガーは独自の情報を提供」という記述。「公的機関の一次情報」がTravelVoiceのトップページにリンク。更新後：1サイトの実験の推定と明記し、収入は未測定と記載。JAOの記述を調査の範囲に限定。リンクをJNTO報道発表ページに変更。",
+    "en": "Before: generalised that appearing in AI Overviews doubles CTR; claimed, without support in the JAO survey, that top bloggers provide unique information; an ‘official primary source’ link pointed to TravelVoice’s home page. After: framed as a one-site estimate that did not measure income; limited the JAO statement to what was surveyed; linked JNTO press releases."
    }
   }
  ],

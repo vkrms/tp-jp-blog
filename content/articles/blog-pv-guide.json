@@ -13,8 +13,8 @@
   "en": "PV expectations"
  },
  "answer_first": {
-  "ja": "調査によると、**78%のブログは1日50PV未満**です。開設後3〜6ヶ月は、Googleが新しいサイトを評価する期間で、PVが伸びにくいのが普通です。PVは、ジャンル、記事の質、継続期間によって大きく変わるため、時期だけで「目安」を決めることはできません。",
-  "en": "According to research, **78% of blogs get under 50 page views a day**. In the first 3–6 months Google evaluates new sites, slow growth is normal. PV varies greatly by topic, article quality and persistence, so a benchmark by time alone does not exist."
+  "ja": "調査によると、**78%のブログは1日50PV未満**です。開設後3〜6ヶ月はPVが伸びにくいこともあります（公式の期間ではなく、経験的な目安）。PVは、ジャンル、記事の質、継続期間によって大きく変わるため、時期だけで「目安」を決めることはできません。",
+  "en": "According to research, **78% of blogs get under 50 page views a day**. Growth can be slow in the first 3–6 months (a rule of thumb, not an official period). PV varies greatly by topic, article quality and persistence, so a benchmark by time alone does not exist."
  },
  "sections": [
   {
@@ -54,32 +54,12 @@
        ],
        [
         [
-         "50〜299",
-         "50–299"
+         "50以上（差し引きで算出）",
+         "50 or more (by subtraction)"
         ],
         [
-         "約16%",
-         "About 16%"
-        ]
-       ],
-       [
-        [
-         "300以上",
-         "300+"
-        ],
-        [
-         "5.5%",
-         "5.5%"
-        ]
-       ],
-       [
-        [
-         "500以上",
-         "500+"
-        ],
-        [
-         "3.3%",
-         "3.3%"
+         "21.9%",
+         "21.9%"
         ]
        ]
       ]
@@ -104,8 +84,8 @@
        "Caution"
       ],
       [
-       "この調査は2013年のもので、データが古い点に注意してください。より新しい公開データは見つかりませんでしたが、個人ブログの運営者に話を聞くと、分布の傾向は大きく変わっていないようです。",
-       "This survey is from 2013 and the data is old. No newer public data was found, but speaking to individual bloggers suggests the distribution pattern has not changed greatly."
+       "この調査は2013年のもので、データが古い点に注意してください。より新しい公開データは見つからず、現在も同じ分布かどうかは分かりません。",
+       "This survey is from 2013 and the data is old. No newer public data was found, so it is unknown whether the distribution is the same today."
       ]
      ]
     }
@@ -201,8 +181,8 @@
     },
     {
      "p": [
-      "これらの数字は一例で、保証するものではありません。**最初の6ヶ月は「読まれる準備をする期間」と考え、PVの数字に一喜一憂しないことが大切です。**",
-      "These figures are examples, not guarantees. **Think of the first six months as \"preparing to be read\" and do not celebrate or despair over daily PV numbers.**"
+      "表のPVは調査で確認した数字ではなく、仮の例です。自分のブログでは、アクセス解析の月ごとの推移で確かめてください。**最初の6ヶ月は「読まれる準備をする期間」と考え、PVの数字に一喜一憂しないことが大切です。**",
+      "The PV ranges in the table are illustrative assumptions, not survey results. Check your own monthly analytics trend. **Think of the first six months as \"preparing to be read\" and do not celebrate or despair over daily PV numbers.**"
      ]
     },
     {
@@ -359,8 +339,8 @@
     "Is 10,000 PV a month hard?"
    ],
    [
-    "ジャンルと記事数によります。50記事を書いて半年以上続けていれば、月1万PVは現実的な範囲です。ただし、競合が強いジャンルでは時間がかかります。",
-    "It depends on the topic and number of articles. With 50 articles and six months of work, 10,000 PV/month is realistic. In competitive topics it takes longer."
+    "ジャンル、記事の内容、競合の強さによって変わります。記事数や期間だけで到達できるかを示す調査データは、確認できていません。自分の月ごとの推移を見て判断してください。",
+    "It depends on the topic, the content and the competition. We found no survey data showing that a given number of articles or months gets you there, so judge from your own monthly trend."
    ]
   ],
   [
@@ -390,8 +370,8 @@
    "78% of blogs get under 50 PV/day ([2013 survey](https://internet.watch.impress.co.jp/docs/news/592372.html)). Low PV is normal."
   ],
   [
-   "開設後3〜6ヶ月は、Googleが新しいサイトを評価する期間。成長が見えにくくても、続けることが大切。",
-   "The first 3–6 months are when Google evaluates new sites. Even when growth is hard to see, keep going."
+   "開設後しばらくは、成長が見えにくいことがある。月ごとの推移を見ながら続けることが大切。",
+   "Growth can be hard to see for a while after launch. Keep going and watch the monthly trend."
   ],
   [
    "PVより、読者の疑問に答える記事を書くことが大切。数字は後からついてくる。",
@@ -412,7 +392,7 @@
   "device": "laptop",
   "action": "checking blog analytics on laptop screen"
  },
- "updated_at": "2026-12-02",
+ "updated_at": "2026-12-25",
  "update_log": [
   {
    "date": "2026-12-02",
@@ -423,6 +403,17 @@
    "internal_note": {
     "ja": "初版を作成。LifeMedia Research Bank 2013年調査（INTERNET Watch 2013-03-19）のデータ（78.1%が1日50PV未満、5.5%が300以上、3.3%が500以上）と、JAO 2025年調査（2026-06-12）の収入データ（12.4%が月3万円以上、52.5%が月1,000円未満）を使用。具体的なPV数の段階別データ（1〜3ヶ月、3〜6ヶ月等の確定数値）は信頼できる一次ソースで確認できなかったため、一般的な成長パターンと期間の説明に留めた。Google評価期間（3〜6ヶ月）は実践的コンセンサスであり、Google公式の明言ではない。",
     "en": "First version. Used data from LifeMedia Research Bank 2013 survey (INTERNET Watch 2013-03-19): 78.1% under 50 PV/day, 5.5% 300+, 3.3% 500+, and JAO 2025 survey (2026-06-12) income data: 12.4% earn ¥30,000+/month, 52.5% under ¥1,000. Specific stage-by-stage PV figures (1–3 months, 3–6 months etc fixed numbers) could not be confirmed from reliable primary sources, so the article describes general growth patterns and periods. Google evaluation period (3–6 months) is practical consensus, not an official Google statement."
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "public": {
+    "ja": "出典で確認できない数字と説明を削除・修正",
+    "en": "Removed or corrected figures and statements the source does not support"
+   },
+   "internal_note": {
+    "ja": "更新前：PV分布の表に50〜299（約16%）、300以上5.5%、500以上3.3%があったが、引用先のINTERNET Watch記事では確認できない。「ブログ運営者に話を聞くと」という取材していない記述もあった。更新後：50未満78.1%と、差し引きの21.9%のみ。段階別PVは仮の例と明記し、「50記事・半年で月1万PV」の断定を削除。Googleの評価期間は公式のものではないと明記。",
+    "en": "Before: the PV table listed 50–299 (about 16%), 300+ 5.5% and 500+ 3.3%, none of which the cited INTERNET Watch article supports, and it mentioned talking to bloggers, which never happened. After: only 78.1% under 50 and the derived 21.9%. Stage PV ranges are labelled illustrative, the ‘50 articles, six months, 10,000 PV’ claim is removed, and the evaluation period is marked as not official."
    }
   }
  ],

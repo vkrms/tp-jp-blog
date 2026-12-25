@@ -512,8 +512,8 @@
          "Furusato Nozei and year-end features (including travel home)"
         ],
         [
-         "2026/10/21〜12/2",
-         "21 Oct – 2 Dec 2026"
+         "2026/10/21〜12/2（終了）",
+         "21 Oct – 2 Dec 2026 (ended)"
         ],
         [
          "[A8スタッフブログ](https://a8pr.jp/2026/10/21/yearend2026/)",
@@ -526,8 +526,8 @@
          "Black Friday"
         ],
         [
-         "2026年は11/27（金）が中心",
-         "Centred on Fri 27 Nov in 2026"
+         "2026年は11/27（金）が中心（終了）",
+         "Centred on Fri 27 Nov in 2026 (ended)"
         ],
         [
          "[A8スタッフブログ](https://a8pr.jp/2026/10/07/blackfriday2026/)",
@@ -598,8 +598,8 @@
         }
        ],
        "note": [
-        "ブラックフライデーの記事は早めに準備し、ANAとIHGの新プログラムは開始前の案内記事を書く",
-        "Prepare the Black Friday article early, and write the ANA and IHG preview before it starts"
+        "ふるさと納税・年末の特集とブラックフライデーは終了。ANAとIHGの新プログラムは開始前の案内記事を書く",
+        "The year-end feature and Black Friday have ended; write the ANA and IHG preview before it starts"
        ]
       }
      }
@@ -612,8 +612,8 @@
     },
     {
      "p": [
-      "時期が長いテーマと短いテーマでは、記事の作り方が変わります。ブラックフライデーは2026年11/27（金）が中心なので、直前に公開するより早めに準備しておく方が安心です。ANAとIHGの新プログラムは2027年1月から（一部は2月から）なので、開始前の案内記事を書いておく方法もあります。",
-      "How you build an article depends on whether a theme is long or short. Black Friday is centred on Fri 27 Nov in 2026, so prepare early rather than publishing at the last moment. The new ANA and IHG programme starts in January 2027 (partly February), so you could write a preview article before it begins."
+      "時期が長いテーマと短いテーマでは、記事の作り方が変わります。2026年のブラックフライデー（11/27（金）が中心）は終了しました。このように時期が短いテーマは、次の年に向けて早めに準備しておく方が安心です。ANAとIHGの新プログラムは2027年1月から（一部は2月から）なので、開始前の案内記事を書いておく方法もあります。",
+      "How you build an article depends on whether a theme is long or short. Black Friday 2026 (centred on Fri 27 Nov) has ended; for short themes like this, prepare early for next year. The new ANA and IHG programme starts in January 2027 (partly February), so you could write a preview article before it begins."
      ]
     },
     {
@@ -1000,8 +1000,8 @@
     },
     {
      "p": [
-      "記事を書くときは、どの情報源を、いつ確認したかをメモしておくと便利です。この記事でも「2026年11月9日に確認」と書いています。確認日が分かれば、あとで内容を見直すときに、どこまで確かめたかをすぐ思い出せます。",
-      "When writing, it helps to note which source you checked and when. This article, too, says “checked on 9 November 2026.” With a check date, you can quickly recall how far you verified when you review the content later."
+      "記事を書くときは、どの情報源を、いつ確認したかをメモしておくと便利です。この記事の表の前にも「2026年12月25日に確認」と書いています。確認日が分かれば、あとで内容を見直すときに、どこまで確かめたかをすぐ思い出せます。",
+      "When writing, it helps to note which source you checked and when. This article, too, says “checked on 25 December 2026” above its table. With a check date, you can quickly recall how far you verified when you review the content later."
      ]
     }
    ]
@@ -1242,15 +1242,15 @@
     },
     {
      "p": [
-      "年末までは、ブラックフライデーは11/27（金）が中心、ANAとIHGの新プログラムは2027年1月から（一部は2月から）と、時期の違うテーマが並びます。それぞれに、公開する日と更新する日を先に決めておきます。",
-      "Through year-end, themes with different timing line up: Black Friday centred on Fri 27 Nov, and the new ANA and IHG programme starting in January 2027 (partly February). Decide in advance the publication day and the update day for each."
+      "年末年始向けのセールには期限が近いものがあり、ANAとIHGの新プログラムは2027年1月から（一部は2月から）です。それぞれに、公開する日と更新する日を先に決めておきます。",
+      "Some year-end sales are close to their deadlines, and the new ANA and IHG programme starts in January 2027 (partly February). Decide in advance the publication day and the update day for each."
      ]
     },
     {
      "list": [
       [
-       "ブラックフライデー（11/27（金））の記事は、早めに準備する",
-       "Prepare the Black Friday (Fri 27 Nov) article early"
+       "ジンエアー（12/28まで）とトリニティ航空（12/31まで）のセールは、期限の翌日に更新する",
+       "Update the Jin Air (to 28 Dec) and Trinity (to 31 Dec) sales the day after they close"
       ],
       [
        "ANAとIHGの新プログラムは、開始前の案内記事を書く",
@@ -1545,6 +1545,17 @@
    "internal_note": {
     "ja": "終了: チェジュ航空（48時間限定セール、12/23-25 09:59）。予約受付期限が12/25 09:59で終了。「終了12/25」を追記。答えの冒頭と確認日を12/25に更新。agentによる自動更新。",
     "en": "Ended: Jeju Air (48-hour limited sale, 23-25 Dec 09:59). Booking period ended 25 Dec 09:59. Marked with 'ended 25 Dec'. Updated answer_first and check date to 25 Dec. Automated update by agent."
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "public": {
+    "ja": "終了した特集を明記し、確認日の記述を修正",
+    "en": "Marked ended features and corrected the check-date wording"
+   },
+   "internal_note": {
+    "ja": "更新前：A8の年末特集とブラックフライデーを今後の予定として記載、本文に「2026年11月9日に確認」が残っていた。更新後：両方に「終了」を明記し、確認日を2026年12月25日に統一。",
+    "en": "Before: the A8 year-end feature and Black Friday read as upcoming, and the text still said ‘checked on 9 November 2026’. After: both marked ended and the check date aligned to 25 December 2026."
    }
   }
  ],
