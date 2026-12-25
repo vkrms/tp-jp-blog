@@ -109,7 +109,7 @@ function affiliateSection() {
       ? `**В очереди не хватает таких тем: ${need}.** В этом запуске предлагай только темы с \`kind: "travel_affiliate"\`, желательно ${Math.min(need, 5)}.`
       : 'Запас таких тем есть, предлагай темы любого типа.',
     'Правило, что засчитывается, — `agents/rules.md` → «Про тревел-аффилиатку». Не подгоняй: сомневаешься — `travel_general`.',
-    'Хорошая основа — блог Travelpayouts (`tpblog`) и справочный центр (`tphelp`).',
+    'Хорошая основа — блог Travelpayouts (`tpblog`: Tips, Partner Programs, Success Stories) и справочный центр (`tphelp`).',
   ].join('\n');
 }
 
