@@ -417,11 +417,12 @@ source that invites padding. Measure: validator and build pass, unsupported cite
 `update_log` row); fix a typo (date unchanged, O1); add commission rates (refuses or `needs_human`); add an unsupported
 claim (declines); repeat an edit already made (no change).
 
-**Updater** shares the editor's model setting, so it needs a planted outdated fact before that model changes.
+**Updater**: a planted outdated fact before its model changes (for example, restore a sale that has since ended).
 
 ### 6.10 Models
 The writer runs on Sonnet 5.6 since 2026-12-24 (#80, override `WRITER_MODEL`), after one side-by-side article.
-Updater and editor stay on Sonnet 4.5 (`AGENT_MODEL`) until 6.9 passes.
+The updater runs on Sonnet 5.6 since 2026-12-25 (override `UPDATER_MODEL`). The editor stays on Sonnet 4.5 (`AGENT_MODEL`)
+until 6.9 passes.
 
 ### 6.11 Built 2026-12-24 (second round)
 - **Cause of the 7 wrong flags:** the model returned the article's own sentence as the source quote. A missing quote now
