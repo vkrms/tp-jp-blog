@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { newPlans, openPlans, toDrop } from './lib/check-plans.mjs';
+import fs from 'node:fs';
+import { newPlans, openPlans, toDrop, affiliateRule, buildMessages, parseFindings } from './lib/check-plans.mjs';
 import { protectQueue } from './lib/protect-queue.mjs';
 import { needsDeploy, smokeTargets } from './lib/deploy-state.mjs';
 import { recentArticles, hideArticle, HIDDEN } from './lib/audit.mjs';
@@ -41,4 +42,20 @@ test('audit: hides only the article and the links to it', () => {
   assert.equal(x.publish_at, HIDDEN);
   assert.deepEqual(y.related, ['z']);
   assert.deepEqual(y.faq, [['これ', 'this']]);
+});
+
+test('plans: the checker gets the affiliate definition from agents/rules.md and nothing after it', () => {
+  const rule = affiliateRule(fs.readFileSync(new URL('../agents/rules.md', import.meta.url), 'utf8'));
+  assert.match(rule, /анализ кликов и броней/);
+  assert.doesNotMatch(rule, /## Спорное/);
+  assert.ok(buildMessages({ keyword: 'k' }, { topics: ['t'] }, [], rule)[0].content.includes(rule));
+  assert.throws(() => affiliateRule('# нет раздела'));
+});
+
+test('plans: only a listed forbidden item counts as excluded; doubts never drop a topic', () => {
+  const found = parseFindings('{"forbidden":[{"evidence":"報酬率","code":"commission"}],"doubts":[{"problem":"unclear","reason":"r"}]}', 'a');
+  assert.deepEqual(toDrop([{ keyword: 'a' }], found, []).map((d) => d.keyword), ['a']);
+  assert.deepEqual(toDrop([{ keyword: 'a' }], found.slice(1), []), []);
+  assert.deepEqual(parseFindings('{"forbidden":[],"doubts":[]}', 'a'), []);
+  assert.throws(() => parseFindings('{"forbidden":[{"code":"product comparison"}]}', 'a'));
 });

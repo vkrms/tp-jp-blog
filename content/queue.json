@@ -1475,6 +1475,78 @@
     "tpblog"
    ],
    "score": 9
+  },
+  {
+   "keyword": "旅行アフィリエイト どの記事から予約 SubID",
+   "topic": "旅行ブログのリンク、どの記事から予約された？SubIDで記事別・設置場所別に確かめる方法",
+   "intent": "旅行ブログにホテルやツアーのリンクを貼っているが、どの記事のどのリンクがクリックや予約につながっているのか知りたい。",
+   "status": "proposed",
+   "origin": "agent",
+   "kind": "travel_affiliate",
+   "reader": "記事にホテル・ツアー・航空券のリンクを置いている旅行ブロガー",
+   "outcome": "記事名と設置場所がわかるSubIDをホテルやツアーのリンクに付け、レポートでクリックと予約を比べて、リンクの位置や次に書く記事を決める",
+   "demand_estimate": "оценка: спрос косвенный, данных об объёме поиска нет",
+   "serp_gap": "Личные блоги про Amazon и Universal Analytics, клики в GA4 без связи с бронированием.",
+   "angle": "Пошагово по справочному центру Travelpayouts (公式サイト記載): понятная система имён SubID (канал_тип_место), отдельный SubID для ссылки в тексте, виджета и формы поиска, группировка отчёта по SubID, что менять по результату: место ссылки, текст рядом, тему следующей статьи (https://support.travelpayouts.com/hc/en-us/articles/203955653-ID-and-SubID-Affiliate-marker-and-additional-marker, https://support.travelpayouts.com/hc/en-us/articles/115001389052-How-to-track-the-performance-of-your-affiliate-links-and-QR-codes). Примеры на тревел-продуктах: отель, тур, авиабилет.",
+   "evidence": [
+    {
+     "query": "アフィリエイト どの記事から予約されたか 調べる",
+     "urls": [],
+     "checked_at": "2026-12-25"
+    }
+   ],
+   "sources_planned": [
+    "tphelp"
+   ],
+   "score": 9
+  },
+  {
+   "keyword": "eSIM アフィリエイト 旅行ブログ",
+   "topic": "旅行ブログでeSIMを紹介するなら、どの記事に入れる？行き先ガイド・準備記事・比較記事の使い分け",
+   "intent": "海外旅行の記事でeSIMを紹介したいが、どの種類の記事のどこに入れれば読者の役に立ち、購入につながるのか知りたい。",
+   "status": "idea",
+   "origin": "agent",
+   "kind": "travel_affiliate",
+   "reader": "海外旅行の記事を書いている旅行ブロガー",
+   "outcome": "eSIMの紹介を行き先ガイド、旅の準備記事、比較記事のどれに入れるか選び、記事の流れに合う場所にリンクを置く",
+   "demand_estimate": "оценка: спрос косвенный, данных об объёме поиска нет",
+   "serp_gap": "Общие списки программ; нет разбора, в какой тип тревел-статьи уместно вставить eSIM.",
+   "angle": "Советы из блога Travelpayouts (公式サイト記載), это советы, а не измеренный эффект: предлагать eSIM рядом с другими тревел-услугами, например в статье о билетах в страну предложить eSIM для этой же страны (https://www.travelpayouts.com/blog/airalo-partner-program/, апрель 2023, старая статья: дату назвать в тексте); запросы сравнения вида «какой eSIM лучше для долгой поездки» как формат статьи (https://www.travelpayouts.com/blog/jessie-festa-affiliate-strategy/, сентябрь 2025). Для каждого типа статьи: вопрос читателя, место ссылки, что проверить перед публикацией.",
+   "evidence": [
+    {
+     "query": "旅行ブログ eSIM アフィリエイト 紹介の仕方",
+     "urls": [],
+     "checked_at": "2026-12-25"
+    }
+   ],
+   "sources_planned": [
+    "tpblog"
+   ],
+   "score": 8
+  },
+  {
+   "keyword": "旅行ブログ 航空券 ホテル 検索ウィジェット",
+   "topic": "旅行ブログの検索フォーム・料金カレンダー・商品ウィジェット：記事の種類で使い分ける",
+   "intent": "旅行ブログに航空券やホテルの検索フォームなどを置きたいが、どの記事にどのウィジェットが合うのか知りたい。",
+   "status": "idea",
+   "origin": "agent",
+   "kind": "travel_affiliate",
+   "reader": "自分の旅行ブログに航空券・ホテル・ツアーの記事がある人",
+   "outcome": "記事の種類に合わせて、航空券の検索フォーム、ツアーの空き状況カレンダー、チケットの商品ウィジェットから1つを選び、置く場所を決める",
+   "demand_estimate": "оценка: спрос косвенный, данных об объёме поиска нет",
+   "serp_gap": "Нет разбора, какой виджет подходит какому типу тревел-статьи.",
+   "angle": "По справочному центру Travelpayouts (公式サイト記載): типы виджетов — форма поиска, календарь доступности, товарный виджет, отзывы — и какой вопрос читателя закрывает каждый (https://support.travelpayouts.com/hc/en-us/articles/360032321331-Types-of-widgets); настройка под статью: направление, язык, валюта, ширина, SubID для сравнения мест (https://support.travelpayouts.com/hc/en-us/articles/360031977872-Getting-started-with-widgets). Подбор «тип статьи → виджет» — наша редакционная рекомендация, так и назвать.",
+   "evidence": [
+    {
+     "query": "旅行ブログ 航空券 ホテル 検索窓 ブログパーツ",
+     "urls": [],
+     "checked_at": "2026-12-25"
+    }
+   ],
+   "sources_planned": [
+    "tphelp"
+   ],
+   "score": 8
   }
  ],
  "blocked_topics": [
@@ -1511,24 +1583,6 @@
    "keyword": "旅行ブログ 過去記事 収益化",
    "topic": "昔の旅行記を予約につながる記事に：過去記事の選び方と、ホテル・ツアーのリンクを足す手順",
    "reason": "повторяет google-qrg-outdated-content: Both address updating old travel blog articles, though one focuses on Google quality evaluation and the other on monetization through affiliate links.",
-   "date": "2026-12-25"
-  },
-  {
-   "keyword": "旅行アフィリエイト どの記事から予約 SubID",
-   "topic": "旅行ブログのリンク、どの記事から予約された？SubIDで記事別・設置場所別に確かめる方法",
-   "reason": "исключённая тема: «как в отчётах сгруппировать по SubID клики и брони». The angle instructs the article to explain how to group clicks and bookings by SubID in reports, which requires describing ASP reporting interface and conditions.",
-   "date": "2026-12-25"
-  },
-  {
-   "keyword": "eSIM アフィリエイト 旅行ブログ",
-   "topic": "旅行ブログでeSIMを紹介するなら、どの記事に入れる？行き先ガイド・準備記事・比較記事の使い分け",
-   "reason": "исключённая тема: «Без сравнения тарифов и покрытия конкретных eSIM... без ставок и условий програм». The angle forbids comparing eSIM rates and coverage, yet the outcome promises readers will choose where to place eSIM links for specific countries, which requires explaining product differences that",
-   "date": "2026-12-25"
-  },
-  {
-   "keyword": "旅行ブログ 航空券 ホテル 検索ウィジェット",
-   "topic": "旅行ブログの検索フォーム・料金カレンダー・商品ウィジェット：記事の種類で使い分ける",
-   "reason": "исключённая тема: «где взять, что у проекта должен быть сайт». The angle instructs explaining where to obtain widgets and that the project must have a website, which describes ASP registration and program conditions.",
    "date": "2026-12-25"
   }
  ]
