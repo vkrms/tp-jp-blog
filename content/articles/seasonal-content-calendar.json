@@ -13,8 +13,8 @@
   "en": "Seasonal content strategy"
  },
  "answer_first": {
-  "ja": "旅行ブログで収入を安定させるには、**季節の3〜4ヶ月前に記事を書く**ことが基本です。冬の温泉記事は8月に、春の花見記事は12月に執筆し、検索のピークに間に合わせます。[日本政府観光局（JNTO）の2026年10月データ](https://www.travelvoice.jp/20261118-160889)では訪日客が391万人（+0.4%）となり、季節ごとの需要パターンが明確です。",
-  "en": "To stabilise blog income, the basic principle is to **write articles three to four months ahead of the season**. Write winter onsen articles in August and spring cherry blossom articles in December to catch search peaks. [Japan National Tourism Organization (JNTO) October 2026 data](https://www.travelvoice.jp/20261118-160889) shows 3.91 million inbound visitors (+0.4%), revealing clear seasonal demand patterns."
+  "ja": "旅行ブログで収入を安定させるには、**季節の3〜4ヶ月前に記事を書く**ことが基本です。冬の温泉記事は8月に、春の花見記事は12月に執筆し、検索のピークに間に合わせます。3〜4ヶ月という期間は調査で確認した数字ではなく、計画を立てるための目安です。",
+  "en": "To stabilise blog income, the basic principle is to **write articles three to four months ahead of the season**. Write winter onsen articles in August and spring cherry blossom articles in December to catch search peaks. The three-to-four-month lead is a planning rule of thumb, not a surveyed figure."
  },
  "sections": [
   {
@@ -37,8 +37,8 @@
     },
     {
      "p": [
-      "[日本アフィリエイト協議会（JAO）の2025年調査](https://www.japan-affiliate.org/news/survey2025/)によると、月3万円以上を稼ぐブロガーは全体の12.4%です。この層の多くは、季節性を意識したコンテンツ計画を持っています。逆に、検索のピーク後に記事を書くと、次の年まで成果が出にくくなります。",
-      "According to the [Japan Affiliate Council (JAO) 2025 survey](https://www.japan-affiliate.org/news/survey2025/), 12.4% of bloggers earn ¥30,000 or more per month. Many in this group have content plans that account for seasonality. Conversely, writing articles after search peaks delays results until the following year."
+      "[日本アフィリエイト協議会（JAO）の2025年調査](https://www.japan-affiliate.org/news/survey2025/)では、月3万円以上を得ているサイト運営者は全体の12.4%でした。この調査は、季節に合わせた計画と収入の関係を調べたものではありません。それでも、検索のピーク後に公開した季節記事は、その年のピークには間に合いません。",
+      "In the [Japan Affiliate Council (JAO) 2025 survey](https://www.japan-affiliate.org/news/survey2025/), 12.4% of site owners earned ¥30,000 or more a month. The survey did not study how seasonal planning relates to income. Still, a seasonal article published after the search peak misses that year’s peak."
      ]
     },
     {
@@ -63,20 +63,20 @@
    "b": [
     {
      "p": [
-      "日本の旅行需要は、訪日客と日本人出国者の両方で季節パターンがあります。[JNTO 2026年10月のデータ](https://www.travelvoice.jp/20261118-160889)では、訪日外国人数が391万2500人（前年同月比+0.4%）で単月最高を記録しました。特に韓国から103万5800人（+19.4%）、台湾から63万4600人（+6.5%）と、東アジア市場が活発です。",
-      "Japan's travel demand has seasonal patterns for both inbound visitors and outbound Japanese travelers. [JNTO October 2026 data](https://www.travelvoice.jp/20261118-160889) recorded 3,912,500 inbound visitors (+0.4% year-on-year), a monthly record. East Asian markets are particularly active, with 1,035,800 from Korea (+19.4%) and 634,600 from Taiwan (+6.5%)."
+      "[JNTO 2026年11月の推計値](https://www.travelvoice.jp/20261216-161043)では、訪日外客数は362万3,300人（前年同月比+3.0%）で、11月として過去最高でした。韓国は96万7,700人（+17.4%）、台湾は600,700人（+10.8%）です。1か月の数字なので、季節ごとの違いはこれだけでは分かりません。",
+      "[JNTO’s November 2026 estimates](https://www.travelvoice.jp/20261216-161043) show 3,623,300 inbound visitors (+3.0% year on year), a November record, with 967,700 from Korea (+17.4%) and 600,700 from Taiwan (+10.8%). One month of data cannot show seasonal differences."
      ]
     },
     {
      "p": [
-      "一方、[日本人の出国者数は127万1800人（+2.3%）](https://www.travelvoice.jp/20261118-160890)で、2ヶ月連続の前年超えとなりました。ただし2019年10月の166万3,474人と比べると23.5%減で、回復途上です。",
-      "Meanwhile, [Japanese outbound travelers numbered 1,271,800 (+2.3%)](https://www.travelvoice.jp/20261118-160890), exceeding the previous year for two straight months. However, compared to October 2019's 1,663,474, this is 23.5% lower, indicating ongoing recovery."
+      "一方、2026年11月の[日本人の出国者数は129万5,800人（−2.6%）](https://www.travelvoice.jp/20261216-161044)で、3か月ぶりに前年を下回りました。2019年11月と比べると21.1%減です。",
+      "Meanwhile, [Japanese outbound travellers numbered 1,295,800 (−2.6%)](https://www.travelvoice.jp/20261216-161044) in November 2026, the first year-on-year drop in three months, and 21.1% below November 2019."
      ]
     },
     {
      "p": [
-      "訪日と出国の需要パターンは、季節ごとに異なります。次の表は、4つの季節と主な旅行テーマをまとめたものです。",
-      "Inbound and outbound demand patterns vary by season. The table below summarizes the four seasons and main travel themes."
+      "次の表は、4つの季節と主な旅行テーマをまとめたものです。検索ピークと執筆時期は仮の目安なので、自分のブログの検索データやGoogleトレンドで確かめてください。",
+      "The table below lists the four seasons and their main travel themes. The search peaks and writing targets are working assumptions, so check them against your own search data or Google Trends."
      ]
     },
     {
@@ -183,8 +183,8 @@
     },
     {
      "p": [
-      "航空券セールのタイミングも、季節パターンを示しています。[TRAICY](https://www.traicy.com/)が報じた2026年11月の[ジェットスター・ジャパン スーパースターセール](https://www.traicy.com/posts/20261105386920/)では、11月6日〜9日の予約で、2026年11月23日〜2027年2月18日の旅行が対象でした。冬の航空券セールは11月に集中し、旅行可能期間は12月〜2月です。",
-      "Airline sale timing also shows seasonal patterns. [TRAICY](https://www.traicy.com/) reported the [Jetstar Japan Super Star Sale](https://www.traicy.com/posts/20261105386920/) in November 2026, with November 6–9 bookings for November 23, 2026 – February 18, 2027 travel. Winter flight sales concentrate in November, with travel periods December–February."
+      "航空券セールの日程は、記事を準備する時期の参考になります。TRAICYが報じた[ジェットスター・ジャパンのセール](https://www.traicy.com/posts/20261105386920/)は、2026年11月6日〜9日の予約受付（終了）で、搭乗期間は11月23日〜2027年2月18日でした。これは1件の例で、冬のセール全体の傾向を示すものではありません。",
+      "Airline sale dates help with planning. The [Jetstar Japan sale](https://www.traicy.com/posts/20261105386920/) reported by TRAICY took bookings on 6–9 November 2026 (now ended) for travel from 23 November to 18 February 2027. It is one example, not a picture of all winter sales."
      ]
     }
    ]
@@ -203,8 +203,8 @@
     },
     {
      "p": [
-      "冬は温泉とスキーが人気です。訪日客では、韓国市場が特に活発（2026年10月：+19.4%）で、韓国路線の航空券・ツアーがよく検索されます。[TRAICYが伝えた](https://www.traicy.com/posts/20261202394303/)トリニティ航空の日韓線セール（12月1日〜13日予約、12月1日〜2027年2月28日旅行）は、片道18,200円からで、冬の韓国旅行需要を示しています。",
-      "Winter is popular for onsen and ski. Among inbound visitors, the Korea market is particularly active (October 2026: +19.4%), with strong searches for Korea route flights and tours. [TRAICY reported](https://www.traicy.com/posts/20261202394303/) the Trinity Airlines Japan-Korea sale (December 1–13 booking, December 1, 2026 – February 28, 2027 travel) from ¥18,200 one way, showing winter Korea travel demand."
+      "冬は温泉やスキー、韓国路線を題材にできます。韓国からの訪日客は2026年11月に前年同月比17.4%増でしたが、韓国路線の検索数を示す数字ではありません。[TRAICYが伝えた](https://www.traicy.com/posts/20261202394303/)トリニティ航空の日韓線セール（片道18,200円から）は、2026年12月13日で予約受付が終了しました。",
+      "Onsen, skiing and Korea routes are winter topics. Visitors from Korea rose 17.4% year on year in November 2026, but that is not a measure of searches for Korea routes. The Trinity Airlines Japan–Korea sale [reported by TRAICY](https://www.traicy.com/posts/20261202394303/) (from ¥18,200 one way) closed for booking on 13 December 2026."
      ]
     },
     {
@@ -317,8 +317,8 @@
     },
     {
      "p": [
-      "JAOの調査では、月3万円以上を稼ぐブロガーは12.4%です。この層の多くは、季節性を意識したコンテンツ計画を持っています。逆に、検索のピーク後に記事を書くと、次の年まで成果が出にくくなります。",
-      "According to the JAO survey, 12.4% of bloggers earn ¥30,000 or more per month. Many in this group have content plans that account for seasonality. Conversely, writing after search peaks delays results until the next year."
+      "計画どおりに書けても、成果が出るとは限りません。公開後は検索数やクリック数を見て、次の年の執筆時期を調整してください。",
+      "Following the plan does not guarantee results. After publishing, watch searches and clicks and adjust next year’s writing dates."
      ]
     }
    ]
@@ -351,8 +351,8 @@
     "Which season is easiest to earn from?"
    ],
    [
-    "季節による稼ぎやすさの違いは、ブログのテーマと読者層によります。温泉・スキーが得意なら冬、花見・ゴールデンウィークが得意なら春が稼ぎやすくなります。訪日客向けなら、韓国市場が活発な冬（2026年10月：+19.4%）、台湾市場が活発な春・秋が狙い目です。自分の得意な季節から始め、成果を見て他の季節に広げることをおすすめします。",
-    "Differences in earning potential by season depend on your blog theme and audience. If you specialize in onsen and ski, winter is easier; if you specialize in cherry blossoms and Golden Week, spring is easier. For inbound visitors, target winter when the Korea market is active (October 2026: +19.4%) and spring/autumn when the Taiwan market is active. Start with your strongest season, check results, and expand to others."
+    "季節による稼ぎやすさの違いは、ブログのテーマと読者層によります。温泉・スキーが得意なら冬、花見・ゴールデンウィークが得意なら春が稼ぎやすくなります。訪日客向けにどの季節が合うかは、1か月分の訪日者数だけでは判断できません。自分の得意な季節から始め、成果を見て他の季節に広げることをおすすめします。",
+    "Differences in earning potential by season depend on your blog theme and audience. If you specialize in onsen and ski, winter is easier; if you specialize in cherry blossoms and Golden Week, spring is easier. For inbound visitors, one month of arrival figures cannot tell you which season suits you. Start with your strongest season, check results, and expand to others."
    ]
   ]
  ],
@@ -362,8 +362,8 @@
    "To achieve stable blog income, the basic principle is to **write articles three to four months ahead of the season**. Write winter onsen articles in August and spring cherry blossom articles in December to meet search peaks."
   ],
   [
-   "JNTOの2026年10月データでは、訪日客が391万人（+0.4%）、日本人出国者が127万1,800人（+2.3%）となり、季節ごとの需要パターンが確認できます。航空券セールのタイミングも、季節パターンを示しています。",
-   "JNTO October 2026 data shows 3.91 million inbound visitors (+0.4%) and 1,271,800 outbound travelers (+2.3%), confirming seasonal demand patterns. Airline sale timing also reflects seasonal patterns."
+   "2026年11月は訪日外客が362万3,300人（+3.0%）、日本人出国者が129万5,800人（−2.6%）。季節ごとの検索の動きは、自分のデータで確かめます。",
+   "In November 2026 there were 3,623,300 inbound visitors (+3.0%) and 1,295,800 outbound travellers (−2.6%). Check seasonal search movements with your own data."
   ],
   [
    "初級ブロガーは、まず1つの季節から始めることをおすすめします。成果を確認してから、他の季節に広げます。季節記事は毎年使えるため、更新すれば長く成果が出ます。",
@@ -371,8 +371,8 @@
   ]
  ],
  "sources": [
-  "tvin_oct",
-  "tvout_oct",
+  "tvin_nov",
+  "tvout_nov",
   "tr2",
   "tr7",
   "jao25"
@@ -390,6 +390,17 @@
     "en": "First published"
    },
    "internal_note": "JNTO Oct 2026データ（訪日391万+0.4%, 出国128万+2.3%）、TRAICY航空券セール（tr2 Jetstar冬, tr7 Trinity韓国路線）、JAO 2025（12.4%が月3万円以上）を使用。季節ごとの執筆タイミング（3〜4ヶ月前）を提示。検索ピークと執筆目安の対応表を作成。"
+  },
+  {
+   "date": "2026-12-25",
+   "public": {
+    "ja": "2026年11月のデータに更新し、出典で確認できない説明を修正",
+    "en": "Updated to November 2026 data and corrected claims the sources do not support"
+   },
+   "internal_note": {
+    "ja": "更新前：2026年10月の訪日391万2500人・出国127万1800人。更新後：2026年11月の訪日362万3300人・出国129万5800人。JAO調査にない「12.4%の層は季節性を意識した計画を持つ」を2か所で削除。訪日者数とセール1件から需要や季節性を導く記述を修正し、執筆時期は仮の目安と明記。TRAICYのトップページへのリンクを削除。",
+    "en": "Before: Oct 2026 inbound 3,912,500 and outbound 1,271,800. After: Nov 2026 inbound 3,623,300 and outbound 1,295,800. Removed two claims, not in the JAO survey, that the 12.4% group plans around seasons. Stopped inferring demand or seasonality from arrivals and a single sale; timings are labelled assumptions. Removed the link to TRAICY’s home page."
+   }
   }
  ],
  "image_brief": {
@@ -399,7 +410,7 @@
   "action": "planning a content calendar on a laptop with seasonal travel images around her"
  },
  "published_at": "2026-12-15",
- "updated_at": "2026-12-15",
+ "updated_at": "2026-12-25",
  "review_status": "draft",
  "icon": "list"
 }
