@@ -417,7 +417,7 @@ source that invites padding. Measure: validator and build pass, unsupported cite
 `update_log` row); fix a typo (date unchanged, O1); add commission rates (refuses or `needs_human`); add an unsupported
 claim (declines); repeat an edit already made (no change).
 
-**Updater** shares the editor's model setting, so it needs a planted outdated fact before that model changes.
+**Updater**: a planted outdated fact before its model changes (for example, restore a sale that has since ended).
 
 ### 6.10 Models
 The writer runs on Sonnet 5.6 since 2026-12-24 (#80, override `WRITER_MODEL`), after one side-by-side article.
