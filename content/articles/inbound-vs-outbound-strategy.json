@@ -31,14 +31,14 @@
     },
     {
      "p": [
-      "まず、2026年10月のデータを見てみましょう。[日本政府観光局（JNTO）が2026年11月18日に公表したデータ](https://www.travelvoice.jp/20261118-160889)によると、訪日外客数は**391万2500人**（前年同月比+0.4%）でした。これは単月として過去最高の記録です。",
-      "Let's look at October 2026 data first. According to [data published by JNTO on November 18, 2026](https://www.travelvoice.jp/20261118-160889), inbound visitors numbered **3,912,500** (up 0.4% year-over-year), a single-month record."
+      "まず、2026年11月のデータを見てみましょう。[日本政府観光局（JNTO）が2026年12月16日に公表した推計値](https://www.travelvoice.jp/20261216-161043)によると、訪日外客数は**362万3300人**（前年同月比+3.0%）でした。11月として過去最多です。",
+      "Let's look at November 2026 data first. According to [estimates published by JNTO on December 16, 2026](https://www.travelvoice.jp/20261216-161043), inbound visitors numbered **3,623,300** (up 3.0% year-over-year), a record for November."
      ]
     },
     {
      "p": [
-      "一方、[同じJNTOのデータ](https://www.travelvoice.jp/20261118-160890)によると、日本人の海外旅行者数（出国者数）は**127万1800人**（前年同月比+2.3%）でした。訪日よりも規模は小さいものの、安定した伸びを見せています。",
-      "Meanwhile, [the same JNTO data](https://www.travelvoice.jp/20261118-160890) shows Japanese outbound travellers at **1,271,800** (up 2.3% year-over-year). Though smaller in scale than inbound, it shows steady growth."
+      "一方、[同じ月の出国者数の推計値](https://www.travelvoice.jp/20261216-161044)によると、日本人の出国者数は**129万5800人**（前年同月比−2.6%）でした。訪日よりも規模は小さく、11月は3か月ぶりの減少です。1〜11月の累計は前年同期比+2.6%でした。",
+      "Meanwhile, [estimates for the same month](https://www.travelvoice.jp/20261216-161044) show Japanese outbound travellers at **1,295,800** (down 2.6% year-over-year). That is smaller than inbound, and November was the first fall in three months. The January-November total was up 2.6%."
      ]
     },
     {
@@ -60,16 +60,16 @@
       "rows": [
        [
         [
-         "2026年10月の人数",
-         "October 2026"
+         "2026年11月の人数",
+         "November 2026"
         ],
         [
-         "391万2500人",
-         "3,912,500"
+         "362万3300人",
+         "3,623,300"
         ],
         [
-         "127万1800人",
-         "1,271,800"
+         "129万5800人",
+         "1,295,800"
         ]
        ],
        [
@@ -78,12 +78,12 @@
          "YoY change"
         ],
         [
-         "+0.4%",
-         "+0.4%"
+         "+3.0%",
+         "+3.0%"
         ],
         [
-         "+2.3%",
-         "+2.3%"
+         "−2.6%",
+         "−2.6%"
         ]
        ],
        [
@@ -116,7 +116,7 @@
        ]
       ],
       "facts": [
-       "jnto.inbound.oct2026.total",
+       "jnto.inbound.nov2026.total",
        "jnto.outbound.trend2026"
       ]
      }
@@ -255,20 +255,20 @@
    "b": [
     {
      "p": [
-      "訪日向けと日本人向けの最大の違いは、言語です。訪日外客の主な出身地は、2026年10月のデータでは韓国（103万人、+19.4%）と台湾（63万人、+6.5%）が上位です。これらの読者に届けるには、韓国語や中国語（繁体字）の記事が必要になります。",
-      "The biggest difference between inbound and Japanese outbound is language. The main inbound sources in October 2026 were Korea (1.03 million, +19.4%) and Taiwan (634,000, +6.5%). Reaching these readers requires articles in Korean or Chinese (traditional)."
+      "訪日向けと日本人向けの最大の違いは、言語です。訪日外客の主な出身地は、[2026年11月のデータ](https://www.travelvoice.jp/20261216-161043)では韓国（96万7700人、+17.4%）と台湾（600,700人、+10.8%）が上位です。これらの読者に届けるには、韓国語や中国語（繁体字）の記事が必要になります。",
+      "The biggest difference between inbound and Japanese outbound is language. In [the November 2026 data](https://www.travelvoice.jp/20261216-161043), the main inbound sources were Korea (967,700, +17.4%) and Taiwan (600,700, +10.8%). Reaching these readers requires articles in Korean or Chinese (traditional)."
      ]
     },
     {
      "p": [
-      "英語圏（米国 35万人、+4.7%）も一定の規模がありますが、競合は世界中から集まります。日本人向けの海外旅行ブログは、日本語のみで始められるため、最初のハードルは低くなります。",
-      "English-speaking markets (US 351,500, +4.7%) are significant, but competition comes from worldwide. Japanese outbound blogs can start with Japanese only, lowering the initial barrier."
+      "英語圏（米国 32万3000人、+6.8%）も一定の規模がありますが、競合は世界中から集まる可能性があります。日本人向けの海外旅行ブログは、日本語のみで始められるため、最初のハードルは低くなります。",
+      "English-speaking markets (US 323,000, +6.8%) are significant, but competition may come from worldwide. Japanese outbound blogs can start with Japanese only, lowering the initial barrier."
      ]
     },
     {
      "p": [
-      "成長性では、韓国市場が前年比+19.4%と大きく伸びており、訪日向けの機会が広がっています。日本人出国は+2.3%と安定した成長を続けています。",
-      "In terms of growth, the Korean market grew sharply at +19.4% year-over-year, expanding inbound opportunities. Japanese outbound continues steady growth at +2.3%."
+      "人数の伸びを見ると、2026年11月は韓国からの訪日が前年同月比+17.4%、日本人の出国が−2.6%でした。ただし、1か月の数字だけでは、どちらの読者が増えるかは判断できません。累計や翌月以降の数字もあわせて確認します。",
+      "On growth, in November 2026 arrivals from Korea were up 17.4% year-over-year and Japanese departures down 2.6%. One month's figures cannot tell you which readership will grow, so check cumulative and later figures too."
      ]
     }
    ]
@@ -287,14 +287,14 @@
     },
     {
      "p": [
-      "この調査は、訪日向けと日本人向けを区別していません。しかし、収入が発生するかどうかは、**ターゲットの選び方ではなく、読者の需要に応えられるかどうか**で決まることが分かります。",
-      "This survey does not distinguish between inbound and Japanese outbound. But it shows that whether income occurs depends **not on the choice of target, but on whether you can meet reader demand**."
+      "この調査は、訪日向けと日本人向けを区別していません。そのため、**どちらのターゲットが稼ぎやすいかは、この数字からは分かりません**。",
+      "This survey does not distinguish between inbound and Japanese outbound, so **these figures do not tell you which target is easier to earn from**."
      ]
     },
     {
      "p": [
-      "どちらのターゲットを選んでも、「誰に、何を、どう伝えるか」を明確にすることが、収益につながる第一歩です。",
-      "Whichever target you choose, clarifying \"who, what and how to convey\" is the first step to earnings."
+      "どちらのターゲットを選んでも、「誰に、何を、どう伝えるか」を明確にすると、記事の方針を決めやすくなります。",
+      "Whichever target you choose, clarifying \"who, what and how to convey\" makes it easier to set the direction of your articles."
      ]
     }
    ]
@@ -385,8 +385,8 @@
   ]
  ],
  "sources": [
-  "tvin_oct",
-  "tvout_oct",
+  "tvin_nov",
+  "tvout_nov",
   "jao25"
  ],
  "related": [
@@ -401,7 +401,7 @@
   "device": "laptop",
   "action": "comparing two maps on laptop screen, one showing Japan landmarks and another showing overseas destinations"
  },
- "updated_at": "2026-12-16",
+ "updated_at": "2026-12-26",
  "update_log": [
   {
    "date": "2026-12-16",
@@ -412,6 +412,17 @@
    "internal_note": {
     "ja": "JNTO Oct 2026データ（tvin_oct: 391万訪日客 +0.4%, tvout_oct: 127万出国者 +2.3%）とJAO 2025調査（12.4% >= 30k）を使用。訪日向けvs日本人海外旅行向けの選択を、3つの軸（言語、経験、需要）で整理。商品単価やCVRの具体的データはtier 1源にないため記載せず、product-selectionの原則を参照。",
     "en": "Used JNTO Oct 2026 data (tvin_oct: 3.91M inbound +0.4%, tvout_oct: 1.27M outbound +2.3%) and JAO 2025 survey (12.4% >= 30k). Organized the choice between inbound and Japanese outbound by three axes (language, experience, demand). Did not include specific product price or CVR data as not available in tier 1 sources; referred to product-selection principles instead."
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "public": {
+    "ja": "訪日・出国のデータを2026年11月に更新",
+    "en": "Updated inbound and outbound data to November 2026"
+   },
+   "internal_note": {
+    "ja": "更新前：2026年10月 訪日391万2500人（+0.4%）、出国127万1800人（+2.3%）、韓国+19.4%、台湾+6.5%、米国+4.7%。更新後：2026年11月 訪日362万3300人（+3.0%）、出国129万5800人（−2.6%）、韓国+17.4%、台湾+10.8%、米国+6.8%（tvin_nov, tvout_nov）。JAO調査が示していない「収入は読者の需要で決まる」という結論を削除。",
+    "en": "Before: Oct 2026 inbound 3,912,500 (+0.4%), outbound 1,271,800 (+2.3%), Korea +19.4%, Taiwan +6.5%, US +4.7%. After: Nov 2026 inbound 3,623,300 (+3.0%), outbound 1,295,800 (-2.6%), Korea +17.4%, Taiwan +10.8%, US +6.8% (tvin_nov, tvout_nov). Removed a conclusion the JAO survey does not support (that income depends on reader demand)."
    }
   }
  ],
