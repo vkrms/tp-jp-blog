@@ -485,8 +485,8 @@
     },
     {
      "p": [
-      "セールは、ニュースが出てから探すと遅れがちです。年末までの予定を先に押さえておくと、記事の準備ができます。次の表は、追いたいテーマとその時期をまとめたものです。",
-      "If you look for sales only after the news breaks, you tend to be late. Knowing the year-end schedule in advance lets you prepare articles. The table below lists themes worth following and their timing."
+      "セールは、ニュースが出てから探すと遅れがちです。年末までの予定を先に押さえておくと、記事の準備ができます。次の表は、追いたいテーマとその時期をまとめたものです。2026年12月26日時点で、年末特集とブラックフライデーは終了しています。",
+      "If you look for sales only after the news breaks, you tend to be late. Knowing the year-end schedule in advance lets you prepare articles. The table below lists themes worth following and their timing. As of 26 December 2026, the year-end features and Black Friday are over."
      ]
     },
     {
@@ -508,8 +508,8 @@
       "rows": [
        [
         [
-         "ふるさと納税・年末売れ筋サービス特集（帰省・旅行を含む）",
-         "Furusato Nozei and year-end features (including travel home)"
+         "ふるさと納税・年末売れ筋サービス特集（帰省・旅行を含む）（終了）",
+         "Furusato Nozei and year-end features (including travel home) (ended)"
         ],
         [
          "2026/10/21〜12/2",
@@ -522,8 +522,8 @@
        ],
        [
         [
-         "ブラックフライデー",
-         "Black Friday"
+         "ブラックフライデー（終了）",
+         "Black Friday (ended)"
         ],
         [
          "2026年は11/27（金）が中心",
@@ -544,8 +544,8 @@
          "From January 2027 (partly February)"
         ],
         [
-         "TRAICY",
-         "TRAICY"
+         "[TRAICY](https://www.traicy.com/posts/20261106386985/)",
+         "[TRAICY](https://www.traicy.com/posts/20261106386985/)"
         ]
        ]
       ]
@@ -563,16 +563,16 @@
        "rows": [
         {
          "label": [
-          "ふるさと納税・年末売れ筋サービス特集",
-          "Furusato Nozei and year-end features"
+          "ふるさと納税・年末売れ筋サービス特集（終了）",
+          "Furusato Nozei and year-end features (ended)"
          ],
          "from": "2026-10-21",
          "to": "2026-12-02"
         },
         {
          "label": [
-          "ブラックフライデー",
-          "Black Friday"
+          "ブラックフライデー（終了）",
+          "Black Friday (ended)"
          ],
          "from": "2026-11-27",
          "to": "2026-11-27",
@@ -598,8 +598,8 @@
         }
        ],
        "note": [
-        "ブラックフライデーの記事は早めに準備し、ANAとIHGの新プログラムは開始前の案内記事を書く",
-        "Prepare the Black Friday article early, and write the ANA and IHG preview before it starts"
+        "終了したテーマは次回の準備の目安にし、ANAとIHGの新プログラムは開始前の案内記事を書く",
+        "Use ended themes to plan for next time, and write the ANA and IHG preview before it starts"
        ]
       }
      }
@@ -612,8 +612,8 @@
     },
     {
      "p": [
-      "時期が長いテーマと短いテーマでは、記事の作り方が変わります。ブラックフライデーは2026年11/27（金）が中心なので、直前に公開するより早めに準備しておく方が安心です。ANAとIHGの新プログラムは2027年1月から（一部は2月から）なので、開始前の案内記事を書いておく方法もあります。",
-      "How you build an article depends on whether a theme is long or short. Black Friday is centred on Fri 27 Nov in 2026, so prepare early rather than publishing at the last moment. The new ANA and IHG programme starts in January 2027 (partly February), so you could write a preview article before it begins."
+      "時期が長いテーマと短いテーマでは、記事の作り方が変わります。ブラックフライデーのように日付が集中するテーマ（2026年は11/27（金）が中心で、終了）は、直前に公開するより早めに準備しておく方が安心です。ANAとIHGの新プログラムは2027年1月から（一部は2月から）なので、開始前の案内記事を書いておく方法もあります。",
+      "How you build an article depends on whether a theme is long or short. For a theme concentrated on one date, like Black Friday (centred on Fri 27 Nov in 2026, now over), prepare early rather than publishing at the last moment. The new ANA and IHG programme starts in January 2027 (partly February), so you could write a preview article before it begins."
      ]
     },
     {
@@ -816,14 +816,14 @@
     },
     {
      "p": [
-      "いちばん多い失敗は、セール期間と旅行できる期間の混同です。エティハド航空の例では、セールは11/8〜11/15ですが、旅行できるのは2026/11/16からです。この2つを一つの期間のように書くと、読者は「11/15までに旅行する」と誤解してしまいます。",
-      "The most common mistake is mixing up the sale period and the travel period. In the Etihad example, the sale runs 8–15 Nov, but travel starts on 16 Nov 2026. If you write the two as one period, readers may think they must travel by 15 Nov."
+      "いちばん多い失敗は、セール期間と旅行できる期間の混同です。[エティハド航空の例](https://www.traicy.com/posts/20261108387264/)では、セールは11/8〜11/15ですが、旅行できるのは2026/11/16からです。この2つを一つの期間のように書くと、読者は「11/15までに旅行する」と誤解してしまいます。",
+      "The most common mistake is mixing up the sale period and the travel period. In [the Etihad example](https://www.traicy.com/posts/20261108387264/), the sale runs 8–15 Nov, but travel starts on 16 Nov 2026. If you write the two as one period, readers may think they must travel by 15 Nov."
      ]
     },
     {
      "p": [
-      "時刻の書き落としにも注意が必要です。ジェットスター・ジャパンのセールは、11/9 16:59までと時刻まで決まっていました。「11/9まで」とだけ書くと、夜に記事を読んだ読者が、すでに終わったセールを探すことになります。",
-      "Watch out for dropped times as well. Jetstar Japan’s sale was set down to the time, ending 9 Nov at 16:59. If you write only “until 9 Nov,” a reader who opens the article in the evening may go looking for a sale that has already ended."
+      "時刻の書き落としにも注意が必要です。[ジェットスター・ジャパンのセール](https://www.traicy.com/posts/20261105386920/)は、11/9 16:59までと時刻まで決まっていました。「11/9まで」とだけ書くと、夜に記事を読んだ読者が、すでに終わったセールを探すことになります。",
+      "Watch out for dropped times as well. [Jetstar Japan’s sale](https://www.traicy.com/posts/20261105386920/) was set down to the time, ending 9 Nov at 16:59. If you write only “until 9 Nov,” a reader who opens the article in the evening may go looking for a sale that has already ended."
      ]
     },
     {
@@ -860,8 +860,8 @@
     },
     {
      "p": [
-      "KLMの「往復177,680円から」には、エコノミー、アムステルダム、東京・大阪発という条件がつきます。この条件を省いて「欧州往復が177,680円から」と書くと、すべての行き先が同じ価格のように読めてしまいます。条件は短くても必ず添えます。",
-      "KLM’s “from ¥177,680 round trip” comes with conditions: economy, Amsterdam, departing Tokyo or Osaka. If you drop them and write “Europe round trip from ¥177,680,” every destination seems to cost the same. Always add the conditions, even briefly."
+      "[KLMの「往復177,680円から」](https://www.traicy.com/posts/20261107387035/)には、エコノミー、アムステルダム、東京・大阪発という条件がつきます。この条件を省いて「欧州往復が177,680円から」と書くと、すべての行き先が同じ価格のように読めてしまいます。条件は短くても必ず添えます。",
+      "[KLM’s “from ¥177,680 round trip”](https://www.traicy.com/posts/20261107387035/) comes with conditions: economy, Amsterdam, departing Tokyo or Osaka. If you drop them and write “Europe round trip from ¥177,680,” every destination seems to cost the same. Always add the conditions, even briefly."
      ]
     },
     {
@@ -922,8 +922,8 @@
     },
     {
      "p": [
-      "複数のセールを一つの記事にまとめると、終了日がばらばらになります。ジェットスター・ジャパンとトキエアは11/9、エティハド航空は11/15、KLMは11/24です。終了日ごとに更新が必要なので、表の行ごとに期限を書いておくと管理しやすくなります。",
-      "When one article covers several sales, the end dates differ: 9 Nov for Jetstar Japan and Toki Air, 15 Nov for Etihad and 24 Nov for KLM. Each end date needs its own update, so writing the deadline in every table row makes the article easier to manage."
+      "複数のセールを一つの記事にまとめると、終了日がばらばらになります。ジェットスター・ジャパンと[トキエア](https://www.traicy.com/posts/20261106386983/)は11/9、エティハド航空は11/15、KLMは11/24です。終了日ごとに更新が必要なので、表の行ごとに期限を書いておくと管理しやすくなります。",
+      "When one article covers several sales, the end dates differ: 9 Nov for Jetstar Japan and [Toki Air](https://www.traicy.com/posts/20261106386983/), 15 Nov for Etihad and 24 Nov for KLM. Each end date needs its own update, so writing the deadline in every table row makes the article easier to manage."
      ]
     },
     {
@@ -1000,8 +1000,8 @@
     },
     {
      "p": [
-      "記事を書くときは、どの情報源を、いつ確認したかをメモしておくと便利です。この記事でも「2026年11月9日に確認」と書いています。確認日が分かれば、あとで内容を見直すときに、どこまで確かめたかをすぐ思い出せます。",
-      "When writing, it helps to note which source you checked and when. This article, too, says “checked on 9 November 2026.” With a check date, you can quickly recall how far you verified when you review the content later."
+      "記事を書くときは、どの情報源を、いつ確認したかをメモしておくと便利です。この記事でも、12月のセール表の前に確認日を書いています。確認日が分かれば、あとで内容を見直すときに、どこまで確かめたかをすぐ思い出せます。",
+      "When writing, it helps to note which source you checked and when. This article, too, gives a check date before the December sale table. With a check date, you can quickly recall how far you verified when you review the content later."
      ]
     }
    ]
@@ -1236,21 +1236,21 @@
     },
     {
      "h3": [
-      "年末までに備えること",
-      "What to prepare before year-end"
+      "年末年始に備えること",
+      "What to prepare for the year-end and New Year"
      ]
     },
     {
      "p": [
-      "年末までは、ブラックフライデーは11/27（金）が中心、ANAとIHGの新プログラムは2027年1月から（一部は2月から）と、時期の違うテーマが並びます。それぞれに、公開する日と更新する日を先に決めておきます。",
-      "Through year-end, themes with different timing line up: Black Friday centred on Fri 27 Nov, and the new ANA and IHG programme starting in January 2027 (partly February). Decide in advance the publication day and the update day for each."
+      "2026年のブラックフライデーは終了しました。このあとには、ANAとIHGの新プログラムが2027年1月から（一部は2月から）控えています。テーマごとに、公開する日と更新する日を先に決めておきます。",
+      "Black Friday 2026 is over. Ahead is the new ANA and IHG programme, starting in January 2027 (partly February). Decide in advance the publication day and the update day for each theme."
      ]
     },
     {
      "list": [
       [
-       "ブラックフライデー（11/27（金））の記事は、早めに準備する",
-       "Prepare the Black Friday (Fri 27 Nov) article early"
+       "次の大型セール期の記事は、早めに準備する",
+       "Prepare articles for the next big sale season early"
       ],
       [
        "ANAとIHGの新プログラムは、開始前の案内記事を書く",
@@ -1362,14 +1362,19 @@
   "tr23",
   "tr24",
   "a8yearend",
-  "a8bf"
+  "a8bf",
+  "tr1",
+  "tr2",
+  "tr3",
+  "tr4",
+  "tr5"
  ],
  "related": [
   "travel-demand",
   "travel-blog-income",
   "seasonal-content-calendar"
  ],
- "updated_at": "2026-12-25",
+ "updated_at": "2026-12-26",
  "update_log": [
   {
    "date": "2026-11-09",
@@ -1545,6 +1550,17 @@
    "internal_note": {
     "ja": "終了: チェジュ航空（48時間限定セール、12/23-25 09:59）。予約受付期限が12/25 09:59で終了。「終了12/25」を追記。答えの冒頭と確認日を12/25に更新。agentによる自動更新。",
     "en": "Ended: Jeju Air (48-hour limited sale, 23-25 Dec 09:59). Booking period ended 25 Dec 09:59. Marked with 'ended 25 Dec'. Updated answer_first and check date to 25 Dec. Automated update by agent."
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "public": {
+    "ja": "終了したテーマを明記し、出典リンクを追加",
+    "en": "Marked ended themes and added source links"
+   },
+   "internal_note": {
+    "ja": "更新前：ふるさと納税・年末特集（10/21〜12/2）とブラックフライデー（11/27）が終了表示なし、本文は「早めに準備」のまま。更新後：表・図・本文に終了を明記。「2026年11月9日に確認」という古い記述を修正。出典リンクを追加（tr1, tr2, tr3, tr4, tr5）。",
+    "en": "Before: the Furusato/year-end feature (21 Oct-2 Dec) and Black Friday (27 Nov) were not marked ended and the text still said to prepare early. After: marked ended in the table, figure and text. Fixed the outdated 'checked on 9 November 2026' sentence. Added source links (tr1, tr2, tr3, tr4, tr5)."
    }
   }
  ],
