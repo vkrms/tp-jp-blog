@@ -13,8 +13,8 @@
   "en": "Using official statistics"
  },
  "answer_first": {
-  "ja": "旅行ブログで説得力のある記事を書くには、**公的統計を引用する**ことが有効です。日本には[日本政府観光局（JNTO）](https://www.jnto.go.jp/news/press/)、[e-Stat](https://www.e-stat.go.jp/)、[観光庁](https://www.mlit.go.jp/kankocho/)の3つの主要な情報源があり、それぞれ訪日・出国者数、宿泊統計、消費動向などのデータを公表しています。",
-  "en": "To write convincing travel blog articles, cite **official statistics**. Japan has three main sources: [JNTO](https://www.jnto.go.jp/news/press/), [e-Stat](https://www.e-stat.go.jp/) and the [Tourism Agency](https://www.mlit.go.jp/kankocho/), which publish inbound/outbound visitor numbers, accommodation statistics and consumption trends."
+  "ja": "旅行ブログで説得力のある記事を書くには、**公的統計を引用する**ことが有効です。日本には[日本政府観光局（JNTO）](https://www.jnto.go.jp/news/press/)、[e-Stat](https://www.e-stat.go.jp/stat-search)、[観光庁](https://www.mlit.go.jp/kankocho/siryou/toukei/)の3つの主要な情報源があり、それぞれ訪日・出国者数、宿泊統計、消費動向などのデータを公表しています。",
+  "en": "To write convincing travel blog articles, cite **official statistics**. Japan has three main sources: [JNTO](https://www.jnto.go.jp/news/press/), [e-Stat](https://www.e-stat.go.jp/stat-search) and the [Tourism Agency](https://www.mlit.go.jp/kankocho/siryou/toukei/), which publish inbound/outbound visitor numbers, accommodation statistics and consumption trends."
  },
  "sections": [
   {
@@ -36,8 +36,8 @@
        "Key point"
       ],
       [
-       "公的統計を引用するときは、**データの期間**（「2026年10月の数字」など）と**出典**を必ず記載します。日付だけでは不十分です。",
-       "When citing official statistics, always state **the data period** (\"October 2026 figures\") and the **source**. Dates alone are not enough."
+       "公的統計を引用するときは、**データの期間**（「2026年11月の数字」など）と**出典**を必ず記載します。日付だけでは不十分です。",
+       "When citing official statistics, always state **the data period** (\"November 2026 figures\") and the **source**. Dates alone are not enough."
       ]
      ]
     }
@@ -57,8 +57,8 @@
     },
     {
      "p": [
-      "2026年10月のデータ（[TravelVoice報道](https://www.travelvoice.jp/20261118-160890)による）では、日本人出国者数は**127万1800人**（前年同月比2.3%増）、訪日外客数は**391万2500人**（前年同月比0.4%増、単月過去最高）でした。",
-      "According to October 2026 data ([reported by TravelVoice](https://www.travelvoice.jp/20261118-160890)), Japanese outbound travellers numbered **1.27 million** (+2.3% year on year) and inbound visitors **3.91 million** (+0.4% year on year, highest single-month figure)."
+      "2026年11月の推計では、[日本人出国者数](https://www.travelvoice.jp/20261216-161044)は**129万5800人**（前年同月比2.6%減）、[訪日外客数](https://www.travelvoice.jp/20261216-161043)は**362万3300人**（同3.0%増、11月として過去最高）でした（TravelVoice報道）。",
+      "November 2026 estimates, as reported by TravelVoice, put [Japanese outbound travellers](https://www.travelvoice.jp/20261216-161044) at **1,295,800** (-2.6% year on year) and [inbound visitors](https://www.travelvoice.jp/20261216-161043) at **3,623,300** (+3.0%, a record for November)."
      ]
     },
     {
@@ -128,8 +128,8 @@
          "Main use"
         ],
         [
-         "「10月の訪日客数は過去最高」など",
-         "\"October inbound visitors hit a record\" and similar"
+         "「11月の訪日客数は11月として過去最高」など",
+         "\"Inbound visitors hit a record for November\" and similar"
         ]
        ]
       ]
@@ -145,14 +145,14 @@
    "b": [
     {
      "p": [
-      "[e-Stat](https://www.e-stat.go.jp/)は、日本政府の統計データを集めたポータルサイトです。旅行・観光関連のデータは「運輸・観光」のカテゴリにあり、観光庁や国土交通省の調査結果を検索できます。",
-      "[e-Stat](https://www.e-stat.go.jp/) is a portal that gathers Japanese government statistical data. Travel and tourism data is in the \"Transport and Tourism\" (運輸・観光) category, with surveys from the Tourism Agency and the Ministry of Land, Infrastructure, Transport and Tourism."
+      "[e-Stat](https://www.e-stat.go.jp/stat-search)は、日本政府の統計データを集めたポータルサイトです。旅行・観光関連のデータは「運輸・観光」のカテゴリにあり、観光庁や国土交通省の調査結果を検索できます。",
+      "[e-Stat](https://www.e-stat.go.jp/stat-search) is a portal that gathers Japanese government statistical data. Travel and tourism data is in the \"Transport and Tourism\" (運輸・観光) category, with surveys from the Tourism Agency and the Ministry of Land, Infrastructure, Transport and Tourism."
      ]
     },
     {
      "p": [
-      "e-Statのデータは、**約2か月の遅れ**があります。たとえば、10月のデータは12月に公表されることが一般的です。記事で使うときは「データの期間」を書き、「公表日」ではなく「対象期間」を明示します。",
-      "e-Stat data has a **delay of about two months**. For example, October data is typically published in December. When using it in articles, write the data period and specify the coverage period, not the publication date."
+      "統計の対象期間と公表日には**時間差**があり、長さは調査ごとに違います。たとえば[宿泊旅行統計調査の2026年9月分（第1次速報）](https://www.mlit.go.jp/kankocho/news02_00105.html)は、10月30日に公表されました。記事で使うときは「公表日」だけでなく「対象期間」を明示します。",
+      "There is a **time lag** between the period covered and publication, and it differs by survey. For example, the [first preliminary Accommodation Travel Survey figures for September 2026](https://www.mlit.go.jp/kankocho/news02_00105.html) were released on 30 October. In articles, state the period covered, not just the publication date."
      ]
     },
     {
@@ -200,8 +200,8 @@
          "Data lag"
         ],
         [
-         "約2か月",
-         "About two months"
+         "調査ごとに異なる",
+         "Varies by survey"
         ]
        ],
        [
@@ -227,8 +227,8 @@
    "b": [
     {
      "p": [
-      "[観光庁](https://www.mlit.go.jp/kankocho/)は、国土交通省の外局で、旅行・観光に特化した統計を公表しています。主に3つの調査があります。",
-      "The [Tourism Agency](https://www.mlit.go.jp/kankocho/) is an external bureau of the Ministry of Land, Infrastructure, Transport and Tourism that publishes travel and tourism statistics. There are three main surveys."
+      "[観光庁](https://www.mlit.go.jp/kankocho/siryou/toukei/)は、国土交通省の外局で、旅行・観光に特化した統計を公表しています。主に3つの調査があります。",
+      "The [Tourism Agency](https://www.mlit.go.jp/kankocho/siryou/toukei/) is an external bureau of the Ministry of Land, Infrastructure, Transport and Tourism that publishes travel and tourism statistics. There are three main surveys."
      ]
     },
     {
@@ -316,8 +316,8 @@
     {
      "steps": [
       [
-       "**データの期間を書く**：「2026年10月」「2026年1～10月累計」など、数字がどの期間を指すか明示する。",
-       "**State the data period**: \"October 2026\", \"January–October 2026 cumulative\" — make clear what period the figures cover."
+       "**データの期間を書く**：「2026年11月」「2026年1～11月累計」など、数字がどの期間を指すか明示する。",
+       "**State the data period**: \"November 2026\", \"January–November 2026 cumulative\" — make clear what period the figures cover."
       ],
       [
        "**出典を書く**：[日本政府観光局（JNTO）](https://www.jnto.go.jp/news/press/)のように、組織名とURLをリンクで示す。",
@@ -337,8 +337,8 @@
     },
     {
      "p": [
-      "良い例：「[日本政府観光局（JNTO）](https://www.jnto.go.jp/news/press/)によると、2026年10月の訪日外客数（速報値）は391万2500人で、単月として過去最高でした」→ 期間・出典・速報の3点が揃っている。",
-      "Good example: \"According to [JNTO](https://www.jnto.go.jp/news/press/), inbound visitors in October 2026 (provisional) numbered 3.91 million, the highest single-month figure\" → period, source and provisional status all stated."
+      "良い例：「[日本政府観光局（JNTO）](https://www.jnto.go.jp/news/press/)によると、2026年11月の訪日外客数（推計値）は362万3300人で、11月として過去最高でした」→ 期間・出典・速報の3点が揃っている。",
+      "Good example: \"According to [JNTO](https://www.jnto.go.jp/news/press/), inbound visitors in November 2026 (estimate) numbered 3,623,300, a record for November\" → period, source and provisional status all stated."
      ]
     }
    ]
@@ -382,8 +382,8 @@
          "[JNTO](https://www.jnto.go.jp/news/press/)"
         ],
         [
-         "「10月の韓国人観光客は103.5万人」",
-         "\"Korean visitors in October: 1.035 million\""
+         "「2026年11月の韓国からの訪日客は96万7700人」",
+         "\"Visitors from Korea in November 2026: 967,700\""
         ]
        ],
        [
@@ -392,8 +392,8 @@
          "Domestic travel expenditure"
         ],
         [
-         "[観光庁](https://www.mlit.go.jp/kankocho/)（消費動向調査）",
-         "[Tourism Agency](https://www.mlit.go.jp/kankocho/) consumption survey"
+         "[観光庁](https://www.mlit.go.jp/kankocho/siryou/toukei/)（消費動向調査）",
+         "[Tourism Agency](https://www.mlit.go.jp/kankocho/siryou/toukei/) consumption survey"
         ],
         [
          "「2026年Q3の国内旅行消費額」",
@@ -406,8 +406,8 @@
          "Accommodation by region"
         ],
         [
-         "[e-Stat](https://www.e-stat.go.jp/)（宿泊統計）",
-         "[e-Stat](https://www.e-stat.go.jp/) accommodation statistics"
+         "[e-Stat](https://www.e-stat.go.jp/stat-search)（宿泊統計）",
+         "[e-Stat](https://www.e-stat.go.jp/stat-search) accommodation statistics"
         ],
         [
          "「沖縄県の延べ宿泊者数」",
@@ -420,8 +420,8 @@
          "Travel agency trends"
         ],
         [
-         "[観光庁](https://www.mlit.go.jp/kankocho/)（旅行業者速報）",
-         "[Tourism Agency](https://www.mlit.go.jp/kankocho/) travel agency reports"
+         "[観光庁](https://www.mlit.go.jp/kankocho/siryou/toukei/)（旅行業者速報）",
+         "[Tourism Agency](https://www.mlit.go.jp/kankocho/siryou/toukei/) travel agency reports"
         ],
         [
          "「大手旅行会社の取扱額」",
@@ -447,8 +447,8 @@
     },
     {
      "p": [
-      "例：「[日本政府観光局（JNTO）](https://www.jnto.go.jp/news/press/)によると、2026年10月の訪日外客数は391万2500人でした（[TravelVoice](https://www.travelvoice.jp/20261118-160889)）」",
-      "Example: \"According to [JNTO](https://www.jnto.go.jp/news/press/), inbound visitors in October 2026 numbered 3.91 million ([TravelVoice](https://www.travelvoice.jp/20261118-160889))\""
+      "例：「[日本政府観光局（JNTO）](https://www.jnto.go.jp/news/press/)によると、2026年11月の訪日外客数（推計値）は362万3300人でした（[TravelVoice](https://www.travelvoice.jp/20261216-161043)）」",
+      "Example: \"According to [JNTO](https://www.jnto.go.jp/news/press/), inbound visitors in November 2026 (estimate) numbered 3,623,300 ([TravelVoice](https://www.travelvoice.jp/20261216-161043))\""
      ]
     },
     {
@@ -510,8 +510,8 @@
  ],
  "matome": [
   [
-   "日本の旅行統計は、[JNTO](https://www.jnto.go.jp/news/press/)、[e-Stat](https://www.e-stat.go.jp/)、[観光庁](https://www.mlit.go.jp/kankocho/)の3つが中心。",
-   "Japan's travel statistics are centred on [JNTO](https://www.jnto.go.jp/news/press/), [e-Stat](https://www.e-stat.go.jp/) and the [Tourism Agency](https://www.mlit.go.jp/kankocho/)."
+   "日本の旅行統計は、[JNTO](https://www.jnto.go.jp/news/press/)、[e-Stat](https://www.e-stat.go.jp/stat-search)、[観光庁](https://www.mlit.go.jp/kankocho/siryou/toukei/)の3つが中心。",
+   "Japan's travel statistics are centred on [JNTO](https://www.jnto.go.jp/news/press/), [e-Stat](https://www.e-stat.go.jp/stat-search) and the [Tourism Agency](https://www.mlit.go.jp/kankocho/siryou/toukei/)."
   ],
   [
    "引用するときは、データの期間・出典・速報か確報かの3点を必ず書く。",
@@ -526,8 +526,8 @@
   "jnto",
   "estat",
   "mlit",
-  "tvin_oct",
-  "tvout_oct"
+  "tvin_nov",
+  "tvout_nov"
  ],
  "related": [
   "what-is-affiliate",
@@ -535,7 +535,7 @@
   "market-size",
   "inbound-market-strategy"
  ],
- "updated_at": "2026-12-10",
+ "updated_at": "2026-12-27",
  "update_log": [
   {
    "date": "2026-12-10",
@@ -546,6 +546,17 @@
    "internal_note": {
     "ja": "初版を作成。JNTO・e-Stat・観光庁の3つの情報源を整理。JNTOの2026年10月データ（tvin_oct/tvout_oct経由）を引用例として使用。速報/確報の区別、公表の遅れ、出典表記のルールを記載。",
     "en": "First version. Organised three sources: JNTO, e-Stat and Tourism Agency. Used October 2026 JNTO data (via tvin_oct/tvout_oct) as citation examples. Explained provisional/confirmed distinction, publication lag and citation rules."
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "public": {
+    "ja": "2026年11月の訪日・出国者数に更新し、出典リンクを修正",
+    "en": "Updated to November 2026 figures and fixed source links"
+   },
+   "internal_note": {
+    "ja": "更新前：2026年10月の出国127万1800人・訪日391万2500人。e-Statは約2か月遅れと記載。観光庁・e-Statはトップページにリンク。更新後：11月の出国129万5800人（-2.6%）・訪日362万3300人（+3.0%）。公表までの期間は調査ごとに異なると修正（例：宿泊旅行統計9月分は10月30日公表）。観光庁の統計ページとe-Statの統計検索ページにリンク。",
+    "en": "Before: Oct 2026 outbound 1,271,800 and inbound 3,912,500; said e-Stat lags about two months; linked agency home pages. After: Nov outbound 1,295,800 (-2.6%) and inbound 3,623,300 (+3.0%); the lag now described as varying by survey (e.g. September accommodation figures released 30 October); links point to the Tourism Agency statistics page and e-Stat search."
    }
   }
  ],

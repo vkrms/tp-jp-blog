@@ -74,8 +74,8 @@
        "Accurate data (Accuracy)"
       ],
       [
-       "訪日客数や旅行需要の数字は、必ず[公的機関の一次情報](https://www.travelvoice.jp/)を引用します。「誰が・いつ・何を測ったか」を明記し、推測と事実を区別します。旅行ブログでデータを正しく引用する方法は、[旅行ブログで使える公的統計](/articles/travel-blog-data-sources/)で詳しく解説しています。",
-       "For visitor numbers and travel demand, always cite [primary sources from official bodies](https://www.travelvoice.jp/). State who measured what and when, and distinguish inference from fact. See [Public stats for travel blogs](/articles/travel-blog-data-sources/) for how to cite data correctly."
+       "訪日客数や旅行需要の数字は、必ず[日本政府観光局（JNTO）の報道発表](https://www.jnto.go.jp/news/press/)などの公的機関の一次情報を引用します。「誰が・いつ・何を測ったか」を明記し、推測と事実を区別します。旅行ブログでデータを正しく引用する方法は、[旅行ブログで使える公的統計](/articles/travel-blog-data-sources/)で詳しく解説しています。",
+       "For visitor numbers and travel demand, always cite primary sources from official bodies, such as [JNTO press releases](https://www.jnto.go.jp/news/press/).State who measured what and when, and distinguish inference from fact. See [Public stats for travel blogs](/articles/travel-blog-data-sources/) for how to cite data correctly."
       ]
      ]
     },
@@ -93,8 +93,8 @@
     },
     {
      "p": [
-      "[日本アフィリエイト協議会の2025年調査](https://www.japan-affiliate.org/news/survey2025/)によると、月3万円以上稼ぐブロガーは全体の12.4%です。上位のブロガーは、単に記事数を増やすのではなく、**読者が他で得られない独自の情報**を提供しています。",
-      "According to the [Japan Affiliate Council 2025 survey](https://www.japan-affiliate.org/news/survey2025/), 12.4% of bloggers earn ¥30,000 or more per month. Top bloggers don't just increase article count—they provide **unique information readers can't find elsewhere**."
+      "[日本アフィリエイト協議会の2025年調査](https://www.japan-affiliate.org/news/survey2025/)によると、アフィリエイトサイト運営者のうち月3万円以上を得ている人は12.4%です。調査には、時間と労力をかけて運営している人ほど収入が高い傾向にある、という指摘もあります。記事の独自性と収入の関係を測った結果ではありませんが、旅行ブログでは**読者が他で得られない独自の情報**を目指しましょう。",
+      "According to the [Japan Affiliate Council 2025 survey](https://www.japan-affiliate.org/news/survey2025/) of affiliate site operators, 12.4% earn ¥30,000 or more a month. It also notes that operators who invest time and effort tend to earn more. It did not measure how originality affects income, but in a travel blog aim for **unique information readers can't find elsewhere**."
      ]
     }
    ]
@@ -207,8 +207,8 @@
     "If I appear in AI Overviews, will income increase?"
    ],
    [
-    "直接的には「クリック数が増える」ことが確認されています。2026年11月の実験では、AI Overviewsからのクリック率は通常の検索結果の2倍以上でした。クリック数が増えれば、成約の機会も増えます。ただし、収入は記事の質と[商品選び](/articles/product-selection/)にも左右されます。",
-    "Directly, an 'increase in clicks' is confirmed. In a November 2026 experiment, AI Overview CTR was more than double regular results. More clicks mean more conversion opportunities. However, income also depends on article quality and [product selection](/articles/product-selection/)."
+    "収入が増えるとは言えません。[1つのサイトで行われた28日間の実験](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/)では、AI OverviewsとAIモードのクリック率は、サイト全体の検索クリック率の2倍以上と推定されました。収入は測られておらず、他のサイトでも同じとは限りません。自分のデータと[商品選び](/articles/product-selection/)の両方を確かめましょう。",
+    "You cannot say income will increase. In [a 28-day experiment on a single site](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/), the click-through rate of AI Overviews and AI Mode was estimated at more than double the site-wide search rate. Income was not measured, and other sites may differ. Check both your own data and your [product selection](/articles/product-selection/)."
    ]
   ],
   [
@@ -227,8 +227,8 @@
     "What's the single most important SEO tactic for travel blogs?"
    ],
    [
-    "**実体験を記録すること**です。同じ目的地でも、あなたが実際に見た景色、感じた気温、現地で得た情報は、他の誰とも違います。その独自性が、GoogleとAIに評価される最大の要素です。",
-    "**Recording first-hand experience**. Even for the same destination, what you saw, the temperature you felt, information you got on-site—these are unique to you. That originality is the biggest factor Google and AI evaluate."
+    "**実体験を記録すること**です。同じ目的地でも、あなたが実際に見た景色、感じた気温、現地で得た情報は、他の誰とも違います。この記事では、その独自性を最も大切にしたい点と考えます。",
+    "**Recording first-hand experience**. Even for the same destination, what you saw, the temperature you felt, information you got on-site—these are unique to you. This article treats that originality as the point to value most."
    ]
   ],
   [
@@ -247,8 +247,8 @@
     "Can a new blog rank high?"
    ],
    [
-    "可能ですが、時間がかかります。Googleは新しいサイトを**3～6ヶ月かけて評価**します。最初の数ヶ月は検索流入が少なくても正常です。焦らず、質の高い記事を積み上げることが重要です。[ブログの月間PV目安](/articles/blog-pv-guide/)で段階別の成長パターンを解説しています。",
-    "Possible, but it takes time. Google **evaluates new sites over 3–6 months**. Low search traffic in the first few months is normal. Don't rush—build up quality articles. See [Blog monthly PV guide](/articles/blog-pv-guide/) for stage-by-stage growth patterns."
+    "可能性はありますが、時間がかかることがあります。[Google検索セントラルのSEOスターターガイド](https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=ja)は、変更の効果が出るまで数時間の場合もあれば、数か月かかる場合もあると説明しています。焦らず、質の高い記事を積み上げましょう。PVの見方は[ブログの月間PV目安](/articles/blog-pv-guide/)で解説しています。",
+    "It can, but it may take time. [Google Search Central's SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=en) says some changes take effect in a few hours and others can take several months. Don't rush; build up quality articles. See the [blog monthly PV guide](/articles/blog-pv-guide/) for how to read PV."
    ]
   ]
  ],
@@ -258,8 +258,8 @@
    "2026 SEO hinges on adapting to AI Overviews and human quality checks"
   ],
   [
-   "旅行ブログでは、実体験・正確なデータ・信頼性の3要素が検索順位を左右する",
-   "For travel blogs, three factors drive rankings: first-hand experience, accurate data, trustworthiness"
+   "旅行ブログでは、実体験・正確なデータ・信頼性の3点を大切にする",
+   "For travel blogs, value three things: first-hand experience, accurate data and trustworthiness"
   ],
   [
    "短期的な裏技ではなく、長く続く基盤作りが最も効果的なSEO戦略",
@@ -270,7 +270,9 @@
   "suzmu",
   "suzhr",
   "suzctr",
-  "jao25"
+  "jao25",
+  "jnto",
+  "gsstarter"
  ],
  "related": [
   "start-guide",
@@ -282,7 +284,7 @@
   "ai-overviews-traffic-strategy",
   "google-qrg-outdated-content"
  ],
- "updated_at": "2026-12-14",
+ "updated_at": "2026-12-27",
  "update_log": [
   {
    "date": "2026-12-14",
@@ -292,6 +294,17 @@
    },
    "internal_note": {
     "en": "Sources confirmed: Kenichi Suzuki blog (suzmu 2026-11-04, suzhr 2026-10-05, suzctr 2026-11-06) for Google algorithm changes, AI content requirements, CTR data. JAO 2025 survey (jao25) for blogger income distribution. All numbers cited with dates and source URLs. CTR figures (0.9% AI vs 0.4% regular, +2.3% halo effect) from Cyrus Shepard's 28-day experiment as reported by Suzuki. John Mueller's interview quotes and Google's October 2026 guidance updates confirmed from primary coverage. No unverified claims about SEO techniques or ranking factors beyond what sources state."
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "public": {
+    "ja": "出典リンクと、出典より広い記述を修正",
+    "en": "Fixed a source link and statements broader than the sources"
+   },
+   "internal_note": {
+    "ja": "更新前：「公的機関の一次情報」がTravelVoiceのトップページにリンク。JAO調査の近くで上位ブロガーの行動を断定。AI Overviewsで「クリック数が増えることが確認」、Googleは新サイトを3〜6ヶ月かけて評価、と記載。更新後：JNTO報道発表にリンク。調査にある時間・労力の傾向のみに修正。1サイトの推定と明記。反映期間はGoogle SEOスターターガイドに差し替え。順位を左右する要素という断定を弱めた。",
+    "en": "Before: the 'official bodies' link pointed to the TravelVoice home page; a claim about top bloggers sat next to the JAO figure; said more clicks from AI Overviews were confirmed and Google evaluates new sites over 3–6 months. After: links to JNTO press releases; only the JAO time/effort tendency; labelled as a one-site estimate; timing cites Google's SEO Starter Guide; softened ranking-factor claims."
    }
   }
  ],
