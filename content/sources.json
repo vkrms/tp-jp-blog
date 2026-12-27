@@ -861,6 +861,16 @@
    "type": "platform"
   },
   {
+   "id": "gsstarter",
+   "name": {
+    "ja": "Google検索セントラル「SEOスターターガイド」",
+    "en": "Google Search Central: SEO Starter Guide"
+   },
+   "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=ja",
+   "published": null,
+   "type": "platform"
+  },
+  {
    "id": "gscore",
    "name": {
     "ja": "Google検索セントラル「コアアップデートとウェブサイト」",
