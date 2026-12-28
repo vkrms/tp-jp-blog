@@ -5,40 +5,40 @@
  "read_minutes": 7,
  "keyword": "AI Overviews CTR 減少 ブログ対策",
  "title": {
-  "ja": "AI Overviews対策：クリック減の理由と5つの施策",
-  "en": "AI Overviews: Why Clicks Drop & 5 Tactics"
+  "ja": "AI Overviews対策：クリック減の確認と5つの施策",
+  "en": "AI Overviews: Check Click Drops & 5 Tactics"
  },
  "eyebrow": {
   "ja": "AI Overviews対策",
   "en": "AI Overviews strategy"
  },
  "answer_first": {
-  "ja": "Google検索での順位は変わらないのにブログのアクセス数が減少している場合、AI Overviews（AI要約）が原因かもしれません。[Cyrus Shepardの28日間実験](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/)では、AI検索のCTRは約0.9%と通常検索の約0.4%の2倍以上でした。つまり、AI Overviewsが検索結果の上部に表示されると、読者はそこで答えを得てしまい、ブログへのクリックが減少します。ただし、AI Overviewsに引用されると通常の検索結果へのCTRも約2.3%向上する「ハロー効果」があります。対策として、[Googleが提示する5つの施策](https://www.suzukikenichi.com/blog/5-ways-to-boost-visibility-in-ai-overviews-and-ai-mode-explained-by-google/)（独自の専門コンテンツ、マルチモーダル対応、ソーシャルメディア活動、フォーラム参加、Favorites機能活用）を旅行ブログ向けに実装することで、AI検索での露出を高め、長期的なトラフィック損失を防げます。",
-  "en": "If your blog's traffic is declining despite stable Google rankings, AI Overviews may be the cause. Cyrus Shepard's 28-day experiment showed AI search CTR at ~0.9% vs ~0.4% for regular search—more than double. When AI Overviews appear at the top, readers get answers there and skip clicking through. However, being cited creates a 'halo effect' that boosts regular result CTR by ~2.3%. Google's 5 strategies (unique expert content, multimodal optimization, social media presence, forum participation, Favorites feature) can be adapted for travel blogs to increase AI search visibility and prevent long-term traffic loss."
+  "ja": "順位が同じなのにブログのクリックが減ったら、AI Overviews（AI要約）が原因の**可能性**があります。ただし季節などの影響もあるため、Search Consoleで期間を比べて確かめます。対策は、Googleが解説する5つの施策（独自のコンテンツ、画像・動画、SNS、誠実な交流、お気に入り登録）を旅行ブログに合わせて試すことです。効果は保証されません。",
+  "en": "If clicks fall while rankings stay the same, AI Overviews are a **possible** cause. Seasonality and other factors matter too, so compare periods in Search Console. To respond, try the five tactics Google describes (original content, images and video, social media, genuine participation, Favorites) on your travel blog. Results are not guaranteed."
  },
  "sections": [
   {
    "h": [
-    "AI OverviewsとAI Modeがブログトラフィックを奪う仕組み",
-    "How AI Overviews and AI Mode Redirect Blog Traffic"
+    "AI OverviewsとAI Modeで、クリックはどうなる？",
+    "What happens to clicks with AI Overviews and AI Mode?"
    ],
    "b": [
     {
      "p": [
-      "AI Overviews（AI要約）は、Google検索結果の最上部に表示されるAI生成の要約です。読者が検索したキーワードに対して、複数のウェブページから情報を集約し、簡潔な回答を提示します。検索順位（ランキング）自体は変わりませんが、AI Overviewsが表示されると、読者の視線はそこで止まり、あなたのブログへのクリックが減少します。",
-      "AI Overviews are AI-generated summaries displayed at the top of Google search results. They aggregate information from multiple web pages and present concise answers to the user's query. While your ranking position remains unchanged, the presence of AI Overviews captures readers' attention, reducing clicks to your blog."
+      "AI Overviews（AI要約）は、Google検索結果の最上部に表示されるAI生成の要約です。読者が検索したキーワードに対して、複数のウェブページから情報を集約し、簡潔な回答を提示します。読者がそこで答えを得て、ブログをクリックしないことも考えられます。",
+      "AI Overviews are AI-generated summaries displayed at the top of Google search results. They aggregate information from multiple web pages and present concise answers to the user's query. Readers may get their answer there and not click through to your blog."
      ]
     },
     {
      "p": [
-      "[SEO専門家Cyrus Shepardの28日間実験](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/)（2026年11月6日公開）では、AI検索のクリック率（CTR）は約0.9%（0.7%〜1.1%）でした。これは、サイト全体の通常検索CTR約0.4%の2倍以上です。実験の結果、AI検索からの直接クリックは全検索クリックの約21%、AI Overviewsに引用されたことによる通常検索結果へのCTR向上（ハロー効果、約2.3%）を含めると約23%、つまり全トラフィックの約4分の1がAI検索に関連していました。",
-      "Cyrus Shepard's 28-day experiment (published November 6, 2026) showed AI search CTR at approximately 0.9% (0.7%–1.1%), more than double the site-wide regular search CTR of ~0.4%. Direct AI clicks represented about 21% of total search clicks, and including the halo effect (regular result CTR boost of ~2.3% from AI citations), approximately 23%—roughly one-quarter of all traffic—was AI-search-related."
+      "[SEO専門家Cyrus Shepardの28日間実験](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/)（2026年11月6日公開）では、AI検索のクリック率（CTR）は約0.9%（0.7%〜1.1%）でした。これは、サイト全体の通常検索CTR約0.4%の2倍以上です。実験の結果、AI検索からの直接クリックは全検索クリックの約21%、通常検索結果のCTR向上分（ハロー効果、約2.3%）を含めると約23%と推定されました。これは1つのサイトの結果で、AI Overviewsによってクリックが減るかどうかは測っていません。",
+      "Cyrus Shepard's 28-day experiment (published November 6, 2026) put AI search CTR at about 0.9% (0.7%–1.1%), more than double the site-wide search CTR of ~0.4%. Direct AI clicks were about 21% of search clicks, or about 23% including the lift in regular results (the halo effect, ~2.3%). This is a single site, and the experiment did not measure whether AI Overviews reduce clicks."
      ]
     },
     {
      "p": [
-      "重要な点は、**検索順位が下がっていないのにアクセス数だけが減少している**という現象が起きることです。Google Search Consoleで順位を確認すると変わっていないのに、実際のクリック数は減少している場合、AI Overviewsがその原因である可能性が高いです。",
-      "The key point: rankings remain stable while traffic drops. If Search Console shows unchanged positions but click counts are declining, AI Overviews are likely the cause."
+      "Search Consoleで順位が変わらないのにクリックが減っている場合、AI Overviewsは原因の候補の一つです。原因を決める前に、[Googleの案内](https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops?hl=ja)に沿って、前年の同じ時期との比較やGoogleトレンドで季節の影響も確認しましょう。",
+      "If Search Console shows unchanged positions but fewer clicks, AI Overviews are one candidate cause. Before concluding, follow [Google's guidance](https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops?hl=en) and check seasonality by comparing with the same period last year and using Google Trends."
      ]
     }
    ]
@@ -51,8 +51,8 @@
    "b": [
     {
      "p": [
-      "2026年12月、GoogleはSearch ConsoleとGoogle Analyticsに[AI検索のクリック数を確認できる新機能](https://www.suzukikenichi.com/blog/ai-search-clicks-are-finally-visible-4-major-search-console-updates/)を追加しました。これにより、自分のブログがAI Overviewsからどれだけクリックを受けているか、またどれだけ失っているかを数字で把握できるようになりました。",
-      "In December 2026, Google added new features to Search Console and Google Analytics allowing you to see AI search clicks, making it possible to quantify how much traffic your blog receives—or loses—from AI Overviews."
+      "2026年12月、GoogleはSearch ConsoleとGoogle Analyticsに[AI検索のクリック数を確認できる新機能](https://www.suzukikenichi.com/blog/ai-search-clicks-are-finally-visible-4-major-search-console-updates/)を追加しました。これにより、AI機能からどれだけクリックを受けているかを確認できるようになります。失ったクリックの数は、この機能では分かりません。",
+      "In December 2026, Google added new features to Search Console and Google Analytics for seeing AI search clicks, so you can check how many clicks come from AI features. They do not show how many clicks you lost."
      ]
     },
     {
@@ -63,8 +63,8 @@
     },
     {
      "p": [
-      "**Google Analyticsの新機能（2026年12月16日公開）：** Generative AIレポートが追加され、AI OverviewsとAI Modeでの表示回数・クリック数・CTRを確認できます。2026年5月18日からのデータが閲覧可能で、ページ・国・デバイス軸で分析できます。ただし、検索クエリは表示されず、AI検索データはセッション・コンバージョンと直接結合できないという制約があります。Search Console連携が必須です。",
-      "Google Analytics update (Dec 16, 2026): Generative AI report added, showing impressions, clicks, and CTR for AI Overviews and AI Mode. Data available from May 18, 2026, with page/country/device breakdowns. Query strings not shown; AI data can't link directly to sessions/conversions. Requires Search Console integration."
+      "**Google Analyticsの新機能（2026年12月10日発表）：** [Generative AIレポート](https://www.suzukikenichi.com/blog/google-analytics-now-shows-impressions-and-clicks-for-ai-overviews-and-ai-mode/)が追加され、AI OverviewsとAI Modeでの表示回数・クリック数・CTRを確認できます。2026年5月18日からのデータが閲覧可能で、ページ・国・デバイス軸で分析できます。ただし、検索クエリは表示されず、AI検索データはセッション・コンバージョンと直接結合できないという制約があります。Search Console連携が必須です。",
+      "Google Analytics update (announced Dec 10, 2026): [Generative AI report](https://www.suzukikenichi.com/blog/google-analytics-now-shows-impressions-and-clicks-for-ai-overviews-and-ai-mode/) added, showing impressions, clicks, and CTR for AI Overviews and AI Mode. Data available from May 18, 2026, with page/country/device breakdowns. Query strings not shown; AI data can't link directly to sessions/conversions. Requires Search Console integration."
      ]
     },
     {
@@ -95,8 +95,8 @@
     },
     {
      "p": [
-      "AI Overviewsは複数のサイトから情報を集約するため、**どこにでもある一般的な情報だけでは引用されません**。旅行ブログでは、あなた自身が実際に訪れた場所の独自の体験や、他のブログでは見つからない具体的な情報（例：観光地の最新の営業時間、実際にかかった費用の詳細、季節ごとの混雑状況）を記載することが重要です。たとえば「ランニングシューズの選び方」という汎用的な記事よりも「異なる路面でのランニングシューズの性能を独自にテストした結果」の方が引用されやすい、とGoogleは説明しています。",
-      "AI Overviews aggregate information from multiple sites, so generic content won't be cited. Travel blogs should feature your own firsthand experiences and specific details not found elsewhere: current operating hours, actual costs, seasonal crowd patterns. Google notes that 'independent test results of running shoe performance on different surfaces' outperforms generic 'how to choose' articles."
+      "AI Overviewsは複数のサイトから情報を集約するため、**どこにでもある一般的な情報だけでは、選ばれにくいと考えられます**。旅行ブログでは、あなた自身が実際に訪れた場所の独自の体験や、他のブログでは見つからない具体的な情報（例：観光地の最新の営業時間、実際にかかった費用の詳細、季節ごとの混雑状況）を記載することが重要です。たとえば「ランニングシューズの選び方」という汎用的な記事よりも「異なる路面でのランニングシューズの性能を独自にテストした結果」の方が引用されやすい、とGoogleは説明しています。",
+      "AI Overviews aggregate information from multiple sites, so generic content is likely to be chosen less often. Travel blogs should feature your own firsthand experiences and specific details not found elsewhere: current operating hours, actual costs, seasonal crowd patterns. Google notes that 'independent test results of running shoe performance on different surfaces' outperforms generic 'how to choose' articles."
      ]
     },
     {
@@ -107,8 +107,8 @@
     },
     {
      "p": [
-      "世界のAI Mode検索の5回に1回は音声・画像・ドキュメントを使用しています。旅行ブログでは、観光地の写真や動画を高品質で掲載し、画像のalt属性（代替テキスト）に具体的な説明を記載することで、Google LensなどのAI検索で引用される可能性が高まります。[画像SEOについては当サイトの別記事](travel-blog-photography)でも解説していますが、AI時代でも人間が書いたalt属性は依然として重要です。",
-      "One in five AI Mode searches globally uses voice, images, or documents. Travel blogs should feature high-quality photos and videos with descriptive alt attributes. Even in the AI era, well-written alt text remains crucial for appearing in Google Lens and similar searches."
+      "Googleによると、世界のAI Modeの検索の5回に1回は、音声や画像、ドキュメントが使われています。旅行ブログでは、観光地の写真や動画を高品質で掲載し、画像のalt属性（代替テキスト）も具体的に書いておきましょう。詳しくは[画像SEOについての当サイトの記事](travel-blog-photography)で解説しています。",
+      "According to Google, one in five AI Mode searches globally uses voice, images or documents. Travel blogs should feature high-quality photos and videos and write specific alt text. See our article on image SEO for details."
      ]
     },
     {
@@ -119,7 +119,7 @@
     },
     {
      "p": [
-      "AI Overviewsは、TikTok、Instagram、X（旧Twitter）、YouTubeなどのプラットフォームでの会話からも情報を引用します。ブログだけでなく、SNSでも体験に基づいた情報を積極的に共有することで、AI検索での露出を高められます。旅行ブログの場合、InstagramやTikTokで観光地の短い動画や写真を投稿し、詳細はブログ記事で読めるように誘導する戦略が有効です。",
+      "AI Overviewsは、TikTok、Instagram、X（旧Twitter）、YouTubeなどのプラットフォームでの会話からも情報を引用します。ブログだけでなく、SNSでも体験に基づいた情報を共有すると、AIの回答に表示される機会が増える可能性があります。旅行ブログの場合、InstagramやTikTokで観光地の短い動画や写真を投稿し、詳細はブログ記事で読めるように誘導する戦略が有効です。",
       "AI answers draw from conversations on TikTok, Instagram, X, YouTube, and other platforms. Beyond your blog, actively share experience-based travel content on social media. For travel blogs, posting short videos or photos on Instagram/TikTok and directing followers to detailed blog posts creates an effective funnel."
      ]
     },
@@ -143,34 +143,28 @@
     },
     {
      "p": [
-      "GoogleのFavorites機能（2026年12月15日発表で、優先ソースとフォローを統合）を活用すると、あなたのサイトをお気に入り登録したユーザーには、AI生成の回答にあなたのサイトが補足情報として表示された際にハイライトされます。優先ソースの利用は年間で7倍増加し、クリック率は2倍になっています。旅行ブログでは、記事の冒頭や末尾に「当サイトをお気に入り登録して最新の旅行情報を受け取る」というCTA（行動喚起）を追加することで、長期的な読者を育成できます。",
-      "Google's Favorites feature (announced December 15, 2026, merging Preferred Sources and Following) highlights your site for users who've favorited it when it appears as supporting information in AI responses. Preferred source usage increased 7x annually, with 2x higher CTR. Travel blogs can add CTAs like 'Favorite this site for the latest travel updates' to cultivate loyal audiences."
+      "GoogleのFavorites機能（2026年12月15日発表で、優先ソースとフォローを統合）を活用すると、あなたのサイトをお気に入り登録したユーザーには、AI生成の回答にあなたのサイトが補足情報として表示された際にハイライトされます。Googleは、優先ソースの利用が今年7倍以上に増え、[優先ソースに登録されたサイトはクリックされる可能性が2倍](https://www.suzukikenichi.com/blog/google-merges-preferred-sources-and-following-into-favorites/)になると説明しています。旅行ブログでは、記事の冒頭や末尾に「当サイトをお気に入り登録して最新の旅行情報を受け取る」というCTA（行動喚起）を追加すると、読者との関係づくりに使えます。",
+      "Google's Favorites feature (announced December 15, 2026, merging Preferred Sources and Following) highlights your site for users who've favorited it when it appears as supporting information in AI responses. Google says preferred source use grew more than sevenfold this year and that [people are twice as likely to click a preferred source](https://www.suzukikenichi.com/blog/google-merges-preferred-sources-and-following-into-favorites/). Travel blogs can add CTAs like 'Favorite this site for the latest travel updates' to build a relationship with readers."
      ]
     }
    ]
   },
   {
    "h": [
-    "ハロー効果を活用した長期戦略：AI Overviewsを味方につける",
-    "Leveraging the Halo Effect: Turning AI Overviews into an Ally"
+    "実験で見えた「ハロー効果」の読み方",
+    "How to read the halo effect seen in the experiment"
    ],
    "b": [
     {
      "p": [
-      "Cyrus Shepardの実験で注目すべきは、AI Overviewsに引用されると、通常の検索結果へのCTRも約2.3%向上する「ハロー効果」が確認されたことです。つまり、AI Overviewsは短期的にはクリックを奪うかもしれませんが、長期的にはあなたのブログの信頼性を高め、通常検索からのクリックも増やす可能性があります。",
-      "Shepard's experiment revealed a 'halo effect': being cited in AI Overviews boosts regular result CTR by ~2.3%. While AI may divert clicks short-term, it can enhance your blog's credibility and increase regular search clicks long-term."
+      "Cyrus Shepardの実験では、サイトがAI Overviewsに表示されているとき、通常の検索結果のCTRも約2.3%改善していました。同氏は、何度も表示されて信頼が高まるためではないかと見ていますが、理由ははっきりしていません。1サイトの観察で、長期的な効果は測られていません。",
+      "In Shepard's experiment, regular result CTR was also about 2.3% better while the site appeared in AI Overviews. He suspects repeated exposure builds trust, but the reason is unclear. It is an observation on one site, and long-term effects were not measured."
      ]
     },
     {
      "p": [
-      "旅行ブログの戦略としては、**AI Overviewsに引用されることを目標にしつつ、通常検索でもクリックされやすい記事を作る**ことが重要です。具体的には、AI Overviewsで簡潔な答えを提供しつつ、記事内では「さらに詳しい情報」「実際の体験談」「具体的な予約方法」など、AI Overviewsでは提供できない付加価値を明示することで、読者をブログに誘導できます。",
-      "Travel blog strategy: aim for AI citations while creating content that also attracts regular search clicks. Provide concise answers for AI Overviews, but highlight additional value in your article—detailed information, firsthand stories, specific booking steps—that AI summaries can't deliver, drawing readers to your blog."
-     ]
-    },
-    {
-     "p": [
-      "[日本アフィリエイト協議会（JAO）の2025年調査](https://www.japan-affiliate.org/news/survey2025/)によると、月3万円以上稼ぐアフィリエイターは全体の12.4%です。AI検索の影響を受けてトラフィックが減少する中でも、上記の5つの施策を実装し、AI検索での露出を維持・向上させることで、この上位12.4%に入る可能性を高められます。",
-      "According to JAO's 2025 survey, only 12.4% of affiliates earn ¥30,000+ monthly. Amid declining traffic from AI search, implementing these 5 strategies to maintain and boost AI visibility can help you reach this top 12.4%."
+      "旅行ブログの戦略としては、**AI Overviewsに引用されることを目標にしつつ、通常検索でもクリックされやすい記事を作る**ことが重要です。具体的には、AI Overviewsで簡潔な答えを提供しつつ、記事内では「さらに詳しい情報」「実際の体験談」「具体的な予約方法」など、AI Overviewsでは提供できない付加価値を明示すると、読者がブログを訪れる理由になる可能性があります。",
+      "Travel blog strategy: aim for AI citations while creating content that also attracts regular search clicks. Provide concise answers for AI Overviews, but highlight additional value in your article—detailed information, firsthand stories, specific booking steps—that AI summaries can't deliver, which may give readers a reason to visit your blog."
      ]
     }
    ]
@@ -183,8 +177,8 @@
     "What's the difference between AI Overviews and AI Mode?"
    ],
    [
-    "AI Overviewsは通常のGoogle検索結果の最上部に表示されるAI要約で、すべてのユーザーに自動的に表示されます。AI Modeは、ユーザーが意図的に選択するモードで、より対話的なAI検索体験を提供します。Cyrus Shepardの実験では、AI ModeのCTRは約0.9%でしたが、どちらも通常検索よりCTRが高い傾向があります。",
-    "AI Overviews appear automatically at the top of regular Google search results for all users. AI Mode is an opt-in experience offering more interactive AI search. Shepard's experiment showed AI Mode CTR at ~0.9%, and both tend to have higher CTR than regular search."
+    "AI Overviewsは通常のGoogle検索結果の上部に表示されるAI要約です。AI Modeは、ユーザーが選んで使う、対話形式のAI検索です。Cyrus Shepardの実験のCTR約0.9%は、2つを合わせたAI機能の推定値で、1つのサイトの結果です。",
+    "AI Overviews are AI summaries shown at the top of regular Google search results. AI Mode is a conversational AI search that users choose to use. The ~0.9% CTR in Shepard's experiment is an estimate for the two combined, from a single site."
    ]
   ],
   [
@@ -203,8 +197,8 @@
     "Does being cited in AI Overviews reduce affiliate income?"
    ],
    [
-    "短期的には、AI Overviewsで答えを得た読者がブログをクリックしないため、アフィリエイトリンクへの到達者が減る可能性があります。しかし、ハロー効果により通常検索からのCTRが約2.3%向上し、長期的には信頼性が高まるため、必ずしも収入減にはなりません。重要なのは、AI Overviewsでは提供できない「予約方法」や「詳細な比較」などの付加価値をブログ記事に持たせ、クリックを促すことです。",
-    "Short-term: fewer readers click through if they get answers from AI, potentially reducing affiliate link reach. However, the halo effect (+2.3% regular CTR) and enhanced credibility can offset this long-term. Key: add value your blog offers that AI doesn't—booking steps, detailed comparisons—to encourage clicks."
+    "分かりません。上の実験はクリックを調べたもので、アフィリエイト収入は測っていません。自分のブログで、AI検索の表示・クリックと、アフィリエイトリンクのクリックを期間ごとに比べて確かめましょう。予約方法や詳しい比較など、要約にない情報を足すことも試せます。",
+    "That is not known. The experiment looked at clicks, not affiliate income. On your own blog, compare AI search impressions and clicks with affiliate link clicks over time. You can also try adding what summaries lack, such as booking steps and detailed comparisons."
    ]
   ],
   [
@@ -213,8 +207,8 @@
     "Should I change my writing style to rank in AI search?"
    ],
    [
-    "基本的なSEOの原則（正確な情報、読者の疑問に答える、独自の専門知識を示す）は変わりません。AI検索に特化した施策としては、(1) 記事冒頭で簡潔に結論を示す（AI Overviewsが引用しやすい形式）、(2) 高品質な画像や動画を追加してマルチモーダル検索に対応、(3) ソーシャルメディアでも情報を発信、の3点を追加するとよいでしょう大幅な書き直しは不要で、既存の記事にこれらの要素を追加する形でも効果があります。",
-    "Basic SEO principles (accurate information, answering reader questions, demonstrating expertise) remain unchanged. AI-specific additions: (1) lead with concise conclusions (easier for AI to cite), (2) add high-quality images/videos for multimodal search, (3) share content on social media. No major rewrite needed—adding these elements to existing articles works."
+    "基本的なSEOの原則（正確な情報、読者の疑問に答える、独自の専門知識を示す）は変わりません。加えて試せるのは、(1) 記事冒頭で簡潔に結論を示す、(2) 高品質な画像や動画を追加する、(3) ソーシャルメディアでも情報を発信する、の3点です。大幅な書き直しをせず、既存の記事に足すところから始められますが、効果は保証されません。",
+    "Basic SEO principles (accurate information, answering reader questions, demonstrating expertise) remain unchanged. You can also try: (1) leading with concise conclusions, (2) adding high-quality images and video, (3) sharing on social media. You can start by adding these to existing articles without a major rewrite, but results are not guaranteed."
    ]
   ],
   [
@@ -223,23 +217,23 @@
     "Does December 2026's Google spam update affect AI Overviews strategy?"
    ],
    [
-    "はい、影響します。[2026年12月のスパムアップデート](https://www.suzukikenichi.com/blog/december-2026-spam-update-google-rolls-out-its-fifth-spam-update-of-the-year/)では、AI生成スパムにAIで対抗すると明言されました。大量にAI生成した記事や、他ブログをAIでリライトしただけの記事は、AI Overviewsに引用されないばかりか、スパム判定を受けるリスクがあります。GoogleのDanny Sullivan氏が推奨する5つの施策は、すべて「独自性」「誠実さ」「専門性」を重視しており、スパムアップデートの方針とも一致しています。",
-    "Yes. December 2026's spam update explicitly targets AI-generated spam with AI. Mass-produced AI articles or AI-rewritten content from other blogs won't be cited in AI Overviews and risk spam penalties. Sullivan's 5 strategies emphasize originality, authenticity, and expertise—aligned with spam update guidelines."
+    "[2026年12月のスパムアップデート](https://www.suzukikenichi.com/blog/december-2026-spam-update-google-rolls-out-its-fifth-spam-update-of-the-year/)は、通常のスパムアップデートと説明されていて、AI Overviews向けの対策を変える発表ではありません。ただしGoogleは、スパム対策の仕組みがAI検索にも適用されるとしています。大量生成や他ブログのリライトに頼らないようにしましょう。",
+    "The [December 2026 spam update](https://www.suzukikenichi.com/blog/december-2026-spam-update-google-rolls-out-its-fifth-spam-update-of-the-year/) is described as a regular spam update, not an announcement changing AI Overviews tactics. Google does say its spam systems apply to AI search too, so do not rely on mass generation or rewrites of other blogs."
    ]
   ]
  ],
  "matome": [
   [
-   "AI Overviewsは検索順位を下げませんが、クリック数を奪います。Cyrus Shepardの実験では、AI検索のCTRは通常検索の2倍以上（約0.9% vs 約0.4%）でした。Google Search ConsoleとGoogle Analyticsの新機能で、自分のブログへの影響を測定しましょう。",
-   "AI Overviews don't lower rankings but divert clicks. Shepard's experiment showed AI search CTR at 2x+ regular search (~0.9% vs ~0.4%). Measure impact with new Search Console and Analytics features."
+   "順位が同じでもクリックが減る場合、AI Overviewsは原因の候補の一つです。Cyrus Shepardの1サイトの実験では、AI検索のCTRは通常検索の2倍以上（約0.9%と約0.4%）でした。Search ConsoleとGoogle Analyticsで自分の数字を確認しましょう。",
+   "If clicks fall while rankings hold, AI Overviews are one candidate cause. In Shepard's one-site experiment, AI search CTR was more than double regular search (~0.9% vs ~0.4%). Check your own numbers in Search Console and Analytics."
   ],
   [
-   "GoogleのDanny Sullivan氏が提示した5つの施策（独自の専門コンテンツ、マルチモーダル対応、ソーシャルメディア活動、フォーラム参加、Favorites機能活用）を旅行ブログ向けに実装すれば、AI検索での露出を高められます。特に、実際に訪れた場所の独自体験や具体的な情報を記載することが重要です。",
-   "Implement Sullivan's 5 strategies (unique content, multimodal optimization, social presence, forum participation, Favorites) for travel blogs to boost AI search visibility. Prioritize firsthand experiences and specific details from places you've actually visited."
+   "GoogleのDanny Sullivan氏が提示した5つの施策（独自の専門コンテンツ、マルチモーダル対応、ソーシャルメディア活動、フォーラム参加、Favorites機能活用）を旅行ブログ向けに実装すると、AI検索での露出が高まる可能性があります。特に、実際に訪れた場所の独自体験や具体的な情報を記載することが重要です。",
+   "Implement Sullivan's 5 strategies (unique content, multimodal optimization, social presence, forum participation, Favorites) for travel blogs; this may improve AI search visibility. Prioritize firsthand experiences and specific details from places you've actually visited."
   ],
   [
-   "AI Overviewsに引用されると、通常検索結果のCTRも約2.3%向上する「ハロー効果」があります。短期的なクリック減を心配するより、AI Overviewsを味方につけて長期的な信頼性を築く戦略が有効です。AIでは提供できない付加価値（詳細な体験談、予約方法など）をブログに持たせ、読者を誘導しましょう。",
-   "Being cited in AI Overviews boosts regular CTR by ~2.3% (halo effect). Rather than fearing short-term click loss, leverage AI as an ally to build long-term credibility. Add value AI can't deliver—detailed stories, booking steps—to draw readers to your blog."
+   "同じ実験では、AI Overviewsに表示されているとき通常検索のCTRも約2.3%改善していましたが、理由ははっきりせず、他のサイトでも同じとは限りません。詳しい体験談や予約方法など、要約にない情報をブログに持たせましょう。",
+   "In the same experiment, regular search CTR was about 2.3% better while the site appeared in AI Overviews, but the reason is unclear and other sites may differ. Give your blog what summaries lack, such as detailed stories and booking steps."
   ]
  ],
  "sources": [
@@ -248,14 +242,15 @@
   "suzgsc",
   "suzga",
   "suzspam",
-  "jao25"
+  "suzfav",
+  "gsdrop"
  ],
  "related": [
   "gsc-ai-search-metrics",
   "travel-blog-seo",
   "ai-travel-planning"
  ],
- "updated_at": "2026-12-21",
+ "updated_at": "2026-12-28",
  "update_log": [
   {
    "date": "2026-12-21",
@@ -266,6 +261,17 @@
    "internal_note": {
     "ja": "Cyrus Shepard実験データ（2026-11-06公開、28日間、AI CTR 0.9% vs 通常0.4%、ハロー効果+2.3%、全トラフィックの約1/4がAI関連）とGoogle Danny Sullivan 5施策（2026-12-14公開）を旅行ブログ向けに実装。GSC/GA新機能（suzgsc 2026-12-02、suzga 2026-12-16）で測定可能。JAO25データ（12.4% >= 30k yen）で収益視点追加。すべて tier 1 ソース。",
     "en": "Applied Cyrus Shepard's experiment data (published 2026-11-06, 28 days, AI CTR 0.9% vs regular 0.4%, halo effect +2.3%, ~1/4 of all traffic AI-related) and Google's Danny Sullivan 5 tactics (published 2026-12-14) to travel blogs. Measurable with the new GSC/GA features (suzgsc 2026-12-02, suzga 2026-12-16). Added the revenue angle from JAO25 data (12.4% >= 30k yen). All tier-1 sources."
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "public": {
+    "ja": "クリック減や収入についての説明を、出典で確認できる範囲に修正",
+    "en": "Narrowed statements on click loss and income to what the sources show"
+   },
+   "internal_note": {
+    "ja": "更新前：1サイトの実験（AI機能のCTRが高い）を根拠に「AI Overviewsでクリックが減る」と断定、長期的な信頼向上・収入減の回避・「上位12.4%に入る可能性」を記載。更新後：クリック減は確認すべき仮説とし、Googleの減少調査の案内を追加。ハロー効果は理由不明の1サイトの観察と明記。JAOの段落は削除。GAの発表日を12/10に修正し、GA・Favoritesの出典リンクを追加。タイトルを「理由」から「確認」に変更。",
+    "en": "Before: a one-site experiment showing higher AI-feature CTR was used to state that AI Overviews cut clicks, with claims about long-term trust, income and reaching the top 12.4%. After: click loss is a hypothesis to check (Google's traffic-drop guide added); the halo effect is a one-site observation with unclear cause; JAO paragraph removed; GA announcement date fixed to 10 Dec; GA and Favorites links added; title changed from 'why' to 'check'."
    }
   }
  ],

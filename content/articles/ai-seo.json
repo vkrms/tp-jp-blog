@@ -13,8 +13,8 @@
   "en": "AI search & SEO"
  },
  "answer_first": {
-  "ja": "Googleは、AIで作った記事も**公開前に人が確認する**ことと、偽の専門家プロフィールを使わないことを求めています。リスト記事や比較記事は、価値を加えていれば問題になりません。人の確認と独自の体験が、AI時代の記事の土台です。",
-  "en": "Google asks that AI-made articles be **reviewed by a person before publishing** and that fake expert profiles are not used. Listicles and comparisons are fine if they add value. Human review and original experience are the foundation of articles in the AI era."
+  "ja": "Googleは、AIで作った記事も**公開前に人が確認する**ことと、偽の専門家プロフィールを使わないことを求めています。リスト記事や比較記事はそれ自体がスパムではありませんが、価値を加える必要があります。人の確認と独自の体験が、AI時代の記事の土台です。",
+  "en": "Google asks that AI-made articles be **reviewed by a person before publishing** and that fake expert profiles are not used. Listicles and comparisons are not spam in themselves, but they need to add value. Human review and original experience are the foundation of articles in the AI era."
  },
  "sections": [
   {
@@ -117,41 +117,41 @@
    "b": [
     {
      "p": [
-      "2026年のSearch Central Live（バルセロナ）で、[ジョン・ミューラー氏は、リスト記事や大量のAIコンテンツは長続きしない](https://www.suzukikenichi.com/blog/john-mueller-interview-seo-shortcuts-like-listicles-and-mass-ai-content-dont-last/)と述べました。リスト記事（比較や「おすすめ」）はそれ自体がスパムではないが、**価値を加える必要がある**と話しています。",
-      "At Search Central Live in Barcelona in 2026, [John Mueller said listicles and mass AI content don't last](https://www.suzukikenichi.com/blog/john-mueller-interview-seo-shortcuts-like-listicles-and-mass-ai-content-dont-last/). He said listicles (comparisons and “best of” lists) are not spam in themselves, but **they need to add value**."
+      "2026年のSearch Central Live（バルセロナ）で、[ジョン・ミューラー氏は、AIコンテンツの大量生成はいずれ通用しなくなる](https://www.suzukikenichi.com/blog/john-mueller-interview-seo-shortcuts-like-listicles-and-mass-ai-content-dont-last/)という趣旨の発言をしました。リスト記事（比較や「おすすめ」）はそれ自体がスパムではないが、**価値を加える必要がある**とも話しています。",
+      "At Search Central Live in Barcelona in 2026, [John Mueller said, in effect, that mass-produced AI content will stop working sooner or later](https://www.suzukikenichi.com/blog/john-mueller-interview-seo-shortcuts-like-listicles-and-mass-ai-content-dont-last/). He also said listicles (comparisons and “best of” lists) are not spam in themselves, but **they need to add value**."
      ]
     },
     {
      "p": [
-      "リスト記事だけに頼る方法は、ある日急に通用しなくなることがある、とも言われています。**自分で行った体験や、確認した数字を足す**のがいちばん確実です。",
-      "He also said that a strategy built only on such lists can suddenly stop working. **Adding your own experience and numbers you have checked** is the safest route."
+      "戦略のすべてをリスト記事に頼ると、ある日急に通用しなくなるおそれがある、というのが同氏の指摘です。**自分で行った体験や、確認した数字を足す**のがいちばん確実です。",
+      "His point is that a strategy relying entirely on such lists may suddenly stop working. **Adding your own experience and numbers you have checked** is the safest route."
      ]
     }
    ]
   },
   {
    "h": [
-    "当サイトの運用ルール",
-    "How this site works"
+    "公開前に確かめたいこと",
+    "What to check before publishing"
    ],
    "b": [
     {
      "list": [
       [
-       "記事は、公開前に編集担当者が確認する",
-       "An editor reviews each article before publishing"
+       "AIが書いた文章は、自分で読んで事実を確かめてから公開する",
+       "Read AI-written text yourself and verify the facts before publishing"
       ],
       [
-       "架空の執筆者は使わない。運営は「ラボ編集部」と明記する",
-       "No invented authors; the operator is stated as the Lab editors"
+       "架空の執筆者や、持っていない資格を載せない",
+       "Don’t list invented authors or credentials you don’t hold"
       ],
       [
-       "数字や主張には、記事の最後に出典と確認日を載せる",
-       "Numbers and claims get a source and a checked date at the end of the article"
+       "数字や主張には、本文の近くに出典と時点を示す",
+       "Show the source and date for numbers and claims near the text"
       ],
       [
-       "更新したら、更新履歴を残す",
-       "Keep an update log whenever an article changes"
+       "内容を直したら、何を直したかを記録する",
+       "Record what you changed when you revise"
       ],
       [
        "リスト・比較記事には、独自の観点や実際の確認を加える",
@@ -210,7 +210,7 @@
   "google-spam-update-dec2026",
   "google-qrg-outdated-content"
  ],
- "updated_at": "2026-12-08",
+ "updated_at": "2026-12-28",
  "update_log": [
   {
    "date": "2026-11-09",
@@ -232,6 +232,17 @@
    "internal_note": {
     "ja": "鈴木謙一さんのブログへのリンクを追加：suzctr (Cyrus Shepard実験、CTRデータ)、suzhr (Google人間確認要求)、suzmu (John Muellerインタビュー、リスト記事)",
     "en": "Added links to Kenichi Suzuki’s blog: suzctr (Cyrus Shepard experiment, CTR data), suzhr (Google human review requirement), suzmu (John Mueller interview, listicles)"
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "public": {
+    "ja": "ミューラー氏の発言を出典に合わせて修正し、最後の章をチェック項目に変更",
+    "en": "Matched Mueller's comments to the source and turned the last section into a checklist"
+   },
+   "internal_note": {
+    "ja": "更新前：「リスト記事や大量のAIコンテンツは長続きしない」（リスト記事自体への否定に読める）。「当サイトの運用ルール」に、編集担当者が公開前に確認する、記事の最後に出典と確認日を載せる、と記載（実際の運用と合わない：公開は自動で、出典は本文中のリンク）。更新後：suzmuの趣旨に修正。運用ルールの章は読者向けのチェック項目に置き換え。",
+    "en": "Before: 'listicles and mass AI content don't last' (read as rejecting listicles). 'How this site works' said an editor reviews every article before publishing and sources with checked dates appear at the end, which does not match actual practice (publication is automatic; sources are inline links). After: matched suzmu; replaced the site-rules section with a reader checklist."
    }
   }
  ],
