@@ -13,8 +13,8 @@
   "en": "Travel blog SEO"
  },
  "answer_first": {
-  "ja": "2026年のSEOは、AI時代の変化に適応することが重要です。Googleは**人間が確認した質の高いコンテンツ**を評価し、AI Overviewsへの表示がクリック率を2倍以上に引き上げます。旅行ブログでは、実体験・正確なデータ・信頼性の3つが検索順位を左右します。",
-  "en": "In 2026, SEO success depends on adapting to the AI era. Google rewards **human-reviewed, high-quality content**, and appearing in AI Overviews more than doubles click-through rates. For travel blogs, three factors drive rankings: first-hand experience, accurate data, and trustworthiness."
+  "ja": "2026年のSEOは、AI時代の変化に合わせることが大切です。Googleは、AIで作った内容も**公開前に人が確認する**よう求めています。AI Overviewsの影響はサイトによって違うため、自分の数字で確かめます。旅行ブログでは、実体験・正確なデータ・信頼性の3つを大切にしましょう。",
+  "en": "In 2026, SEO means adapting to the AI era. Google asks that AI-made content also be **reviewed by a person before publishing**. The effect of AI Overviews varies by site, so check your own numbers. For travel blogs, value three things: first-hand experience, accurate data and trustworthiness."
  },
  "sections": [
   {
@@ -25,20 +25,20 @@
    "b": [
     {
      "p": [
-      "2026年、GoogleはAI Overviews（検索結果上部のAI要約）を本格展開しています。[検索行動調査](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/)によると、AI Overviewsに表示されたサイトのクリック率は**通常の検索結果の2倍以上**（約0.9%対0.4%）に達します。",
-      "In 2026, Google fully rolled out AI Overviews (AI summaries at the top of search results). [Search behaviour research](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/) shows that sites appearing in AI Overviews achieve **more than double the click-through rate** of regular results (around 0.9% vs 0.4%)."
+      "2026年、GoogleはAI Overviews（検索結果上部のAI要約）を本格展開しています。[1つのサイトで行われた28日間の実験](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/)では、AI機能（AI OverviewsとAIモード）のクリック率は**サイト全体の検索の2倍以上**（約0.9%対0.4%）と推定されました。",
+      "In 2026, Google fully rolled out AI Overviews (AI summaries at the top of search results). In [a 28-day experiment on a single site](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/), the click-through rate of AI features (AI Overviews and AI Mode) was estimated at **more than double the site-wide search rate** (around 0.9% vs 0.4%)."
      ]
     },
     {
      "p": [
-      "さらに、AI Overviewsに表示されると**通常のオーガニック検索結果のクリック率も約2.3%改善**する「ハロー効果」が確認されています（2026年11月）。つまり、AI時代のSEOは「AIに選ばれる情報源になること」が新たな目標です。",
-      "Moreover, a halo effect was confirmed: when your site appears in AI Overviews, **your regular organic CTR improves by approximately 2.3%** (November 2026). In other words, the new SEO goal in the AI era is to become a source AI chooses."
+      "このサイトでは、AI Overviewsに表示されているとき、**通常の検索結果のクリック率も約2.3%改善**していました（ハロー効果、2026年11月の記事）。理由ははっきりしていませんが、「AIに選ばれる情報源になること」も目標の一つになりえます。",
+      "On that site, **regular result CTR was also about 2.3% better** while it appeared in AI Overviews (the halo effect, reported November 2026). The reason is unclear, but becoming a source AI chooses can be one of your goals."
      ]
     },
     {
      "p": [
-      "しかし、Googleの検索品質担当者ジョン・ミューラー氏は[2026年11月のインタビュー](https://www.suzukikenichi.com/blog/john-mueller-interview-seo-shortcuts-like-listicles-and-mass-ai-content-dont-last/)で警告しています：「リスト記事や大量のAIコンテンツのような近道は長続きしない」。短期的に効果があった手法は、すぐに他の人が真似をし、品質が下がり、システムが適応します。",
-      "However, John Mueller, Google's search quality representative, warned in a [November 2026 interview](https://www.suzukikenichi.com/blog/john-mueller-interview-seo-shortcuts-like-listicles-and-mass-ai-content-dont-last/): 'Shortcuts like listicles and mass AI content don't last'. When a technique works short-term, others copy it, quality degrades, and the system adapts."
+      "一方、Googleのジョン・ミューラー氏は[2026年11月に紹介されたインタビュー](https://www.suzukikenichi.com/blog/john-mueller-interview-seo-shortcuts-like-listicles-and-mass-ai-content-dont-last/)で、リスト記事自体はスパムではないものの戦略のすべてを頼るのは危険で、AIコンテンツの大量生成もいずれ通用しなくなると述べています。効く手法はすぐに広まり、システムが適応する、という趣旨です。",
+      "However, in an [interview reported in November 2026](https://www.suzukikenichi.com/blog/john-mueller-interview-seo-shortcuts-like-listicles-and-mass-ai-content-dont-last/), Google's John Mueller said that listicles are not spam in themselves but relying on them entirely is risky, and that mass AI content will stop working sooner or later. His point: techniques that work spread quickly and the systems adapt."
      ]
     }
    ]
@@ -107,8 +107,8 @@
    "b": [
     {
      "p": [
-      "AI Overviewsに選ばれるためには、AIが「要約しやすく、引用しやすい」構造が必要です。旅行ブログで効果的な施策を3つ挙げます。",
-      "To be selected for AI Overviews, your content needs a structure that's 'easy to summarise and cite'. Three effective tactics for travel blogs:"
+      "AI Overviewsに選ばれる確実な方法はありません。そのうえで、読者が内容をつかみやすくするために試せる工夫を3つ挙げます。",
+      "There is no sure way to be selected for AI Overviews. Here are three things you can try to make your content easier for readers to grasp."
      ]
     },
     {
@@ -118,8 +118,8 @@
        "State the conclusion upfront"
       ],
       [
-       "「この記事の答え」を最初の2～3行に書きます。AIは冒頭部分を重視して要約を生成します。",
-       "Write 'the article's answer' in the first two or three lines. AI prioritises the opening when generating summaries."
+       "「この記事の答え」を最初の2～3行に書きます。読者が、自分の知りたいことがあるかをすぐ判断できます。",
+       "Write 'the article's answer' in the first two or three lines so readers can tell at once whether it covers what they want."
       ]
      ]
     },
@@ -142,8 +142,8 @@
        "Use lists and headings"
       ],
       [
-       "ステップ、チェックリスト、比較表など、AIが読みやすい構造を使います。ただし、ジョン・ミューラー氏の警告通り、リスト形式だけに頼るのは危険です。",
-       "Steps, checklists, comparison tables—structures AI can parse easily. However, as Mueller warned, relying on list formats alone is risky."
+       "ステップ、チェックリスト、比較表などで情報を整理します。ただし、形を整えるだけでは価値は増えないため、独自の情報を入れましょう。",
+       "Organise information with steps, checklists and comparison tables. Format alone adds no value, though, so include information of your own."
       ]
      ]
     },
@@ -284,7 +284,7 @@
   "ai-overviews-traffic-strategy",
   "google-qrg-outdated-content"
  ],
- "updated_at": "2026-12-27",
+ "updated_at": "2026-12-28",
  "update_log": [
   {
    "date": "2026-12-14",
@@ -305,6 +305,17 @@
    "internal_note": {
     "ja": "更新前：「公的機関の一次情報」がTravelVoiceのトップページにリンク。JAO調査の近くで上位ブロガーの行動を断定。AI Overviewsで「クリック数が増えることが確認」、Googleは新サイトを3〜6ヶ月かけて評価、と記載。更新後：JNTO報道発表にリンク。調査にある時間・労力の傾向のみに修正。1サイトの推定と明記。反映期間はGoogle SEOスターターガイドに差し替え。順位を左右する要素という断定を弱めた。",
     "en": "Before: the 'official bodies' link pointed to the TravelVoice home page; a claim about top bloggers sat next to the JAO figure; said more clicks from AI Overviews were confirmed and Google evaluates new sites over 3–6 months. After: links to JNTO press releases; only the JAO time/effort tendency; labelled as a one-site estimate; timing cites Google's SEO Starter Guide; softened ranking-factor claims."
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "public": {
+    "ja": "AI Overviewsの効果とミューラー氏の発言を出典に合わせて修正",
+    "en": "Matched AI Overviews effects and Mueller's comments to the sources"
+   },
+   "internal_note": {
+    "ja": "更新前：冒頭に「AI Overviewsへの表示がクリック率を2倍以上に引き上げる」「検索順位を左右する」。ミューラー氏の発言を「リスト記事や大量のAIコンテンツのような近道は長続きしない」と引用符つきで記載（出典にない形）。AIは冒頭を重視するなど出典のない断定。更新後：1サイトの推定と明記し、発言は趣旨として書き直し、断定を削除。",
+    "en": "Before: the opening said appearing in AI Overviews 'more than doubles' CTR and named ranking drivers; Mueller was given a quotation the source does not contain; unsourced claims such as AI favouring openings. After: labelled a one-site estimate, paraphrased Mueller, removed the unsourced claims."
    }
   }
  ],

@@ -891,6 +891,26 @@
    "type": "platform"
   },
   {
+   "id": "gsspam",
+   "name": {
+    "ja": "Google検索セントラル「Googleウェブ検索のスパムに関するポリシー」",
+    "en": "Google Search Central: spam policies for Google web search"
+   },
+   "url": "https://developers.google.com/search/docs/essentials/spam-policies?hl=ja",
+   "published": null,
+   "type": "platform"
+  },
+  {
+   "id": "gsspamupd",
+   "name": {
+    "ja": "Google検索セントラル「Google検索のスパムアップデート」",
+    "en": "Google Search Central: Google Search spam updates"
+   },
+   "url": "https://developers.google.com/search/docs/appearance/spam-updates?hl=ja",
+   "published": null,
+   "type": "platform"
+  },
+  {
    "id": "tpblog",
    "name": {
     "ja": "Travelpayouts公式ブログ",

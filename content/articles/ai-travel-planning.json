@@ -13,8 +13,8 @@
   "en": "AI travel planning"
  },
  "answer_first": {
-  "ja": "2026年のWTMレポートによると、旅行者の**58%がAIで価格検索・比較**、53%がAIで行き先の提案を受けたいと考えています。一方で、AIが検索結果に組み込まれると、**通常の検索より2倍以上のクリック率**が生まれるデータもあり、旅行ブログは「AIに見つけてもらう」ことが急務です。",
-  "en": "According to the 2026 WTM report, **58% of travellers want to use AI for price search and comparison**, and 53% want AI-generated destination suggestions. Meanwhile, data shows that when AI features are embedded in search results, they generate **more than twice the click-through rate** of regular search, making it urgent for travel blogs to be discovered by AI."
+  "ja": "2026年のWTMレポートによると、旅行者の**58%がAIで価格検索・比較**、53%がAIで行き先の提案を受けたいと考えています。検索では、AI機能のクリック率が**サイト全体の2倍以上**と推定された1サイトの実験もあります。旅行ブログも、AIに見つけてもらえるかを確かめる価値があります。",
+  "en": "According to the 2026 WTM report, **58% of travellers want to use AI for price search and comparison**, and 53% are considering it for destination suggestions. In search, one single-site experiment estimated the click-through rate of AI features at **more than double** the site average. Travel blogs should check whether AI can find them."
  },
  "sections": [
   {
@@ -131,14 +131,14 @@
     },
     {
      "p": [
-      "これは、検索エンジン最適化（SEO）だけでは足りない時代に入ったことを意味します。旅行者がAIに質問し、AIが答えを選ぶ流れでは、**AIの情報源に含まれていなければ、紹介されません**。",
-      "This means the era when search engine optimisation (SEO) alone was enough is ending. In a flow where travellers ask AI and AI selects the answer, **if you are not in the AI's sources, you will not be recommended**."
+      "この指摘の相手は、旅行先や旅行事業者です。旅行者がAIに質問する場面が増えるなら、**検索エンジン最適化（SEO）に加えて、AIにも見つけてもらう工夫**を考える価値がある、というのが本サイトの読み方です。",
+      "The remark is addressed to destinations and travel businesses. Our reading is that if travellers increasingly ask AI, it is worth **working on being found by AI as well as on SEO**."
      ]
     },
     {
      "p": [
-      "旅行ブログを書いている人にとっても、同じことが言えます。AIが参照するデータに自分のブログが含まれるかどうかが、これからの読者数を左右します。",
-      "The same applies to travel bloggers. Whether your blog is included in the data AI refers to will determine your reader numbers going forward."
+      "旅行ブログでは、AIの回答に自分のブログが出るかが読者数に影響する**可能性**があります。AI検索の表示回数とクリック数を見て確かめましょう。",
+      "For travel blogs, whether you appear in AI answers **may** affect reader numbers. Check your AI search impressions and clicks to find out."
      ]
     }
    ]
@@ -219,26 +219,26 @@
     },
     {
      "p": [
-      "AI機能のCTRは約0.9%で、通常検索の約0.4%の**2倍以上**です。表示回数はサイト全体の10%ですが、クリック数では21%を占めています。",
-      "The CTR for AI features is around 0.9%, **more than double** the regular search rate of around 0.4%. AI impressions account for 10% of the total, but 21% of clicks."
+      "AI機能のCTRは約0.9%で、通常検索の約0.4%の**2倍以上**です。表示回数はサイト全体の約10%ですが、クリック数では約21%を占めると推定されました。1つのサイトの結果で、他のサイトでも同じとは限りません。",
+      "The CTR for AI features is around 0.9%, **more than double** the regular search rate of around 0.4%. AI features were about 10% of impressions but an estimated 21% of clicks. This is one site, and others may differ."
      ]
     },
     {
      "h3": [
-      "「ハロー効果」：AI要約に載ると、通常の検索結果も改善",
-      "\"Halo effect\": appearing in AI summaries also improves regular search results"
+      "「ハロー効果」：通常の検索結果にも見られた改善",
+      "\"Halo effect\": a lift also seen in regular results"
      ]
     },
     {
      "p": [
-      "さらに興味深いのは、**ハロー効果**と呼ばれる現象です。[鈴木氏のブログ](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/)によると、AI要約に含まれたコンテンツは、同じページの通常の検索結果でも約2.3%CTRが向上しました。",
-      "Even more interesting is the phenomenon called the **halo effect**. According to [Suzuki's blog](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/), content that appeared in AI summaries also improved CTR in regular search results for the same page by around 2.3%."
+      "さらに興味深いのは、**ハロー効果**と呼ばれる現象です。[鈴木氏のブログ](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/)によると、このサイトでは、AI Overviewsに表示されているとき、通常の検索結果のCTRも約2.3%改善していました。",
+      "Even more interesting is the phenomenon called the **halo effect**. According to [Suzuki's blog](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/), on this site, regular result CTR was also about 2.3% better while it appeared in AI Overviews."
      ]
     },
     {
      "p": [
-      "これは、AIが紹介したことで読者が「信頼できる情報源」として記憶し、検索結果でも選びやすくなったと考えられます。",
-      "This suggests that being featured by AI makes readers remember the source as \"trustworthy\" and more likely to select it in regular search results too."
+      "シェパード氏は、同じ検索結果に何度も表示されて信頼が高まるためではないかと見ていますが、理由ははっきりしていません。",
+      "Shepard suspects that appearing repeatedly in the same results builds trust, but the reason is unclear."
      ]
     },
     {
@@ -269,8 +269,8 @@
     },
     {
      "p": [
-      "AIは、あいまいな表現よりも、**具体的な情報**を優先します。「おすすめの時期」ではなく「2026年10月のJNTOデータによると、日本人出国者数は127万人」のように、出典と数字を明記します。",
-      "AI prioritises **specific information** over vague expressions. Instead of \"recommended season\", write \"According to JNTO data for October 2026, Japanese outbound travellers numbered 1.27 million\", citing the source and numbers."
+      "あいまいな表現より**具体的な情報**のほうが、読者は確かめやすくなります。「おすすめの時期」ではなく「[日本政府観光局（JNTO）の推計では、2026年10月の日本人出国者数は約127万人](https://www.travelvoice.jp/20261118-160890)」のように、出典と数字を明記します。",
+      "**Specific information** is easier for readers to check than vague wording. Instead of \"recommended season\", write \"[JNTO estimates about 1.27 million Japanese outbound travellers in October 2026](https://www.travelvoice.jp/20261118-160890)\", citing the source and numbers."
      ]
     },
     {
@@ -281,8 +281,8 @@
     },
     {
      "p": [
-      "AIは、「どこへ行けば安いか」「いつがおすすめか」といった質問に対する**明確な答え**を探しています。記事の冒頭で結論を示し、その後に理由や詳細を書く「結論ファースト」の構造が有効です。",
-      "AI looks for **clear answers** to questions like \"where can I go cheaply?\" or \"when is best?\". A \"conclusion-first\" structure that states the answer at the top and then explains the reasons and details works well."
+      "「どこへ行けば安いか」「いつがおすすめか」といった質問には、**明確な答え**を用意します。記事の冒頭で結論を示し、その後に理由や詳細を書く「結論ファースト」の構造なら、読者が答えを見つけやすくなります。",
+      "Give **clear answers** to questions like \"where can I go cheaply?\" or \"when is best?\". A \"conclusion-first\" structure that states the answer at the top and then explains reasons and details helps readers find it."
      ]
     },
     {
@@ -293,8 +293,8 @@
     },
     {
      "p": [
-      "AIが信頼する情報は、**出典が明確**なものです。旅行記事では、JNTOの月次データ、航空会社の公式セール情報、観光庁の調査など、公式な情報源へのリンクを記事内に置きます。",
-      "AI trusts information with **clear sources**. In travel articles, include links to official sources such as JNTO monthly data, airline official sale information, or tourism agency surveys within your content."
+      "**出典が明確**な情報は、読者が自分で確かめられます。旅行記事では、JNTOの月次データ、航空会社の公式セール情報、観光庁の調査など、公式な情報源へのリンクを記事内に置きます。",
+      "Readers can check information with **clear sources** for themselves. In travel articles, include links to official sources such as JNTO monthly data, airline official sale information, or tourism agency surveys within your content."
      ]
     },
     {
@@ -307,20 +307,20 @@
   },
   {
    "h": [
-    "AIは旅行ブログの敵ではなく、流通の窓口",
-    "AI is not the enemy of travel blogs, it's a distribution channel"
+    "AI要約でブログは読まれなくなる？",
+    "Will AI summaries stop people reading blogs?"
    ],
    "b": [
     {
      "p": [
-      "「AIが答えを出すなら、ブログは読まれなくなる」と考える人もいます。しかし、[Cyrus Shepardの実験](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/)が示すように、AI要約に含まれたページは、**むしろクリックが増えています**。",
-      "Some think \"if AI gives the answer, blogs won't be read\". But as [Cyrus Shepard's experiment](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/) shows, pages included in AI summaries actually **get more clicks**."
+      "「AIが答えを出すなら、ブログは読まれなくなる」と考える人もいます。しかし、[Cyrus Shepardの実験](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/)では、対象の1サイトがAI機能への掲載をやめると、そこから来ていたクリックがなくなりました。ただし、AI要約がなかった場合と比べて、クリックが増えるか減るかは測っていません。",
+      "Some think \"if AI gives the answer, blogs won't be read\". In [Cyrus Shepard's experiment](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/), when the single test site left AI features, it lost the clicks that came from them. The experiment did not measure whether clicks would be higher or lower without AI summaries."
      ]
     },
     {
      "p": [
-      "これは、AIが「要約」を出しても、読者は「詳しい内容」や「別の視点」を求めて元のページを訪れるからです。",
-      "This is because even when AI provides a \"summary\", readers visit the original page seeking \"detailed content\" or \"alternative perspectives\"."
+      "要約を読んだ後も、詳しい内容や別の視点を求めて元のページを訪れる読者はいると考えられます。これは仮説なので、自分のブログの数字で確かめましょう。",
+      "Some readers probably still visit the original page after a summary, looking for detail or another view. This is a hypothesis, so test it with your own blog's numbers."
      ]
     },
     {
@@ -345,8 +345,8 @@
     },
     {
      "p": [
-      "Travelpayoutsは、航空券、ホテル、レンタカーなど**11の旅行ジャンル**のプログラムを1つの場所にまとめたプラットフォームです。複数のASPに登録しなくても、旅行に必要なプログラムがそろいます。",
-      "Travelpayouts is a platform that brings together programmes in **11 travel verticals**—flights, hotels, car rental and more—in one place. You get all the travel programmes you need without registering with multiple ASPs."
+      "Travelpayoutsは、航空券、ホテル、レンタカーなど**11の旅行ジャンル**のプログラムを1つの場所にまとめたプラットフォームです。",
+      "Travelpayouts is a platform that brings together programmes in **11 travel verticals**—flights, hotels, car rental and more—in one place."
      ]
     },
     {
@@ -371,8 +371,8 @@
     "If AI does travel planning, will blogs stop being read?"
    ],
    [
-    "むしろ逆です。[Cyrus Shepardの実験](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/)では、AI要約に含まれたページのクリック率は、通常検索の2倍以上でした。AIは要約を出しますが、読者は詳細や別の視点を求めて元のページを訪れます。",
-    "The opposite is true. In [Cyrus Shepard's experiment](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/), pages included in AI summaries had more than double the click-through rate of regular search. AI provides a summary, but readers visit the original page seeking details or alternative perspectives."
+    "まだ分かりません。[Cyrus Shepardの実験](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/)では、1つのサイトでAI機能のクリック率がサイト全体の2倍以上と推定されました。ただし、ブログ全体の読者が減るかどうかは測っていません。自分のブログの数字で確かめましょう。",
+    "That is not yet known. In [Cyrus Shepard's experiment](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/), the click-through rate of AI features on one site was estimated at more than double the site average. It did not measure whether blogs lose readers overall, so check your own numbers."
    ]
   ],
   [
@@ -381,8 +381,8 @@
     "What should a travel blog write to be discovered by AI?"
    ],
    [
-    "具体的な事実とデータを明記することが最も大切です。「おすすめの時期」ではなく「2026年10月のJNTOデータによると出国者数は127万人」のように、出典と数字をセットで示します。記事の冒頭で結論を述べ、情報源へのリンクを置く構造が有効です。",
-    "The most important thing is to state specific facts and data. Instead of \"recommended season\", write \"According to JNTO data for October 2026, outbound travellers numbered 1.27 million\", pairing the source with the numbers. A structure that states the conclusion at the top and includes links to sources works well."
+    "具体的な事実とデータを明記することが最も大切です。「おすすめの時期」ではなく「[日本政府観光局（JNTO）の推計では2026年10月の出国者数は約127万人](https://www.travelvoice.jp/20261118-160890)」のように、出典と数字をセットで示します。記事の冒頭で結論を述べ、情報源へのリンクを置く構造が有効です。",
+    "The most important thing is to state specific facts and data. Instead of \"recommended season\", write \"[JNTO estimates about 1.27 million outbound travellers in October 2026](https://www.travelvoice.jp/20261118-160890)\", pairing the source with the numbers. A structure that states the conclusion at the top and includes links to sources works well."
    ]
   ],
   [
@@ -391,8 +391,8 @@
     "What does the WTM report mean by \"being discovered by AI\"?"
    ],
    [
-    "[WTMレポート](https://www.travelvoice.jp/20261106-160802)は、旅行者の半数以上がAIを使って行き先や価格を調べる時代では、AIの情報源に含まれていないと紹介されないと述べています。検索エンジン最適化だけでなく、AIが参照するデータに自分のブログが含まれることが重要です。",
-    "The [WTM report](https://www.travelvoice.jp/20261106-160802) states that in an era where more than half of travellers use AI to research destinations and prices, if you are not in the AI's sources, you will not be recommended. It's important not just for search engine optimisation, but also for your blog to be included in the data AI refers to."
+    "[WTMレポート](https://www.travelvoice.jp/20261106-160802)では、旅行先や旅行事業者にとって、AIに見つけてもらえるようにすることが喫緊の優先事項だとされています。ブログを直接の対象にした指摘ではないため、旅行ブログへの当てはめは本サイトの読み方です。",
+    "The [WTM report](https://www.travelvoice.jp/20261106-160802) says being discoverable by AI is an urgent priority for destinations and travel businesses. It does not address blogs directly; applying it to travel blogs is our own reading."
    ]
   ],
   [
@@ -401,28 +401,29 @@
     "If I optimise for AI, will my SEO rankings drop?"
    ],
    [
-    "下がりません。[鈴木謙一氏のブログ](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/)によると、AI要約に含まれたページは、通常の検索結果でもCTRが約2.3%向上する「ハロー効果」が確認されています。AIに最適化することは、SEOにもプラスに働きます。",
-    "They won't drop. According to [Kenichi Suzuki's blog](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/), pages included in AI summaries also showed a \"halo effect\" where CTR in regular search results improved by around 2.3%. Optimising for AI also benefits SEO."
+    "下がらないとは言い切れません。[鈴木謙一氏のブログ](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/)が紹介した実験では、AI Overviewsに表示されているとき通常の検索結果のCTRも約2.3%改善していましたが、これは順位を調べたものではありません。",
+    "We can't say they won't. In the experiment reported by [Kenichi Suzuki's blog](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/), regular result CTR was also about 2.3% better while the site appeared in AI Overviews, but it did not study rankings."
    ]
   ]
  ],
  "matome": [
   [
-   "旅行者の58%がAIで価格検索、53%がAIで行き先の提案を受けたいと考えている（[WTM 2026](https://www.travelvoice.jp/20261106-160802)、2026年11月）。旅行ブログは「AIに見つけてもらう」ことが優先課題。",
-   "58% of travellers want to use AI for price search and 53% want AI-generated destination suggestions ([WTM 2026](https://www.travelvoice.jp/20261106-160802), November 2026). Being discovered by AI is now a priority for travel blogs."
+   "旅行者の58%がAIで価格検索、53%がAIで行き先の提案を受けたいと考えている（[WTM 2026](https://www.travelvoice.jp/20261106-160802)、2026年11月）。旅行ブログも「AIに見つけてもらえるか」を確かめる価値がある。",
+   "58% of travellers want to use AI for price search and 53% want AI-generated destination suggestions ([WTM 2026](https://www.travelvoice.jp/20261106-160802), November 2026). Travel blogs should also check whether AI can find them."
   ],
   [
-   "AI検索のクリック率は通常検索の2倍以上（[Cyrus Shepard実験](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/)、2026年11月）。AI要約に含まれると、通常の検索結果でも約2.3%CTRが向上する「ハロー効果」がある。",
-   "AI search CTR is more than double regular search ([Cyrus Shepard experiment](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/), November 2026). Appearing in AI summaries also brings a \"halo effect\" improving regular search CTR by around 2.3%."
+   "1サイトの[Cyrus Shepardの実験](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/)（2026年11月）では、AI機能のクリック率はサイト全体の2倍以上、通常の検索結果のCTRも約2.3%改善と推定された。",
+   "In [Cyrus Shepard's one-site experiment](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/) (November 2026), AI feature CTR was estimated at more than double the site average, with regular result CTR about 2.3% better."
   ],
   [
-   "旅行ブログがすべきことは、事実とデータを明記し、読者の質問に答える構造で書き、情報源を明示すること。AIは旅行ブログの敵ではなく、読者を連れてくる流通の窓口。",
-   "Travel blogs should state facts and data clearly, structure content to answer reader questions, and cite sources. AI is not the enemy of travel blogs, it's a distribution channel that brings readers."
+   "旅行ブログがすべきことは、事実とデータを明記し、読者の質問に答える構造で書き、情報源を明示すること。AIは読者を連れてくる入口になる可能性もある。",
+   "Travel blogs should state facts and data clearly, structure content to answer reader questions, and cite sources. AI may also become a way for readers to arrive."
   ]
  ],
  "sources": [
   "tvwtm",
-  "suzctr"
+  "suzctr",
+  "tvout_oct"
  ],
  "related": [
   "ai-seo",
@@ -438,7 +439,7 @@
   "device": "phone",
   "action": "checking flight prices on a travel planning app"
  },
- "updated_at": "2026-11-26",
+ "updated_at": "2026-12-28",
  "update_log": [
   {
    "date": "2026-11-26",
@@ -449,6 +450,17 @@
    "internal_note": {
     "ja": "初版を作成。WTM Global Travel Report 2026（TravelVoice 2026-11-06）とCyrus Shepardの28日実験（鈴木謙一ブログ 2026-11-06）をもとに、旅行者のAI活用データ（価格検索58%、行き先提案53%、予約完了36%）とAI検索のCTR（通常検索の2倍以上、ハロー効果+2.3%）を記載。旅行ブログが「AIに見つけてもらう」ための3つの方法（事実とデータ明記、結論ファースト、情報源明示）を解説。Travelpayoutsの11 travel verticals、支払い条件、サポート体制を記載（TP Messagingsから）。",
     "en": "First version. Based on WTM Global Travel Report 2026 (TravelVoice 2026-11-06) and Cyrus Shepard's 28-day experiment (Kenichi Suzuki blog 2026-11-06), covers traveller AI adoption data (price search 58%, destination suggestions 53%, completing bookings 36%) and AI search CTR (more than double regular search, halo effect +2.3%). Explains three methods for travel blogs to be discovered by AI (state facts and data, conclusion-first, cite sources). Includes Travelpayouts' 11 travel verticals, payout terms, and support structure (from TP Messagings)."
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "public": {
+    "ja": "AI検索の影響についての説明を出典の範囲に修正し、出典リンクを追加",
+    "en": "Narrowed AI search statements to the sources and added a source link"
+   },
+   "internal_note": {
+    "ja": "更新前：1サイトの実験から「むしろクリックが増えている」「順位は下がらない」と断定。WTMの旅行先・事業者向けの指摘をブログにもそのまま適用。出国者127万人に出典リンクなし。Travelpayoutsについて承認された事実にない一文。更新後：1サイトの推定と明記、解釈と仮説を区別、10月の出国者数に出典リンクを追加、該当の一文を削除。",
+    "en": "Before: a one-site experiment was used to say clicks actually rise and rankings will not drop; WTM's remark to destinations and businesses was applied to blogs as is; the 1.27 million figure had no link; one Travelpayouts sentence was outside the approved facts. After: labelled a one-site estimate, separated interpretation and hypotheses, linked the October figure, removed the sentence."
    }
   }
  ],

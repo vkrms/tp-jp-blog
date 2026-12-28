@@ -48,8 +48,8 @@
        "Fifth update of 2026"
       ],
       [
-       "Googleは2026年に5回のスパムアップデートを実施しました。2025年は1回、2024年は3回でした。AI生成コンテンツとスパムの増加に対応するため、更新頻度が上がっています。今後も2-3ヶ月ごとの高頻度な実施が続く見込みです。",
-       "Google deployed five spam updates in 2026, up from one in 2025 and three in 2024. The increased frequency responds to proliferating AI-generated content and spam. Expect ongoing high-frequency updates every 2-3 months."
+       "Googleは2026年に5回のスパムアップデートを実施しました。2025年は1回、2024年は3回でした。Googleはバルセロナのイベントで、AIなどの普及で新規コンテンツとスパムが急増しているため、更新の頻度を上げて対抗していると説明しています。鈴木謙一氏は、2027年も同じ程度か、それ以上の頻度になるかもしれないと見ていますが、Googleの公式な予告ではありません。",
+       "Google deployed five spam updates in 2026, up from one in 2025 and three in 2024. At an event in Barcelona, Google explained that new content and spam are surging with the spread of AI, so it is countering with more frequent updates. Kenichi Suzuki thinks 2027 may see the same frequency or more, but Google has not announced this."
       ]
      ]
     },
@@ -127,8 +127,8 @@
     },
     {
      "p": [
-      "他の旅行ブログの記事をAIツールで自動的にリライトし、自分のブログで公開する行為です。表面的には異なる文章でも、内容が同じである場合、Googleは重複コンテンツまたはスパムと判定します。",
-      "Using AI tools to automatically rewrite articles from other travel blogs and publishing them on your own blog. Even if the wording differs superficially, if the content is identical, Google identifies it as duplicate content or spam."
+      "他の旅行ブログの記事をAIツールで自動的にリライトし、自分のブログで公開する行為です。Googleの[スパムに関するポリシー](https://developers.google.com/search/docs/essentials/spam-policies?hl=ja)は、他のサイトの内容をコピーし、同義語への置き換えなどで少し直して公開する行為を「無断複製」の例に挙げています。",
+      "Using AI tools to automatically rewrite articles from other travel blogs and publishing them on your own blog. Google's [spam policies](https://developers.google.com/search/docs/essentials/spam-policies?hl=en) list copying content from other sites, changing it only slightly (for example with synonyms) and republishing it as an example of scraping."
      ]
     },
     {
@@ -177,37 +177,37 @@
    "b": [
     {
      "p": [
-      "どのようなブロガーがリスクを抱えているのか、データから見てみます。",
-      "Let's examine which bloggers face risk, based on data."
+      "ブロガーの収入の状況と、記事を急いで増やすときの注意点を分けて見てみます。",
+      "Let's look separately at bloggers' income levels and at what to watch when adding articles in a hurry."
      ]
     },
     {
      "p": [
-      "[日本アフィリエイト協議会（JAO）の2025年調査](https://www.japan-affiliate.org/news/survey2025/)によると、アフィリエイトで月3万円以上稼ぐ人は全体の12.4%、月1,000円未満が52.5%です。",
-      "According to the Japan Affiliate Council's 2025 survey, 12.4% earn ¥30,000+ monthly from affiliate marketing, while 52.5% earn under ¥1,000."
+      "[日本アフィリエイト協議会（JAO）の2025年調査](https://www.japan-affiliate.org/news/survey2025/)によると、アフィリエイトで月3万円以上稼ぐ人は全体の12.4%、月1,000円未満が52.5%です。この調査は、収入とスパム判定の関係を調べたものではありません。",
+      "According to the Japan Affiliate Council's 2025 survey, 12.4% earn ¥30,000+ monthly from affiliate marketing, while 52.5% earn under ¥1,000. The survey did not examine any link between income and spam detection."
      ]
     },
     {
      "point": [
       [
-       "小規模ブロガーのリスク",
-       "Risk for small bloggers"
+       "記事を急いで増やしたいとき",
+       "When you want to add articles quickly"
       ],
       [
-       "収入が少ないブロガーほど、『早く稼ぎたい』という焦りから、AIツールで記事を量産する誘惑に駆られやすくなります。しかし、**短期的な量産は長期的な信頼を失います**。正しい方法で地道に記事を作ることが、結果的に安定した収入につながります。",
-       "Bloggers with lower income are more tempted to mass-produce articles with AI tools out of impatience to earn quickly. However, short-term mass production destroys long-term trust. Building articles properly and steadily ultimately leads to stable income."
+       "記事を早く増やしたいときも、確認していない記事の量産は避けましょう。Googleは、検索順位の操作を主な目的に、ユーザーの役に立たないページを大量に作ることを「大量生成されたコンテンツの不正使用」としています。",
+       "Even when you want more articles fast, avoid mass-producing unchecked ones. Google treats generating many pages mainly to manipulate rankings, without helping users, as scaled content abuse."
       ]
      ]
     },
     {
      "warn": [
       [
-       "スパム判定されると",
-       "If flagged as spam"
+       "影響が出たときは",
+       "If you are affected"
       ],
       [
-       "一度スパム判定を受けると、回復には1-3ヶ月の改善期間が必要です。その間、検索順位は大幅に低下し、読者流入が減少します。予防が最も重要です。",
-       "Once flagged as spam, recovery requires 1-3 months of improvements. During that time, search rankings drop significantly and reader traffic declines. Prevention is crucial."
+       "Googleの[スパムアップデートの案内](https://developers.google.com/search/docs/appearance/spam-updates?hl=ja)は、更新後に変化があったサイトに、スパムに関するポリシーを見直すよう勧めています。修正後、自動システムが数か月かけてポリシーへの準拠を学習すれば、改善する可能性があります。改善は保証されないため、予防が大切です。",
+       "Google's [spam update documentation](https://developers.google.com/search/docs/appearance/spam-updates?hl=en) advises sites that see a change after an update to review the spam policies. Changes may help if automated systems learn over a period of months that the site complies. Improvement is not guaranteed, so prevention matters."
       ]
      ]
     }
@@ -221,8 +221,8 @@
    "b": [
     {
      "p": [
-      "自分のブログがスパム判定を受けているかどうか、Google Search Consoleで確認できます。",
-      "You can check whether your blog has been flagged for spam in Google Search Console."
+      "[Googleはスパムを、自動システムと必要に応じた人の審査で検出しています](https://developers.google.com/search/docs/essentials/spam-policies?hl=ja)。Search Consoleの「手動による対策」で確認できるのは人の審査にもとづく対策だけで、スパムアップデートなど自動システムの影響は表示されません。",
+      "[Google detects spam with automated systems and, as needed, human review](https://developers.google.com/search/docs/essentials/spam-policies?hl=en). The Manual Actions report in Search Console shows only actions based on human review, not the effects of automated systems such as spam updates."
      ]
     },
     {
@@ -289,14 +289,14 @@
     },
     {
      "h3": [
-      "段階的な公開",
-      "Gradual publishing"
+      "確認できるペースで公開",
+      "Publish at a pace you can check"
      ]
     },
     {
      "p": [
-      "一度に大量の記事を公開するのではなく、週に2-3記事程度の安定したペースで公開します。急激な増加はGoogleに不自然と判断される可能性があります。",
-      "Rather than publishing many articles at once, maintain a steady pace of 2-3 articles per week. Sudden surges may be flagged as unnatural by Google."
+      "公開本数について、ここで示せる公式の目安はありません。本数を増やすことより、1本ずつ事実を確認し、読者に役立つ内容かを見直せるペースを優先しましょう。",
+      "We have no official guideline on publishing volume to cite. Rather than adding more articles, prioritise a pace that lets you fact-check each one and review whether it helps readers."
      ]
     },
     {
@@ -321,8 +321,8 @@
     "What's the difference between spam updates and core updates?"
    ],
    [
-    "スパムアップデートは事前通知なしで実施され、スパムサイトを対象とします。コアアップデートは事前に告知され、すべてのサイトの品質を評価します。正しいSEO実践をしているサイトは順位低下のリスクが低いですが、影響を受けない保証ではありません。",
-    "Spam updates launch without advance notice and target spam sites. Core updates are announced beforehand and evaluate quality across all sites. Sites following proper SEO carry lower risk of ranking drops, but there's no guarantee against impact."
+    "スパムアップデートは、検索スパムを検出するGoogleの自動システムに大きな改善を加えるものです。[コアアップデート](https://developers.google.com/search/docs/appearance/core-updates?hl=ja)は、検索のアルゴリズムとシステム全体への大きな変更で、Googleは実施時にランキングの更新情報で知らせます。",
+    "A spam update is a notable improvement to Google's automated systems for detecting search spam. A [core update](https://developers.google.com/search/docs/appearance/core-updates?hl=en) is a broad change to search algorithms and systems overall, and Google gives notice on its list of ranking updates when it happens."
    ]
   ],
   [
@@ -331,8 +331,8 @@
     "Is writing articles with AI itself prohibited?"
    ],
    [
-    "いいえ。AIを使って記事を書くこと自体は問題ありません。ただし、**人間による事実確認と編集が必要です**。大量に自動生成し、確認なしで公開する行為がスパムと判定されます。",
-    "No. Using AI to write articles isn't a problem. However, human fact-checking and editing are required. Mass auto-generating and publishing without review gets flagged as spam."
+    "いいえ。AIを使って記事を書くこと自体は問題ありません。ただし、**人間による事実確認と編集が必要です**。ユーザーの役に立たないページを大量に生成する行為は、スパムに関するポリシー違反になる可能性があります。",
+    "No. Using AI to write articles isn't a problem. However, human fact-checking and editing are required. Mass-generating pages that don't help users can violate the spam policies."
    ]
   ],
   [
@@ -351,8 +351,8 @@
     "How long does recovery from a penalty take?"
    ],
    [
-    "スパム判定から回復するには、通常1-3ヶ月の改善期間が必要です。該当するページを削除または改善し、Google Search Consoleで審査をリクエストします。審査には数週間かかることがあります。",
-    "Recovery from spam penalties typically requires 1-3 months of improvements. Delete or improve flagged pages and request review in Google Search Console. Review can take several weeks."
+    "決まった期間はありません。自動システムの影響は、修正後に数か月かけてポリシーへの準拠が学習されれば改善する可能性があります。手動による対策を受けた場合は、該当ページを直してから、Search Consoleで審査をリクエストします。",
+    "There is no fixed period. Effects from automated systems may improve if, over months after your fixes, the systems learn the site complies. If you received a manual action, fix the affected pages and then request a review in Search Console."
    ]
   ],
   [
@@ -361,8 +361,8 @@
     "Will spam updates continue at the same pace in 2027?"
    ],
    [
-    "はい。AI生成コンテンツやスパムの増加が続く限り、高頻度なスパムアップデート（2-3ヶ月ごと）が続く見込みです。正しい実践をしているサイトはリスクが低いですが、心配不要と言い切れるわけではありません。",
-    "Yes. As long as AI-generated content and spam keep increasing, high-frequency spam updates (every 2-3 months) are expected to continue. Sites following proper practices carry lower risk, but that's not the same as having nothing to worry about."
+    "分かりません。鈴木謙一氏は、2027年も同じ程度か、もっと頻繁になるかもしれないと述べていますが、Googleの公式な予告ではありません。回数の予想より、ポリシーに沿った記事作りを続けることが大切です。",
+    "That is not known. Kenichi Suzuki says 2027 may see the same frequency or more, but Google has not announced anything. Keeping your articles within the policies matters more than guessing the number of updates."
    ]
   ]
  ],
@@ -376,21 +376,24 @@
    "Travel blogs should avoid five practices: mass AI articles, rewritten content, keyword stuffing, low-quality translation, and auto-generated metadata."
   ],
   [
-   "正しいSEO実践（独自性、人間による確認、段階的公開、公式情報リンク）は、スパム判定のリスクを下げますが、影響を受けない保証ではありません。",
-   "Proper SEO practices (originality, human review, gradual publishing, official source links) lower the risk of being flagged, but aren't a guarantee against impact."
+   "正しいSEO実践（独自性、人間による確認、確認できるペースでの公開、公式情報リンク）は、スパム判定のリスクを下げますが、影響を受けない保証ではありません。",
+   "Proper SEO practices (originality, human review, a pace you can check, official source links) lower the risk of being flagged, but aren't a guarantee against impact."
   ]
  ],
  "sources": [
   "suzspam",
   "jao25",
-  "suzmu"
+  "suzmu",
+  "gsspam",
+  "gsspamupd",
+  "gscore"
  ],
  "related": [
   "ai-travel-planning",
   "travel-blog-seo",
   "google-qrg-outdated-content"
  ],
- "updated_at": "2026-12-25",
+ "updated_at": "2026-12-28",
  "update_log": [
   {
    "date": "2026-12-23",
@@ -423,6 +426,17 @@
    "internal_note": {
     "ja": "「リスト記事は長続きしない」は言い過ぎ。出典(suzmu)では、リスト記事自体はスパムではなく、戦略のすべてを頼ることが危険という趣旨。監査2026-12-25の指摘を受けて修正し、英語版にもリンクを追加。",
     "en": "\"Listicles don't last\" overstated the source (suzmu): listicles are not spam in themselves; relying on them entirely is the risk. Fixed after the 2026-12-25 audit; link added to the English text."
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "public": {
+    "ja": "回復期間、手動による対策、今後の頻度の説明を、出典に合わせて修正",
+    "en": "Corrected recovery time, manual actions and future frequency to match sources"
+   },
+   "internal_note": {
+    "ja": "更新前：出典のない「回復に1-3ヶ月」「審査に数週間」「週に2-3記事」「急増は不自然と判断」、収入が少ない人ほど量産しがちという推測、Search Consoleでスパム判定全般が分かるという説明、2-3ヶ月ごとの実施が続くという断定、コアアップデートは事前告知という記述。更新後：Googleの公式ドキュメント（spam-updates、spam-policies、core-updates、2026-12-28確認）と鈴木氏の見方に合わせて修正。",
+    "en": "Before: unsourced '1-3 months to recover', 'review takes weeks', '2-3 articles a week' and 'surges look unnatural'; a guess that low earners mass-produce; Search Console presented as showing any spam flag; updates every 2-3 months stated as fact; core updates said to be announced in advance. After: matched Google's documentation (spam-updates, spam-policies, core-updates, checked 2026-12-28) and labelled Suzuki's view as such."
    }
   }
  ],
