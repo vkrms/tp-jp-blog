@@ -1,0 +1,566 @@
+{
+ "slug": "itinerary-affiliate-links",
+ "category": "travel",
+ "level": 1,
+ "read_minutes": 8,
+ "keyword": "旅行ブログ モデルコース アフィリエイト",
+ "title": {
+  "ja": "旅行ブログのモデルコース記事｜アフィリエイトリンクの置き方",
+  "en": "Affiliate links in travel itinerary posts: where to put them"
+ },
+ "eyebrow": {
+  "ja": "モデルコース記事と予約リンク",
+  "en": "Itineraries and booking links"
+ },
+ "answer_first": {
+  "ja": "旅行ブログのモデルコース記事では、予約リンクを末尾だけにまとめず、**旅程の該当する日に置きます**。宿はおすすめエリアを示して価格帯の違う3軒を、ツアーとレンタカーは使う日の本文に直接リンクします。書き手の助言をもとにした方法で、効果を測った数字ではありません。",
+  "en": "In a travel itinerary post, don't keep booking links only at the end: **put them on the day they belong to**. For stays, name an area and three hotels at different prices; link tours and car rental directly in the day that uses them. This builds on creators' advice, not on measured results."
+ },
+ "sections": [
+  {
+   "h": [
+    "公開事例の書き手は、モデルコース記事をどう作っている？",
+    "How do the published creators build itinerary posts?"
+   ],
+   "b": [
+    {
+     "p": [
+      "モデルコース記事を読む人は、行き先だけでなく「何日目に何をするか」まで知ろうとしています。予約が必要な場面も、旅程の順番に沿って出てきます。そこで本記事では、Travelpayouts公式ブログに掲載された書き手の事例から、モデルコース記事の組み立て方とリンクの置き方を整理します。",
+      "Someone reading an itinerary wants to know not only where to go but what to do on which day. The booking moments also come up in the order of the trip. This article draws on creator stories published on the official Travelpayouts blog to lay out how to build an itinerary post and where to put links."
+     ]
+    },
+    {
+     "p": [
+      "1人目は、旅程ガイドのブログ My Perfect Itinerary を運営する Monique Giuliano さんです。[公開インタビュー](https://www.travelpayouts.com/blog/the-story-of-my-perfect-itinerary/)（公式サイト記載）では、その旅程に合った商品を3〜5点リンクするのが最も効果的だと感じる、と話しています。商品は写真付きの箇条書きにして、流し読みしやすくしているそうです。",
+      "The first is Monique Giuliano, who runs the itinerary blog My Perfect Itinerary. In a [published interview](https://www.travelpayouts.com/blog/the-story-of-my-perfect-itinerary/) (stated on the official website), Giuliano says linking to three to five products specific to the itinerary works best in their experience. They list them as bullet points with photos so readers can skim."
+     ]
+    },
+    {
+     "p": [
+      "2人目は、ブログ RosAroundTheWorld の運営者です。[2026年11月の事例記事](https://www.travelpayouts.com/blog/rosaroundtheworld/)（公式サイト記載）によると、まず場所ごとの記事を1本ずつ書き、同じ目的地の記事が5〜10本たまってから、それぞれにリンクするモデルコースにまとめます。モデルコースでは各スポットを短く要約し、詳しい記事へ案内しています。",
+      "The second is the creator of the blog RosAroundTheWorld. According to a [November 2026 case story](https://www.travelpayouts.com/blog/rosaroundtheworld/) (stated on the official website), they first write one post per place, and once there are five to ten posts about a destination, turn them into an itinerary that links to each. The itinerary gives a short summary of each sight and points to the detailed post."
+     ]
+    },
+    {
+     "table": {
+      "head": [
+       [
+        "比べる点",
+        "Point"
+       ],
+       [
+        "My Perfect Itinerary",
+        "My Perfect Itinerary"
+       ],
+       [
+        "RosAroundTheWorld",
+        "RosAroundTheWorld"
+       ]
+      ],
+      "rows": [
+       [
+        [
+         "記事の作り方",
+         "How posts are built"
+        ],
+        [
+         "目的地ごとに、旅程やテーマの記事を1〜3本",
+         "One to three itineraries or topics per destination"
+        ],
+        [
+         "個別の記事を先に書き、後で旅程にまとめる",
+         "Individual posts first, itinerary later"
+        ]
+       ],
+       [
+        [
+         "紹介の考え方",
+         "What gets recommended"
+        ],
+        [
+         "読者層に合う商品を選ぶ",
+         "Products that suit the readers"
+        ],
+        [
+         "ホテルは泊まったことのある宿を紹介",
+         "Hotels they have stayed in"
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "warn": [
+      [
+       "読むときの注意",
+       "Read this with care"
+      ],
+      [
+       "どちらも書き手本人の経験にもとづく話です。「3〜5点なら予約が何%増える」といった比較の結果ではないため、自分のブログで試すための出発点として使います。",
+       "Both accounts rest on the creators' own experience. They are not comparisons showing that three to five links raise bookings by some percentage, so treat them as a starting point to test on your own blog."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "ホテルは「エリア＋価格帯の違う3軒」でどう示す？",
+    "How to present hotels: one area plus three price points"
+   ],
+   "b": [
+    {
+     "p": [
+      "宿の紹介でまず決めるのは、ホテル名ではなく泊まるエリアです。Giuliano さんは[インタビュー](https://www.travelpayouts.com/blog/the-story-of-my-perfect-itinerary/)で、おすすめのエリアを選んだ理由と一緒に示し、そのエリア内で予算の違うホテルを3軒挙げることが多いと説明しています（公式サイト記載）。読者は「どのあたりに泊まるか」を決めてから、予算に合う宿を選べます。",
+      "The first thing to decide is the area to stay in, not the hotel. In the [interview](https://www.travelpayouts.com/blog/the-story-of-my-perfect-itinerary/), Giuliano explains that they recommend a specific area with the reason for it, then usually suggest three hotels for different budgets inside it (stated on the official website). Readers can settle on where to stay and then pick the hotel that fits their budget."
+     ]
+    },
+    {
+     "h3": [
+      "エリアの理由は、旅程とつなげて書く",
+      "Tie the area to the itinerary"
+     ]
+    },
+    {
+     "p": [
+      "エリアの理由は「便利だから」で終わらせず、旅程の行き先と結びつけます。たとえば「2日目の朝に使う駅まで歩ける」「初日の夜に行く店が近い」のように書くと、読者はそのエリアを選ぶ意味がわかります。書く内容は、自分で歩いて確かめたことや、公式の案内で確認できたことにします。",
+      "Don't stop at \"it's convenient\": connect the reason to places in the itinerary. Writing \"you can walk to the station you need on the morning of day 2\" or \"the place for dinner on night 1 is close\" shows why the area matters. Stick to what you checked on foot or confirmed in official information."
+     ]
+    },
+    {
+     "h3": [
+      "3軒は、自分の読者の予算に合わせる",
+      "Fit the three hotels to your readers' budgets"
+     ]
+    },
+    {
+     "p": [
+      "「価格帯の違う3軒」は、安い宿から高級宿まで広げるという意味ではありません。Giuliano さんは読者を中価格帯から高価格帯の旅行者と想定し、そうした読者にはホステルなどを紹介しないと話しています（公式サイト記載）。学生向けのブログなら、3軒とも手ごろな価格帯の中で差をつければ十分です。",
+      "Three price points does not mean stretching from the cheapest to the most luxurious. Giuliano pictures their readers as mid-range to luxury travellers and says they would not link to hostels for such readers (stated on the official website). On a blog for students, all three can sit in the affordable range with some difference between them."
+     ]
+    },
+    {
+     "p": [
+      "実際に泊まったかどうかも大切です。RosAroundTheWorld の[事例記事](https://www.travelpayouts.com/blog/rosaroundtheworld/)では、ブログで紹介するのは自分が泊まり、評価も高い宿だと本人が説明しています（公式サイト記載）。3軒すべてに泊まっていない場合は、どれに泊まったか、ほかは何を調べて選んだかを分けて書くことをおすすめします。",
+      "Whether you actually stayed there matters too. In the [case story](https://www.travelpayouts.com/blog/rosaroundtheworld/), the RosAroundTheWorld creator explains that the hotels on the blog are ones they have stayed in and that have high ratings (stated on the official website). If you have not stayed in all three, we suggest saying which one you used and what you checked to choose the others."
+     ]
+    },
+    {
+     "table": {
+      "head": [
+       [
+        "宿の欄の並び",
+        "Order of the stay box"
+       ],
+       [
+        "書く内容（組み立て例）",
+        "What to write (sample layout)"
+       ]
+      ],
+      "rows": [
+       [
+        [
+         "泊まるエリア",
+         "Area to stay"
+        ],
+        [
+         "A駅周辺。2日目の朝の移動が楽なため",
+         "Around station A, because the day 2 morning is easier"
+        ]
+       ],
+       [
+        [
+         "ホテル1（手ごろ）",
+         "Hotel 1 (lower price)"
+        ],
+        [
+         "寝るだけでよい人向け。泊まった感想を一文",
+         "For those who only need a bed; one line from your stay"
+        ]
+       ],
+       [
+        [
+         "ホテル2（中間）",
+         "Hotel 2 (middle)"
+        ],
+        [
+         "部屋でも過ごしたい人向け。調べた点を明記",
+         "For those who want to enjoy the room; say what you checked"
+        ]
+       ],
+       [
+        [
+         "ホテル3（上の価格帯）",
+         "Hotel 3 (higher price)"
+        ],
+        [
+         "記念日の旅向け。選んだ理由を一文",
+         "For a special occasion; one line on why you chose it"
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": [
+    "ツアーとレンタカーは、旅程のどの日に置く？",
+    "Which day do tours and car rental belong to?"
+   ],
+   "b": [
+    {
+     "p": [
+      "リンクは、読者がその予約を考える場面の近くに置きます。Giuliano さんは同じ[インタビュー](https://www.travelpayouts.com/blog/the-story-of-my-perfect-itinerary/)で、ガイドのいちばん下はリンクを置く場所としてあまりよくないと話し、紹介するホテルやレンタカー会社には直接リンクを付けることがほとんどだとしています（公式サイト記載）。",
+      "Put a link close to the moment the reader thinks about that booking. In the same [interview](https://www.travelpayouts.com/blog/the-story-of-my-perfect-itinerary/), Giuliano says the very bottom of a guide is not a great place for an affiliate link, and that they almost always add a direct link to a recommended hotel or car rental company (stated on the official website)."
+     ]
+    },
+    {
+     "p": [
+      "リンク先の選び方では、ブログ Paige Minds the Gap の運営者も参考になります。[2023年の事例記事](https://www.travelpayouts.com/blog/the-story-of-paigemindsthegap/)（公式サイト記載）では、リンクは関連する情報のすぐそばに置き、トップページではなく特定のツアーやホテルのページに向けることを勧めています。具体的な紹介のほうが成約につながりやすい、というのが本人の考えです。",
+      "For choosing the destination page, the creator of Paige Minds the Gap is also useful. In a [2023 case story](https://www.travelpayouts.com/blog/the-story-of-paigemindsthegap/) (stated on the official website), they advise placing links next to the relevant information and pointing them at a specific tour or hotel rather than a home page. Their view is that specific recommendations convert better."
+     ]
+    },
+    {
+     "h3": [
+      "2泊3日の組み立て例",
+      "A sample three-day layout"
+     ]
+    },
+    {
+     "p": [
+      "次の表は、こうした助言を2泊3日の旅程に当てはめた本記事の組み立て例です。実在の事例ではないため、日数や移動手段は自分の記事に合わせて変えてください。",
+      "The table below is our own sample, applying that advice to a two-night, three-day trip. It is not a real case, so change the days and transport to match your post."
+     ]
+    },
+    {
+     "table": {
+      "head": [
+       [
+        "旅程の場所",
+        "Place in the itinerary"
+       ],
+       [
+        "読者が決めること",
+        "What the reader decides"
+       ],
+       [
+        "置くリンク",
+        "Links to place"
+       ]
+      ],
+      "rows": [
+       [
+        [
+         "冒頭の概要",
+         "Overview"
+        ],
+        [
+         "何日で、どう移動するか",
+         "How many days, how to get around"
+        ],
+        [
+         "置かない。車が必要な日だけ伝える",
+         "None; just say which day needs a car"
+        ]
+       ],
+       [
+        [
+         "1日目の夕方",
+         "Day 1 evening"
+        ],
+        [
+         "どこに泊まるか",
+         "Where to stay"
+        ],
+        [
+         "エリアの説明とホテル3軒",
+         "The area and three hotels"
+        ]
+       ],
+       [
+        [
+         "2日目の午前",
+         "Day 2 morning"
+        ],
+        [
+         "体験を予約するか",
+         "Whether to book an activity"
+        ],
+        [
+         "紹介する体験そのもののツアー1点",
+         "One tour for that exact activity"
+        ]
+       ],
+       [
+        [
+         "3日目の朝",
+         "Day 3 morning"
+        ],
+        [
+         "どこで車を借りるか",
+         "Where to pick up a car"
+        ],
+        [
+         "受け取り場所の説明とレンタカー1点",
+         "The pick-up point and one car rental link"
+        ]
+       ],
+       [
+        [
+         "末尾",
+         "End"
+        ],
+        [
+         "予約し忘れがないか",
+         "Whether anything is left to book"
+        ],
+        [
+         "本文と同じリンクの一覧（補助）",
+         "A recap of the same links (as backup)"
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "p": [
+      "この例で新しく紹介する予約先は、ホテル3軒、ツアー1点、レンタカー1点の合わせて5点です。3〜5点という助言にホテル3軒を含めて数えるかは、インタビューからは読み取れません。点数を合わせるより、旅程で実際に使うものだけを載せることを優先します。",
+      "The sample recommends five bookable items in total: three hotels, one tour and one car. The interview does not say whether the three hotels count towards the three to five. Rather than hitting a number, list only what the itinerary actually uses."
+     ]
+    },
+    {
+     "h3": [
+      "本文には、リンクの前に一言を添える",
+      "Add one line before each link"
+     ]
+    },
+    {
+     "list": [
+      [
+       "ツアー：その日のどの時間に参加し、何を任せられるのか",
+       "Tour: what time of day it fits and what it takes care of"
+      ],
+      [
+       "レンタカー：公共交通ではなく車にする理由と、借りる場所",
+       "Car rental: why a car instead of public transport, and where to pick it up"
+      ],
+      [
+       "共通：予約しない場合にどうするか（代わりの行き方や過ごし方）",
+       "Both: what to do without booking (another route or activity)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "いまのモデルコース記事を組み直す手順は？",
+    "How to rebuild an existing itinerary post"
+   ],
+   "b": [
+    {
+     "p": [
+      "全部の記事を一度に直す必要はありません。まず、よく読まれているモデルコースを1本選びます。次の順で直すと、リンクを足すだけで終わらず、読者が判断するための説明もそろいます。",
+      "You don't need to fix every post at once. Start with one itinerary that gets read a lot. Working in this order means you add not just links but also what readers need to decide."
+     ]
+    },
+    {
+     "figure": {
+      "kind": "schematic",
+      "template": "steps-arrow",
+      "caption": [
+       "場面を書き出してから、リンクを置く",
+       "List the moments first, then place links"
+      ],
+      "data": {
+       "items": [
+        {
+         "title": [
+          "予約の場面を書き出す",
+          "List booking moments"
+         ]
+        },
+        {
+         "title": [
+          "エリアと3軒を決める",
+          "Pick area and hotels"
+         ]
+        },
+        {
+         "title": [
+          "該当日にリンクを置く",
+          "Link on the right day"
+         ]
+        },
+        {
+         "title": [
+          "個別記事とつなぐ",
+          "Connect detail posts"
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "steps": [
+      [
+       "**予約の場面を書き出す**：旅程を1日ずつ読み、宿泊、ツアー、車の受け取りなど、予約を考える箇所に印を付けます。",
+       "**List booking moments**: read the itinerary day by day and mark where a reader would think about a stay, a tour or picking up a car."
+      ],
+      [
+       "**エリアと3軒を決める**：泊まるエリアの理由を書き、読者の予算に合わせて3軒を選びます。",
+       "**Pick the area and hotels**: explain the area, then choose three hotels that match your readers' budgets."
+      ],
+      [
+       "**該当日にリンクを置く**：印を付けた日の本文に、特定の商品ページへのリンクを一言の説明と一緒に入れます。",
+       "**Link on the right day**: in each marked day, add a link to the specific product page with a short explanation."
+      ],
+      [
+       "**個別記事とつなぐ**：詳しく書いた記事があるスポットは、要約とリンクにして旅程を読みやすく保ちます。",
+       "**Connect detail posts**: where you have a full post on a spot, keep a summary and a link so the itinerary stays readable."
+      ]
+     ]
+    },
+    {
+     "h3": [
+      "個別記事が少ないときは、先に記事を足す",
+      "If you have few detail posts, write those first"
+     ]
+    },
+    {
+     "p": [
+      "同じ目的地の記事がまだ少なければ、次の旅では場所ごとの記事を先に書きます。移動方法、所要時間、予約が必要かどうかを1本ずつ記録しておくと、モデルコースにまとめるときに説明をそのまま使えます。旅行ブログを始めたばかりの場合は、[旅行ブログの収益化、最初の一歩](/articles/travel-blog-income/)で紹介した記事の順番もあわせて確認してください。",
+      "If you don't have many posts on one destination yet, write place-by-place posts after your next trip. Note how to get there, how long it takes and whether booking is needed, and you can reuse those explanations in the itinerary. If your travel blog is new, see also the post order in [Monetising a travel blog](/articles/travel-blog-income/)."
+     ]
+    },
+    {
+     "h3": [
+      "混雑する季節の前に、旅程を見直す",
+      "Review the itinerary before peak season"
+     ]
+    },
+    {
+     "p": [
+      "モデルコースは、料金や営業時間が1つ変わるだけで旅程が成り立たなくなることがあります。RosAroundTheWorld の[事例記事](https://www.travelpayouts.com/blog/rosaroundtheworld/)では、時期に左右されるガイドを混雑期の1〜2か月前に見直し、料金や休業の情報を直しています（公式サイト記載）。直す時期の決め方は、[ブログの季節コンテンツ計画](/articles/seasonal-content-calendar/)も参考になります。",
+      "One changed price or opening hour can break an itinerary. In the [case story](https://www.travelpayouts.com/blog/rosaroundtheworld/), RosAroundTheWorld revisits time-sensitive guides one to two months before peak season and updates prices and closures (stated on the official website). For timing your updates, see also [seasonal content planning](/articles/seasonal-content-calendar/)."
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "置き方が自分の読者に合っているか、どう確かめる？",
+    "How to check the layout works for your readers"
+   ],
+   "b": [
+    {
+     "p": [
+      "ここまでの置き方は、自分のブログではまだ仮説です。「該当する日に置いたリンクは、末尾だけのリンクよりクリックされる」のように、確かめたいことを1つ決めてから直します。直した日は記録しておきます。",
+      "On your own blog, this layout is still a hypothesis. Before editing, choose one thing to check, such as \"links on the relevant day get more clicks than links only at the end\". Note the date you made the change."
+     ]
+    },
+    {
+     "list": [
+      [
+       "直す前と後で、同じ長さの期間を比べる",
+       "Compare periods of the same length before and after"
+      ],
+      [
+       "クリックと予約は分けて見る（クリックが増えても予約が増えるとは限らない）",
+       "Look at clicks and bookings separately (more clicks need not mean more bookings)"
+      ],
+      [
+       "ホテル、ツアー、レンタカーのどれが、何日目の位置で押されたかを分けて記録する",
+       "Record which link was clicked: hotel, tour or car, and on which day"
+      ]
+     ]
+    },
+    {
+     "p": [
+      "旅行の記事は季節で読まれ方が変わるため、前後の差がすべてリンクの位置によるとは言えません。クリックが数件しかない段階では結論を出さず、期間を延ばして様子を見ます。位置ごとに別のリンクを使うと、どこが押されたのかを後から区別しやすくなります。",
+      "Readership of travel posts shifts with the season, so not every difference comes from link position. With only a handful of clicks, don't draw conclusions; wait longer. Using a separate link for each position makes it easier to tell later which one was clicked."
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  [
+   [
+    "リンクは何点まで置いてよいですか？",
+    "How many links should I place?"
+   ],
+   [
+    "決まった正解はありません。事例の書き手は旅程に合った商品を3〜5点と話していますが、本人の経験にもとづく目安です。旅程で使わないものは足さないようにします。",
+    "There is no fixed answer. The creator in the case story mentions three to five products specific to the itinerary, a rule of thumb from their own experience. Don't add anything the itinerary does not use."
+   ]
+  ],
+  [
+   [
+    "記事の最後に予約先の一覧を置くのはやめたほうがよいですか？",
+    "Should I drop the list of bookings at the end?"
+   ],
+   [
+    "一覧は残してもかまいません。ただし末尾だけにせず、各日の本文にもリンクを置きます。末尾の一覧は、読み終えた人の確認用と考えます。",
+    "You can keep it. Just don't rely on it alone: link inside each day as well, and treat the list as a check for readers who reach the end."
+   ]
+  ],
+  [
+   [
+    "泊まったことのないホテルを載せてもよいですか？",
+    "Can I list hotels I haven't stayed in?"
+   ],
+   [
+    "事例の書き手には、自分が泊まった宿を紹介する人もいます。泊まっていない宿を載せる場合は、そのことを隠さず、立地や部屋の条件など何を確認して選んだかを書くことをおすすめします。",
+    "Some creators recommend hotels they have stayed in. If you include one you haven't, we suggest saying so openly and explaining what you checked, such as location and room features."
+   ]
+  ]
+ ],
+ "matome": [
+  [
+   "予約リンクは末尾だけにせず、旅程でその予約を考える日に置く。",
+   "Don't keep booking links only at the end; put them on the day the booking comes up."
+  ],
+  [
+   "宿はエリアの理由を示してから、読者の予算に合う価格帯の違う3軒を挙げる。",
+   "Explain the area first, then list three hotels at different prices within your readers' budgets."
+  ],
+  [
+   "助言は出発点。1本を組み直し、クリックと予約を前後で比べて確かめる。",
+   "Treat the advice as a starting point: rebuild one post and compare clicks and bookings before and after."
+  ]
+ ],
+ "sources": [
+  "tpblog"
+ ],
+ "related": [
+  "travel-blog-income",
+  "seasonal-content-calendar",
+  "travel-blog-photography",
+  "ai-travel-planning"
+ ],
+ "updated_at": "2026-12-28",
+ "update_log": [
+  {
+   "date": "2026-12-28",
+   "public": {
+    "ja": "初版を公開",
+    "en": "First published"
+   },
+   "internal_note": {
+    "ja": "初版。Travelpayouts公式ブログの事例3本（My Perfect Itinerary、RosAroundTheWorld、Paige Minds the Gap）にもとづく。上位の一般的な「冒頭・中盤・末尾に置く」との違いは、旅程の日ごとの配置表、エリア＋3軒の宿欄の例、組み直し手順と確認方法。組み立て例と確認方法は本記事の提案。収入額は使っていない。",
+    "en": "First version. Based on three stories on the official Travelpayouts blog (My Perfect Itinerary, RosAroundTheWorld, Paige Minds the Gap). Unlike generic top/middle/end advice, it gives a day-by-day placement table, a sample area-plus-three-hotels box, rebuild steps and a way to check. The sample layout and the check are our own suggestions. No income figures used."
+   }
+  }
+ ],
+ "review_status": "draft",
+ "icon": "compass",
+ "image_brief": {
+  "biome": "countryside",
+  "gender": "woman",
+  "device": "laptop",
+  "action": "planning a day-by-day road trip itinerary with a paper map spread beside the laptop"
+ }
+}
