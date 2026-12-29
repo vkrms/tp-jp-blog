@@ -13,8 +13,8 @@
   "en": "Choosing products"
  },
  "answer_first": {
-  "ja": "商品は、**報酬条件、読者の需要、自分の経験**の3つの軸で選びます。高単価だけで選ぶと、成果が出ず承認されないことが多くあります。[JAOの2025年調査](https://www.japan-affiliate.org/news/survey2025/)では、月1,000円未満の人が52.5%でした。商品選びは、この結果を左右する最初の判断です。",
-  "en": "Choose products using three axes: **reward terms, reader demand and your own experience**. Choosing by commission alone often leads to no results or rejected conversions. In the [JAO 2025 survey](https://www.japan-affiliate.org/news/survey2025/), 52.5% earned under ¥1,000 a month. Product choice is the first decision that shapes this outcome."
+  "ja": "商品は、**報酬条件、読者の需要、自分の経験**の3つの軸で選びます。高単価だけで選ぶと、読者に合わない商品を紹介するおそれがあります。[JAOの2025年調査](https://www.japan-affiliate.org/news/survey2025/)では、対象のサイト運営者の52.5%が月の収入1,000円未満でした。",
+  "en": "Choose products using three axes: **reward terms, reader demand and your own experience**. Choosing by commission alone risks recommending products that do not suit your readers. In the [JAO 2025 survey](https://www.japan-affiliate.org/news/survey2025/), 52.5% of the site owners surveyed earned under ¥1,000 a month."
  },
  "sections": [
   {
@@ -25,8 +25,8 @@
    "b": [
     {
      "p": [
-      "成果が出ている人は、次の3つを組み合わせて商品を選んでいます。どれか1つだけで決めると、読まれない、または成果が出ないという結果になりがちです。",
-      "People who get results combine the three below. Choosing on only one often means articles are not read, or results do not come."
+      "商品を選ぶときは、次の3つを組み合わせて考える方法をおすすめします。どれか1つだけで決めると、読者の関心や自分が書ける内容とずれることがあります。",
+      "We suggest weighing the three below together. Deciding on only one can leave a gap with what readers care about or what you can write."
      ]
     },
     {
@@ -98,8 +98,8 @@
        "Key point"
       ],
       [
-       "この3つが重なるところに、続けやすく成果が出やすい商品があります。",
-       "Where the three overlap is where you find products that are sustainable and lead to results."
+       "この3つが重なるところに、続けて紹介しやすい商品の候補があります。",
+       "Where the three overlap you will find products you can keep featuring."
       ]
      ]
     }
@@ -113,8 +113,8 @@
    "b": [
     {
      "p": [
-      "1件あたりの報酬が5,000円や10,000円の案件は、目を引きます。しかし、高単価の案件は**購入のハードルも高く**、読者が最後まで進まないことが多くあります。",
-      "Offers paying ¥5,000 or ¥10,000 per result catch the eye. But high-commission offers also have a **high purchase barrier**, and readers often do not complete the action."
+      "1件あたりの報酬が5,000円や10,000円の案件は、目を引きます。しかし、金額だけでは**読者が申し込むかどうかは分かりません**。価格や条件が読者に合うかも確認しましょう。",
+      "Offers paying ¥5,000 or ¥10,000 per result catch the eye. But the amount alone **does not tell you whether readers will sign up**. Check too that the price and conditions suit them."
      ]
     },
     {
@@ -137,8 +137,8 @@
     },
     {
      "p": [
-      "最初は、報酬が中程度で、読者がよく探している商品から始めるほうが、成果につながりやすくなります。",
-      "At first, starting with products that have a moderate reward and that readers often search for leads to results more easily."
+      "最初は、報酬が中程度で、読者がよく探している商品から始め、自分のデータで反応を確かめる方法があります。",
+      "One way to start is with products that have a moderate reward and that readers often search for, then check the response in your own data."
      ]
     }
    ]
@@ -163,8 +163,8 @@
         "Product type"
        ],
        [
-        "読者の検索タイミング",
-        "When readers search"
+        "想定する検索タイミング",
+        "Assumed search timing"
        ],
        [
         "選ぶときのポイント",
@@ -277,8 +277,8 @@
     "What products should beginners start with?"
    ],
    [
-    "自分が使ったことがあり、読者の需要もある商品から始めると、記事が書きやすく成果も出やすくなります。",
-    "Starting with products you have used and that readers demand makes articles easier to write and results easier to get."
+    "自分が使ったことがあり、読者の需要もある商品から始めると、記事を具体的に書きやすくなります。",
+    "Starting with products you have used and that readers want makes it easier to write concretely."
    ]
   ],
   [
@@ -322,7 +322,7 @@
   "device": "laptop",
   "action": "comparing travel booking options on computer screen"
  },
- "updated_at": "2026-12-04",
+ "updated_at": "2026-12-29",
  "update_log": [
   {
    "date": "2026-12-04",
@@ -333,6 +333,17 @@
    "internal_note": {
     "ja": "初版を作成。テーマ「アフィリエイト 商品選び コツ」（queue.json、score 9）。JAO 2025調査を使用して結果の背景を説明。商品選びの3つの軸（報酬条件、読者の需要、自分の経験）と、高単価だけで選ぶリスクを解説。旅行ジャンル（航空券、宿泊、ツアー）の選び方を追加。tier 1ソースに具体的な承認率や成約率のデータがなかったため、一般的な原則として記載。",
     "en": "First version. Topic «affiliate product selection tips» (queue.json, score 9). Used JAO 2025 survey to explain results background. Explained three axes for choosing products (reward terms, reader demand, own experience) and risks of choosing by high commission alone. Added how to choose travel products (flights, accommodation, tours). Specific approval rate and conversion rate data not found in tier 1 sources, so recorded as general principles."
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "public": {
+    "ja": "データで確認できない効果の説明を修正",
+    "en": "Revised claimed effects that no data supports"
+   },
+   "internal_note": {
+    "ja": "更新前：「成果が出ている人は3つを組み合わせている」「高単価だけだと成果が出ず承認されないことが多い」「商品選びが52.5%という結果を左右する最初の判断」など。更新後：JAO 2025は商品選びの影響を示していないため、提案・注意の書き方に変更。52.5%は調査対象のサイト運営者の数字と明記。",
+    "en": "Before: 'people who get results combine the three', 'choosing by commission often leads to rejection', 'product choice is the first decision shaping the 52.5% outcome'. After: JAO 2025 does not show the effect of product choice, so rewritten as suggestions and cautions; 52.5% stated as a figure for the surveyed site owners."
    }
   }
  ],
