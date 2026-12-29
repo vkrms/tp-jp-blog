@@ -380,7 +380,8 @@
  "related": [
   "sales-calendar",
   "product-selection",
-  "itinerary-affiliate-links"
+  "itinerary-affiliate-links",
+  "subid-article-tracking"
  ],
  "update_log": [
   {
