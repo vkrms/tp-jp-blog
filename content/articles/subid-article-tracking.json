@@ -1,0 +1,493 @@
+{
+ "slug": "subid-article-tracking",
+ "category": "travel",
+ "level": 1,
+ "read_minutes": 7,
+ "keyword": "旅行アフィリエイト どの記事から予約 SubID",
+ "title": {
+  "ja": "旅行アフィリエイトはどの記事から予約？SubIDで調べる方法",
+  "en": "Which post got the booking? Tracking travel links with SubID"
+ },
+ "eyebrow": {
+  "ja": "記事別・設置場所別の確認",
+  "en": "By post and by placement"
+ },
+ "answer_first": {
+  "ja": "どの記事から予約されたかを知るには、**記事と設置場所ごとに別のSubID（追加の識別名）を付けます**。名前は「記事_商品_場所」にそろえ、レポートをSubID別に並べてクリックと予約を比べます。本記事はTravelpayoutsを使う場合の手順です。",
+  "en": "To learn which post a booking came from, **give each post and placement its own SubID (an extra label)**. Name them post_product_position, then line up the report by SubID and compare clicks with bookings. These steps are for Travelpayouts."
+ },
+ "sections": [
+  {
+   "h": [
+    "SubIDを付けると、何がわかる？",
+    "What does a SubID tell you?"
+   ],
+   "b": [
+    {
+     "p": [
+      "京都のモデルコースにも、台北の準備記事にもリンクを貼っていると、予約が1件入っても、どこが読者の役に立ったのかは見ただけではわかりません。そこで使うのがSubIDです。",
+      "Say you have links in a Kyoto itinerary and in a Taipei planning post. When one booking comes in, you can't tell at a glance which spot helped the reader. That is what a SubID is for."
+     ]
+    },
+    {
+     "p": [
+      "Travelpayoutsの[IDとSubIDの解説](https://support.travelpayouts.com/hc/en-us/articles/203955653-ID-and-SubID-Affiliate-marker-and-additional-marker)（公式サイト記載）では、SubIDはアフィリエイトのツールに追加できる識別用の値で、どのツール、置き場所、集客元が成果につながっているかを見分けるのに使うと説明されています。自動で割り当てられるパートナーIDと違い、SubIDは自分で決めます。",
+      "Travelpayouts' [guide to ID and SubID](https://support.travelpayouts.com/hc/en-us/articles/203955653-ID-and-SubID-Affiliate-marker-and-additional-marker) (stated on the official website) describes a SubID as an extra value you can add to an affiliate tool to see which tools, placements and traffic sources perform. Unlike the Partner ID, which is assigned automatically, you choose it yourself."
+     ]
+    },
+    {
+     "point": [
+      [
+       "先に決めること",
+       "Decide this first"
+      ],
+      [
+       "知りたいことを1つ決めます。「どの記事か」だけならSubIDは記事ごと、「記事のどこか」まで知りたいなら置き場所ごとに分けます。",
+       "Choose what you want to learn. If it is only which post, one SubID per post is enough; to learn where in the post, split them by placement."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "SubIDの名前は、どう決めれば後で読みやすい？",
+    "How to name SubIDs so you can read them later"
+   ],
+   "b": [
+    {
+     "p": [
+      "[SubIDの命名の説明](https://support.travelpayouts.com/hc/en-us/articles/203955653-ID-and-SubID-Affiliate-marker-and-additional-marker)（公式サイト記載）によると、使える文字は半角の英字、数字、アンダースコア（_）で、長さは4096文字までです。短くて意味がわかる名前を小文字とアンダースコアでそろえ、channel_type_location（集客元_種類_場所）のような決まった形にすることが勧められています。",
+      "According to the [SubID naming guidance](https://support.travelpayouts.com/hc/en-us/articles/203955653-ID-and-SubID-Affiliate-marker-and-additional-marker) (stated on the official website), you can use Latin letters, numbers and the underscore (_), up to 4,096 characters. It recommends short, meaningful names in lowercase with underscores, following a fixed pattern such as channel_type_location."
+     ]
+    },
+    {
+     "p": [
+      "旅行ブログで記事別に見たい場合、本記事では「記事_商品_場所」の順を提案します。これは上の形を記事の比較向けに置き換えたものです。SNSやメールにも同じリンクを出すなら、先頭に blog や mail などを足します。",
+      "To compare posts on a travel blog, we suggest the order post_product_position. It adapts the pattern above for that purpose. If the same link also goes out on social media or email, add blog, mail and so on at the front."
+     ]
+    },
+    {
+     "table": {
+      "head": [
+       [
+        "記事と置き場所",
+        "Post and placement"
+       ],
+       [
+        "商品",
+        "Product"
+       ],
+       [
+        "SubIDの例",
+        "Sample SubID"
+       ]
+      ],
+      "rows": [
+       [
+        [
+         "京都モデルコースの本文リンク",
+         "Text link in a Kyoto itinerary"
+        ],
+        [
+         "ホテル",
+         "Hotel"
+        ],
+        [
+         "kyoto3d_hotel_text",
+         "kyoto3d_hotel_text"
+        ]
+       ],
+       [
+        [
+         "京都モデルコースの末尾の一覧",
+         "Recap list at the end of the same post"
+        ],
+        [
+         "ホテル",
+         "Hotel"
+        ],
+        [
+         "kyoto3d_hotel_end",
+         "kyoto3d_hotel_end"
+        ]
+       ],
+       [
+        [
+         "台北の見どころ記事のウィジェット",
+         "Widget in a Taipei sights post"
+        ],
+        [
+         "ツアー",
+         "Tour"
+        ],
+        [
+         "taipei_tour_widget",
+         "taipei_tour_widget"
+        ]
+       ],
+       [
+        [
+         "台北の準備記事の検索フォーム",
+         "Search form in a Taipei planning post"
+        ],
+        [
+         "航空券",
+         "Flight"
+        ],
+        [
+         "taipei_flight_form",
+         "taipei_flight_form"
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "list": [
+      [
+       "場所の言葉は、text、widget、form、end のように数を絞って固定します。",
+       "Keep a short fixed set of position words, such as text, widget, form and end."
+      ],
+      [
+       "同じSubIDを、関係のない別のリンクに使い回しません。",
+       "Don't reuse one SubID for unrelated links."
+      ],
+      [
+       "SubID、記事のURL、置いた場所、付けた日を表計算ソフトなどに控えます。",
+       "Note each SubID with the post URL, position and date added, for example in a spreadsheet."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "リンク、ウィジェット、検索フォームにはどう付ける？",
+    "How to add a SubID to links, widgets and search forms"
+   ],
+   "b": [
+    {
+     "h3": [
+      "本文のテキストリンク",
+      "Text links"
+     ]
+    },
+    {
+     "p": [
+      "[アフィリエイトリンクの作成手順](https://support.travelpayouts.com/hc/en-us/articles/360027634052-How-to-create-and-use-affiliate-links)（公式サイト記載）では、リンク作成画面でプロジェクトとブランドのプログラムを選び、紹介したいページのURLを「Link」欄に貼り、必要に応じてSubIDを指定してからリンクをコピーします。たとえばホテルなら、紹介する宿のページのURLを貼り、kyoto3d_hotel_text と入れます。",
+      "In the [steps for creating an affiliate link](https://support.travelpayouts.com/hc/en-us/articles/360027634052-How-to-create-and-use-affiliate-links) (stated on the official website), you choose your Project and the brand's program on the link creation screen, paste the URL of the page you want to recommend into the Link field, optionally set a SubID, and copy the link. For a hotel, paste the URL of that hotel's page and enter kyoto3d_hotel_text."
+     ]
+    },
+    {
+     "h3": [
+      "ウィジェットと検索フォーム",
+      "Widgets and search forms"
+     ]
+    },
+    {
+     "p": [
+      "[ウィジェットの設定ガイド](https://support.travelpayouts.com/hc/en-us/articles/360031977872-Getting-started-with-widgets)（公式サイト記載）によると、ToolsのWidgetsでプロジェクトとウィジェットを選び、「Customize and copy」で見た目などを調整して、SubIDを指定してからコードをコピーします。同じ記事に2つ置くなら、コードを別々に取って名前を分けます。",
+      "According to the [widget setup guide](https://support.travelpayouts.com/hc/en-us/articles/360031977872-Getting-started-with-widgets) (stated on the official website), you pick the project and widget under Tools and Widgets, adjust it with Customize and copy, set a SubID and then copy the code. If one post has two widgets, get the code twice with different names."
+     ]
+    },
+    {
+     "p": [
+      "航空券の検索フォームは、[Aviasalesのツール一覧](https://support.travelpayouts.com/hc/en-us/articles/203955643)（公式サイト記載）でウィジェットの一つとして案内されています。本文リンクとは別のSubID（例：taipei_flight_form）にすると、フォームとリンクを分けて見られます。",
+      "The flight search form is listed as one of the widgets in the [Aviasales tools overview](https://support.travelpayouts.com/hc/en-us/articles/203955643) (stated on the official website). Give it a SubID of its own, such as taipei_flight_form, so you can tell the form apart from text links."
+     ]
+    },
+    {
+     "h3": [
+      "短いリンクを使い分けたいとき",
+      "Reusing one short link"
+     ]
+    },
+    {
+     "p": [
+      "[短いリンクのSubIDを変える方法](https://support.travelpayouts.com/hc/en-us/articles/12729746524050-How-to-dynamically-change-SubID-in-short-affiliate-links)（公式サイト記載）では、tp.stの短いリンクの末尾に ?sub_id=値 を足して使い分けます。同じツアーのページを3記事で紹介するなら、短いリンクは1本作り、記事ごとに値を変えるだけで済みます。",
+      "The article on [changing the SubID in short links](https://support.travelpayouts.com/hc/en-us/articles/12729746524050-How-to-dynamically-change-SubID-in-short-affiliate-links) (stated on the official website) shows adding ?sub_id=value to the end of a tp.st short link. If three posts recommend the same tour page, create one short link and change only the value per post."
+     ]
+    },
+    {
+     "warn": [
+      [
+       "貼り替えた後の確認",
+       "Check after replacing"
+      ],
+      [
+       "公開ページでリンクを開き、紹介したいホテルやツアーのページに着くかを確かめます。比較は、SubIDを付けた日から始めます。",
+       "Open the link on the published page and confirm it lands on the intended hotel or tour. Start comparing from the day you added the SubID."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "レポートで、クリックと予約をどう比べる？",
+    "How to compare clicks and bookings in the reports"
+   ],
+   "b": [
+    {
+     "p": [
+      "[リンクの成果を追う方法](https://support.travelpayouts.com/hc/en-us/articles/115001389052-How-to-track-the-performance-of-your-affiliate-links-and-QR-codes)（公式サイト記載）では、レポートで特定のSubIDを指定して絞り込むか、「Group by SubID」でSubIDごとの行に分けて数字を見ます。まず全体を分けて並べ、気になる行だけを絞り込むと読みやすくなります。",
+      "In [how to track link performance](https://support.travelpayouts.com/hc/en-us/articles/115001389052-How-to-track-the-performance-of-your-affiliate-links-and-QR-codes) (stated on the official website), you either filter a report by one SubID or use Group by SubID to get a row for each. It is easier to group everything first and then filter the rows that catch your eye."
+     ]
+    },
+    {
+     "p": [
+      "[プログラム別の集計レポート](https://support.travelpayouts.com/hc/en-us/articles/360029066131-Affiliate-program-summary)（公式サイト記載）には、クリック数のほか、保留中（Pending）、キャンセル（Canceled）、確定（Confirmed）の予約が表示されます。予約を比べるときは、どの状態を数えるかをそろえます。",
+      "The [affiliate program summary report](https://support.travelpayouts.com/hc/en-us/articles/360029066131-Affiliate-program-summary) (stated on the official website) shows clicks as well as Pending, Canceled and Confirmed bookings. When comparing, count the same statuses for every row."
+     ]
+    },
+    {
+     "warn": [
+      [
+       "ウィジェットのクリック数",
+       "Widget click counts"
+      ],
+      [
+       "[管理画面の概要の説明](https://support.travelpayouts.com/hc/en-us/articles/360012683700-Travelpayouts-account-overview)（公式サイト記載）には、一部のウィジェットはクリック数に含まれないとあります。テキストリンクとウィジェットを、クリック数だけで比べないようにします。",
+       "The [account overview](https://support.travelpayouts.com/hc/en-us/articles/360012683700-Travelpayouts-account-overview) (stated on the official website) notes that some widgets are not included in the click count. Don't compare text links and widgets on clicks alone."
+      ]
+     ]
+    },
+    {
+     "h3": [
+      "記事ページ単位の数字も合わせて見る",
+      "Also look at page-level numbers"
+     ]
+    },
+    {
+     "p": [
+      "[コンテンツ分析の説明](https://support.travelpayouts.com/hc/en-us/articles/22641653439506-Content-analytics)（公式サイト記載）によると、Reportsの「Content analytics」はDriveを入れたページか、本文にTravelpayoutsのリンクやウィジェットが1つ以上あるページが対象で、クリックから予約への転換率（CR2、保留中と確定の予約が対象）などを確認できます。ただし、別サイトを経由させる隠しリンク（cloaked link）や外部の短縮サービスのURL、一部のウィジェットのクリックは表示されないとされています。",
+      "According to the [content analytics guide](https://support.travelpayouts.com/hc/en-us/articles/22641653439506-Content-analytics) (stated on the official website), Content analytics under Reports covers pages with Drive or with at least one Travelpayouts link or widget, and shows figures such as CR2, the click-to-booking rate counting Pending and Confirmed bookings. It does not show cloaked (indirect) links, URLs from third-party shorteners, or clicks on certain widgets."
+     ]
+    },
+    {
+     "p": [
+      "リンクの転送プラグインを使っている場合は、この点を先に確かめます。ページ単位の数字は記事を選ぶときに、SubIDは記事の中の置き場所を比べるときに使う、と分けるのが本記事の提案です。",
+      "If you use a link redirect plugin, check this first. We suggest using page-level figures to pick which posts to work on, and SubIDs to compare placements within a post."
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "結果を見て、次に何を変える？",
+    "What to change after reading the results"
+   ],
+   "b": [
+    {
+     "p": [
+      "[成果の追い方の解説](https://support.travelpayouts.com/hc/en-us/articles/115001389052-How-to-track-the-performance-of-your-affiliate-links-and-QR-codes)（公式サイト記載）では、結果を見て同じ種類の記事を増やしたり、リンクをよりよい位置に置き直したりする使い方が紹介されています。下の表は、それを旅行記事向けに広げた本記事の目安です。原因は仮説なので、直して確かめます。",
+      "The [tracking guide](https://support.travelpayouts.com/hc/en-us/articles/115001389052-How-to-track-the-performance-of-your-affiliate-links-and-QR-codes) (stated on the official website) suggests using results to write more posts of a kind that works or to move links to better places. The table below is our own extension for travel posts. The causes are hypotheses, so change something and check."
+     ]
+    },
+    {
+     "table": {
+      "head": [
+       [
+        "レポートの状態",
+        "What the report shows"
+       ],
+       [
+        "考えられること（仮説）",
+        "Possible reason (hypothesis)"
+       ],
+       [
+        "次の一手",
+        "Next step"
+       ]
+      ],
+      "rows": [
+       [
+        [
+         "記事は読まれているのにクリックが少ない",
+         "Post is read but the link gets few clicks"
+        ],
+        [
+         "予約を考える場面から遠い、または目に入りにくい",
+         "The link is far from the booking moment or easy to miss"
+        ],
+        [
+         "宿泊日の段落などへ移し、一言の説明を添える",
+         "Move it to, say, the paragraph for that night and add a line of context"
+        ]
+       ],
+       [
+        [
+         "クリックはあるが予約がない",
+         "Clicks but no bookings"
+        ],
+        [
+         "リンク先が期待と違う、または読者がまだ比較中",
+         "The landing page isn't what readers expected, or they are still comparing"
+        ],
+        [
+         "特定のホテルやツアーのページに向け直し、手前に選ぶ基準を書く",
+         "Point to the specific hotel or tour and explain how to choose just above it"
+        ]
+       ],
+       [
+        [
+         "予約がある",
+         "Bookings"
+        ],
+        [
+         "その場面と商品の組み合わせが読者に合っている可能性",
+         "That moment and product may suit your readers"
+        ],
+        [
+         "同じ形の記事を次に書き、別の目的地でも試す",
+         "Write the next post in the same format and try another destination"
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "figure": {
+      "kind": "schematic",
+      "template": "steps-arrow",
+      "caption": [
+       "名前を付けて比べ、一か所ずつ直す",
+       "Name, compare, then change one spot at a time"
+      ],
+      "data": {
+       "items": [
+        {
+         "title": [
+          "名前を決める",
+          "Set the names"
+         ]
+        },
+        {
+         "title": [
+          "リンクに付ける",
+          "Add to links"
+         ]
+        },
+        {
+         "title": [
+          "SubID別に比べる",
+          "Compare by SubID"
+         ]
+        },
+        {
+         "title": [
+          "一か所を直す",
+          "Change one spot"
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "steps": [
+      [
+       "**名前を決める**：よく読まれる記事を1本選び、ホテル、ツアー、航空券のリンクに「記事_商品_場所」の名前を付けます。",
+       "**Set the names**: pick one well-read post and name its hotel, tour and flight links post_product_position."
+      ],
+      [
+       "**リンクに付ける**：SubID付きのリンクやコードに差し替え、付けた日を控えます。",
+       "**Add them**: swap in links or code with the SubID and note the date."
+      ],
+      [
+       "**SubID別に比べる**：同じ長さの期間で、クリックと予約を分けて見ます。",
+       "**Compare by SubID**: look at clicks and bookings separately over periods of equal length."
+      ],
+      [
+       "**一か所を直す**：位置か、リンクの手前の文章のどちらか一方を変えます。位置を変えたら kyoto3d_hotel_day2 のように名前も変えます。",
+       "**Change one spot**: change either the position or the text before the link. If you move it, rename it too, for example kyoto3d_hotel_day2."
+      ]
+     ]
+    },
+    {
+     "p": [
+      "旅行の記事は季節で読者の数が変わり、クリックが数件では偶然の差もあります。結論を急がず、期間を延ばして様子を見ます。リンクを置く位置の考え方は、[モデルコース記事のリンクの置き方](/articles/itinerary-affiliate-links/)で詳しく解説しています。次に書く記事の順番は[旅行ブログの収益化、最初の一歩](/articles/travel-blog-income/)も参考になります。",
+      "Readership of travel posts changes with the season, and with only a few clicks a difference may be chance. Don't rush; extend the period. For where to put links, see [affiliate links in itinerary posts](/articles/itinerary-affiliate-links/); for what to write next, [monetising a travel blog](/articles/travel-blog-income/) may help."
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  [
+   [
+    "SubIDに日本語や記事タイトルをそのまま使えますか？",
+    "Can I use Japanese or the post title as a SubID?"
+   ],
+   [
+    "使えません。[SubIDの解説](https://support.travelpayouts.com/hc/en-us/articles/203955653-ID-and-SubID-Affiliate-marker-and-additional-marker)（公式サイト記載）で使える文字は、半角の英字、数字、アンダースコアです。京都2泊3日なら kyoto3d のように短く置き換え、対応表を残します。",
+    "No. The [SubID guide](https://support.travelpayouts.com/hc/en-us/articles/203955653-ID-and-SubID-Affiliate-marker-and-additional-marker) (stated on the official website) allows Latin letters, numbers and underscores. Shorten a three-day Kyoto post to something like kyoto3d and keep a lookup table."
+   ]
+  ],
+  [
+   [
+    "公開済みの記事にも後から付けられますか？",
+    "Can I add SubIDs to posts already published?"
+   ],
+   [
+    "SubID付きのリンクに差し替えれば付けられます。[短いリンクの解説](https://support.travelpayouts.com/hc/en-us/articles/12729746524050-How-to-dynamically-change-SubID-in-short-affiliate-links)（公式サイト記載）では、設置済みのリンクのSubIDを変える場合にも ?sub_id= を使えるとされています。比較は差し替えた日からにします。",
+    "Yes, by swapping in a link with a SubID. The [short link guide](https://support.travelpayouts.com/hc/en-us/articles/12729746524050-How-to-dynamically-change-SubID-in-short-affiliate-links) (stated on the official website) says ?sub_id= also works to change the SubID of links already placed. Compare from the day you swapped them."
+   ]
+  ],
+  [
+   [
+    "予約があったはずなのに、レポートに出ないときは？",
+    "What if an expected booking is not in the report?"
+   ],
+   [
+    "[予約が表示されない場合の解説](https://support.travelpayouts.com/hc/en-us/articles/5119524852114-Why-a-booking-is-missing-from-my-reports)（公式サイト記載）では、統計の更新は数時間ごと、まれに1日1回で、購入から24時間以内の表示が目安です。それを過ぎても出ない場合は、プログラム名、注文番号、予約日などを添えてサポートに連絡します。",
+    "The article on [missing bookings](https://support.travelpayouts.com/hc/en-us/articles/5119524852114-Why-a-booking-is-missing-from-my-reports) (stated on the official website) says statistics update every few hours, occasionally once a day, and a booking should appear within 24 hours of purchase. After that, contact support with the program name, order number, booking date and so on."
+   ]
+  ]
+ ],
+ "matome": [
+  [
+   "どの記事かを知るには記事ごと、どの場所かを知るには置き場所ごとにSubIDを分ける。",
+   "Split SubIDs by post to learn which post, and by placement to learn where."
+  ],
+  [
+   "名前は半角英数字とアンダースコアで「記事_商品_場所」にそろえ、対応表を残す。",
+   "Use letters, numbers and underscores in a post_product_position pattern and keep a lookup table."
+  ],
+  [
+   "SubID別にクリックと予約を分けて比べ、一度に直すのは一か所にする。",
+   "Compare clicks and bookings by SubID, and change one thing at a time."
+  ]
+ ],
+ "sources": [
+  "tphelp"
+ ],
+ "related": [
+  "itinerary-affiliate-links",
+  "travel-blog-income",
+  "seasonal-content-calendar"
+ ],
+ "updated_at": "2026-12-29",
+ "update_log": [
+  {
+   "date": "2026-12-29",
+   "public": {
+    "ja": "初版を公開",
+    "en": "First published"
+   },
+   "internal_note": {
+    "ja": "初版。Travelpayoutsヘルプセンターの記事（SubID、リンク作成、ウィジェット、短いリンク、レポート、コンテンツ分析）にもとづく。上位に多いAmazonやアナリティクスのクリック計測の説明との違いは、旅行商品（ホテル・ツアー・航空券）の「記事_商品_場所」の命名例、クリック数に含まれないウィジェットの注意、結果ごとの直し方の表。命名の順、表の仮説と次の一手は本記事の提案で、効果は測っていない。",
+    "en": "First version. Based on Travelpayouts Help Center articles (SubID, link creation, widgets, short links, reports, content analytics). Unlike the common Amazon or analytics click-tracking guides, it gives post_product_position naming examples for hotels, tours and flights, the caveat about widgets left out of click counts, and a table of fixes by result. The naming order, hypotheses and next steps are our own suggestions; no effect was measured."
+   }
+  }
+ ],
+ "review_status": "draft",
+ "icon": "search",
+ "image_brief": {
+  "biome": "city",
+  "gender": "man",
+  "device": "laptop",
+  "action": "comparing rows of a link report on a laptop while ticking off blog posts in a notebook"
+ }
+}
