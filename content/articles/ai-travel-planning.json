@@ -5,28 +5,28 @@
  "read_minutes": 7,
  "keyword": "AI 旅行 計画",
  "title": {
-  "ja": "AIで旅行計画：58%が価格検索、ブログの役割は？",
-  "en": "AI in travel planning: 58% use it for prices, what role for blogs?"
+  "ja": "AIで旅行計画：58%が価格検索に意欲、ブログの役割は？",
+  "en": "AI in travel planning: 58% want it for prices, what role for blogs?"
  },
  "eyebrow": {
   "ja": "AI 旅行 計画",
   "en": "AI travel planning"
  },
  "answer_first": {
-  "ja": "2026年のWTMレポートによると、旅行者の**58%がAIで価格検索・比較**、53%がAIで行き先の提案を受けたいと考えています。検索では、AI機能のクリック率が**サイト全体の2倍以上**と推定された1サイトの実験もあります。旅行ブログも、AIに見つけてもらえるかを確かめる価値があります。",
+  "ja": "2026年のWTMレポートによると、**58%がAIで価格を検索・比較したい**と答え、53%が行き先やプランの提案への活用を検討しています。検索では、AI機能のクリック率が**サイト全体の2倍以上**と推定された1サイトの実験もあります。旅行ブログも、AIに見つけてもらえるかを確かめる価値があります。",
   "en": "According to the 2026 WTM report, **58% of travellers want to use AI for price search and comparison**, and 53% are considering it for destination suggestions. In search, one single-site experiment estimated the click-through rate of AI features at **more than double** the site average. Travel blogs should check whether AI can find them."
  },
  "sections": [
   {
    "h": [
-    "旅行者はAIをどう使っている？ WTM 2026のデータ",
-    "How are travellers using AI? Data from WTM 2026"
+    "旅行者はAIをどう使いたい？ WTM 2026のデータ",
+    "How do travellers want to use AI? Data from WTM 2026"
    ],
    "b": [
     {
      "p": [
-      "[WTM Global Travel Report 2026](https://www.travelvoice.jp/20261106-160802)（2026年11月発表）は、185以上の国と地域をカバーした調査レポートです。このレポートによると、旅行者のAI活用は3つの分野で進んでいます。",
-      "The [WTM Global Travel Report 2026](https://www.travelvoice.jp/20261106-160802) (published November 2026) is a survey covering 185+ countries and regions. According to the report, travellers are adopting AI in three main areas."
+      "[WTM Global Travel Report 2026](https://www.travelvoice.jp/20261106-160802)（2026年11月発表）は、185以上の国と地域をカバーした調査レポートです。このレポートは、旅行でのAI活用について3つの意向を示しています。実際に使った人の割合ではありません。",
+      "The [WTM Global Travel Report 2026](https://www.travelvoice.jp/20261106-160802) (published November 2026) is a survey covering 185+ countries and regions. It reports three intentions about using AI for travel; these are not actual usage rates."
      ]
     },
     {
@@ -93,20 +93,20 @@
     },
     {
      "p": [
-      "最も高いのは**価格検索・比較**で58%です。多くの旅行者が、AIに「いつ、どこへ行けば安いか」を聞いています。",
-      "The highest share is **price search and comparison** at 58%. Many travellers are asking AI \"when and where can I go cheaply?\""
+      "最も高いのは**価格検索・比較**で、58%がAIを使いたいと答えています。",
+      "The highest share is **price search and comparison**: 58% say they want to use AI for it."
      ]
     },
     {
      "p": [
-      "次に多いのは**行き先・ルートの提案**で53%です。AIに「おすすめの場所」や「効率の良いルート」を尋ねる使い方が広がっています。",
-      "The second highest is **destination and route suggestions** at 53%. More travellers are asking AI for \"recommended places\" or \"efficient routes\"."
+      "次に多いのは**行き先やプランの提案**で、53%が活用を検討しています。",
+      "The second highest is **destination and plan suggestions**: 53% are considering AI for it."
      ]
     },
     {
      "p": [
-      "**予約の完了**をAIに任せてもよいと考える人は36%です。まだ多数派ではありませんが、3人に1人以上がAIによる自動予約を受け入れる姿勢を見せています。",
-      "**Completing bookings** with AI is acceptable to 36%. This is not yet the majority, but more than one in three are open to AI-automated booking."
+      "**予約の完了**をAIに任せてもよいと考える人は36%です。まだ多数派ではありませんが、3人に1人以上が任せてもよいと答えています。",
+      "**Completing bookings** with AI is acceptable to 36%. This is not yet the majority, but more than one in three say they would let AI do it."
      ]
     }
    ]
@@ -408,8 +408,8 @@
  ],
  "matome": [
   [
-   "旅行者の58%がAIで価格検索、53%がAIで行き先の提案を受けたいと考えている（[WTM 2026](https://www.travelvoice.jp/20261106-160802)、2026年11月）。旅行ブログも「AIに見つけてもらえるか」を確かめる価値がある。",
-   "58% of travellers want to use AI for price search and 53% want AI-generated destination suggestions ([WTM 2026](https://www.travelvoice.jp/20261106-160802), November 2026). Travel blogs should also check whether AI can find them."
+   "58%がAIで価格を検索・比較したいと答え、53%が行き先やプランの提案への活用を検討している（[WTM 2026](https://www.travelvoice.jp/20261106-160802)、2026年11月）。旅行ブログも「AIに見つけてもらえるか」を確かめる価値がある。",
+   "58% want to use AI to search and compare prices, and 53% are considering it for destination and plan suggestions ([WTM 2026](https://www.travelvoice.jp/20261106-160802), November 2026). Travel blogs should also check whether AI can find them."
   ],
   [
    "1サイトの[Cyrus Shepardの実験](https://www.suzukikenichi.com/blog/ctr-for-ai-overviews-and-ai-mode-estimated-at-more-than-double-the-site-wide-search-ctr-in-a-28-day-opt-out-experiment/)（2026年11月）では、AI機能のクリック率はサイト全体の2倍以上、通常の検索結果のCTRも約2.3%改善と推定された。",
@@ -439,7 +439,7 @@
   "device": "phone",
   "action": "checking flight prices on a travel planning app"
  },
- "updated_at": "2026-12-28",
+ "updated_at": "2026-12-30",
  "update_log": [
   {
    "date": "2026-11-26",
@@ -461,6 +461,17 @@
    "internal_note": {
     "ja": "更新前：1サイトの実験から「むしろクリックが増えている」「順位は下がらない」と断定。WTMの旅行先・事業者向けの指摘をブログにもそのまま適用。出国者127万人に出典リンクなし。Travelpayoutsについて承認された事実にない一文。更新後：1サイトの推定と明記、解釈と仮説を区別、10月の出国者数に出典リンクを追加、該当の一文を削除。",
     "en": "Before: a one-site experiment was used to say clicks actually rise and rankings will not drop; WTM's remark to destinations and businesses was applied to blogs as is; the 1.27 million figure had no link; one Travelpayouts sentence was outside the approved facts. After: labelled a one-site estimate, separated interpretation and hypotheses, linked the October figure, removed the sentence."
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "public": {
+    "ja": "AIに関する調査の数字を「意向」として正しく説明",
+    "en": "Described the AI survey figures as intentions, not usage"
+   },
+   "internal_note": {
+    "ja": "更新前：58%・53%を実際の利用のように記載（「58%が価格検索」「多くの旅行者がAIに聞いています」「使い方が広がっています」）。更新後：出典どおり「利用したい」「検討している」に直し、利用率ではないと明記。タイトル・冒頭・見出し・まとめも修正。",
+    "en": "Before: the 58% and 53% figures read as actual use (title, \"many travellers are asking AI\", \"use is spreading\"). After: worded as wanting/considering, per the source, and labelled as not usage rates; title, opening, heading and summary updated."
    }
   }
  ],

@@ -13,8 +13,8 @@
   "en": "Measuring AI search traffic"
  },
  "answer_first": {
-  "ja": "Google Search Consoleは2026年12月に**AI検索のクリック数とCTRを表示する新機能**を追加しました。さらに、Google Analyticsでも12月にAI OverviewsとAI Modeのパフォーマンスデータを確認できるようになりました。これで、AIがブログトラフィックにどう影響しているかを初めて測定できます。",
-  "en": "In December 2026, Google Search Console added new features to **display click counts and CTR for AI search**. Additionally, Google Analytics also began showing AI Overviews and AI Mode performance data in December. For the first time, you can now measure how AI impacts your blog traffic."
+  "ja": "Google Search Consoleは2026年12月に**AI検索のクリック数とCTRを表示する新機能**を追加しました。さらに、Google Analyticsでも12月にAI OverviewsとAI Modeのパフォーマンスデータを確認できるようになりました。AI検索の結果から自分のサイトがどれだけクリックされたかを確認できます。ただし、AIの影響で流入がどれだけ減ったかまでは分かりません。",
+  "en": "In December 2026, Google Search Console added new features to **display click counts and CTR for AI search**. Google Analytics also began showing AI Overviews and AI Mode data in December. You can see how often your site is clicked from AI search results, but not how much traffic you lost because of AI."
  },
  "sections": [
   {
@@ -40,10 +40,10 @@
       "head": [
        [
         "データの種類",
-        "表示される内容"
+        "Data type"
        ],
        [
-        "Data type",
+        "表示される内容",
         "What's shown"
        ]
       ],
@@ -51,41 +51,41 @@
        [
         [
          "AIクエリグループ",
-         "似た検索キーワードをグループ化し、表示回数とインプレッションシェア（あなたのサイトへのリンクが含まれたAI回答の割合）を5段階ゲージで表示。100回以上の表示があるグループのみ"
+         "AI query groups"
         ],
         [
-         "AI query groups",
-         "Groups similar search queries and shows impressions and impression share (percentage of AI answers including a link to your site) in five-tier gauges, only for groups with 100+ impressions"
+         "意味の近い検索語句をまとめて表示。インプレッションシェア（そのグループの生成AI回答のうち、自サイトへのリンクを含む回答の割合）は、表示回数が100回を超えるグループが対象で、5段階ゲージ",
+         "Groups search queries with similar meaning. Impression share (the share of generative AI answers for a group that link to your site) is shown as a five-step gauge for groups with more than 100 impressions"
         ]
        ],
        [
         [
          "クリック数とCTR",
-         "AI検索結果からあなたのサイトへのクリック数とクリック率を表示。ページ・国・デバイスなどの軸で分析可能"
+         "Clicks and CTR"
         ],
         [
-         "Click counts and CTR",
-         "Shows clicks and click-through rate from AI search results to your site. Analysis possible by page, country, device, and other dimensions"
+         "AI検索パフォーマンスレポートで、AI Overviews・AI Mode・Discoverのクリック数とクリック率を表示",
+         "The AI search performance report shows clicks and click-through rate for AI Overviews, AI Mode and Discover"
         ]
        ],
        [
         [
          "プラットフォームプロパティ",
-         "YouTube・Instagram・TikTok・Xで認証済みプロパティのAI検索表示回数・クリック数・CTRを表示"
+         "Platform properties"
         ],
         [
-         "Platform properties",
-         "Shows impressions, clicks, and CTR in AI search for authenticated YouTube, Instagram, TikTok, and X properties"
+         "認証済みのYouTube・Instagram・TikTok・Xについて、生成AI機能の表示回数・クリック数・CTRを表示",
+         "Shows impressions, clicks and CTR in generative AI features for verified YouTube, Instagram, TikTok and X properties"
         ]
        ],
        [
         [
          "関連プロパティのまとめ",
-         "ウェブとプラットフォームの複数プロパティを自動でグループ化し、AI検索を含む総合パフォーマンスを表示"
+         "Property groups"
         ],
         [
-         "Cross-property reports",
-         "Automatically groups multiple web and platform properties and shows combined performance including AI search"
+         "同じブランドのウェブとプラットフォームのプロパティを自動でまとめて表示（2つ以上あり、1つ以上がプラットフォームの場合）",
+         "Automatically groups web and platform properties of the same brand (needs two or more, at least one of them a platform property)"
         ]
        ]
       ]
@@ -158,8 +158,8 @@
        "Combining with other metrics"
       ],
       [
-       "AI検索のデータは独立して表示され、セッション・アクティブユーザー・コンバージョンなどの指標と直接結びつけることができません。AIからのトラフィックが実際にどれだけコンバージョンに結びついたかは測定できない仕組みです。",
-       "AI search data is displayed independently and cannot be directly linked with metrics like sessions, active users, or conversions. You cannot measure how much AI traffic actually converted."
+       "AI検索のデータは独立して表示され、セッション・アクティブユーザー・コンバージョンなどの指標と直接結びつけることができません。AIからの流入がコンバージョンにどれだけ貢献したかは、このレポートでは直接測定できません。",
+       "AI search data is displayed independently and cannot be directly linked with metrics like sessions, active users, or conversions. This report cannot directly measure how much AI traffic contributed to conversions."
       ]
      ]
     },
@@ -173,21 +173,21 @@
   },
   {
    "h": [
-    "どのブログがAIでトラフィックを失っているか確認する方法",
-    "How to check if your blog is losing traffic to AI"
+    "AI検索のデータで自分のブログを確認する方法",
+    "How to check your blog with the AI search data"
    ],
    "b": [
     {
      "p": [
-      "新しいデータを使って、AIがあなたのトラフィックにどう影響しているかを知る手順は次のとおりです。",
-      "Here's how to use the new data to see how AI impacts your traffic:"
+      "新しいデータを使って、AI検索で自分のサイトがどう表示され、クリックされているかを確認する手順は次のとおりです。",
+      "Here's how to use the new data to see how your site appears and gets clicked in AI search:"
      ]
     },
     {
      "steps": [
       [
-       "Search Consoleで「検索パフォーマンス」を開き、「AI検索」の行を確認",
-       "Open Performance in Search Console and check the AI search row"
+       "Search ConsoleでAI検索パフォーマンスレポートを開く",
+       "Open the AI search performance report in Search Console"
       ],
       [
        "あなたのサイトが表示されたAI回答の表示回数（インプレッション）を見る",
@@ -215,8 +215,8 @@
     },
     {
      "p": [
-      "逆に、CTRが通常の検索結果よりも高い場合、あなたのサイトがAI検索でよく引用されていることを意味します。",
-      "Conversely, if CTR is higher than regular search results, it means your site is frequently cited in AI search."
+      "逆に、CTRが通常の検索結果より高くても、それだけでAI回答によく引用されているとは言えません。表示の多さは、表示回数とインプレッションシェアで確認します。",
+      "Conversely, a CTR higher than in regular results does not by itself mean your site is often cited. Check how often you appear through impressions and impression share."
      ]
     }
    ]
@@ -229,8 +229,8 @@
    "b": [
     {
      "p": [
-      "AI検索でトラフィックを失っていることが分かった場合、次の3つのアプローチが考えられます。",
-      "If you find you're losing traffic to AI search, consider these three approaches:"
+      "検索からの流入が減り、AI検索の影響が疑われる場合は、次の3つのアプローチが考えられます。",
+      "If search traffic falls and you suspect AI search is a factor, consider these three approaches:"
      ]
     },
     {
@@ -240,8 +240,8 @@
        "Write what AI answers can't provide"
       ],
       [
-       "AIは一般的な回答を出せますが、あなた自身の体験談・最新の価格情報・複数業者の比較・地域限定の情報など、AIが持っていないデータは読者にとって価値があります。旅行ブログであれば、「2026年12月の韓国行き航空券セール」のような具体的で期限付きの情報が該当します。",
-       "AI can produce general answers, but information AI doesn't have—your own experiences, current prices, comparisons of multiple providers, region-specific details—is valuable to readers. For travel blogs, specific time-sensitive information like December 2026 Korea flight sales fits this category."
+       "AIは一般的な回答を出せますが、あなた自身の体験談・最新の価格情報・複数業者の比較・地域限定の情報など、AIの回答だけでは伝わりにくい情報は、読者にとって価値があると考えられます。旅行ブログであれば、「2026年12月の韓国行き航空券セール」のような具体的で期限付きの情報が該当します。",
+       "AI can produce general answers, but information an AI answer alone may not convey—your own experiences, current prices, comparisons of multiple providers, region-specific details—is likely valuable to readers. For travel blogs, specific time-sensitive information like December 2026 Korea flight sales fits this category."
       ]
      ]
     },
@@ -252,8 +252,8 @@
        "Use images, diagrams, and tables"
       ],
       [
-       "[2024年の研究によると、画像のalt属性は画像SEOで依然として重要です](https://www.suzukikenichi.com/blog/well-written-alt-text-is-still-key-to-getting-the-most-seo-value-out-of-images/)。AIがテキストで答えられる質問でも、ビジュアルで示すことで価値を提供できます。",
-       "[Research from 2024 shows that image alt attributes remain important for image SEO](https://www.suzukikenichi.com/blog/well-written-alt-text-is-still-key-to-getting-the-most-seo-value-out-of-images/). Even for questions AI can answer with text, providing visual explanations adds value."
+       "[GoogleのJohn Mueller氏の発言を紹介した2024年の記事](https://www.suzukikenichi.com/blog/well-written-alt-text-is-still-key-to-getting-the-most-seo-value-out-of-images/)によると、画像のalt属性は画像SEOで今も重要です。AIがテキストで答えられる質問でも、図や写真で示すと役立つ場合があります。",
+       "According to [a 2024 article reporting comments by Google's John Mueller](https://www.suzukikenichi.com/blog/well-written-alt-text-is-still-key-to-getting-the-most-seo-value-out-of-images/), image alt attributes still matter for image SEO. Even for questions AI can answer with text, a diagram or photo can help."
       ]
      ]
     },
@@ -264,15 +264,15 @@
        "Strategies to get AI citations"
       ],
       [
-       "[GoogleのDanny Sullivanが提示した5つの施策](https://www.suzukikenichi.com/blog/5-ways-to-boost-visibility-in-ai-overviews-and-ai-mode-explained-by-google/)では、独自性のあるコンテンツ作成、マルチモーダル対応（画像・動画の活用）、ソーシャルメディア活動、フォーラム参加、Favorites機能の活用が推奨されています。ただし、これらは長期的な戦略です。",
-       "[Five strategies presented by Google's Danny Sullivan](https://www.suzukikenichi.com/blog/5-ways-to-boost-visibility-in-ai-overviews-and-ai-mode-explained-by-google/) include creating original content, multimodal support (using images and videos), social media activity, forum participation, and leveraging the Favorites feature. However, these are long-term strategies."
+       "[GoogleのDanny Sullivanが提示した5つの施策](https://www.suzukikenichi.com/blog/5-ways-to-boost-visibility-in-ai-overviews-and-ai-mode-explained-by-google/)では、独自性のあるコンテンツ作成、マルチモーダル対応（画像・動画の活用）、ソーシャルメディア活動、フォーラム参加、Favorites機能の活用が推奨されています。",
+       "[Five strategies presented by Google's Danny Sullivan](https://www.suzukikenichi.com/blog/5-ways-to-boost-visibility-in-ai-overviews-and-ai-mode-explained-by-google/) include creating original content, multimodal support (using images and videos), social media activity, forum participation, and leveraging the Favorites feature."
       ]
      ]
     },
     {
      "p": [
-      "どのアプローチが効果的かは、あなたのブログのジャンルと読者によります。旅行ブログであれば、**体験談と最新の価格情報**を組み合わせることで、AIに頼る読者との差別化ができます。",
-      "Which approach works depends on your blog's niche and audience. For travel blogs, combining **personal experiences with current price information** differentiates you from readers relying on AI."
+      "どのアプローチが効果的かは、あなたのブログのジャンルと読者によります。旅行ブログであれば、**体験談と最新の価格情報**を組み合わせると、AIの回答との違いを出しやすくなると考えられます。",
+      "Which approach works depends on your blog's niche and audience. For travel blogs, combining **personal experiences with current price information** is likely to help you stand apart from AI answers."
      ]
     }
    ]
@@ -325,8 +325,8 @@
     },
     {
      "p": [
-      "[日本アフィリエイト協議会の2025年調査](https://www.japan-affiliate.org/news/survey2025/)によると、月3万円以上稼ぐブロガーは全体の12.4%です。AIがトラフィックに影響を与える今、差別化できる情報を提供することがこの層に入る条件になります。",
-      "According to [the 2025 survey by the Japan Affiliate Council](https://www.japan-affiliate.org/news/survey2025/), bloggers earning 30,000 yen or more per month account for 12.4% of all affiliates. With AI impacting traffic, providing differentiated information becomes the requirement to join this group."
+      "[日本アフィリエイト協議会の2025年調査](https://www.japan-affiliate.org/news/survey2025/)では、回答したアフィリエイトサイト運営者のうち、月3万円以上の収入がある人は12.4%でした。この調査は、AI検索への対応と収入の関係を調べたものではありません。",
+      "In [the 2025 survey by the Japan Affiliate Council](https://www.japan-affiliate.org/news/survey2025/), 12.4% of the affiliate site operators who responded earned 30,000 yen or more per month. The survey did not study how responding to AI search relates to income."
      ]
     }
    ]
@@ -345,12 +345,12 @@
   ],
   [
    [
-    "AI検索のクリック数は通常の検索と合算されますか？",
-    "Are AI search clicks combined with regular search clicks?"
+    "AI検索のクリック数はどこで確認できますか？",
+    "Where can I check AI search clicks?"
    ],
    [
-    "いいえ、Search ConsoleではAI検索結果は別の行として表示されます。Google Analyticsでも独立して表示され、セッションやコンバージョンと直接結びつけることはできません。",
-    "No, in Search Console, AI search results are shown as a separate row. In Google Analytics, they are also displayed independently and cannot be directly linked with sessions or conversions."
+    "Search ConsoleではAI検索パフォーマンスレポート、Google AnalyticsではGenerative AIレポートで確認します。Google Analyticsの数字はセッションやコンバージョンと直接結びつけられません。",
+    "In Search Console, use the AI search performance report; in Google Analytics, the Generative AI report. The Google Analytics figures cannot be directly linked with sessions or conversions."
    ]
   ],
   [
@@ -359,8 +359,8 @@
     "Should I delete articles if I'm worried about losing traffic to AI?"
    ],
    [
-    "削除する必要はありません。まずAI検索でのCTRを確認し、低い場合は「あなたの体験」「具体的な数字」「画像」を追加してリライトしましょう。AIが答えられない情報を提供することで、読者はあなたのサイトに来る理由を持ちます。",
-    "No need to delete. First check CTR in AI search, and if it's low, rewrite by adding your experience, specific numbers, and images. By providing information AI can't answer, readers have a reason to visit your site."
+    "削除する必要はありません。まずAI検索でのCTRを確認し、低い場合は「あなたの体験」「具体的な数字」「画像」を追加してリライトしましょう。自分にしか書けない情報があると、読者がサイトを訪れる理由になると考えられます。",
+    "No need to delete. First check CTR in AI search, and if it's low, rewrite by adding your experience, specific numbers, and images. Information only you can write is likely to give readers a reason to visit your site."
    ]
   ],
   [
@@ -369,23 +369,23 @@
     "What makes a travel blog article strong in AI search?"
    ],
    [
-    "最新の価格情報（例：2026年12月の航空券セール）、あなた自身の体験談、地域限定の情報、複数の選択肢を比較した表など、AIが持っていないデータが価値を持ちます。これらは時間がたつと価値が変わるため、定期的な更新が重要です。",
-    "Current price information (e.g., December 2026 flight sales), your own experiences, region-specific details, comparison tables of multiple options—data AI doesn't have is valuable. Since these lose value over time, regular updates are important."
+    "最新の価格情報（例：2026年12月の航空券セール）、あなた自身の体験談、地域限定の情報、複数の選択肢を比較した表などは、記事の独自性につながります。ただし、それだけでAI検索に表示されると決まるわけではありません。価格情報は古くなるため、定期的な更新が重要です。",
+    "Current price information (e.g., December 2026 flight sales), your own experiences, region-specific details and comparison tables of multiple options make an article distinctive, though that alone does not guarantee it appears in AI search. Price information goes out of date, so regular updates matter."
    ]
   ]
  ],
  "matome": [
   [
-   "Google Search ConsoleとGoogle Analyticsの両方でAI検索（AI OverviewsとAI Mode）のクリック数とCTRが確認できるようになりました",
-   "Both Google Search Console and Google Analytics now show click counts and CTR for AI search (AI Overviews and AI Mode)"
+   "Google Search ConsoleとGoogle Analyticsの両方で、AI検索（AI OverviewsとAI Mode）のクリック数とCTRを確認できるようになりました（段階的に展開中）",
+   "Both Google Search Console and Google Analytics now show click counts and CTR for AI search (AI Overviews and AI Mode), with a gradual rollout"
   ],
   [
-   "AIでトラフィックを失っているかは、AI検索でのCTRを通常検索と比較することで分かります。低い場合は「あなた自身の体験」「具体的な数字」「画像」を追加してリライトしましょう",
-   "To see if you're losing traffic to AI, compare CTR in AI search with regular search. If low, rewrite by adding your experience, specific numbers, and images"
+   "AI検索と通常検索のCTRは比べられますが、それだけでAIの影響で流入が減ったかは分かりません。AI検索のCTRが低いページは、「あなた自身の体験」「具体的な数字」「画像」が足りているか見直しましょう",
+   "You can compare CTR in AI search with regular search, but that alone does not show whether AI reduced your traffic. For pages with low AI search CTR, check they have your experience, specific numbers and images"
   ],
   [
-   "旅行ブログでは、最新の価格情報と体験談を組み合わせることでAIとの差別化ができ、月3万円以上の収入を目指すブロガーにとって重要な施策です",
-   "For travel blogs, combining current price information with personal experiences differentiates you from AI and is a key strategy for bloggers aiming to earn 30,000 yen or more per month"
+   "旅行ブログでは、最新の価格情報と体験談を組み合わせると、AIの回答との違いを出しやすくなると考えられます",
+   "For travel blogs, combining current price information with personal experience is likely to help you stand apart from AI answers"
   ]
  ],
  "related": [
@@ -408,7 +408,7 @@
   "action": "analyzing data dashboard with charts showing traffic metrics on screen"
  },
  "published_at": "2026-12-18",
- "updated_at": "2026-12-18",
+ "updated_at": "2026-12-30",
  "update_log": [
   {
    "date": "2026-12-18",
@@ -417,6 +417,17 @@
     "en": "First published"
    },
    "internal_note": "Sources: suzgsc (GSC 4 updates 2026-12-02: AI query groups with impression share in 5-tier gauges for 100+ impressions, clicks/CTR, platform properties, cross-property reports, gradual rollout), suzga (GA Generative AI report 2026-12-16: impressions/clicks/CTR from May 18 2026, page/country/device dimensions, no query dimension, cannot link with sessions/conversions, gradual rollout), suzalt (image alt still important 2024-09-24), suzaio (Danny Sullivan 5 strategies 2026-12-14: originality, multimodal, social, forums, Favorites), jao25 (12.4% earn >=30k yen/mo). Platform properties (YouTube/Instagram/TikTok/X) และ cross-property reports อธิบายได้จากแหล่งข้อมูล แต่ไม่ใช่ประเด็นหลักของกลุ่มเป้าหมาย (travel bloggers) จึงไม่ขยายความ. Query groups 100+ impressions threshold ระบุไว้ใน suzgsc. GA limitation (no conversion tracking) เป็นข้อจำกัดสำคัญที่ระบุไว้ชัดเจน. Angle covered: GSC+GA ทั้งสอง, วิธีใช้, ข้อจำกัด, แนวทางปรับกลยุทธ์."
+  },
+  {
+   "date": "2026-12-30",
+   "public": {
+    "ja": "表の表示を直し、AI検索データの説明を出典の範囲に修正",
+    "en": "Fixed a broken table and narrowed the AI search explanations to the sources"
+   },
+   "internal_note": {
+    "ja": "更新前：4種類の表で日本語と英語の列が入れ替わり、日本語ページに英語の列が出ていた。「AIの影響を初めて測定できる」「CTRが高ければよく引用されている」「AI検索の行がある」「月3万円の層に入る条件」と記載。alt属性は「2024年の研究」。更新後：表を修正。レポート名と対象（Discover含む）を出典どおりにし、測れないことを明記。altはMueller氏の発言を紹介した記事と記載。収入との結びつけを削除。",
+    "en": "Before: the four-row table had its Japanese and English columns crossed, so the Japanese page showed English text; the article said AI impact could now be measured, that higher CTR means frequent citation, that there is an AI search row, and that this is a condition for joining the 30,000-yen group; alt text was attributed to 2024 research. After: table fixed; report names and coverage (incl. Discover) follow the source, limits stated; alt text attributed to an article reporting Mueller's comments; income link removed."
+   }
   }
  ]
 }
