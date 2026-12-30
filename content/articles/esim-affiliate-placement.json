@@ -1,0 +1,470 @@
+{
+ "slug": "esim-affiliate-placement",
+ "category": "travel",
+ "level": 1,
+ "read_minutes": 7,
+ "keyword": "eSIM アフィリエイト 旅行ブログ",
+ "title": {
+  "ja": "eSIMアフィリエイトは旅行ブログのどの記事に入れる？",
+  "en": "eSIM affiliate links: which travel post should get them?"
+ },
+ "eyebrow": {
+  "ja": "行き先ガイド・準備記事・比較記事",
+  "en": "Destination, preparation and comparison posts"
+ },
+ "answer_first": {
+  "ja": "旅行ブログでeSIMを紹介するなら、**読者が現地の通信を考える場面のすぐ近く**にリンクを置きます。行き先ガイドは到着や移動の説明、準備記事は通信の項目、比較記事は比較表の後です。この使い分けは本記事の提案で、記事の種類ごとの効果を比べた数字はありません。",
+  "en": "When you recommend an eSIM on a travel blog, **put the link next to the moment the reader thinks about getting online abroad**: the arrival or transport section of a destination guide, the connectivity item in a preparation post, or right after the table in a comparison. This split is our suggestion; we have no figures comparing post types."
+ },
+ "sections": [
+  {
+   "h": [
+    "行き先ガイド・準備記事・比較記事は、どう使い分ける？",
+    "How do the three post types differ?"
+   ],
+   "b": [
+    {
+     "p": [
+      "同じeSIMの紹介でも、読者が知りたいことは記事の種類で変わります。行き先を調べている人、出発の準備をしている人、どれを買うか迷っている人では、必要な説明が違います。先に自分の記事がどれに当たるかを決めると、リンクの場所も決めやすくなります。",
+      "The same eSIM recommendation answers a different question in each kind of post. Someone researching a destination, someone getting ready to leave and someone choosing a product need different explanations. Decide which kind your post is, and the link position follows more easily."
+     ]
+    },
+    {
+     "table": {
+      "head": [
+       [
+        "記事の種類",
+        "Post type"
+       ],
+       [
+        "読者の疑問",
+        "Reader's question"
+       ],
+       [
+        "リンクを置く場所",
+        "Where the link goes"
+       ],
+       [
+        "公開前の確認",
+        "Check before publishing"
+       ]
+      ],
+      "rows": [
+       [
+        [
+         "行き先ガイド",
+         "Destination guide"
+        ],
+        [
+         "着いてから地図や乗り換えをどう調べる？",
+         "How will I check maps and transfers after landing?"
+        ],
+        [
+         "到着・空港からの移動の説明の直後",
+         "Right after the arrival and airport transfer section"
+        ],
+        [
+         "リンク先が記事の国と合っているか",
+         "The link matches the country in the post"
+        ]
+       ],
+       [
+        [
+         "旅の準備記事",
+         "Preparation post"
+        ],
+        [
+         "出発前に何を用意する？",
+         "What do I need before I leave?"
+        ],
+        [
+         "持ち物・手続きの一覧のうち、通信の項目",
+         "The connectivity item in the checklist"
+        ],
+        [
+         "設定する時期と、対応端末の確かめ方を書いたか",
+         "When to set it up and how to check phone support"
+        ]
+       ],
+       [
+        [
+         "比較記事",
+         "Comparison post"
+        ],
+        [
+         "自分の旅にはどのeSIMが合う？",
+         "Which eSIM fits my trip?"
+        ],
+        [
+         "比較表の直後と、条件別のまとめ",
+         "After the table and in the verdict by situation"
+        ],
+        [
+         "料金と条件をいつ確認したか書いたか",
+         "The date you checked prices and terms of each plan"
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "point": [
+      [
+       "最初の1本の選び方",
+       "Picking the first post"
+      ],
+      [
+       "3種類すべてを直す必要はありません。自分がeSIMを使った旅の記事があれば、そこから始めることをおすすめします。使った国、日数、困ったことを自分の言葉で書けるためです。",
+       "You don't need to edit all three. If you have a post about a trip where you used an eSIM, we suggest starting there, because you can describe the country, the length of stay and any trouble in your own words."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "行き先ガイドでは、eSIMのリンクをどこに置く？",
+    "Where does the link go in a destination guide?"
+   ],
+   "b": [
+    {
+     "p": [
+      "Travelpayouts公式ブログの[eSIMプログラム紹介記事](https://www.travelpayouts.com/blog/airalo-partner-program/)（公式サイト記載）は、eSIMをほかの旅行サービスと並べて紹介することを勧めています。例に挙げているのは、ある国への格安航空券の記事で、その国向けのeSIMを一緒にすすめる形です。2023年4月の古い記事なので、ここでは紹介の考え方だけを参考にします。",
+      "An [eSIM programme review](https://www.travelpayouts.com/blog/airalo-partner-program/) on the official Travelpayouts blog (stated on the official website) advises showing eSIMs alongside other travel services. Its example is an article about cheap flights to a country that also recommends eSIMs for that country. It dates from April 2023, so we take only the way of presenting it."
+     ]
+    },
+    {
+     "p": [
+      "行き先ガイドに当てはめるなら、本記事の提案は「到着してから通信が必要になる段落」の直後です。空港から市内への移動、配車アプリ、地図で探す店の説明などが目印になります。記事の冒頭でいきなりすすめるより、なぜ必要かが伝わります。",
+      "Applied to a destination guide, our suggestion is to place it right after the paragraph where a connection becomes necessary: getting from the airport into town, a ride app or finding a shop on a map. The reason for it is clearer there than in an opening pitch."
+     ]
+    },
+    {
+     "h3": [
+      "記事の国向けのページに直接リンクする",
+      "Link straight to the page for that country"
+     ]
+    },
+    {
+     "p": [
+      "Travelpayoutsの[リンク作成の解説](https://support.travelpayouts.com/hc/en-us/articles/360027634052-How-to-create-and-use-affiliate-links)（公式サイト記載）によると、ブランドサイトのどのページにもアフィリエイトリンクを作れて、トップページだけでなく特定の行き先のページも指定できます。台湾のガイドなら、台湾向けのプランが並ぶページをリンク先にすると、読者は国を選び直さずに済みます。",
+      "Travelpayouts' [guide to creating links](https://support.travelpayouts.com/hc/en-us/articles/360027634052-How-to-create-and-use-affiliate-links) (stated on the official website) says you can create affiliate links to any page on a brand's site, including a specific destination rather than only the home page. In a Taiwan guide, linking to the page that lists Taiwan plans saves readers from choosing the country again."
+     ]
+    },
+    {
+     "h3": [
+      "本文の書き方の例",
+      "A sample passage"
+     ]
+    },
+    {
+     "p": [
+      "次は本記事が作った組み立て例です。「空港に着いたら、まず市内までの経路を調べます。出発前にeSIMを用意しておきたい人向けに、台湾向けのプランを確認できるページを載せます」。実際の記事では、自分が使ったかどうかと、現地で使った場面を続けて書きます。",
+      "Here is a sample we wrote: When you land, the first thing you look up is the route into town. For those who want an eSIM ready before departure, here is the page with plans for Taiwan. In a real post, go on to say whether you used it and when it came in handy."
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "旅の準備記事では、何を一緒に書く？",
+    "What should a preparation post say?"
+   ],
+   "b": [
+    {
+     "p": [
+      "準備記事の読者は、出発までにやることを順に確認しています。eSIMは一覧の「通信」の項目に入れ、ほかの持ち物と同じ並びで説明するのが本記事の提案です。通信手段の選び方を一文で示してから、リンクを置きます。",
+      "Readers of a preparation post are working through what to do before leaving. We suggest putting the eSIM under the connectivity item of the list, explained in the same way as the other items: one line on how to choose a way to get online, then the link."
+     ]
+    },
+    {
+     "p": [
+      "長い準備記事なら、冒頭の近くに要点の欄を作る方法もあります。旅行ブロガーの Jessie Festa さんは[2025年9月の公式ブログ記事](https://www.travelpayouts.com/blog/jessie-festa-affiliate-strategy/)（公式サイト記載）で、導入文の下に役立つ情報とアフィリエイトリンクを入れた Quick tips の欄を置くと紹介しています。eSIMに限った話ではありません。",
+      "In a long preparation post you can also add a box of key points near the top. Travel blogger Jessie Festa says in a [September 2025 article on the official blog](https://www.travelpayouts.com/blog/jessie-festa-affiliate-strategy/) (stated on the official website) that they put a Quick tips box with helpful information and affiliate links under the intro. This is not specific to eSIMs."
+     ]
+    },
+    {
+     "h3": [
+      "体験を書き、リンクの理由を示す",
+      "Use your own experience to explain the link"
+     ]
+    },
+    {
+     "p": [
+      "[コンバージョン率の解説記事](https://www.travelpayouts.com/blog/conversion-rate-for-travel-blogs/)（2024年10月更新、公式サイト記載）は、海外でeSIMがあれば助かった場面を経験したなら、それを書くようすすめています。先ほどの[2023年4月の紹介記事](https://www.travelpayouts.com/blog/airalo-partner-program/)も、自分の利用体験かeSIMの利点を本文で伝えるよう助言しています（公式サイト記載）。リンクの前後に、次の内容を短く入れます。",
+      "A [guide to conversion rates](https://www.travelpayouts.com/blog/conversion-rate-for-travel-blogs/) (updated October 2024, stated on the official website) suggests that if you have been abroad in a situation where an eSIM would have helped, you should talk about it. The [April 2023 review](https://www.travelpayouts.com/blog/airalo-partner-program/) also advises writing about your own use or the benefits of eSIMs (stated on the official website). Add these briefly around the link."
+     ]
+    },
+    {
+     "list": [
+      [
+       "使った国と日数（使っていない場合は、そのことと調べた内容）",
+       "Country and length of stay (if you haven't used it, say so and what you checked)"
+      ],
+      [
+       "通信がなくて困る場面、または使って助かった場面",
+       "A moment where having no connection hurts, or where the eSIM helped"
+      ],
+      [
+       "設定した時期（出発前か、到着後か）",
+       "When you set it up (before departure or after landing)"
+      ],
+      [
+       "読者が自分の端末の対応を確かめる方法",
+       "How readers can check that their phone supports it"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "比較記事は、どんな問いで書く？",
+    "What question should a comparison post answer?"
+   ],
+   "b": [
+    {
+     "p": [
+      "「おすすめeSIM」と広く並べるより、条件を1つ決めた問いにすると、表の項目を選びやすくなります。Festa さんの[記事](https://www.travelpayouts.com/blog/jessie-festa-affiliate-strategy/)（公式サイト記載）は、比較の検索語の例として、長期旅行にはどちらのeSIMがよいかを2社で比べる問いを挙げています。検索数などのデータは示されていない例です。",
+      "A question with one condition makes it easier to choose table columns than a broad list of recommended eSIMs. Festa's [article](https://www.travelpayouts.com/blog/jessie-festa-affiliate-strategy/) (stated on the official website) gives, as an example of a comparison search, which of two eSIM brands is better for long-term travel. It is an example without search volume data."
+     ]
+    },
+    {
+     "p": [
+      "日本の読者向けには、「台湾3泊」「ヨーロッパ周遊2週間」のように、自分が書いている旅の条件に置き換えられます。比較表の列は、次のように同じ条件でそろえることをおすすめします。",
+      "For your readers you can swap in the trips you write about, such as three nights in Taiwan or two weeks around Europe. We suggest keeping the columns on the same basis, like this."
+     ]
+    },
+    {
+     "table": {
+      "head": [
+       [
+        "比べる項目",
+        "What to compare"
+       ],
+       [
+        "書き方",
+        "How to write it"
+       ]
+      ],
+      "rows": [
+       [
+        [
+         "使える国・地域",
+         "Countries covered"
+        ],
+        [
+         "旅程に出てくる国がすべて含まれるか",
+         "Whether every country in the itinerary is included"
+        ]
+       ],
+       [
+        [
+         "データ量と有効日数",
+         "Data and validity"
+        ],
+        [
+         "旅の日数に近いプラン同士で比べる",
+         "Compare plans close to the length of the trip"
+        ]
+       ],
+       [
+        [
+         "料金",
+         "Price"
+        ],
+        [
+         "通貨と確認した日を添える",
+         "Add the currency and the date you checked"
+        ]
+       ],
+       [
+        [
+         "自分の利用経験",
+         "Your own use"
+        ],
+        [
+         "使ったものと、調べただけのものを分ける",
+         "Separate what you used from what you only researched"
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "p": [
+      "比較記事は単独で置かず、行き先ガイドや準備記事と相互にリンクします。Festa さんは、1つの話題を1本で終わらせず、関連記事をリンクでつないだまとまりにすることを勧めています（[同じ記事](https://www.travelpayouts.com/blog/jessie-festa-affiliate-strategy/)、公式サイト記載）。ガイドには短い紹介と直接リンクを置き、詳しく比べたい人は比較記事へ案内します。",
+      "Don't leave the comparison on its own: link it with your destination and preparation posts. Festa advises building a set of interlinked posts on a topic instead of stopping at one ([same article](https://www.travelpayouts.com/blog/jessie-festa-affiliate-strategy/), stated on the official website). Keep a short note and a direct link in the guide, and send readers who want detail to the comparison."
+     ]
+    },
+    {
+     "warn": [
+      [
+       "お得情報は日付つきで",
+       "Date any deal you mention"
+      ],
+      [
+       "[2023年4月の紹介記事](https://www.travelpayouts.com/blog/airalo-partner-program/)は、eSIMのお得情報を読者に伝えることも勧めています（公式サイト記載）。割引や料金は変わるので、書くなら確認日と終了日を添え、終わった情報は消します。",
+       "The [April 2023 review](https://www.travelpayouts.com/blog/airalo-partner-program/) also suggests telling readers about eSIM deals (stated on the official website). Discounts and prices change, so add the date you checked and the end date, and remove expired offers."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "公開の前後に、何を確認する？",
+    "What to check before and after publishing"
+   ],
+   "b": [
+    {
+     "figure": {
+      "kind": "schematic",
+      "template": "steps-arrow",
+      "caption": [
+       "記事の種類を決めてから、リンクの場所とリンク先を決める",
+       "Choose the post type first, then the position and destination"
+      ],
+      "data": {
+       "items": [
+        {
+         "title": [
+          "記事の種類を決める",
+          "Choose the post type"
+         ]
+        },
+        {
+         "title": [
+          "通信の場面に置く",
+          "Place it by the need"
+         ]
+        },
+        {
+         "title": [
+          "国のページにつなぐ",
+          "Link the country page"
+         ]
+        },
+        {
+         "title": [
+          "記事別に数字を見る",
+          "Read numbers by post"
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "steps": [
+      [
+       "**リンクを開く**：スマホで開き、記事の国向けのページが出るかを確かめます。",
+       "**Open the link**: on a phone, check that the page for the country in your post appears."
+      ],
+      [
+       "**自分のIDを確かめる**：短いリンクを展開ツールに貼ると、パートナーIDが入っているかを確認できます（[リンク作成の解説](https://support.travelpayouts.com/hc/en-us/articles/360027634052-How-to-create-and-use-affiliate-links)、公式サイト記載）。",
+       "**Check your ID**: paste the short link into a link expander to confirm it contains your partner ID ([guide to creating links](https://support.travelpayouts.com/hc/en-us/articles/360027634052-How-to-create-and-use-affiliate-links), stated on the official website)."
+      ],
+      [
+       "**記事ごとに名前を分ける**：行き先ガイド、準備記事、比較記事のリンクを区別できるようにします。手順は[SubIDで調べる方法](/articles/subid-article-tracking/)にまとめています。",
+       "**Label each post**: make links in the guide, preparation post and comparison distinguishable. See [tracking with SubID](/articles/subid-article-tracking/) for the steps."
+      ],
+      [
+       "**表示数とクリックを比べる**：公開後、記事ごとに何人が読み、何人がリンクを押したかを見ます。",
+       "**Compare views and clicks**: after publishing, look at how many people read each post and how many clicked."
+      ]
+     ]
+    },
+    {
+     "p": [
+      "クリックの割合は「クリック数 ÷ 表示数」で出します。[コンバージョン率の解説記事](https://www.travelpayouts.com/blog/conversion-rate-for-travel-blogs/)（公式サイト記載）は、eSIMの記事が1,000回読まれて50回クリックされたら5%、という計算例を使っています。これは説明用の数字で、目標や平均ではありません。",
+      "The click rate is clicks divided by views. The [conversion rate guide](https://www.travelpayouts.com/blog/conversion-rate-for-travel-blogs/) (stated on the official website) uses a worked example: an eSIM post viewed 1,000 times with 50 clicks gives 5%. The figures only illustrate the calculation; they are not a target or an average."
+     ]
+    },
+    {
+     "p": [
+      "読まれているのにクリックが少ない場合、同じ記事は、eSIMに関心を持つ理由を説明できていない可能性や、文字リンクだけでなくウィジェットなどの道具を試す余地を挙げています（公式サイト記載）。まず通信が必要になる場面を本文に足し、直した日を記録して、前後で比べます。",
+      "If a post is read but rarely clicked, the same guide points to two possibilities: you did not explain why the reader should care about an eSIM, or you could try tools beyond bare links, such as widgets (stated on the official website). First add the situation where a connection is needed, note the date, and compare before and after."
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  [
+   [
+    "使ったことのないeSIMを紹介してもよいですか？",
+    "Can I recommend an eSIM I haven't used?"
+   ],
+   [
+    "紹介する場合は、使っていないことを隠さず、対応国、データ量、日数など何を調べたかを書くことをおすすめします。体験したように書くのは避けます。",
+    "If you do, we suggest saying openly that you haven't used it and listing what you checked, such as countries, data and validity. Don't write as if you had tried it."
+   ]
+  ],
+  [
+   [
+    "記事の一番下にまとめて置けば十分ですか？",
+    "Is a link at the very bottom enough?"
+   ],
+   [
+    "末尾だけにしないことをおすすめします。旅程ガイドを書く Monique Giuliano さんは、[2023年の事例記事](https://www.travelpayouts.com/blog/the-story-of-my-perfect-itinerary/)で、ガイドのいちばん下はリンクの場所としてあまりよくないと話しています（公式サイト記載）。eSIMに限らない、本人の経験にもとづく意見です。",
+    "We suggest not relying on it. Monique Giuliano, who writes itinerary guides, says in a [2023 case story](https://www.travelpayouts.com/blog/the-story-of-my-perfect-itinerary/) that the very bottom of a guide is not a great place for a link (stated on the official website). It is their own experience and not specific to eSIMs."
+   ]
+  ],
+  [
+   [
+    "3種類の記事では、どれが一番予約や購入につながりますか？",
+    "Which of the three post types sells best?"
+   ],
+   [
+    "本記事で確認した資料には、記事の種類ごとの比較はありません。自分のブログでリンクを記事別に分け、表示数、クリック、購入を見て判断してください。",
+    "The material we checked has no comparison by post type. Separate your links by post and judge from your own views, clicks and purchases."
+   ]
+  ]
+ ],
+ "matome": [
+  [
+   "eSIMのリンクは、読者が現地の通信を考える場面の近くに置く。",
+   "Put the eSIM link next to the moment the reader thinks about getting online abroad."
+  ],
+  [
+   "行き先ガイドは国向けのページへ、準備記事は通信の項目へ、比較記事は同じ条件の表の後へ。",
+   "Guide: link the country page. Preparation post: the connectivity item. Comparison: after a like-for-like table."
+  ],
+  [
+   "効果は記事別にリンクを分け、表示数とクリックを比べて確かめる。",
+   "Check the effect by labelling links per post and comparing views with clicks."
+  ]
+ ],
+ "sources": [
+  "tpblog",
+  "tphelp"
+ ],
+ "related": [
+  "itinerary-affiliate-links",
+  "subid-article-tracking",
+  "travel-blog-income"
+ ],
+ "updated_at": "2026-12-30",
+ "update_log": [
+  {
+   "date": "2026-12-30",
+   "public": {
+    "ja": "初版を公開",
+    "en": "First published"
+   },
+   "internal_note": {
+    "ja": "初版。Travelpayouts公式ブログ（Airalo紹介 2023-04-26、Jessie Festa 2025-09-12、コンバージョン率 2024-10-07更新、My Perfect Itinerary 2023-01-31）とヘルプセンターのリンク作成解説にもとづく。上位の一般的なプログラム一覧との違いは、記事の種類ごとの読者の疑問、リンクの場所、公開前の確認を対応させた表。記事タイプ別の配置、比較表の項目、本文例は本記事の提案で、効果は測っていない。料金や条件は扱っていない。",
+    "en": "First version. Based on the official Travelpayouts blog (Airalo review 2023-04-26, Jessie Festa 2025-09-12, conversion rate guide updated 2024-10-07, My Perfect Itinerary 2023-01-31) and the Help Center link guide. Unlike generic programme lists, it maps each post type to the reader's question, link position and pre-publish check. The placement by post type, comparison columns and sample passage are our suggestions; effects are not measured. No prices or programme terms."
+   }
+  }
+ ],
+ "review_status": "draft",
+ "icon": "compass",
+ "image_brief": {
+  "biome": "city",
+  "gender": "man",
+  "device": "phone",
+  "action": "checking a map on a phone at an airport arrival hall with a suitcase beside him"
+ }
+}
