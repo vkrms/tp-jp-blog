@@ -1554,6 +1554,58 @@
     "tphelp"
    ],
    "score": 8
+  },
+  {
+   "keyword": "旅行ブログ 特化 網羅 記事 予約",
+   "topic": "旅行ブログの記事は「特化」と「網羅」どちらが予約につながる？公開事例から考える",
+   "intent": "旅行ブログの記事を、特定の場所・テーマに絞った「特化記事」にするか、広くまとめた「網羅記事」にするか迷っている。どちらが読者の予約につながりやすいか、実例で知りたい。",
+   "status": "idea",
+   "origin": "agent",
+   "kind": "travel_affiliate",
+   "reader": "旅行ブログの記事構成に迷っている旅行ブロガー",
+   "outcome": "空港ガイドのような特化記事と広い概要記事のどちらを書くか判断し、予約につながる記事の作り方とホテル・ツアーのリンクの置き方を決める",
+   "demand_estimate": "оценка: Google提案に「特化 網羅」「狭く深く」。検索結果は特化ブログ戦略の一般論（トラブログ.info等）が中心。",
+   "serp_gap": "上位は『特化ブログが稼げる』という一般論や定義の説明。実際のクリック数（特化記事6,000クリック超 vs 網羅記事150クリック）を示す具体事例がない。",
+   "angle": "Travelpayouts公式ブログのStancy事例（2026-12-23、公式サイト記載、https://www.travelpayouts.com/blog/stancy-earns-with-travelpayouts/）：8,000字の神戸概要記事は150クリック、空港ガイドの特化記事は6,000クリック超。読者の検索質問に基づく特化ガイドの作り方と、DriveのSwitch Links・Insert Recommendationsでホテル・ツアーのリンクを自動で置く方法を解説。収入額は使わない。",
+   "evidence": [
+    {
+     "query": "旅行ブログ 記事 網羅的 特化 どっち 検索",
+     "urls": [
+      "https://www.travelpayouts.com/blog/stancy-earns-with-travelpayouts/"
+     ],
+     "checked_at": "2026-12-30"
+    }
+   ],
+   "sources_planned": [
+    "tpblog"
+   ],
+   "score": 8
+  },
+  {
+   "keyword": "旅行ブログ ツアー 予約 ウィジェット",
+   "topic": "旅行ブログでツアー予約につなげる：「買う意図」の記事と予約ウィジェットの組み合わせ",
+   "intent": "旅行ブログでツアーやアクティビティの予約につなげたい。どの記事に予約ウィジェットを置けば読者が予約しやすいか、「買う意図」のある記事の見つけ方を知りたい。",
+   "status": "idea",
+   "origin": "agent",
+   "kind": "travel_affiliate",
+   "reader": "ツアーやアクティビティを紹介している旅行ブロガー",
+   "outcome": "「買う意図」のある記事（ツアーおすすめ等）を選び、GetYourGuide・Viator・Klookの予約ウィジェットと予約ボタンを置いて、ツアー予約への導線を作る",
+   "demand_estimate": "оценка: Google提案に「ツアー 予約 ウィジェット」「貼り方」。検索結果は各ASPのウィジェット設置手順（Viator等）が中心。",
+   "serp_gap": "上位はウィジェットの技術的な貼り方（コードのコピー等）。『どの記事に置けば予約につながるか』『買う意図のある記事の見つけ方』というコンテンツ戦略の視点がない。",
+   "angle": "Travelpayouts公式ブログのJames事例（2026-12-22、公式サイト記載、https://www.travelpayouts.com/blog/from-food-reviews-to-travel/）：一般情報ではなく「買う意図」のある記事（フードツアーおすすめ等）に集中し、GetYourGuide・Viator・Klookの予約ウィジェットとBook Nowボタンを埋め込む。モバイル読者（50%超）の摩擦を減らす置き方と、Content Analyticsで伸びる記事を見つける方法を解説。収入額は使わない。",
+   "evidence": [
+    {
+     "query": "旅行ブログ ツアー 予約 ウィジェット 貼り方 アフィリエイト",
+     "urls": [
+      "https://www.travelpayouts.com/blog/from-food-reviews-to-travel/"
+     ],
+     "checked_at": "2026-12-30"
+    }
+   ],
+   "sources_planned": [
+    "tpblog"
+   ],
+   "score": 8
   }
  ],
  "blocked_topics": [
@@ -1603,6 +1655,12 @@
    "topic": "旅行ブロガー5人の実例：初めての予約・収入につながった記事と手順",
    "reason": "исключённая тема: «最初の予約・収入までに何をしたか». income: an amount the reader will, can or should earn, as a goal, result or milestone (月10万円到達, 毎月3万円を稼げる)",
    "date": "2026-12-29"
+  },
+  {
+   "keyword": "旅行ブログ アフィリエイト プログラム 選び方",
+   "topic": "旅行ブログのアフィリエイトプログラム選び：読者とテーマに合うプログラムを選ぶ基準",
+   "reason": "повторяет product-selection: Both answer how to select affiliate products/programs using criteria like audience demand, experience, and product fit.",
+   "date": "2026-12-30"
   }
  ]
 }
