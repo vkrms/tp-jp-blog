@@ -1,0 +1,538 @@
+{
+ "slug": "travel-blog-widgets",
+ "category": "travel",
+ "level": 1,
+ "read_minutes": 7,
+ "keyword": "旅行ブログ 航空券 ホテル 検索ウィジェット",
+ "title": {
+  "ja": "旅行ブログの航空券・ホテル検索ウィジェットの使い分け",
+  "en": "Flight and hotel widgets for travel blogs: which to use"
+ },
+ "eyebrow": {
+  "ja": "検索フォーム・カレンダー・商品ウィジェット",
+  "en": "Search forms, calendars and product widgets"
+ },
+ "answer_first": {
+  "ja": "旅行ブログのウィジェットは、**読者が次に知りたいこと**で1つ選びます。日程が決まった人には航空券の検索フォーム、観光施設の空き日を知りたい人には空き状況カレンダー、どのチケットにするか迷う人には商品ウィジェット、1軒の宿の記事には直接リンクが候補です。この組み合わせは本記事の提案で、効果を比べた数字はありません。",
+  "en": "On a travel blog, pick one widget by **what the reader wants to know next**: a flight search form for someone with fixed dates, an availability calendar for someone checking open days at a sight, a product widget for someone choosing between tickets, and a direct link in a post about one hotel. This pairing is our suggestion; we have no figures comparing results."
+ },
+ "sections": [
+  {
+   "h": [
+    "記事の種類ごとに、どのウィジェットを選ぶ？",
+    "Which widget goes with which post?"
+   ],
+   "b": [
+    {
+     "p": [
+      "行き方を調べている読者と、どのチケットを買うか迷っている読者では、次に知りたいことが違います。先に「この記事を読み終えた人は何を確かめるか」を一つ決めると、ウィジェットを選びやすくなります。",
+      "A reader working out how to get somewhere and a reader choosing a ticket want different things next. Decide what someone will check after reading your post, and the widget is easier to choose."
+     ]
+    },
+    {
+     "p": [
+      "Travelpayoutsの[ウィジェットの種類の解説](https://support.travelpayouts.com/hc/en-us/articles/360032321331-Types-of-widgets)（公式サイト記載）では、条件を入れて探す検索フォーム、空き状況を見るカレンダー、複数の提案を比べる商品ウィジェット、利用者の声を見せるレビュー、検索結果まで自分のサイトに表示できるWhite Labelが紹介されています。",
+      "Travelpayouts' [overview of widget types](https://support.travelpayouts.com/hc/en-us/articles/360032321331-Types-of-widgets) (stated on the official website) covers search forms where you enter your criteria, availability calendars, product widgets for comparing several offers, review widgets showing travellers' feedback, and White Label, which can show search results on your own site."
+     ]
+    },
+    {
+     "table": {
+      "head": [
+       [
+        "記事の例",
+        "Post type"
+       ],
+       [
+        "読者の疑問",
+        "Reader's question"
+       ],
+       [
+        "最初に試すもの（本記事の提案）",
+        "First thing to try (our suggestion)"
+       ]
+      ],
+      "rows": [
+       [
+        [
+         "行き方・モデルコース",
+         "Getting there, itineraries"
+        ],
+        [
+         "この日程の便はある？",
+         "Are there flights on my dates?"
+        ],
+        [
+         "航空券の検索フォーム",
+         "Flight search form"
+        ]
+       ],
+       [
+        [
+         "旅費・行く時期",
+         "Budget, when to go"
+        ],
+        [
+         "いつ行くと安い？",
+         "When is it cheaper to go?"
+        ],
+        [
+         "航空券の料金カレンダー",
+         "Flight price calendar"
+        ]
+       ],
+       [
+        [
+         "観光施設・体験の紹介",
+         "A sight or activity"
+        ],
+        [
+         "行きたい日に空いている？",
+         "Is it available on my day?"
+        ],
+        [
+         "ツアーの空き状況カレンダー",
+         "Tour availability calendar"
+        ]
+       ],
+       [
+        [
+         "チケット・ツアーの選び方",
+         "Choosing tickets or tours"
+        ],
+        [
+         "どれを買えばいい？",
+         "Which one should I buy?"
+        ],
+        [
+         "チケットの商品ウィジェット",
+         "Ticket product widget"
+        ]
+       ],
+       [
+        [
+         "ホテルの宿泊記",
+         "Hotel stay review"
+        ],
+        [
+         "この宿はいくら？",
+         "What does this hotel cost?"
+        ],
+        [
+         "その宿への直接リンク",
+         "Direct link to that hotel"
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "p": [
+      "[ウィジェットの設定ガイド](https://support.travelpayouts.com/hc/en-us/articles/360031977872-Getting-started-with-widgets)（公式サイト記載）によると、ウィジェットが使えるのはウェブサイトのあるプロジェクトだけで、SNSやメールマガジン向けにはリンクを使います。",
+      "According to the [widget setup guide](https://support.travelpayouts.com/hc/en-us/articles/360031977872-Getting-started-with-widgets) (stated on the official website), widgets are available only for projects with websites; for social media and newsletters you use links."
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "航空券の記事は、検索フォームと料金カレンダーのどちら？",
+    "Flight posts: search form or price calendar?"
+   ],
+   "b": [
+    {
+     "p": [
+      "[Aviasales検索フォームの設定説明](https://support.travelpayouts.com/hc/en-us/articles/8505942823954-Aviasales-search-form)（公式サイト記載）では、フォームを航空券だけ、または航空券とホテルの形にでき、出発地と目的地は先に入れておくか、読者のIPアドレスから自動で判断させます。",
+      "The [Aviasales search form settings](https://support.travelpayouts.com/hc/en-us/articles/8505942823954-Aviasales-search-form) (stated on the official website) let you make the form flights only or flights plus hotels, and either prefill the origin and destination or let them be detected from the reader's IP address."
+     ]
+    },
+    {
+     "p": [
+      "一方、[Aviasalesのカレンダーウィジェット](https://support.travelpayouts.com/hc/en-us/articles/203912008-Aviasales-calendar-widget)（公式サイト記載）は年または月の単位で航空券の料金を見せるもので、到着地を指定しないと検索が始まらず、目的地の選択を求めるエラーになります。",
+      "The [Aviasales calendar widget](https://support.travelpayouts.com/hc/en-us/articles/203912008-Aviasales-calendar-widget) (stated on the official website), by contrast, shows flight prices over a year or a month; without an arrival city the search does not start and an error asks the reader to choose a destination."
+     ]
+    },
+    {
+     "h3": [
+      "読者の日程が決まっているかで分ける",
+      "Split by whether the reader has dates"
+     ]
+    },
+    {
+     "list": [
+      [
+       "日程が決まっている読者が多い記事（行き方、モデルコース）：検索フォーム",
+       "Readers who already have dates (getting there, itineraries): search form"
+      ],
+      [
+       "いつ行くか迷う読者が多い記事（旅費の目安、行く時期）：料金カレンダー",
+       "Readers still deciding when (budget, best season): price calendar"
+      ],
+      [
+       "特定の宿を紹介する記事：検索フォームより先に、その宿のページへのリンク",
+       "Posts about one hotel: a link to that hotel's page before any search form"
+      ]
+     ]
+    },
+    {
+     "p": [
+      "置き場所について、[ブロガー向けの解説](https://support.travelpayouts.com/hc/en-us/articles/206035757-For-bloggers-and-website-owners)（公式サイト記載）は、ページの一番上や一番下ではなく本文の中、たとえば予約に使うサービスの話をした直後にウィジェットを置き、記事で触れた宿やツアーそのものにリンクすることを勧めています。",
+      "On placement, the [guide for bloggers](https://support.travelpayouts.com/hc/en-us/articles/206035757-For-bloggers-and-website-owners) (stated on the official website) recommends putting widgets inside the content rather than at the very top or bottom, for example right after you discuss a booking service, and linking to the exact hotels and tours you mention."
+     ]
+    },
+    {
+     "p": [
+      "台北への行き方の記事を例にすると、本記事の提案は「どの空港から出るか」を説明した段落の直後に、出発地と台北を入れた検索フォームを置く形です。ホテルまで1つのフォームで調べてもらいたいときは、航空券とホテルの形を選びます。",
+      "Take a post on getting to Taipei: we suggest placing a search form with your readers' origin and Taipei filled in right after the paragraph on which airport to fly from. If you want them to look up hotels in the same form, choose the flights plus hotels version."
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "ツアー・チケットの記事は、カレンダーと商品ウィジェットのどちら？",
+    "Tour and ticket posts: calendar or product widget?"
+   ],
+   "b": [
+    {
+     "p": [
+      "[ウィジェットの種類の解説](https://support.travelpayouts.com/hc/en-us/articles/360032321331-Types-of-widgets)（公式サイト記載）では、空き状況のウィジェットの例にチケットの空きと安い日を示すGetYourGuide、複数の提案を比べる商品ウィジェットの例にTiqetsが挙げられています。",
+      "The [overview of widget types](https://support.travelpayouts.com/hc/en-us/articles/360032321331-Types-of-widgets) (stated on the official website) gives GetYourGuide, showing ticket availability and cheaper dates, as an availability widget example, and Tiqets as an example of a product widget for comparing offers."
+     ]
+    },
+    {
+     "table": {
+      "head": [
+       [
+        "記事の中心",
+        "What the post is about"
+       ],
+       [
+        "選ぶもの（本記事の提案）",
+        "What to use (our suggestion)"
+       ]
+      ],
+      "rows": [
+       [
+        [
+         "1つの施設の見どころや回り方",
+         "Highlights and routes at one sight"
+        ],
+        [
+         "その施設の空き状況カレンダー",
+         "Availability calendar for that sight"
+        ]
+       ],
+       [
+        [
+         "券種やツアーの違い",
+         "Differences between tickets or tours"
+        ],
+        [
+         "商品ウィジェット",
+         "Product widget"
+        ]
+       ],
+       [
+        [
+         "自分が参加したツアー1件の体験記",
+         "A review of one tour you joined"
+        ],
+        [
+         "そのツアーへの直接リンク",
+         "Direct link to that tour"
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "h3": [
+      "美術館の記事に置く例",
+      "Example: a museum post"
+     ]
+    },
+    {
+     "p": [
+      "次は本記事が作った構成例です。読者が「行く日」を考え始める段落の次にカレンダーを置きます。",
+      "Here is an outline we made. The calendar comes right after the paragraph where the reader starts thinking about which day to go."
+     ]
+    },
+    {
+     "list": [
+      [
+       "見どころと所要時間",
+       "Highlights and how long to allow"
+      ],
+      [
+       "自分が行った曜日と時間帯、混み具合の感想",
+       "The day and time you went and how busy it felt"
+      ],
+      [
+       "「行きたい日の空きはこちらで確認できます」という一文と、空き状況カレンダー",
+       "A line saying readers can check their date here, then the availability calendar"
+      ],
+      [
+       "行き方と周辺の情報",
+       "Directions and what is nearby"
+      ]
+     ]
+    },
+    {
+     "p": [
+      "掲載する前に、自分が紹介する施設やツアーがそのウィジェットで選べるかを、管理画面で確かめてください。選べない場合は、直接リンクに切り替えます。",
+      "Before publishing, check in your account that the widget can actually show the sight or tour you are writing about. If it can't, use a direct link instead."
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "記事に合わせて、何を設定する？",
+    "What to adjust for each post"
+   ],
+   "b": [
+    {
+     "p": [
+      "[ウィジェットの設定ガイド](https://support.travelpayouts.com/hc/en-us/articles/360031977872-Getting-started-with-widgets)（公式サイト記載）では、ToolsのWidgetsでプロジェクトとウィジェットを選び、「Customize and copy」で幅、色、目的地などを変えてSubIDを付け、コードを貼る流れが案内されていて、見た目を変えられない完成型もあります。",
+      "The [widget setup guide](https://support.travelpayouts.com/hc/en-us/articles/360031977872-Getting-started-with-widgets) (stated on the official website) describes choosing a project and widget under Tools and Widgets, changing width, colour, destination and so on with Customize and copy, setting a SubID and pasting the code; some widgets are ready-made with a fixed look."
+     ]
+    },
+    {
+     "table": {
+      "head": [
+       [
+        "設定",
+        "Setting"
+       ],
+       [
+        "記事に合わせた入れ方（本記事の提案）",
+        "How to fit it to the post (our suggestion)"
+       ]
+      ],
+      "rows": [
+       [
+        [
+         "出発地・目的地",
+         "Origin and destination"
+        ],
+        [
+         "記事の行き先を入れる。出発地は読者に多い都市にする",
+         "Use the post's destination and the city most readers leave from"
+        ]
+       ],
+       [
+        [
+         "言語・通貨",
+         "Language and currency"
+        ],
+        [
+         "日本語の記事は日本語にし、読者が比べやすい通貨を選ぶ",
+         "Japanese for Japanese posts, with a currency readers can compare"
+        ]
+       ],
+       [
+        [
+         "幅",
+         "Width"
+        ],
+        [
+         "本文の幅に合わせ、画面に合わせる設定があれば使う",
+         "Match the text column and use a responsive option if there is one"
+        ]
+       ],
+       [
+        [
+         "SubID",
+         "SubID"
+        ],
+        [
+         "記事と置き場所がわかる名前（例：taipei_flight_form）",
+         "A name showing post and position, such as taipei_flight_form"
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "p": [
+      "[Aviasalesのツールの対応言語](https://support.travelpayouts.com/hc/en-us/articles/360004206672-Languages-supported-in-Aviasales-affiliate-tools)（公式サイト記載）を見ると、検索フォームとカレンダーウィジェットは日本語（ja）に対応する一方、地図ウィジェットの対応言語に日本語はありません。",
+      "The [list of languages for Aviasales tools](https://support.travelpayouts.com/hc/en-us/articles/360004206672-Languages-supported-in-Aviasales-affiliate-tools) (stated on the official website) shows Japanese (ja) for the search form and calendar widget, but not among the languages of the map widget."
+     ]
+    },
+    {
+     "p": [
+      "SubIDの名前の決め方と、レポートでの比べ方は[SubIDで予約した記事を調べる方法](/articles/subid-article-tracking/)にまとめています。",
+      "For naming SubIDs and comparing them in reports, see [finding which post got the booking with SubID](/articles/subid-article-tracking/)."
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "公開の前後に、何を確認する？",
+    "What to check before and after publishing"
+   ],
+   "b": [
+    {
+     "figure": {
+      "kind": "schematic",
+      "template": "steps-arrow",
+      "caption": [
+       "読者の疑問を決めてから、ウィジェットを1つ選ぶ",
+       "Decide the reader's question, then pick one widget"
+      ],
+      "data": {
+       "items": [
+        {
+         "title": [
+          "疑問を決める",
+          "Name the question"
+         ]
+        },
+        {
+         "title": [
+          "1つ選ぶ",
+          "Pick one widget"
+         ]
+        },
+        {
+         "title": [
+          "条件を入れる",
+          "Prefill it"
+         ]
+        },
+        {
+         "title": [
+          "本文に置く",
+          "Place it in the text"
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "steps": [
+      [
+       "**スマホで開く**：幅が本文に収まるかを見ます。固定サイズのウィジェットもあるためです（[ウィジェットの設定ガイド](https://support.travelpayouts.com/hc/en-us/articles/360031977872-Getting-started-with-widgets)、公式サイト記載）。",
+       "**Open it on a phone**: check that it fits the text column, because some widgets are fixed-size ([widget setup guide](https://support.travelpayouts.com/hc/en-us/articles/360031977872-Getting-started-with-widgets), stated on the official website)."
+      ],
+      [
+       "**実際に操作する**：記事の行き先が最初から入っていて、結果のページが開くかを確かめます。",
+       "**Try it**: check that the post's destination is prefilled and the results page opens."
+      ],
+      [
+       "**手前の一文を書く**：何を確認できるのかを、ウィジェットの直前に一文で示します。",
+       "**Add a lead-in**: say in one line just above the widget what readers can check with it."
+      ],
+      [
+       "**日付を控える**：置いた日とSubIDを記録し、あとで同じ長さの期間で比べます。",
+       "**Note the date**: record when you added it and the SubID, then compare periods of equal length."
+      ]
+     ]
+    },
+    {
+     "warn": [
+      [
+       "クリックが数えられないウィジェット",
+       "Widgets without click counts"
+      ],
+      [
+       "[統計にクリックが出ないウィジェットの一覧](https://support.travelpayouts.com/hc/en-us/articles/25597177785618-Clicks-on-which-widgets-are-not-shown-in-statistics)（公式サイト記載）には、GetYourGuideのTour Availability Calendar Widget、TiqetsのAvailability Calendar WidgetとSpecific Tour Widget、Trip.comのHotel Search Formなどが挙がっていて、クリックが記録されなくても確定した予約の報酬は受け取れるとされています。",
+       "The [list of widgets whose clicks are not shown in statistics](https://support.travelpayouts.com/hc/en-us/articles/25597177785618-Clicks-on-which-widgets-are-not-shown-in-statistics) (stated on the official website) includes GetYourGuide's Tour Availability Calendar Widget, Tiqets' Availability Calendar Widget and Specific Tour Widget, and Trip.com's Hotel Search Form, and says you are still rewarded for confirmed bookings even if a click is not recorded."
+      ]
+     ]
+    },
+    {
+     "p": [
+      "この一覧にあるウィジェットは、クリック数が少なく見えても失敗とは判断できません。予約のレポートとSubIDで確かめます。",
+      "For widgets on that list, a low click count does not mean failure. Check the booking report and SubID instead."
+     ]
+    },
+    {
+     "p": [
+      "旅程に沿ってリンクとウィジェットを組み合わせる考え方は、[モデルコース記事のアフィリエイトリンクの置き方](/articles/itinerary-affiliate-links/)も参考になります。",
+      "For how widgets and links work together along a route, see [affiliate links in itinerary posts](/articles/itinerary-affiliate-links/)."
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  [
+   [
+    "1つの記事に、検索フォームとカレンダーを両方置いてもよいですか？",
+    "Can I put both a search form and a calendar in one post?"
+   ],
+   [
+    "まず1つから始めることを本記事はおすすめします。[コンバージョン改善の解説](https://support.travelpayouts.com/hc/en-us/articles/13020109850258-How-can-I-increase-my-conversion-rate)（公式サイト記載）も、リンクやウィジェットを詰め込みすぎず、本文の左右ではなく内容に合う場所に残すよう勧めています。",
+    "We suggest starting with one. The [advice on conversion rates](https://support.travelpayouts.com/hc/en-us/articles/13020109850258-How-can-I-increase-my-conversion-rate) (stated on the official website) also recommends not overloading a page with links and widgets, and keeping relevant ones within the content rather than to the left or right of it."
+   ]
+  ],
+  [
+   [
+    "ホテルの記事にも検索フォームを置くべきですか？",
+    "Should a hotel post have a search form too?"
+   ],
+   [
+    "宿が1軒に決まっている記事なら、本記事はその宿への直接リンクを先に置くことをおすすめします。エリアの泊まる場所を比べる記事では、検索フォームも候補になります。",
+    "If the post is about one hotel, we suggest putting a direct link to it first. For a post comparing places to stay in an area, a search form is also an option."
+   ]
+  ],
+  [
+   [
+    "置いたウィジェットは、どのくらいで見直せばよいですか？",
+    "How soon should I review a widget?"
+   ],
+   [
+    "決まった日数はありません。旅行の記事は季節で読者の数が変わるので、同じ長さの期間を取り、クリックや予約が数件のうちは結論を急がないことをおすすめします。",
+    "There is no fixed number of days. Travel readership changes with the season, so compare periods of equal length and don't draw conclusions from a handful of clicks or bookings."
+   ]
+  ]
+ ],
+ "matome": [
+  [
+   "ウィジェットは、記事を読み終えた人が次に確かめることで1つ選ぶ。",
+   "Pick one widget by what the reader will check next."
+  ],
+  [
+   "航空券は検索フォームか料金カレンダー、体験やチケットは空き状況カレンダーか商品ウィジェットが候補。",
+   "For flights, a search form or price calendar; for activities and tickets, an availability calendar or product widget."
+  ],
+  [
+   "目的地を入れて本文の中に置き、SubIDを付けてスマホで確かめる。",
+   "Prefill the destination, place it inside the text, add a SubID and check it on a phone."
+  ]
+ ],
+ "sources": [
+  "tphelp"
+ ],
+ "related": [
+  "subid-article-tracking",
+  "itinerary-affiliate-links",
+  "esim-affiliate-placement",
+  "travel-blog-income"
+ ],
+ "updated_at": "2026-12-31",
+ "update_log": [
+  {
+   "date": "2026-12-31",
+   "public": {
+    "ja": "初版を公開",
+    "en": "First published"
+   },
+   "internal_note": {
+    "ja": "初版。Travelpayoutsヘルプセンター（ウィジェットの種類と設定、Aviasalesの検索フォーム・カレンダー・対応言語、ブロガー向け解説、コンバージョン改善、クリックが統計に出ないウィジェット一覧）にもとづく。一般的なブログパーツの紹介との違いは、記事の種類ごとの読者の疑問と選ぶウィジェットの対応表、記事に合わせた設定、クリックが数えられないウィジェットの注意。記事タイプとの組み合わせ、構成例は本記事の提案で、効果は測っていない。",
+    "en": "First version. Based on the Travelpayouts Help Center (widget types and setup, Aviasales search form, calendar and languages, guide for bloggers, conversion advice, widgets whose clicks are not in statistics). Unlike generic blog-parts round-ups, it maps each post type's reader question to one widget, shows per-post settings and flags widgets without click counts. The pairing and outline are our suggestions; effects are not measured."
+   }
+  }
+ ],
+ "review_status": "draft",
+ "icon": "search",
+ "image_brief": {
+  "biome": "mediterranean",
+  "gender": "woman",
+  "device": "laptop",
+  "action": "arranging a travel blog draft on a laptop at a small cafe table, with a paper itinerary and a museum ticket beside her"
+ }
+}
