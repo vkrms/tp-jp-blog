@@ -143,8 +143,8 @@
     },
     {
      "p": [
-      "GoogleのFavorites機能（2026年12月15日発表で、優先ソースとフォローを統合）を活用すると、あなたのサイトをお気に入り登録したユーザーには、AI生成の回答にあなたのサイトが補足情報として表示された際にハイライトされます。Googleは、優先ソースの利用が今年7倍以上に増え、[優先ソースに登録されたサイトはクリックされる可能性が2倍](https://www.suzukikenichi.com/blog/google-merges-preferred-sources-and-following-into-favorites/)になると説明しています。旅行ブログでは、記事の冒頭や末尾に「当サイトをお気に入り登録して最新の旅行情報を受け取る」というCTA（行動喚起）を追加すると、読者との関係づくりに使えます。",
-      "Google's Favorites feature (announced December 15, 2026, merging Preferred Sources and Following) highlights your site for users who've favorited it when it appears as supporting information in AI responses. Google says preferred source use grew more than sevenfold this year and that [people are twice as likely to click a preferred source](https://www.suzukikenichi.com/blog/google-merges-preferred-sources-and-following-into-favorites/). Travel blogs can add CTAs like 'Favorite this site for the latest travel updates' to build a relationship with readers."
+      "GoogleのFavorites機能（2026年12月15日発表で、優先ソースとフォローを統合）を活用すると、あなたのサイトをお気に入り登録したユーザーには、AI生成の回答にあなたのサイトが補足情報として表示された際にハイライトされます。Googleは、優先ソースの利用が2026年に7倍以上に増え、[優先ソースに登録されたサイトはクリックされる可能性が2倍](https://www.suzukikenichi.com/blog/google-merges-preferred-sources-and-following-into-favorites/)になると説明しています。旅行ブログでは、記事の冒頭や末尾に「当サイトをお気に入り登録して最新の旅行情報を受け取る」というCTA（行動喚起）を追加すると、読者との関係づくりに使えます。",
+      "Google's Favorites feature (announced December 15, 2026, merging Preferred Sources and Following) highlights your site for users who've favorited it when it appears as supporting information in AI responses. Google says preferred source use grew more than sevenfold in 2026 and that [people are twice as likely to click a preferred source](https://www.suzukikenichi.com/blog/google-merges-preferred-sources-and-following-into-favorites/). Travel blogs can add CTAs like 'Favorite this site for the latest travel updates' to build a relationship with readers."
      ]
     }
    ]
@@ -250,7 +250,7 @@
   "travel-blog-seo",
   "ai-travel-planning"
  ],
- "updated_at": "2026-12-28",
+ "updated_at": "2027-01-01",
  "update_log": [
   {
    "date": "2026-12-21",
@@ -272,6 +272,17 @@
    "internal_note": {
     "ja": "更新前：1サイトの実験（AI機能のCTRが高い）を根拠に「AI Overviewsでクリックが減る」と断定、長期的な信頼向上・収入減の回避・「上位12.4%に入る可能性」を記載。更新後：クリック減は確認すべき仮説とし、Googleの減少調査の案内を追加。ハロー効果は理由不明の1サイトの観察と明記。JAOの段落は削除。GAの発表日を12/10に修正し、GA・Favoritesの出典リンクを追加。タイトルを「理由」から「確認」に変更。",
     "en": "Before: a one-site experiment showing higher AI-feature CTR was used to state that AI Overviews cut clicks, with claims about long-term trust, income and reaching the top 12.4%. After: click loss is a hypothesis to check (Google's traffic-drop guide added); the halo effect is a one-site observation with unclear cause; JAO paragraph removed; GA announcement date fixed to 10 Dec; GA and Favorites links added; title changed from 'why' to 'check'."
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "public": {
+    "ja": "年が変わったため、優先ソースの利用増の時期を「2026年」と明記",
+    "en": "Stated the year (2026) for the preferred source growth figure"
+   },
+   "internal_note": {
+    "ja": "更新前：「今年7倍以上」。更新後：「2026年に7倍以上」。2027年に読むと誤りになるため。数値と出典は変更なし（suzfav、2027-01-01に再確認）。",
+    "en": "Before: 'more than sevenfold this year'. After: 'in 2026', since the old wording is wrong when read in 2027. Figure and source unchanged (suzfav, rechecked 2027-01-01)."
    }
   }
  ],
