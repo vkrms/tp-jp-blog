@@ -13,8 +13,8 @@
   "en": "Spam update strategy"
  },
  "answer_first": {
-  "ja": "2026年12月のGoogleスパムアップデートは今年5回目です。Googleは、すべての言語と地域を対象とする「通常のスパムアップデート」と説明しています。旅行ブログが避けたいのは、**AI自動生成した記事の量産、他ブログのAIリライト、キーワード詰め込み**の3つ。正しいSEO実践はスパム判定のリスクを下げますが、影響を受けない保証ではありません。",
-  "en": "Google's December 2026 spam update is the fifth this year. Google describes it as a regular spam update covering all languages and regions. Travel blogs should avoid mass AI article generation, AI-rewritten content from other blogs, and keyword stuffing. Proper SEO practices lower the risk of being flagged, but they're not a guarantee against impact."
+  "ja": "2026年12月のGoogleスパムアップデートは、2026年で5回目でした。Googleは、すべての言語と地域を対象とする「通常のスパムアップデート」と説明しています。旅行ブログが避けたいのは、**AI自動生成した記事の量産、他ブログのAIリライト、キーワード詰め込み**の3つ。正しいSEO実践はスパム判定のリスクを下げますが、影響を受けない保証ではありません。",
+  "en": "Google's December 2026 spam update was the fifth of 2026. Google describes it as a regular spam update covering all languages and regions. Travel blogs should avoid mass AI article generation, AI-rewritten content from other blogs, and keyword stuffing. Proper SEO practices lower the risk of being flagged, but they're not a guarantee against impact."
  },
  "sections": [
   {
@@ -44,7 +44,7 @@
     {
      "point": [
       [
-       "今年5回目の実施",
+       "2026年で5回目の実施",
        "Fifth update of 2026"
       ],
       [
@@ -368,8 +368,8 @@
  ],
  "matome": [
   [
-   "2026年12月のスパムアップデートは今年5回目で、Googleは「通常のスパムアップデート」と説明しています。",
-   "The December 2026 spam update is the fifth this year; Google describes it as a regular spam update."
+   "2026年12月のスパムアップデートは2026年で5回目で、Googleは「通常のスパムアップデート」と説明しています。",
+   "The December 2026 spam update was the fifth of 2026; Google describes it as a regular spam update."
   ],
   [
    "旅行ブログで避けるべきは、AI記事の量産、他ブログのリライト、キーワード詰め込み、低品質な翻訳、自動生成メタデータの5つです。",
@@ -393,7 +393,7 @@
   "travel-blog-seo",
   "google-qrg-outdated-content"
  ],
- "updated_at": "2026-12-28",
+ "updated_at": "2027-01-01",
  "update_log": [
   {
    "date": "2026-12-23",
@@ -437,6 +437,17 @@
    "internal_note": {
     "ja": "更新前：出典のない「回復に1-3ヶ月」「審査に数週間」「週に2-3記事」「急増は不自然と判断」、収入が少ない人ほど量産しがちという推測、Search Consoleでスパム判定全般が分かるという説明、2-3ヶ月ごとの実施が続くという断定、コアアップデートは事前告知という記述。更新後：Googleの公式ドキュメント（spam-updates、spam-policies、core-updates、2026-12-28確認）と鈴木氏の見方に合わせて修正。",
     "en": "Before: unsourced '1-3 months to recover', 'review takes weeks', '2-3 articles a week' and 'surges look unnatural'; a guess that low earners mass-produce; Search Console presented as showing any spam flag; updates every 2-3 months stated as fact; core updates said to be announced in advance. After: matched Google's documentation (spam-updates, spam-policies, core-updates, checked 2026-12-28) and labelled Suzuki's view as such."
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "public": {
+    "ja": "年が変わったため、「今年」を「2026年」に修正",
+    "en": "Replaced 'this year' with '2026' after the year changed"
+   },
+   "internal_note": {
+    "ja": "更新前：「今年5回目」（冒頭、ポイント見出し、まとめ）。更新後：「2026年で5回目」。2027年に読むと誤りになるため。数値と出典は変更なし。",
+    "en": "Before: 'fifth this year' in the opening, point heading and summary. After: 'fifth of 2026', since the old wording is wrong when read in 2027. Figures and sources unchanged."
    }
   }
  ],

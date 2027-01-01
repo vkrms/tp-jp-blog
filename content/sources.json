@@ -851,6 +851,26 @@
    "type": "news"
   },
   {
+   "id": "tr27",
+   "name": {
+    "ja": "TRAICY「チャイナエアライン HOLIDAY SUPER SALE」",
+    "en": "TRAICY: China Airlines HOLIDAY SUPER SALE"
+   },
+   "url": "https://www.traicy.com/posts/20270101402609/",
+   "published": "2027-01-01",
+   "type": "news"
+  },
+  {
+   "id": "tr28",
+   "name": {
+    "ja": "TRAICY「JAL JALunLun 新春セール2027」",
+    "en": "TRAICY: JAL JALunLun New Year Sale 2027"
+   },
+   "url": "https://www.traicy.com/posts/20261228402395/",
+   "published": "2026-12-28",
+   "type": "news"
+  },
+  {
    "id": "gshelpful",
    "name": {
     "ja": "Google検索セントラル「有用で信頼性の高い、ユーザー第一のコンテンツの作成」",
