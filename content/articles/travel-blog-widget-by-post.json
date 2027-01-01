@@ -1,0 +1,469 @@
+{
+ "slug": "travel-blog-widget-by-post",
+ "category": "travel",
+ "level": 1,
+ "read_minutes": 7,
+ "keyword": "旅行ブログ 航空券 ホテル 検索ウィジェット",
+ "title": {
+  "ja": "旅行ブログの検索ウィジェット、記事別の選び方",
+  "en": "Travel blog widgets: which one for which post?"
+ },
+ "eyebrow": {
+  "ja": "検索フォーム・カレンダー・商品ウィジェット",
+  "en": "Search forms, calendars and product widgets"
+ },
+ "answer_first": {
+  "ja": "旅行ブログのウィジェットは、**読者が次に知りたいこと**で選びます。行き方の記事には航空券の検索フォーム、行く日で迷うツアーや入場の記事には空き状況カレンダー、どのチケットか迷う記事には商品ウィジェットです。この対応は本記事の提案で、効果を比べた数字はありません。",
+  "en": "Pick a widget by **what the reader wants to know next**: a flight search form for a how-to-get-there post, an availability calendar for a tour or entry post where the date matters, and a product widget where the reader is choosing a ticket. This pairing is our suggestion; we have no figures comparing results."
+ },
+ "sections": [
+  {
+   "h": [
+    "検索フォーム・カレンダー・商品ウィジェットは何が違う？",
+    "How do search forms, calendars and product widgets differ?"
+   ],
+   "b": [
+    {
+     "p": [
+      "ウィジェットは、記事の中に置く小さな予約の道具です。文字のリンクと違い、読者は記事を読みながら行き先や日付、商品を確かめられます。ただし種類ごとに、読者ができることが違います。",
+      "A widget is a small booking tool placed inside a post. Unlike a text link, it lets readers check destinations, dates or products while they read. Each type lets them do something different."
+     ]
+    },
+    {
+     "p": [
+      "Travelpayouts公式ブログの[ウィジェットの解説記事](https://www.travelpayouts.com/blog/travelpayouts-widgets/)（2022年9月更新、公式サイト記載）は、検索フォーム、空き状況カレンダー、商品ウィジェットなどを分けて紹介しています。表の左2列はこの記事の説明と例、右2列は本記事の提案です。",
+      "A [widget guide](https://www.travelpayouts.com/blog/travelpayouts-widgets/) on the official Travelpayouts blog (updated September 2022, stated on the official website) treats search forms, availability calendars and product widgets as separate types. The first two columns below follow its descriptions and examples; the last two are our suggestion."
+     ]
+    },
+    {
+     "table": {
+      "head": [
+       [
+        "種類と例",
+        "Type and example"
+       ],
+       [
+        "読者ができること",
+        "What the reader can do"
+       ],
+       [
+        "合う記事（提案）",
+        "Post type (suggested)"
+       ],
+       [
+        "置く場所（提案）",
+        "Position (suggested)"
+       ]
+      ],
+      "rows": [
+       [
+        [
+         "検索フォーム（例：Booking.comの宿泊検索）",
+         "Search form (e.g. Booking.com stays)"
+        ],
+        [
+         "条件を入れて、目当ての商品を探す",
+         "Enter conditions and search for an offer"
+        ],
+        [
+         "行き方の記事、宿のエリア記事",
+         "Getting-there posts, where-to-stay posts"
+        ],
+        [
+         "経路やエリアを説明した直後",
+         "Right after the route or area explanation"
+        ]
+       ],
+       [
+        [
+         "空き状況カレンダー（例：GetYourGuide）",
+         "Availability calendar (e.g. GetYourGuide)"
+        ],
+        [
+         "日付ごとの空きを確かめる",
+         "Check availability by date"
+        ],
+        [
+         "日付で予定が変わるツアー・入場の記事",
+         "Tour or entry posts where the date matters"
+        ],
+        [
+         "所要時間や回る順番の説明の後",
+         "After duration and visiting order"
+        ]
+       ],
+       [
+        [
+         "商品ウィジェット（例：Tiqets）",
+         "Product widget (e.g. Tiqets)"
+        ],
+        [
+         "複数の商品を並べて比べる",
+         "Compare several offers side by side"
+        ],
+        [
+         "どのチケットにするか迷う記事",
+         "Posts where readers choose a ticket"
+        ],
+        [
+         "違いを説明した直後",
+         "Right after explaining the differences"
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "p": [
+      "同じ解説記事には、利用者の感想を表示するレビューのウィジェットや、地図のウィジェットも出てきます。本記事では、予約の行き先や日付、商品を選ぶ3種類にしぼります。",
+      "The same guide also covers review widgets that show user feedback, and map widgets. This article sticks to the three that help readers choose a destination, date or product."
+     ]
+    },
+    {
+     "point": [
+      [
+       "迷ったときの問い",
+       "A question to ask when unsure"
+      ],
+      [
+       "この記事を読み終えた人は、次に「どこから、いくらで行けるか」「その日は空いているか」「どれを買うか」のどれを調べるでしょうか。いちばん近い問いを1つ選び、それに答える種類を使うことをおすすめします。",
+       "After reading, will your reader look up how to get there and for how much, whether a date is free, or which one to buy? We suggest choosing the single closest question and using the type that answers it."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "行き方の記事には、航空券の検索フォームをどう置く？",
+    "Where does a flight search form go in a getting-there post?"
+   ],
+   "b": [
+    {
+     "p": [
+      "「福岡から台北へ行くには」のような記事の読者は、経路や所要時間を知ったあと、自分の日程の便を調べます。ここに航空券の検索フォームを置くのが本記事の提案です。",
+      "Someone reading a post on getting from Fukuoka to Taipei learns the route and flight time, then checks flights for their own dates. We suggest putting the flight search form at that point."
+     ]
+    },
+    {
+     "p": [
+      "旅行サイトを運営する Clive Muir さんは、[公式ブログの記事](https://www.travelpayouts.com/blog/why-affiliate-widgets-are-worth-trying/)（2022年12月更新、公式サイト記載）で、手ごろな行き方を扱う記事には航空券の検索フォームを使うと話しています。観光名所の記事にはツアーのウィジェット、旅の計画の記事にはレンタカーのフォーム、という使い分けです。本人のやり方であり、成果を比べた結果ではありません。",
+      "Clive Muir, who runs travel sites, says in an [official blog article](https://www.travelpayouts.com/blog/why-affiliate-widgets-are-worth-trying/) (updated December 2022, stated on the official website) that they use flight search forms in posts about affordable ways to travel, excursion widgets in attraction posts and car rental forms in planning content. It is their own practice, not a comparison of results."
+     ]
+    },
+    {
+     "h3": [
+      "出発地と到着地は、記事に合わせて入れておく",
+      "Prefill the route your post is about"
+     ]
+    },
+    {
+     "p": [
+      "[道具の組み込み方の記事](https://www.travelpayouts.com/blog/tips-for-tools/)（公式サイト記載）は、読者の目的が予想できるなら、フォームの初期値を設定するようすすめています。特定の路線の記事なら、都市名を先に入れておく例です。2018年2月更新の古い記事なので、設定できる項目は今の画面で確かめてください。",
+      "An [article on integrating tools](https://www.travelpayouts.com/blog/tips-for-tools/) (stated on the official website) advises setting default values when you can predict what readers want, for example filling in the cities in a post about a specific route. It was last updated in February 2018, so check the available settings on the current screen."
+     ]
+    },
+    {
+     "h3": [
+      "ホテルの検索フォームは、エリアの説明の後",
+      "Put a hotel search form after the area advice"
+     ]
+    },
+    {
+     "p": [
+      "宿のエリアを紹介する記事では、駅からの近さや周りの雰囲気を説明した後に、ホテルの検索フォームを置くことをおすすめします。読者はどのエリアにするかを決めてから検索できます。冒頭に置くと、何を基準に探せばよいかが分からないままになりがちです。",
+      "In a where-to-stay post, we suggest placing the hotel search form after you have described station access and the feel of each area, so readers search once they have picked one. At the top of the post, they may not yet know what to search by."
+     ]
+    },
+    {
+     "h3": [
+      "フォームの前に、1〜2文の説明を入れる",
+      "Introduce the form in a sentence or two"
+     ]
+    },
+    {
+     "p": [
+      "Muir さんは、ウィジェットの前にいつも短い説明を書くとも話しています（[同じ記事](https://www.travelpayouts.com/blog/why-affiliate-widgets-are-worth-trying/)、公式サイト記載）。たとえば次のように、何を調べられるかを先に伝えます。「出発日を入れると、自分の日程に合う台北行きの便を調べられます」。これは本記事が作った例文です。",
+      "Muir also says they always write a short explanation above a widget ([same article](https://www.travelpayouts.com/blog/why-affiliate-widgets-are-worth-trying/), stated on the official website). Tell readers what they can check, for example: Enter your departure date to look for Taipei flights that fit your plans. We wrote this sample."
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "ツアーや入場の記事では、カレンダーをいつ使う？",
+    "When should a tour or entry post use a calendar?"
+   ],
+   "b": [
+    {
+     "p": [
+      "日帰りツアーや人気施設の記事では、読者は「行きたい日に参加できるか」を気にします。空き状況カレンダーは、この問いに記事の中で答える道具です。解説記事は、[GetYourGuideのカレンダー](https://www.travelpayouts.com/blog/travelpayouts-widgets/)を、指定した日のチケットの空きを示し、安い日を目立たせる例として挙げています（公式サイト記載）。",
+      "Readers of day-tour or popular-attraction posts care whether they can go on the day they want. An availability calendar answers that inside the post. The guide gives the [GetYourGuide calendar](https://www.travelpayouts.com/blog/travelpayouts-widgets/) as an example that shows ticket availability for a date and highlights cheaper dates (stated on the official website)."
+     ]
+    },
+    {
+     "p": [
+      "本記事の提案は、所要時間と回る順番を説明した後に置くことです。読者が旅程のどの日に入れるかを考え始める場所だからです。予約が不要な公園や、いつ行っても入れる場所の記事には、無理にカレンダーを足さなくてよいでしょう。",
+      "We suggest placing it after you explain how long the visit takes and in what order to see things, since that is where readers start fitting it into a day. A post about a park with no booking, or a place you can enter any time, does not need one."
+     ]
+    },
+    {
+     "h3": [
+      "料金カレンダーは、自分の行き先で表示を確かめる",
+      "Test price calendars on your destinations"
+     ]
+    },
+    {
+     "p": [
+      "空き状況とは別に、料金の目安を日付ごとに示すカレンダーもあります。[2018年2月更新の記事](https://www.travelpayouts.com/blog/tips-for-tools/)は、料金のカレンダーは人気の行き先ではよく機能する一方、利用の少ない行き先では正確でないことがあると注意しています（公式サイト記載）。地方発の路線などを扱うなら、公開前に料金が表示されるかを確かめます。",
+      "Some calendars show price guides by date rather than availability. The [February 2018 article](https://www.travelpayouts.com/blog/tips-for-tools/) warns that a price calendar works well for popular destinations but may be less accurate for less visited ones (stated on the official website). If you cover regional routes, check that prices appear before publishing."
+     ]
+    },
+    {
+     "list": [
+      [
+       "記事で扱う施設や路線が、初期表示に出ているか",
+       "The default view shows the attraction or route in your post"
+      ],
+      [
+       "数か月先の日付を選んでも、空欄ばかりにならないか",
+       "Dates a few months ahead are not mostly blank"
+      ],
+      [
+       "本文に書いた料金と、表示が食い違っていないか",
+       "Prices written in the text do not clash with the widget"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "チケット選びの記事では、商品ウィジェットをどう使う？",
+    "How to use a product widget in a ticket post"
+   ],
+   "b": [
+    {
+     "p": [
+      "「展望台のチケットはどれを選ぶ？」のように、読者が商品の違いで迷う記事には、商品ウィジェットが合います。解説記事は、複数の商品を比べて自分に合うものを選べる道具として、[Tiqetsの例](https://www.travelpayouts.com/blog/travelpayouts-widgets/)を挙げています（公式サイト記載）。",
+      "A product widget suits posts where readers are stuck between options, such as which observation deck ticket to choose. The guide gives a [Tiqets example](https://www.travelpayouts.com/blog/travelpayouts-widgets/) of a tool that helps readers compare several offers and choose (stated on the official website)."
+     ]
+    },
+    {
+     "p": [
+      "置く場所は、違いを自分の言葉で説明した直後がおすすめです。「夕方の景色を見たいか」「列に並びたくないか」のように選ぶ基準を先に書くと、読者は並んだ商品を見比べやすくなります。",
+      "We suggest placing it right after you explain the differences in your own words. State the criteria first, such as whether they want the sunset view or want to skip queues, and the listed products become easier to compare."
+     ]
+    },
+    {
+     "h3": [
+      "内容が入れ替わる型は、定期的に見直す",
+      "Review widgets whose contents change"
+     ]
+    },
+    {
+     "p": [
+      "同じ[解説記事](https://www.travelpayouts.com/blog/travelpayouts-widgets/)には、新しいお得情報に合わせて内容が更新される型もあると書かれています（公式サイト記載）。記事の行き先と関係のない商品が出ていないか、時々開いて確かめます。[2018年の記事](https://www.travelpayouts.com/blog/tips-for-tools/)も、行き先を調べている読者には、その行き先に合ったお得情報を出すようすすめています（公式サイト記載）。",
+      "The same [guide](https://www.travelpayouts.com/blog/travelpayouts-widgets/) notes that some versions update as new offers appear (stated on the official website). Open the post now and then to check that nothing unrelated to the destination shows. The [2018 article](https://www.travelpayouts.com/blog/tips-for-tools/) also advises matching deals to the destination the reader is researching (stated on the official website)."
+     ]
+    },
+    {
+     "h3": [
+      "文字のリンクも残す",
+      "Keep a text link too"
+     ]
+    },
+    {
+     "p": [
+      "ウィジェットを置いても、本文の文字リンクをやめる必要はありません。[解説記事](https://www.travelpayouts.com/blog/travelpayouts-widgets/)は、ウィジェットとパートナーリンクを一緒に使う方法を挙げています（公式サイト記載）。自分がすすめる1点は文章の中でリンクし、ほかの選択肢はウィジェットで見せる形が考えられます。",
+      "Adding a widget does not mean dropping text links. The [guide](https://www.travelpayouts.com/blog/travelpayouts-widgets/) suggests using widgets together with partner links (stated on the official website). For instance, link your own pick within a sentence and let the widget show the other options."
+     ]
+    }
+   ]
+  },
+  {
+   "h": [
+    "公開する前に、何を設定して確かめる？",
+    "What to set up and check before publishing"
+   ],
+   "b": [
+    {
+     "figure": {
+      "kind": "schematic",
+      "template": "steps-arrow",
+      "caption": [
+       "読者の問いから種類を決め、説明の後に置いて、表示を確かめる",
+       "Start from the reader's question, place after the explanation, then check"
+      ],
+      "data": {
+       "items": [
+        {
+         "title": [
+          "読者の問いを1つ選ぶ",
+          "Pick one question"
+         ]
+        },
+        {
+         "title": [
+          "種類を決める",
+          "Choose the type"
+         ]
+        },
+        {
+         "title": [
+          "説明の後に置く",
+          "Place after context"
+         ]
+        },
+        {
+         "title": [
+          "表示を確かめる",
+          "Check the display"
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "p": [
+      "[ウィジェットの設定ガイド](https://support.travelpayouts.com/hc/en-us/articles/360031977872-Getting-started-with-widgets)（公式サイト記載）によると、ToolsのWidgetsでプロジェクトとウィジェットを選び、「Customize and copy」で見た目などを調整して、SubIDを指定してからコードをコピーします。貼った後は、次の順で確かめることをおすすめします。",
+      "According to the [widget setup guide](https://support.travelpayouts.com/hc/en-us/articles/360031977872-Getting-started-with-widgets) (stated on the official website), you pick the project and widget under Tools and Widgets, adjust it with Customize and copy, set a SubID and then copy the code. After pasting, we suggest checking in this order."
+     ]
+    },
+    {
+     "steps": [
+      [
+       "**行き先**：初期表示の都市や施設が、記事の内容と合っているかを見る。",
+       "**Destination**: the default city or attraction matches the post."
+      ],
+      [
+       "**言語と通貨**：日本の読者向けの記事なら、日本語と円で読めるかを見る。選べる項目はウィジェットごとに確かめる。",
+       "**Language and currency**: for readers in Japan, check for Japanese and yen. See which options each widget offers."
+      ],
+      [
+       "**幅**：スマホで開き、横にはみ出したり文字が切れたりしないかを見る。",
+       "**Width**: on a phone, check that nothing overflows sideways or gets cut off."
+      ],
+      [
+       "**SubID**：osaka_ticket_mid のように、記事と位置が分かる名前にする。",
+       "**SubID**: use a name showing post and position, such as osaka_ticket_mid."
+      ],
+      [
+       "**予約先**：実際に操作して、目的の行き先や商品のページに進むかを見る。",
+       "**Landing page**: use it yourself and check that it leads to the intended destination or product."
+      ]
+     ]
+    },
+    {
+     "h3": [
+      "1記事にいくつ、どこに置く？",
+      "How many per post, and where?"
+     ]
+    },
+    {
+     "p": [
+      "助言には幅があります。2022年の[解説記事](https://www.travelpayouts.com/blog/travelpayouts-widgets/)は1ページ1つから試すようすすめ、別の[使い方の記事](https://www.travelpayouts.com/blog/how-to-use-affiliate-widgets-effectively-recommendations-from-travelpayouts-experts/)（2022年11月更新）は2つまでを目安にしています（いずれも公式サイト記載）。一方、先ほどの Muir さんは1記事に3〜6個置くと話しています。本記事の提案は、まず1つ置いて反応を見ることです。",
+      "Advice varies. The 2022 [guide](https://www.travelpayouts.com/blog/travelpayouts-widgets/) suggests starting with one per page, and another [usage article](https://www.travelpayouts.com/blog/how-to-use-affiliate-widgets-effectively-recommendations-from-travelpayouts-experts/) (updated November 2022) suggests up to two (both stated on the official website). Muir, by contrast, says they put three to six in an article. We suggest starting with one and watching the response."
+     ]
+    },
+    {
+     "p": [
+      "位置については、[使い方の記事](https://www.travelpayouts.com/blog/how-to-use-affiliate-widgets-effectively-recommendations-from-travelpayouts-experts/)がページの最上部、最下部、サイドバーを避け、本文の中ほどより後で読者が探し始める場所に置くようすすめています（公式サイト記載）。",
+      "On position, the [usage article](https://www.travelpayouts.com/blog/how-to-use-affiliate-widgets-effectively-recommendations-from-travelpayouts-experts/) advises avoiding the very top, the very bottom and the sidebar, and placing widgets mid-article or later, where readers are ready to search (stated on the official website)."
+     ]
+    },
+    {
+     "warn": [
+      [
+       "クリック数だけで比べない",
+       "Don't compare on clicks alone"
+      ],
+      [
+       "[管理画面の概要の説明](https://support.travelpayouts.com/hc/en-us/articles/360012683700-Travelpayouts-account-overview)（公式サイト記載）には、一部のウィジェットはクリック数に含まれないとあります。予約の数もあわせて見ます。記事と位置の分け方は[SubIDで調べる方法](/articles/subid-article-tracking/)にまとめています。",
+       "The [account overview](https://support.travelpayouts.com/hc/en-us/articles/360012683700-Travelpayouts-account-overview) (stated on the official website) notes that some widgets are not included in the click count. Look at bookings too. For separating posts and positions, see [tracking with SubID](/articles/subid-article-tracking/)."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  [
+   [
+    "旅程をまとめた記事には、どれを置けばよいですか？",
+    "Which widget goes in an itinerary post?"
+   ],
+   [
+    "記事全体で1つに決めるより、読者がその予約を考える日の説明に合わせることをおすすめします。移動の日なら検索フォーム、見学の日ならカレンダーが候補です。リンクの置き方は[モデルコース記事の解説](/articles/itinerary-affiliate-links/)も参考にしてください。",
+    "Rather than one for the whole post, we suggest matching the day where the booking comes up: a search form on a travel day, a calendar on a sightseeing day. See also [links in itinerary posts](/articles/itinerary-affiliate-links/)."
+   ]
+  ],
+  [
+   [
+    "どの記事から置き始めればよいですか？",
+    "Which post should I start with?"
+   ],
+   [
+    "行き先がはっきりしていて、予約を考える読者が来る記事から始めることをおすすめします。[使い方の記事](https://www.travelpayouts.com/blog/how-to-use-affiliate-widgets-effectively-recommendations-from-travelpayouts-experts/)（公式サイト記載）も、アクセスの多い記事に加えて、利用意欲の高い読者が検索で訪れる記事を挙げています。",
+    "Start with a post that has a clear destination and readers who are thinking of booking. The [usage article](https://www.travelpayouts.com/blog/how-to-use-affiliate-widgets-effectively-recommendations-from-travelpayouts-experts/) (stated on the official website) likewise points to high-traffic posts and posts that high-intent readers search for."
+   ]
+  ],
+  [
+   [
+    "どの種類がいちばん予約につながりますか？",
+    "Which type brings the most bookings?"
+   ],
+   [
+    "本記事で確認した資料には、種類ごとの成果を比べた数字はありません。1つの記事に1つ置き、期間をそろえて自分のレポートで確かめてください。",
+    "The material we checked has no figures comparing types. Place one per post and check your own reports over periods of equal length."
+   ]
+  ]
+ ],
+ "matome": [
+  [
+   "ウィジェットは、読者が次に調べること（行き方、日付、商品）で選ぶ。",
+   "Choose by what the reader checks next: route, date or product."
+  ],
+  [
+   "行き方は検索フォーム、日付は空き状況カレンダー、商品選びは商品ウィジェット。説明の後に置く。",
+   "Search form for routes, availability calendar for dates, product widget for choosing. Place it after the explanation."
+  ],
+  [
+   "まず1記事に1つ。初期表示とスマホ表示を確かめ、SubIDで記事と位置を分ける。",
+   "Start with one per post, check the default and mobile views, and separate posts and positions with SubID."
+  ]
+ ],
+ "sources": [
+  "tpblog",
+  "tphelp"
+ ],
+ "related": [
+  "subid-article-tracking",
+  "itinerary-affiliate-links",
+  "esim-affiliate-placement",
+  "travel-blog-income"
+ ],
+ "updated_at": "2027-01-01",
+ "update_log": [
+  {
+   "date": "2027-01-01",
+   "public": {
+    "ja": "初版を公開",
+    "en": "First published"
+   },
+   "internal_note": {
+    "ja": "初版。Travelpayouts公式ブログのウィジェット記事4本（2022-09-15、2018-02-14、2022-11-14、2022-12-05更新。いずれも古い）と、ヘルプセンターの確認済み事実（設定手順、クリック数に含まれないウィジェット）にもとづく。テーマで指定されたヘルプセンターの2ページ（Types of widgets、Getting started）は403で開けず、種類の説明はブログに置き換えた。記事タイプと種類の対応、本文例、確認手順は本記事の提案で、効果は測っていない。",
+    "en": "First version. Based on four widget articles on the official Travelpayouts blog (updated 2022-09-15, 2018-02-14, 2022-11-14 and 2022-12-05, all old) and previously checked Help Center facts (setup steps, widgets left out of click counts). The two Help Center pages named for the topic returned 403, so type descriptions come from the blog. The post-to-widget pairing, sample text and checks are our suggestions; effects are not measured."
+   }
+  }
+ ],
+ "review_status": "draft",
+ "icon": "search",
+ "image_brief": {
+  "biome": "city",
+  "gender": "woman",
+  "device": "laptop",
+  "action": "arranging a booking search box on a travel blog page at a cafe table with a passport beside the laptop"
+ }
+}
