@@ -5,7 +5,7 @@
  "read_minutes": 9,
  "keyword": "旅行 セール / 航空券 セール（提案キーワード）",
  "title": {
-  "ja": "旅行セール・キャンペーンの追い方：年末までのセールの見つけ方と記事の書き方",
+  "ja": "旅行セールの追い方：セールの見つけ方と記事の書き方",
   "en": "Following travel sales: how to find them and write about them"
  },
  "eyebrow": {
@@ -13,26 +13,26 @@
   "en": "Following travel sales"
  },
  "answer_first": {
-  "ja": "セール記事は、**セールの期間と旅行できる期間**をセットで書くと、読者の役に立ちます。期限が来たら更新するのが基本です。2026年12月31日時点で期限内なのは、下の表ではトリニティ航空のトリどきセール（12/31 23:59まで、日韓線）と、スターラックス航空JXmas SALE（2027/1/3まで）です。",
-  "en": "For sale articles, give readers **the sale period and the travel period together**. Update the article once the sale ends. As of 31 December 2026, the sales in the table below that are still within their period are Trinity Airlines' Tri-doki Sale (until 31 Dec 23:59, Japan-Korea routes) and Starlux Airlines' JXmas Sale (until 3 Jan 2027)."
+  "ja": "セール記事は、**セールの期間と旅行できる期間**をセットで書くと、読者の役に立ちます。期限が来たら更新するのが基本です。2027年1月2日時点で期限内なのは、下の表ではチャイナエアラインのHOLIDAY SUPER SALE（1/11まで）と、スターラックス航空JXmas SALE（1/3まで）です。",
+  "en": "For sale articles, give readers **the sale period and the travel period together**. Update the article once the sale ends. As of 2 January 2027, the sales in the table below that are still within their period are China Airlines' Holiday Super Sale (until 11 Jan) and Starlux Airlines' JXmas Sale (until 3 Jan)."
  },
  "sections": [
   {
    "h": [
-    "まず、2026年12月のセールを見てみる",
-    "A look at December 2026 sales"
+    "まず、年末年始のセールを見てみる",
+    "A look at the year-end and New Year sales"
    ],
    "b": [
     {
      "h3": [
-      "12月のセールを確認する",
-      "Checking the December sales"
+      "年末年始のセールを確認する",
+      "Checking the year-end and New Year sales"
      ]
     },
     {
      "p": [
-      "TRAICYが伝えた、12月のセール の例です。「終了」の表示は2026年12月31日時点のもので、**期限が過ぎると状況は変わります**。",
-      "Examples reported by TRAICY in December. The “ended” labels are as of 31 December 2026. **The status changes once a sale expires.**"
+      "TRAICYが伝えた、2026年12月から2027年1月初めのセールの例です。「終了」「開始予定」の表示は2027年1月2日時点のもので、**期限が過ぎると状況は変わります**。",
+      "Examples reported by TRAICY from December 2026 to early January 2027. The “ended” and “upcoming” labels are as of 2 January 2027. **The status changes once a sale expires.**"
      ]
     },
     {
@@ -78,6 +78,42 @@
       "rows": [
        [
         [
+         "[JAL「JALunLun 新春セール2027」](https://www.traicy.com/posts/20261228402395/)（1/4開始予定）",
+         "[JAL “JALunLun New Year Sale 2027”](https://www.traicy.com/posts/20261228402395/) (starts 4 Jan)"
+        ],
+        [
+         "2027/1/4 17:00〜1/20（キャンペーン全体の期間）",
+         "4 Jan 17:00 – 20 Jan 2027 (whole campaign)"
+        ],
+        [
+         "航空券の搭乗期間は記事に記載なし（海外ダイナミックパッケージは1/11〜9/30出発）",
+         "Flight travel period not stated in the article (overseas dynamic packages: departures 11 Jan – 30 Sep)"
+        ],
+        [
+         "国内線・国際線の航空券と特典航空券のタイムセール",
+         "Time sale on domestic and international paid and award tickets"
+        ]
+       ],
+       [
+        [
+         "[チャイナエアライン「HOLIDAY SUPER SALE」](https://www.traicy.com/posts/20270101402609/)",
+         "[China Airlines “Holiday Super Sale”](https://www.traicy.com/posts/20270101402609/)"
+        ],
+        [
+         "2026/12/28〜2027/1/11",
+         "28 Dec 2026 – 11 Jan 2027"
+        ],
+        [
+         "2027/1/1〜6/30（一部対象外期間あり）",
+         "1 Jan – 30 Jun 2027 (some periods excluded)"
+        ],
+        [
+         "日本発の台湾・アジア・オセアニア・欧州・米国行き（コードシェア便は対象外）。台湾は最大12%、その他は最大15%オフ。公式LINEのクーポンで最大18%オフ",
+         "From Japan to Taiwan, Asia, Oceania, Europe and the US (codeshare flights excluded); up to 12% off to Taiwan, 15% elsewhere, 18% with the official LINE coupon"
+        ]
+       ],
+       [
+        [
          "[チェジュ航空「48時間限定セール」](https://www.traicy.com/posts/20261224401310/)（終了12/25）",
          "[Jeju Air “48-hour limited sale”](https://www.traicy.com/posts/20261224401310/) (ended 25 Dec)"
         ],
@@ -96,8 +132,8 @@
        ],
        [
         [
-         "[トリニティ航空「トリどきセール」](https://www.traicy.com/posts/20261220398312/)",
-         "[Trinity Airlines “Tri-doki Sale”](https://www.traicy.com/posts/20261220398312/)"
+         "[トリニティ航空「トリどきセール」](https://www.traicy.com/posts/20261220398312/)（終了12/31）",
+         "[Trinity Airlines “Tri-doki Sale”](https://www.traicy.com/posts/20261220398312/) (ended 31 Dec)"
         ],
         [
          "12/20 10:00〜12/31 23:59",
@@ -473,20 +509,20 @@
   },
   {
    "h": [
-    "年末にかけて追いたいテーマ",
-    "Themes to follow through year-end"
+    "年末年始に追いたいテーマ",
+    "Themes to follow around the New Year"
    ],
    "b": [
     {
      "h3": [
-      "年末までの予定を先に押さえる",
-      "Know the year-end schedule in advance"
+      "次の予定を先に押さえる",
+      "Know the upcoming schedule in advance"
      ]
     },
     {
      "p": [
-      "セールは、ニュースが出てから探すと遅れがちです。年末までの予定を先に押さえておくと、記事の準備ができます。次の表は、追いたいテーマとその時期をまとめたものです。2026年12月26日時点で、年末特集とブラックフライデーは終了しています。",
-      "If you look for sales only after the news breaks, you tend to be late. Knowing the year-end schedule in advance lets you prepare articles. The table below lists themes worth following and their timing. As of 26 December 2026, the year-end features and Black Friday are over."
+      "セールは、ニュースが出てから探すと遅れがちです。次の予定を先に押さえておくと、記事の準備ができます。次の表は、2026年末から2027年初めのテーマとその時期をまとめたものです。2027年1月2日時点で、年末特集とブラックフライデーは終了しています。",
+      "If you look for sales only after the news breaks, you tend to be late. Knowing the upcoming schedule in advance lets you prepare articles. The table below lists themes from late 2026 to early 2027 and their timing. As of 2 January 2027, the year-end features and Black Friday are over."
      ]
     },
     {
@@ -556,8 +592,8 @@
       "kind": "infographic",
       "template": "timeline-gantt",
       "caption": [
-       "年末までの主なテーマと時期（詳細は上の表）",
-       "Main themes and timing to year-end (detail in the table above)"
+       "2026年末から2027年初めの主なテーマと時期（詳細は上の表）",
+       "Main themes and timing from late 2026 to early 2027 (detail in the table above)"
       ],
       "data": {
        "rows": [
@@ -598,8 +634,8 @@
         }
        ],
        "note": [
-        "終了したテーマは次回の準備の目安にし、ANAとIHGの新プログラムは開始前の案内記事を書く",
-        "Use ended themes to plan for next time, and write the ANA and IHG preview before it starts"
+        "終了したテーマは次回の準備の目安にし、ANAとIHGの新プログラムは開始状況を確認して案内する",
+        "Use ended themes to plan for next time, and check the ANA and IHG rollout before writing about it"
        ]
       }
      }
@@ -612,8 +648,8 @@
     },
     {
      "p": [
-      "時期が長いテーマと短いテーマでは、記事の作り方が変わります。ブラックフライデーのように日付が集中するテーマ（2026年は11/27（金）が中心で、終了）は、直前に公開するより早めに準備しておく方が安心です。ANAとIHGの新プログラムは2027年1月から（一部は2月から）なので、開始前の案内記事を書いておく方法もあります。",
-      "How you build an article depends on whether a theme is long or short. For a theme concentrated on one date, like Black Friday (centred on Fri 27 Nov in 2026, now over), prepare early rather than publishing at the last moment. The new ANA and IHG programme starts in January 2027 (partly February), so you could write a preview article before it begins."
+      "時期が長いテーマと短いテーマでは、記事の作り方が変わります。ブラックフライデーのように日付が集中するテーマ（2026年は11/27（金）が中心で、終了）は、直前に公開するより早めに準備しておく方が安心です。ANAとIHGの新プログラムは2027年1月から順次開始（一部は2月から）と発表されているので、開始状況を確認しながら案内する方法もあります。",
+      "How you build an article depends on whether a theme is long or short. For a theme concentrated on one date, like Black Friday (centred on Fri 27 Nov in 2026, now over), prepare early rather than publishing at the last moment. The new ANA and IHG programme was announced to roll out from January 2027 (partly February), so you could cover it while checking what has started."
      ]
     },
     {
@@ -655,8 +691,8 @@
        "When was the source published?"
       ],
       [
-       "開始前に案内記事を書けるか（例：2027年1月からの新プログラム）",
-       "Can you write a preview before it starts? (e.g. the new programme from January 2027)"
+       "開始前に案内記事を書けるか（例：2027年1月4日開始予定のJALの新春セール）",
+       "Can you write a preview before it starts? (e.g. JAL’s New Year sale, due to start on 4 January 2027)"
       ]
      ]
     }
@@ -1000,8 +1036,8 @@
     },
     {
      "p": [
-      "記事を書くときは、どの情報源を、いつ確認したかをメモしておくと便利です。この記事でも、12月のセール表の前に確認日を書いています。確認日が分かれば、あとで内容を見直すときに、どこまで確かめたかをすぐ思い出せます。",
-      "When writing, it helps to note which source you checked and when. This article, too, gives a check date before the December sale table. With a check date, you can quickly recall how far you verified when you review the content later."
+      "記事を書くときは、どの情報源を、いつ確認したかをメモしておくと便利です。この記事でも、年末年始のセール表の前に確認日を書いています。確認日が分かれば、あとで内容を見直すときに、どこまで確かめたかをすぐ思い出せます。",
+      "When writing, it helps to note which source you checked and when. This article, too, gives a check date before the year-end sale table. With a check date, you can quickly recall how far you verified when you review the content later."
      ]
     }
    ]
@@ -1236,14 +1272,14 @@
     },
     {
      "h3": [
-      "年末年始に備えること",
-      "What to prepare for the year-end and New Year"
+      "次のセール期に備えること",
+      "What to prepare for the next sale season"
      ]
     },
     {
      "p": [
-      "2026年のブラックフライデーは終了しました。このあとには、ANAとIHGの新プログラムが2027年1月から（一部は2月から）控えています。テーマごとに、公開する日と更新する日を先に決めておきます。",
-      "Black Friday 2026 is over. Ahead is the new ANA and IHG programme, starting in January 2027 (partly February). Decide in advance the publication day and the update day for each theme."
+      "2026年のブラックフライデーは終了しました。このあとには、JALの新春セールが1月4日に始まる予定で、ANAとIHGの新プログラムは2027年1月から順次開始（一部は2月から）と発表されています。テーマごとに、公開する日と更新する日を先に決めておきます。",
+      "Black Friday 2026 is over. Ahead, JAL’s New Year sale is due to start on 4 January, and the new ANA and IHG programme was announced to roll out from January 2027 (partly February). Decide in advance the publication day and the update day for each theme."
      ]
     },
     {
@@ -1253,8 +1289,8 @@
        "Prepare articles for the next big sale season early"
       ],
       [
-       "ANAとIHGの新プログラムは、開始前の案内記事を書く",
-       "Write a preview of the new ANA and IHG programme before it starts"
+       "ANAとIHGの新プログラムは、開始状況を確認してから案内する",
+       "Check what has started in the new ANA and IHG programme before writing about it"
       ],
       [
        "「11.11」などのセールは、期限の翌日に更新する",
@@ -1361,6 +1397,8 @@
   "tr22",
   "tr23",
   "tr24",
+  "tr27",
+  "tr28",
   "a8yearend",
   "a8bf",
   "tr1",
@@ -1374,7 +1412,7 @@
   "travel-blog-income",
   "seasonal-content-calendar"
  ],
- "updated_at": "2026-12-31",
+ "updated_at": "2027-01-02",
  "update_log": [
   {
    "date": "2026-11-09",
@@ -1572,6 +1610,17 @@
    "internal_note": {
     "ja": "更新前：ジンエアーEarly Bird Sale（12/14〜28）に終了表示なし。冒頭は12/25時点。スターラックスは「台湾20%オフ」で、運賃例の条件なし。更新後：「終了12/28」を追記し、冒頭と確認日を12/31に更新。台中は30%オフ（台北・高雄は20%）、運賃例は往復・燃油込み・空港諸税別と明記。確認：TRAICY（tr17, tr18, tr22）を2026-12-31に再読。新規セールの追加はしていない。",
     "en": "Before: Jin Air Early Bird Sale (14-28 Dec) not marked ended; opening dated 25 Dec; Starlux shown as '20% off Taiwan' with no fare conditions. After: added 'ended 28 Dec', moved the opening and status date to 31 Dec, noted 30% off for Taichung (20% for Taipei/Kaohsiung) and that fare examples are round trip, fuel included, airport taxes extra. Checked TRAICY (tr17, tr18, tr22) on 2026-12-31. No new sales added."
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "public": {
+    "ja": "年末年始のセール情報に更新",
+    "en": "Updated with year-end and New Year sales"
+   },
+   "internal_note": {
+    "ja": "更新前：トリどきセール（12/31まで）に終了表示なし。冒頭は12/31時点。見出しとタイトルは「年末まで」「12月のセール」。更新後：「終了12/31」を追記し、チャイナエアライン HOLIDAY SUPER SALE（12/28〜1/11）とJAL新春セール2027（1/4開始予定）を追加。冒頭と確認日を1/2に更新。タイトル・見出し・本文の年末向けの表現を年明けに合わせて修正。出典: TRAICY 2027-01-01、2026-12-28（tr27, tr28）。agentによる自動更新。",
+    "en": "Before: Tri-doki Sale (until 31 Dec) not marked ended; opening dated 31 Dec; title and headings said 'to year-end' and 'December sales'. After: marked 'ended 31 Dec', added China Airlines Holiday Super Sale (28 Dec-11 Jan) and JAL New Year Sale 2027 (starts 4 Jan), moved the opening and status date to 2 Jan, and reworded year-end phrasing in title, headings and text. Sources: TRAICY 2027-01-01 and 2026-12-28 (tr27, tr28). Automated update by agent."
    }
   }
  ],
