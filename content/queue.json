@@ -1607,6 +1607,34 @@
     "tpblog"
    ],
    "score": 8
+  },
+  {
+   "keyword": "旅行ブログ 予約 自動 表示 アフィリエイト",
+   "topic": "旅行ブログで予約しそうな読者に自動でホテル・ツアーを見せる「ターゲット表示」の仕組みと使いどころ",
+   "intent": "旅行ブログにホテルやツアーのリンクを置いているが、読者が予約しそうなタイミングで自動的に関連する商品を見せたい。自動表示の仕組みと、どんなブログに向いているかを知りたい。",
+   "status": "idea",
+   "origin": "agent",
+   "kind": "travel_affiliate",
+   "reader": "ホテル・ツアーの記事があり、一定のアクセスがある旅行ブロガー",
+   "outcome": "「ターゲット表示」の仕組み（予約意図のある読者に自動で関連オファーを表示）を理解し、自分のブログで有効にするか判断する",
+   "demand_estimate": "оценка: 「旅行ブログ アフィリエイト 自動 予約 リンク 表示」でStay22・Yadokko・Travelpayouts Driveなど自動表示ツールの比較が上位。自動表示の仕組み自体を解説する記事は少ない。",
+   "serp_gap": "上位は各ツールの自己紹介（自動でリンクを挿入、予約ボタンをまとめる等）。「予約意図のある読者に自動でオファーを見せる」仕組みと、どんなブログに向くかの解説がない。",
+   "angle": "Travelpayoutsヘルプセンター「Show Targeted Offers」（公式サイト記載、https://support.travelpayouts.com/hc/en-us/articles/41570019083794-Show-Targeted-Offers）の仕組み：予約意図を示した訪問者に、元のタブで関連ブランドのサイトを自動で開き、元のページは新しいタブに残す。約30%の訪問者に適用、月2回まで、自動でブランドを選ぶ。日本の旅行ブロガー5人の事例（https://www.travelpayouts.com/blog/jp-travel-bloggers-first-affiliate-income/）で3人がこの機能を使った。報酬額や登録手順は書かない。",
+   "evidence": [
+    {
+     "query": "旅行ブログ アフィリエイト 自動 予約 リンク 表示",
+     "urls": [
+      "https://support.travelpayouts.com/hc/en-us/articles/41570019083794-Show-Targeted-Offers",
+      "https://www.travelpayouts.com/blog/jp-travel-bloggers-first-affiliate-income/"
+     ],
+     "checked_at": "2027-01-02"
+    }
+   ],
+   "sources_planned": [
+    "tphelp",
+    "tpblog"
+   ],
+   "score": 8
   }
  ],
  "blocked_topics": [
@@ -1674,6 +1702,12 @@
    "topic": "旅行ブログのアフィリエイトリンク自動化：既存リンクの乗り換え・キーワード自動リンク・おすすめブロック・ターゲット表示の使い分け",
    "reason": "повторяет queued:旅行ブログ 航空券 ホテル 検索ウィジェット: Both cover Travelpayouts tools (Switch Links, Insert Recommendations) for automating affiliate placements in travel blog articles.",
    "date": "2027-01-01"
+  },
+  {
+   "keyword": "旅行 SNS アフィリエイト リンク 貼り方",
+   "topic": "旅行クリエイターがSNSだけで稼ぐ：ディープリンク・QRコード・SubIDの使い方",
+   "reason": "повторяет instagram: Both answer how to place affiliate links on social media platforms for travel content.",
+   "date": "2027-01-02"
   }
  ]
 }
