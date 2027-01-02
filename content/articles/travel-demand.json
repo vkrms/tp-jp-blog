@@ -58,8 +58,8 @@
          "−2.6%"
         ],
         [
-         "−21.1%（2019年11月は1,641,854人）",
-         "−21.1% (Nov 2019: 1,641,854)"
+         "−21.1%（2019年11月は1,642,332人）",
+         "−21.1% (Nov 2019: 1,642,332)"
         ]
        ],
        [
@@ -145,8 +145,8 @@
     },
     {
      "p": [
-      "[WTMの調査](https://www.travelvoice.jp/20261106-160802)では、**AIに予約まで任せてもよい人は36%**、AIをアイデア集めに使う人は53%、価格比較に使う人は58%でした。旅行のメディアにとって、AIが入口になりつつあることを示す数字です。",
-      "In the [WTM survey](https://www.travelvoice.jp/20261106-160802), **36% would let AI complete a booking**, 53% use AI for ideas and 58% to compare prices. It shows AI becoming an entry point for travel media."
+      "[WTMの調査](https://www.travelvoice.jp/20261106-160802)では、**AIに予約の完了まで任せてもよい人は36%**、旅行先やプランの提案にAIを活用することを検討している人は53%、価格の検索や比較にAIを使いたい人は58%でした。これは利用の意向を示す数字で、実際に使った人の割合ではありません。",
+      "In the [WTM survey](https://www.travelvoice.jp/20261106-160802), **36% would let AI complete a booking**, 53% would consider AI suggestions for destinations and plans, and 58% want to use AI to search and compare prices. These figures show intentions, not the share of people who have actually used AI."
      ]
     }
    ]
@@ -252,7 +252,7 @@
   "travel-blog-income",
   "earn-or-not"
  ],
- "updated_at": "2026-12-17",
+ "updated_at": "2027-01-02",
  "update_log": [
   {
    "date": "2026-11-09",
@@ -285,6 +285,17 @@
    "internal_note": {
     "ja": "更新前：2026年10月 1,271,800人（+2.3%）。更新後：2026年11月 1,295,800人（−2.6%、2019年比−21.1%）。累計1〜11月 13,774,000人（+2.6%）。訪日外客数も11月データに更新（3,623,300人、+3.0%、11月最多）。出典：TravelVoice 2026年12月16日公表。",
     "en": "Before: Oct 2026 1,271,800 (+2.3%). After: Nov 2026 1,295,800 (−2.6%, −21.1% vs 2019). Jan–Nov total 13,774,000 (+2.6%). Inbound also updated to Nov (3,623,300, +3.0%, November record). Source: TravelVoice 16 Dec 2026."
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "public": {
+    "ja": "2019年11月の出国者数とAI利用意向の説明を修正",
+    "en": "Corrected the November 2019 figure and the wording on AI survey results"
+   },
+   "internal_note": {
+    "ja": "更新前：2019年11月の出国者数が1,641,854人。WTMの53%・58%を「AIを使う人」と記載。更新後：出典どおり1,642,332人に修正し、53%は「活用を検討」、58%は「使いたい」という意向の数字と明記。確認：TravelVoice 2026年12月16日、11月6日の記事。agentによる自動更新。",
+    "en": "Before: Nov 2019 outbound given as 1,641,854; WTM 53% and 58% described as people who use AI. After: corrected to 1,642,332 as in the source, and worded 53% and 58% as intentions (would consider / want to use). Checked TravelVoice 16 Dec and 6 Nov 2026. Automated update by agent."
    }
   }
  ],
